@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-29T01:15:21.838Z",
+  "updatedAt": "2026-11-29T13:17:33.933Z",
   "items": [
     {
-      "id": "fb-7adaa8c35987",
+      "id": "fb-da4c86d6d49a",
       "kind": "news",
       "lang": "en",
       "title": "Einstein was a keen violinist, but what impact did his passion for music have on his science?",
       "summary": "Find out from particle physicist Brian Foster, author…",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid0wmVQCwVeajDX4EMgT4vGkBwmNByB2TLZP5TdziTrE3KqUhwZ2VpNnfK8oJ2djA57l",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid031cw7PcRUS9qsz7h44QpP8C7aSubgVP5x7CJxiWHZbjBvwaXBJRpXHqC1FUUqyS2al",
       "source": "Facebook Physics World",
       "category": "인기",
-      "publishedAt": "2026-11-27T17:11:01.929Z",
-      "thumb": "/social/fb/fb-7adaa8c35987.jpg",
+      "publishedAt": "2026-11-28T13:17:01.699Z",
+      "thumb": "/social/fb/fb-da4c86d6d49a.jpg",
       "refs": [],
-      "collectedAt": "2026-11-28T13:11:35.528Z",
+      "collectedAt": "2026-11-29T13:17:33.933Z",
       "titleKo": "아인슈타인은 열정적인 바이올리니스트였지만, 음악에 대한 그의 열정이 그의 과학에 어떤 영향을 미쳤습니까?",
       "summaryKo": "저자인 입자 물리학자 브라이언 포스터(Brian Foster)에게서 알아보세요…",
       "translator": "google"
@@ -628,23 +628,6 @@
       "collectedAt": "2026-10-30T21:12:30.019Z",
       "titleKo": "최신 Physics World Stories 팟캐스트에서 Graham Farmelo가 공인 문서 작성의 어려움에 대해 이야기하는 것을 들을 수 있습니다.",
       "summaryKo": "스티븐 호킹과 그의 전기",
-      "translator": "google"
-    },
-    {
-      "id": "fb-415b584c9348",
-      "kind": "video",
-      "lang": "en",
-      "title": "Can you guess the experiment?",
-      "summary": "Hint: this experiment sits 56 metres below ground",
-      "link": "https://www.facebook.com/reel/2395757087920030/",
-      "source": "Facebook CERN",
-      "category": "인기",
-      "publishedAt": "2026-10-30T08:12:09.115Z",
-      "thumb": "/social/fb/fb-415b584c9348.jpg",
-      "refs": [],
-      "collectedAt": "2026-10-30T21:12:30.019Z",
-      "titleKo": "실험을 짐작할 수 있나요?",
-      "summaryKo": "힌트: 이 실험은 지하 56미터에 위치합니다.",
       "translator": "google"
     }
   ]
