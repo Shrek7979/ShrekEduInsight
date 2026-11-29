@@ -1,6 +1,80 @@
 {
-  "updatedAt": "2026-11-28T13:09:24.356Z",
+  "updatedAt": "2026-11-29T01:10:31.972Z",
   "items": [
+    {
+      "id": "bsky-3n3fnkvf4yp2w",
+      "kind": "news",
+      "lang": "en",
+      "title": "If a recent hint of dark matter is real, it would rewrite physics.",
+      "summary": "And scientists are already trying to read the outline…",
+      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n3fnkvf4yp2w",
+      "source": "Bluesky Science News",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreiaklow23k73zdvsjy24u74jsoib5jgipxn5j7kovwzcbp3vq5nuti",
+      "likes": "4",
+      "category": "인기",
+      "publishedAt": "2026-11-28T21:30:11.232Z",
+      "collectedAt": "2026-11-29T01:10:31.972Z",
+      "titleKo": "최근 암흑 물질에 대한 힌트가 진짜라면 물리학을 다시 쓰게 될 것입니다.",
+      "summaryKo": "그리고 과학자들은 이미 그 개요를 읽으려고 노력하고 있습니다…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n3fnkvf4yp2w.webp"
+    },
+    {
+      "id": "bsky-3n3f6iejkgp2t",
+      "kind": "news",
+      "lang": "en",
+      "title": "A mountain chickadee waking up in the Sierra Nevada range on a snowy morning has no time to dawdle.",
+      "summary": "Winter work shows it really pays to be a smart mountain…",
+      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n3f6iejkgp2t",
+      "source": "Bluesky Science News",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreigmzvk4zu272hxdxpeel3yaypgz5aehsjztz72yrxxeyk7renanhq",
+      "likes": "7",
+      "category": "인기",
+      "publishedAt": "2026-11-28T17:00:20.339Z",
+      "collectedAt": "2026-11-29T01:10:31.972Z",
+      "titleKo": "눈 내리는 아침, 시에라 네바다 산맥에서 깨어난 산박새는 꾸물거릴 시간이 없습니다.",
+      "summaryKo": "겨울 작업은 똑똑한 산이 되는 것이 정말 가치가 있다는 것을 보여줍니다…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n3f6iejkgp2t.webp"
+    },
+    {
+      "id": "db89cb09fc3f",
+      "kind": "news",
+      "lang": "en",
+      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+      "summary": "The world’s largest sea turtle may be adapting to…",
+      "detail": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline,…",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-11-28T04:03:17.000Z",
+      "collectedAt": "2026-11-29T01:10:31.972Z",
+      "titleKo": "멸종 위기에 처한 세계 최대 바다거북이 놀라운 움직임을 보이고 있다",
+      "summaryKo": "세계에서 가장 큰 바다거북이 적응 중일지도…",
+      "translator": "google",
+      "detailKo": "세계에서 가장 큰 바다거북이 에콰도르의 시원한 해안선을 따라 새로운 보금자리를 마련함으로써 기후 변화에 적응하고 있을지도 모릅니다.",
+      "thumb": "/thumbs/db89cb09fc3f.webp"
+    },
+    {
+      "id": "dd28f238de32",
+      "kind": "video",
+      "lang": "en",
+      "title": "What Is Food Fortification?",
+      "summary": "Can you eat enough and still starve?",
+      "detail": "Can you eat enough and still starve? Even if you consume enough daily calories, without key micronutrients your health could still be at…",
+      "link": "https://www.youtube.com/shorts/Y1vEGsnNYek",
+      "source": "Kurzgesagt",
+      "image": "https://i2.ytimg.com/vi/Y1vEGsnNYek/hqdefault.jpg",
+      "views": 552387,
+      "category": "인기",
+      "publishedAt": "2026-11-12T16:00:37.000Z",
+      "collectedAt": "2026-11-29T01:10:31.972Z",
+      "titleKo": "식품 강화란 무엇입니까?",
+      "summaryKo": "충분히 먹고도 굶을 수 있나요?",
+      "translator": "google",
+      "detailKo": "충분히 먹고도 굶을 수 있나요? 일일 칼로리를 충분히 섭취하더라도 주요 미량 영양소가 없으면 건강은 여전히 ​​유지될 수 있습니다.",
+      "thumb": "/thumbs/dd28f238de32.jpg"
+    },
     {
       "id": "e40bd65e5b42",
       "kind": "news",
@@ -329,7 +403,7 @@
       "summaryKo": "살아있는 인간에게서 채취한 희귀 뉴런이 도움이 되고 있습니다…",
       "translator": "google",
       "detailKo": "살아있는 인간에게서 채취한 희귀 뉴런은 연구자들이 뇌 세포가 자연 환경에서 어떻게 행동하는지 테스트하는 데 도움을 줍니다.",
-      "thumb": "/thumbs/125a8388c465.png"
+      "thumb": "/thumbs/125a8388c465.jpg"
     },
     {
       "id": "bsky-3n3adgfgykh22",
@@ -521,7 +595,7 @@
       "summaryKo": "베르니케 영역은 말을 처리하는 것으로 알려져 있습니다",
       "translator": "google",
       "detailKo": "베르니케의 영역은 말을 처리하는 것으로 알려져 있지만, 뇌 기록에 따르면 이 영역은 관련...",
-      "thumb": "/thumbs/7df86c812435.png"
+      "thumb": "/thumbs/7df86c812435.jpg"
     },
     {
       "id": "74f2770fd892",
@@ -539,7 +613,7 @@
       "summaryKo": "개념 증명 연구에서 과학자들은…",
       "translator": "google",
       "detailKo": "개념 증명 연구에서 과학자들은 화학요법 약물인 파클리탁셀을 합성하기 위해 담배 관련 식물을 유도했습니다.",
-      "thumb": "/thumbs/74f2770fd892.png"
+      "thumb": "/thumbs/74f2770fd892.jpg"
     },
     {
       "id": "9b0b10fc9a63",
@@ -1130,7 +1204,7 @@
       "summaryKo": "쥐를 대상으로 테스트한 시스템은 단백질을 모방하여…",
       "translator": "google",
       "detailKo": "쥐를 대상으로 테스트한 시스템은 나이가 들수록 감소하는 단백질을 모방하여 향후 불임 치료를 개선하는 데 도움이 될 수 있습니다.",
-      "thumb": "/thumbs/3e70ca4b66e5.png"
+      "thumb": "/thumbs/3e70ca4b66e5.jpg"
     },
     {
       "id": "7aa80c15c423",
@@ -2016,7 +2090,7 @@
       "summaryKo": "전 세계의 염색체 규모 게놈 서열…",
       "translator": "google",
       "detailKo": "보리 속 Hordeum 전체의 염색체 규모 게놈 서열은 큰 구조적 변이, 고대 유전적 증거의 증거를 나타냅니다.",
-      "thumb": "/thumbs/f109361aa38e.png"
+      "thumb": "/thumbs/f109361aa38e.jpg"
     },
     {
       "id": "af1c3976707f",
@@ -2335,65 +2409,6 @@
       "publishedAt": "2026-11-25T03:08:00.000Z",
       "collectedAt": "2026-11-25T12:09:04.680Z",
       "thumb": "/thumbs/6d3849844426.png"
-    },
-    {
-      "id": "9635368ac671",
-      "kind": "news",
-      "lang": "ko",
-      "title": "KAIST 연구팀, 초파리 연구로 단백질 품질관리가 생체시계 속도 조절함을 규명",
-      "summary": "매일 밤 비슷한 시간에 졸리고 아침에 눈이 떠지는 것은 몸속 생체시계 덕분이다",
-      "detail": "매일 밤 비슷한 시간에 졸리고 아침에 눈이 떠지는 것은 몸속 생체시계 덕분이다. KAIST는 줄기세포연구센터 이종빈 연구교수와 생명과학과 임정훈 교수 연구팀이 단백질을 만드는 도중 발생하는 불완전한 단백질을 제거하는 기능이 초파리의 생체리듬을…",
-      "link": "https://www.spotlightuniv.com/kaist-%EC%97%B0%EA%B5%AC%ED%8C%80-%EC%B4%88%ED%8C%8C%EB%A6%AC-%EC%97%B0%EA%B5%AC%EB%A1%9C-%EB%8B%A8%EB%B0%B1%EC%A7%88-%ED%92%88%EC%A7%88%EA%B4%80%EB%A6%AC%EA%B0%80-%EC%83%9D%EC%B2%B4%EC%8B%9C/",
-      "source": "spotlightuniv.com",
-      "image": "http://www.bing.com/th?id=ONUT.xe_u4DyDlgjid5pSmWsp_A&pid=News",
-      "category": "연구",
-      "publishedAt": "2026-11-25T02:54:00.000Z",
-      "collectedAt": "2026-11-25T12:09:04.680Z",
-      "thumb": "/thumbs/9635368ac671.jpg"
-    },
-    {
-      "id": "fb9b025590f4",
-      "kind": "news",
-      "lang": "ko",
-      "title": "'3일→하루 만에'…농진원, 상온 미생물 배양기술 개발",
-      "summary": "한국농업기술진흥원 (농진원)은 전남대 정우진 교수 연구진과 함께 미생물 배양시간을 3분의 1로 줄인…",
-      "detail": "한국농업기술진흥원 (농진원)은 전남대 정우진 교수 연구진과 함께 미생물 배양시간을 3분의 1로 줄인 친환경 농작물 영양제를 전국 39개 농가에 실증하고 있다고 25일 밝혔다.",
-      "link": "https://www.yna.co.kr/view/AKR20261125036900055",
-      "source": "연합뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.KWInfFXGQwBVAqocQ6iKFA&pid=News",
-      "category": "연구",
-      "publishedAt": "2026-11-25T01:42:00.000Z",
-      "collectedAt": "2026-11-25T12:09:04.680Z",
-      "thumb": "/thumbs/fb9b025590f4.jpg"
-    },
-    {
-      "id": "9f073584ead5",
-      "kind": "news",
-      "lang": "ko",
-      "title": "농진원, 미생물 배양시간 3일에서 하루로…농가 사용 부담 낮춘다",
-      "summary": "한국농업기술진흥원(원장 이석형, 이하 농진원)은 전남대학교 정우진 교수 연구진과 함께 2026년…",
-      "detail": "한국농업기술진흥원(원장 이석형, 이하 농진원)은 전남대학교 정우진 교수 연구진과 함께 2026년 농업기술 산학협력지원사업을 통해 미생물을 활용한 친환경 농작물 영양제가 실제 농업 현장에서 얼마나 효과적으로 사용될 수 있는지 확인하고 있다고 밝혔다.…",
-      "link": "https://www.kenews.co.kr/news/article.html?no=90235",
-      "source": "한국농촌경제신문",
-      "image": "http://www.bing.com/th?id=ONUT.0_D7QADANqmivwXaHld1yQ&pid=News",
-      "category": "연구",
-      "publishedAt": "2026-11-25T01:41:00.000Z",
-      "collectedAt": "2026-11-25T12:09:04.680Z",
-      "thumb": "/thumbs/9f073584ead5.jpg"
-    },
-    {
-      "id": "fd9882c84faf",
-      "kind": "news",
-      "lang": "ko",
-      "title": "종이로 피어난 겨울 숲, 생생채움에서 만나요!",
-      "summary": "안녕하세요 국립생물자원관입니다!",
-      "detail": "안녕하세요 국립생물자원관입니다! 국립생물자원관 생생채움에서 종이로 피어난 겨울 숲을 볼 수 있는 특별한 프로그램이 진행된다고 하는데요! 종이로 피어난 겨울 숲 프로그램 안내 ① 종이로 꾸며진 겨울숲에서 특별한 추억을 담아가세요! 프로그램 안내 ②…",
-      "link": "https://blog.naver.com/nibr_bio/224491111177?fromRss=true&trackingCode=rss",
-      "source": "네이버 블로그 국립생물자원관",
-      "category": "인기",
-      "publishedAt": "2026-11-25T01:22:46.000Z",
-      "collectedAt": "2026-11-25T12:09:04.680Z",
-      "thumb": "/thumbs/fd9882c84faf.png"
     }
   ]
 }
