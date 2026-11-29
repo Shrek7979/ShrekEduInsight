@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-11-29T13:17:33.933Z",
+  "updatedAt": "2026-11-29T23:11:25.646Z",
   "items": [
+    {
+      "id": "fb-7565af5d8217",
+      "kind": "news",
+      "lang": "en",
+      "title": "Looking for a little Sunday listening?",
+      "summary": "",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid0L73xkt6Qwbdk1zSvZ4Umx9FhzfQFhSKnaVrtu57kR7FstxUCN1xGCNtehX9KgPRKl",
+      "source": "Facebook Physics World",
+      "category": "인기",
+      "publishedAt": "2026-11-29T15:10:53.024Z",
+      "thumb": "/social/fb/fb-7565af5d8217.jpg",
+      "refs": [],
+      "collectedAt": "2026-11-29T23:11:25.646Z",
+      "titleKo": "일요일에 잠깐 듣고 싶으신가요?",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-da4c86d6d49a",
       "kind": "news",
@@ -104,18 +121,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-8f729661534b",
+      "id": "fb-b1ecebe9180b",
       "kind": "news",
       "lang": "en",
       "title": "Congress has until Dec.",
       "summary": "11 to fund most federal agencies, and research grants…",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid043VKztZk7LDV6QrmsW16jEB8tqXXH2p6sb86Tv99mAMwo4hpnszTkbYqkujFh4ksl",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid027tw3BZVZxmbzwsTrZfE5eDoqycXQGjme2613tYgb5zYEnGKXyvVPE41m1CeQgVool",
       "source": "Facebook American Physical Society",
       "category": "인기",
-      "publishedAt": "2026-11-24T01:14:59.644Z",
-      "thumb": "/social/fb/fb-8f729661534b.jpg",
+      "publishedAt": "2026-11-23T23:11:04.155Z",
+      "thumb": "/social/fb/fb-b1ecebe9180b.jpg",
       "refs": [],
-      "collectedAt": "2026-11-29T01:15:21.838Z",
+      "collectedAt": "2026-11-29T23:11:25.646Z",
       "titleKo": "의회는 12월까지",
       "summaryKo": "11 대부분의 연방 기관 및 연구 보조금에 자금을 지원합니다…",
       "translator": "google"
@@ -611,23 +628,6 @@
       "collectedAt": "2026-11-04T23:41:47.568Z",
       "titleKo": "60개가 넘는 APS 유적지는 이미 중요한 순간이 발생한 장소를 인식하고 있습니다.",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-f395603a020f",
-      "kind": "news",
-      "lang": "en",
-      "title": "On the latest Physics World Stories podcast, you can listen to Graham Farmelo talking about the challenges of writing the authorized…",
-      "summary": "biography of Stephen Hawking and he",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid0291nZADMudJmBnKS2gSasiyLKDrvZRPARmcP8jBqRQV3uCYD8Beq2fvD8JhiTrfG4l",
-      "source": "Facebook Physics World",
-      "category": "인기",
-      "publishedAt": "2026-10-30T17:11:44.623Z",
-      "thumb": "/social/fb/fb-f395603a020f.jpg",
-      "refs": [],
-      "collectedAt": "2026-10-30T21:12:30.019Z",
-      "titleKo": "최신 Physics World Stories 팟캐스트에서 Graham Farmelo가 공인 문서 작성의 어려움에 대해 이야기하는 것을 들을 수 있습니다.",
-      "summaryKo": "스티븐 호킹과 그의 전기",
       "translator": "google"
     }
   ]
