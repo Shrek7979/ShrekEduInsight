@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-11-29T01:10:31.972Z",
+  "updatedAt": "2026-11-29T01:12:59.034Z",
   "items": [
+    {
+      "id": "fd9882c84faf",
+      "kind": "news",
+      "lang": "ko",
+      "title": "종이로 피어난 겨울 숲, 생생채움에서 만나요!",
+      "summary": "안녕하세요 국립생물자원관입니다!",
+      "detail": "안녕하세요 국립생물자원관입니다! 국립생물자원관 생생채움에서 종이로 피어난 겨울 숲을 볼 수 있는 특별한 프로그램이 진행된다고 하는데요! 종이로 피어난 겨울 숲 프로그램 안내 ① 종이로 꾸며진 겨울숲에서 특별한 추억을 담아가세요! 프로그램 안내 ②…",
+      "link": "https://blog.naver.com/nibr_bio/224491111177?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생물자원관",
+      "category": "인기",
+      "publishedAt": "2026-11-25T01:22:46.000Z",
+      "collectedAt": "2026-11-29T01:12:59.034Z",
+      "thumb": "/thumbs/fd9882c84faf.png"
+    },
     {
       "id": "bsky-3n3fnkvf4yp2w",
       "kind": "news",
@@ -403,7 +417,7 @@
       "summaryKo": "살아있는 인간에게서 채취한 희귀 뉴런이 도움이 되고 있습니다…",
       "translator": "google",
       "detailKo": "살아있는 인간에게서 채취한 희귀 뉴런은 연구자들이 뇌 세포가 자연 환경에서 어떻게 행동하는지 테스트하는 데 도움을 줍니다.",
-      "thumb": "/thumbs/125a8388c465.jpg"
+      "thumb": "/thumbs/125a8388c465.png"
     },
     {
       "id": "bsky-3n3adgfgykh22",
@@ -595,7 +609,7 @@
       "summaryKo": "베르니케 영역은 말을 처리하는 것으로 알려져 있습니다",
       "translator": "google",
       "detailKo": "베르니케의 영역은 말을 처리하는 것으로 알려져 있지만, 뇌 기록에 따르면 이 영역은 관련...",
-      "thumb": "/thumbs/7df86c812435.jpg"
+      "thumb": "/thumbs/7df86c812435.png"
     },
     {
       "id": "74f2770fd892",
@@ -613,7 +627,7 @@
       "summaryKo": "개념 증명 연구에서 과학자들은…",
       "translator": "google",
       "detailKo": "개념 증명 연구에서 과학자들은 화학요법 약물인 파클리탁셀을 합성하기 위해 담배 관련 식물을 유도했습니다.",
-      "thumb": "/thumbs/74f2770fd892.jpg"
+      "thumb": "/thumbs/74f2770fd892.png"
     },
     {
       "id": "9b0b10fc9a63",
@@ -1204,7 +1218,7 @@
       "summaryKo": "쥐를 대상으로 테스트한 시스템은 단백질을 모방하여…",
       "translator": "google",
       "detailKo": "쥐를 대상으로 테스트한 시스템은 나이가 들수록 감소하는 단백질을 모방하여 향후 불임 치료를 개선하는 데 도움이 될 수 있습니다.",
-      "thumb": "/thumbs/3e70ca4b66e5.jpg"
+      "thumb": "/thumbs/3e70ca4b66e5.png"
     },
     {
       "id": "7aa80c15c423",
@@ -2090,7 +2104,7 @@
       "summaryKo": "전 세계의 염색체 규모 게놈 서열…",
       "translator": "google",
       "detailKo": "보리 속 Hordeum 전체의 염색체 규모 게놈 서열은 큰 구조적 변이, 고대 유전적 증거의 증거를 나타냅니다.",
-      "thumb": "/thumbs/f109361aa38e.jpg"
+      "thumb": "/thumbs/f109361aa38e.png"
     },
     {
       "id": "af1c3976707f",
@@ -2394,21 +2408,6 @@
       "publishedAt": "2026-11-25T03:35:00.000Z",
       "collectedAt": "2026-11-25T12:09:04.680Z",
       "thumb": "/thumbs/91827fb91038.png"
-    },
-    {
-      "id": "6d3849844426",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국립암센터, 암세포 생존 돕는 두 단백질 상호작용 최초 규명",
-      "summary": "최용두 박사는 \"폐암은 표적항암제 치료 과정에서 약물 내성이 발생하는 것이 중요한 문제\"라며 \"이번…",
-      "detail": "최용두 박사는 \"폐암은 표적항암제 치료 과정에서 약물 내성이 발생하는 것이 중요한 문제\"라며 \"이번 연구는 FOXM1과 ELF3의 상호작용을 차단해 기존 표적항암제에 내성을 보이는 암세포까지 억제할 수 있는 가능성을 확인했다는 데 의미가 있다\"고…",
-      "link": "https://www.yna.co.kr/view/AKR20261125079800060",
-      "source": "연합뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.NX9Ax-bcm-Yh8nHHt8fAXw&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-11-25T03:08:00.000Z",
-      "collectedAt": "2026-11-25T12:09:04.680Z",
-      "thumb": "/thumbs/6d3849844426.png"
     }
   ]
 }

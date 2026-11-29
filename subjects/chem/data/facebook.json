@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-11-28T13:11:44.360Z",
+  "updatedAt": "2026-11-29T01:15:33.264Z",
   "items": [
+    {
+      "id": "fb-70de1320d56f",
+      "kind": "news",
+      "lang": "en",
+      "title": "Soon",
+      "summary": "",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid0cqPA77dmptQmF49Ba5EFT3bnEfZi2vQRPLCU52HfqVUEcAPBDy65Ww3Xbwti1wssl",
+      "source": "Facebook Compound Interest",
+      "category": "인기",
+      "publishedAt": "2026-11-28T18:15:00.141Z",
+      "thumb": "/social/fb/fb-70de1320d56f.jpg",
+      "refs": [],
+      "collectedAt": "2026-11-29T01:15:33.264Z",
+      "titleKo": "곧",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-6b4b66c270ec",
       "kind": "news",

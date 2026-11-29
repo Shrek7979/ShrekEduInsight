@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-11-29T01:10:31.972Z",
+  "updatedAt": "2026-11-29T01:12:59.004Z",
   "items": [
+    {
+      "id": "bsky-3n2yfp5wip32j",
+      "kind": "news",
+      "lang": "en",
+      "title": "The story of ACS: From humble beginnings with 35 chemists in a room in New York City to a global organization with over 260,000 individuals…",
+      "summary": "in an interconnected community that spans more than 195…",
+      "link": "https://bsky.app/profile/acs.org/post/3n2yfp5wip32j",
+      "source": "Bluesky American Chemical Society",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3etshrnlom5cvnvb7udqp3zo/bafkreia626czuixv4p3gb3f6eju37jiifoj6xdup4dgdazc2taptf6jd2y",
+      "likes": "4",
+      "category": "인기",
+      "publishedAt": "2026-11-23T15:04:48.524Z",
+      "collectedAt": "2026-11-29T01:12:59.004Z",
+      "titleKo": "ACS 스토리: 뉴욕시의 한 방에서 35명의 화학자로 시작하여 260,000명이 넘는 개인을 보유한 글로벌 조직으로…",
+      "summaryKo": "195개 이상의 상호 연결된 커뮤니티에서…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n2yfp5wip32j.webp"
+    },
     {
       "id": "bsky-3n3fjyjgjak26",
       "kind": "news",
@@ -118,7 +136,7 @@
       "category": "환경·안전",
       "publishedAt": "2026-11-27T05:06:00.000Z",
       "collectedAt": "2026-11-29T01:10:31.972Z",
-      "thumb": null
+      "thumb": "/thumbs/b19909ce5de2.png"
     },
     {
       "id": "035d92afd4ba",
@@ -2491,25 +2509,6 @@
       "translator": "google",
       "detailKo": "가시광선 티오페놀 촉매작용은 α-메틸렌-γ-부테놀리드의 최초의 항-마르코프니코프 분자간 결합을 가능하게 합니다.",
       "thumb": "/thumbs/79a4a171096c.png"
-    },
-    {
-      "id": "547441e93061",
-      "kind": "news",
-      "lang": "en",
-      "title": "Catalytically Active Species and Sites in CO2 Hydrogenation Identified by Modulation…",
-      "summary": "Rational design of better catalysts for CO2…",
-      "detail": "Rational design of better catalysts for CO2 hydrogenation requires detailed knowledge of the reaction mechanism including key intermediates…",
-      "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7558381?af=R",
-      "source": "Angewandte Chemie",
-      "image": "https://onlinelibrary.wiley.com/cms/asset/99f549b8-5f6b-4ddd-bbf7-6b67db74823c/anie75746-gra-0001-m.png",
-      "category": "연구",
-      "publishedAt": "2026-11-22T16:17:57.000Z",
-      "collectedAt": "2026-11-23T11:09:11.940Z",
-      "titleKo": "변조로 식별된 CO2 수소화의 촉매 활성 종 및 사이트…",
-      "summaryKo": "더 나은 CO2 촉매의 합리적 설계…",
-      "translator": "google",
-      "detailKo": "CO2 수소화를 위한 더 나은 촉매의 합리적인 설계에는 주요 중간체를 포함한 반응 메커니즘에 대한 자세한 지식이 필요합니다.",
-      "thumb": "/thumbs/547441e93061.png"
     }
   ]
 }

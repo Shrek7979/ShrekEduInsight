@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-11-29T01:10:31.971Z",
+  "updatedAt": "2026-11-29T01:12:59.101Z",
   "items": [
+    {
+      "id": "4ed71a4e14c9",
+      "kind": "news",
+      "lang": "ko",
+      "title": "우주에 AI 데이터센터 띄우는 스페이스X...천문학계 반발 왜?",
+      "summary": "일론 머스크가 이끄는 스페이스X가 지구 저궤도에 인공지능(AI) 데이터센터용 위성을 최대 100만…",
+      "detail": "일론 머스크가 이끄는 스페이스X가 지구 저궤도에 인공지능(AI) 데이터센터용 위성을 최대 100만 기 배치하는 구상이 미국 당국의 승인을 받자 천문학계가 강하게 반발하고 있다. 빛 공해는 물론 전파와 열 방출, 전례 없는 규모의 위성 군집이 밤하늘…",
+      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=173577",
+      "source": "초이스경제",
+      "category": "우주·천문",
+      "publishedAt": "2026-11-28T01:32:00.000Z",
+      "collectedAt": "2026-11-29T01:12:59.101Z",
+      "thumb": "/thumbs/4ed71a4e14c9.jpg"
+    },
     {
       "id": "bsky-3n3exxdpfa62a",
       "kind": "news",
@@ -2465,21 +2479,6 @@
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "collectedAt": "2026-11-23T11:09:11.936Z",
       "thumb": "/thumbs/3c06f6c54482.jpg"
-    },
-    {
-      "id": "b1a497ec7f96",
-      "kind": "news",
-      "lang": "ko",
-      "title": "12주 걸리던 연산이 45분으로… 엔비디아, IBM·페르미와 양자 공동설계",
-      "summary": "엔비디아가 IBM, 미국 에너지부 산하 페르미 국립가속기연구소와 손잡고 양자 컴퓨터 설계 연구…",
-      "detail": "엔비디아가 IBM, 미국 에너지부 산하 페르미 국립가속기연구소와 손잡고 양자 컴퓨터 설계 연구 기반을 넓힌다. 엔비디아는 23일 세 기관이 함께 개발하는 모듈형 양자 컴퓨팅 공동설계 플랫폼과 새 양자 오류 정정 디코딩 알고리즘, 슈퍼컴퓨팅 연동 기능…",
-      "link": "https://www.msn.com/ko-kr/news/other/12%EC%A3%BC-%EA%B1%B8%EB%A6%AC%EB%8D%98-%EC%97%B0%EC%82%B0%EC%9D%B4-45%EB%B6%84%EC%9C%BC%EB%A1%9C-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-ibm-%ED%8E%98%EB%A5%B4%EB%AF%B8%EC%99%80-%EC%96%91%EC%9E%90-%EA%B3%B5%EB%8F%99%EC%84%A4%EA%B3%84/ar-AA2i2f6C",
-      "source": "베타뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.AckK_70l9xohOMWQm7k63g&pid=News",
-      "category": "양자·첨단",
-      "publishedAt": "2026-11-23T02:51:37.000Z",
-      "collectedAt": "2026-11-23T11:09:11.936Z",
-      "thumb": "/thumbs/b1a497ec7f96.jpg"
     }
   ]
 }
