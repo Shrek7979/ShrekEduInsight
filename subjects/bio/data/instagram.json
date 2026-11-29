@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:08:31.873Z",
+  "updatedAt": "2026-11-29T23:05:59.377Z",
   "items": [
     {
       "id": "ig-Dfa5-jix5gw",
@@ -79,7 +79,7 @@
       "source": "Instagram @natgeoanimals",
       "category": "인기",
       "publishedAt": "2026-11-26T15:00:00.000Z",
-      "likes": "25K",
+      "likes": "28K",
       "thumb": "/social/ig/DgQ0bSpESqL.jpg",
       "collectedAt": "2026-11-29T01:08:31.873Z",
       "titleKo": "장어 번식은 내셔널 지오그래픽 사진작가 @tonywu98에 의해 처음으로 야생에서 촬영되었으며, 그와 그의 팀은 계속해서…",
@@ -101,40 +101,6 @@
       "collectedAt": "2026-11-23T11:06:06.011Z",
       "titleKo": "80억 인구를 모두 합치면 평균이 어떻게 나오나요?",
       "summaryKo": "세상에서 가장 평범한 사람을 만나보세요: 그가 사는 곳,…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DfXTfsEl5DL",
-      "kind": "news",
-      "lang": "en",
-      "title": "In 1534, a radical religious movement took control of the German city of Münster, promising to create a paradise on Earth where everyone…",
-      "summary": "would be equal and free",
-      "link": "https://www.instagram.com/kurzgesagt/p/DfXTfsEl5DL/",
-      "source": "Instagram @kurzgesagt",
-      "category": "인기",
-      "publishedAt": "2026-11-04T15:00:00.000Z",
-      "likes": "18K",
-      "thumb": "/social/ig/DfXTfsEl5DL.jpg",
-      "collectedAt": "2026-11-23T23:06:15.290Z",
-      "titleKo": "1534년 급진적인 종교 운동이 독일 도시 뮌스터를 장악하고 모든 사람이 즐길 수 있는 지상 낙원을 만들겠다고 약속했습니다.",
-      "summaryKo": "평등하고 자유로울 것이다",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgAgSo0CN1C",
-      "kind": "video",
-      "lang": "en",
-      "title": "Just another day at the office...",
-      "summary": "covered in crabs 🦀 With over 200 million crabs…",
-      "link": "https://www.instagram.com/bbcearth/reel/DgAgSo0CN1C/",
-      "source": "Instagram @bbcearth",
-      "category": "인기",
-      "publishedAt": "2026-11-20T15:00:00.000Z",
-      "likes": "18K",
-      "thumb": "/social/ig/DgAgSo0CN1C.jpg",
-      "collectedAt": "2026-11-28T13:06:10.622Z",
-      "titleKo": "또 하루만 사무실에...",
-      "summaryKo": "게로 뒤덮여 있습니다 🦀 2억 마리가 넘는 게로…",
       "translator": "google"
     },
     {
@@ -172,6 +138,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-DgP8-mjsb86",
+      "kind": "video",
+      "lang": "en",
+      "title": "All aboard the underwater express!",
+      "summary": "🪼 From riding chains of salps to hitching a lift on a…",
+      "link": "https://www.instagram.com/bbcearth/reel/DgP8-mjsb86/",
+      "source": "Instagram @bbcearth",
+      "category": "인기",
+      "publishedAt": "2026-11-26T15:00:00.000Z",
+      "likes": "11K",
+      "thumb": "/social/ig/DgP8-mjsb86.jpg",
+      "titleKo": "수중익스프레스에 모두 탑승하세요!",
+      "summaryKo": "🪼 살프 사슬 타기부터 리프트 타기까지…",
+      "translator": "google",
+      "collectedAt": "2026-11-29T23:05:59.377Z"
+    },
+    {
       "id": "ig-DezuIv3P9YC",
       "kind": "video",
       "lang": "en",
@@ -187,6 +170,23 @@
       "titleKo": "양성애에 대한 진실 🤤 💪🏼",
       "summaryKo": "",
       "translator": "google"
+    },
+    {
+      "id": "ig-DfmwZOyl6Yz",
+      "kind": "news",
+      "lang": "en",
+      "title": "Death isn't a single switch that shuts down your entire body at once.",
+      "summary": "When your heart stops beating and your brain goes…",
+      "link": "https://www.instagram.com/kurzgesagt/p/DfmwZOyl6Yz/",
+      "source": "Instagram @kurzgesagt",
+      "category": "인기",
+      "publishedAt": "2026-11-10T15:00:00.000Z",
+      "likes": "7,990",
+      "thumb": "/social/ig/DfmwZOyl6Yz.jpg",
+      "titleKo": "죽음은 몸 전체를 한꺼번에 끄는 단일 스위치가 아닙니다.",
+      "summaryKo": "심장이 뛰는 것을 멈추고 뇌가 움직이면…",
+      "translator": "google",
+      "collectedAt": "2026-11-29T23:05:59.377Z"
     },
     {
       "id": "ig-DfAaRq5Jevm",
@@ -396,7 +396,7 @@
       "source": "Instagram @cellpress",
       "category": "인기",
       "publishedAt": "2026-11-10T15:00:00.000Z",
-      "likes": "348",
+      "likes": "350",
       "thumb": "/social/ig/DfncfUXEQcZ.jpg",
       "collectedAt": "2026-11-19T00:06:32.090Z",
       "titleKo": "뉴런 특별호: 인간 줄기세포 신경과학 표지: 신경과학에서 가장 관련성이 높은 인간 생물학은 종종…",
@@ -644,7 +644,7 @@
       "source": "Instagram @cellpress",
       "category": "인기",
       "publishedAt": "2026-11-18T15:00:00.000Z",
-      "likes": "43",
+      "likes": "44",
       "thumb": "/social/ig/Df5vdztpVZV.jpg",
       "titleKo": "Cell Press 연구가 과학 분야에서 AI에 대한 대화를 형성하는 방법 지난 70년 동안 인공 지능(AI)은 다음과 같이 발전해 왔습니다.",
       "summaryKo": "급성장하는 분야에 대한 수학적 개념…",
@@ -676,7 +676,7 @@
       "source": "Instagram @cellpress",
       "category": "인기",
       "publishedAt": "2026-11-10T15:00:00.000Z",
-      "likes": "348",
+      "likes": "350",
       "thumb": "/social/ig/DfncfUXEQcZ.jpg",
       "collectedAt": "2026-11-19T00:06:32.090Z",
       "titleKo": "뉴런 특별호: 인간 줄기세포 신경과학 표지: 신경과학에서 가장 관련성이 높은 인간 생물학은 종종…",
@@ -731,22 +731,6 @@
       "collectedAt": "2026-11-19T00:06:32.090Z",
       "titleKo": "너무 빨리 다시 출산하면 생물학적 노화가 더 빨라질 수 있습니다. Cell Press 저널 Trends in…",
       "summaryKo": "내분비학 및 대사, 저자는 다음과 같이 가설을 세웁니다.",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DeiNM3Ojb97",
-      "kind": "video",
-      "lang": "en",
-      "title": "Paper Production at Cell Press Curious about how an accepted paper is processed at Cell Press?",
-      "summary": "Our Head of Production Andy Smith details steps our…",
-      "link": "https://www.instagram.com/cellpress/reel/DeiNM3Ojb97/",
-      "source": "Instagram @cellpress",
-      "category": "인기",
-      "publishedAt": "2026-10-15T15:00:00.000Z",
-      "likes": "47",
-      "thumb": "/social/ig/DeiNM3Ojb97.jpg",
-      "titleKo": "Cell Press에서 종이 생산 승인된 논문이 Cell Press에서 어떻게 처리되는지 궁금하십니까?",
-      "summaryKo": "우리의 생산 책임자인 Andy Smith는 우리의 단계를 자세히 설명합니다…",
       "translator": "google"
     },
     {
@@ -917,6 +901,38 @@
       "translator": "google"
     },
     {
+      "id": "ig-DgVUoH7Cn1G",
+      "kind": "video",
+      "lang": "en",
+      "title": "Fighting every urge to pspspspsps right now.",
+      "summary": "",
+      "link": "https://www.instagram.com/natgeoanimals/reel/DgVUoH7Cn1G/",
+      "source": "Instagram @natgeoanimals",
+      "category": "인기",
+      "publishedAt": "2026-11-28T15:00:00.000Z",
+      "likes": "9,853",
+      "thumb": "/social/ig/DgVUoH7Cn1G.jpg",
+      "titleKo": "지금 psppspsps에 대한 모든 충동과 싸우고 있습니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DgTixSFjyBl",
+      "kind": "news",
+      "lang": "en",
+      "title": "📸 Photo by @daisygilardini / The wood duck is one of the most beautiful waterfowl in the world.",
+      "summary": "The male’s crest shimmers with iridescent greens and…",
+      "link": "https://www.instagram.com/natgeoanimals/p/DgTixSFjyBl/",
+      "source": "Instagram @natgeoanimals",
+      "category": "인기",
+      "publishedAt": "2026-11-28T15:00:00.000Z",
+      "likes": "7,473",
+      "thumb": "/social/ig/DgTixSFjyBl.jpg",
+      "titleKo": "📸 @daisygilardini 사진 / 나무오리는 세계에서 가장 아름다운 물새 중 하나입니다.",
+      "summaryKo": "수컷의 볏은 무지개 빛깔의 녹색으로 반짝거리고…",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgRfP5Whxiu",
       "kind": "video",
       "lang": "en",
@@ -958,7 +974,7 @@
       "source": "Instagram @natgeoanimals",
       "category": "인기",
       "publishedAt": "2026-11-26T15:00:00.000Z",
-      "likes": "25K",
+      "likes": "28K",
       "thumb": "/social/ig/DgQ0bSpESqL.jpg",
       "collectedAt": "2026-11-29T01:08:31.873Z",
       "titleKo": "장어 번식은 내셔널 지오그래픽 사진작가 @tonywu98에 의해 처음으로 야생에서 촬영되었으며, 그와 그의 팀은 계속해서…",
@@ -979,38 +995,6 @@
       "thumb": "/social/ig/DgQR_ehCY54.jpg",
       "titleKo": "여러분, 벌들에게 감사하다고 전해주세요🐝",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgP87WViMPR",
-      "kind": "video",
-      "lang": "en",
-      "title": "In the Arctic, a mother’s call can mean the difference between life and death.",
-      "summary": "After being separated in a frantic escape, a beluga…",
-      "link": "https://www.instagram.com/natgeoanimals/reel/DgP87WViMPR/",
-      "source": "Instagram @natgeoanimals",
-      "category": "인기",
-      "publishedAt": "2026-11-26T15:00:00.000Z",
-      "likes": "4,502",
-      "thumb": "/social/ig/DgP87WViMPR.jpg",
-      "titleKo": "북극에서는 어머니의 부름이 삶과 죽음의 차이를 의미할 수 있습니다.",
-      "summaryKo": "필사적으로 탈출한 뒤, 벨루가…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgN42C6j4-c",
-      "kind": "news",
-      "lang": "en",
-      "title": "In 2026, our photo editors chose Gabriel Jensen’s (@shallowseasgallery) image of a banded jawfish as our Your Shot Photo of the Year.",
-      "summary": "These fish are known as mouth brooders because they…",
-      "link": "https://www.instagram.com/natgeoanimals/p/DgN42C6j4-c/",
-      "source": "Instagram @natgeoanimals",
-      "category": "인기",
-      "publishedAt": "2026-11-25T15:00:00.000Z",
-      "likes": "5,841",
-      "thumb": "/social/ig/DgN42C6j4-c.jpg",
-      "titleKo": "2026년에 당사 사진 편집자들은 Gabriel Jensen(@shallowseasgallery)의 줄무늬 턱피시 이미지를 올해의 사진으로 선택했습니다.",
-      "summaryKo": "이 물고기는 입 브루더(mouth brooder)로 알려져 있습니다.",
       "translator": "google"
     },
     {
@@ -1109,6 +1093,22 @@
       "thumb": "/social/ig/DfrAJOED4Ap.jpg"
     },
     {
+      "id": "ig-DgVGkv-AXpu",
+      "kind": "video",
+      "lang": "en",
+      "title": "How many organs can YOU live without?",
+      "summary": "Turns out: More than we thought",
+      "link": "https://www.instagram.com/kurzgesagt/reel/DgVGkv-AXpu/",
+      "source": "Instagram @kurzgesagt",
+      "category": "인기",
+      "publishedAt": "2026-11-28T15:00:00.000Z",
+      "likes": "5,997",
+      "thumb": "/social/ig/DgVGkv-AXpu.jpg",
+      "titleKo": "얼마나 많은 장기 없이도 살 수 있습니까?",
+      "summaryKo": "결과: 우리가 생각했던 것보다 더 많음",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgNYUnNly9W",
       "kind": "news",
       "lang": "en",
@@ -1203,6 +1203,23 @@
       "thumb": "/social/ig/DfmwZOyl6Yz.jpg",
       "titleKo": "죽음은 몸 전체를 한꺼번에 끄는 단일 스위치가 아닙니다.",
       "summaryKo": "심장이 뛰는 것을 멈추고 뇌가 움직이면…",
+      "translator": "google",
+      "collectedAt": "2026-11-29T23:05:59.377Z"
+    },
+    {
+      "id": "ig-DfkLk7YF4xQ",
+      "kind": "news",
+      "lang": "en",
+      "title": "Our new sleep products just dropped!",
+      "summary": "They're not only science-inspired but also extremely…",
+      "link": "https://www.instagram.com/kurzgesagt/p/DfkLk7YF4xQ/",
+      "source": "Instagram @kurzgesagt",
+      "category": "인기",
+      "publishedAt": "2026-11-09T15:00:00.000Z",
+      "likes": "2,591",
+      "thumb": "/social/ig/DfkLk7YF4xQ.jpg",
+      "titleKo": "우리의 새로운 수면 제품이 방금 출시되었습니다!",
+      "summaryKo": "과학적인 영감을 받았을 뿐만 아니라 극도로…",
       "translator": "google"
     },
     {
@@ -1220,23 +1237,6 @@
       "collectedAt": "2026-11-19T01:01:32.675Z",
       "titleKo": "빵과 요구르트부터 냉동 야채까지 우리 대부분은 매일 가공식품을 먹습니다.",
       "summaryKo": "실제 이야기는 \"처리 =...\"보다 더 복잡합니다.",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DfXTfsEl5DL",
-      "kind": "news",
-      "lang": "en",
-      "title": "In 1534, a radical religious movement took control of the German city of Münster, promising to create a paradise on Earth where everyone…",
-      "summary": "would be equal and free",
-      "link": "https://www.instagram.com/kurzgesagt/p/DfXTfsEl5DL/",
-      "source": "Instagram @kurzgesagt",
-      "category": "인기",
-      "publishedAt": "2026-11-04T15:00:00.000Z",
-      "likes": "18K",
-      "thumb": "/social/ig/DfXTfsEl5DL.jpg",
-      "collectedAt": "2026-11-23T23:06:15.290Z",
-      "titleKo": "1534년 급진적인 종교 운동이 독일 도시 뮌스터를 장악하고 모든 사람이 즐길 수 있는 지상 낙원을 만들겠다고 약속했습니다.",
-      "summaryKo": "평등하고 자유로울 것이다",
       "translator": "google"
     },
     {
@@ -1503,6 +1503,22 @@
       "translator": "google"
     },
     {
+      "id": "ig-DgVvtAZM8Mb",
+      "kind": "video",
+      "lang": "en",
+      "title": "Meet the ocean’s most dedicated shark nannies 🦈 Raising baby sharks comes with its fair share of challenges, but for the dedicated shark…",
+      "summary": "nannies of Raja Ampat, saying goodbye is perhaps the…",
+      "link": "https://www.instagram.com/bbcearth/reel/DgVvtAZM8Mb/",
+      "source": "Instagram @bbcearth",
+      "category": "인기",
+      "publishedAt": "2026-11-28T15:00:00.000Z",
+      "likes": "1,866",
+      "thumb": "/social/ig/DgVvtAZM8Mb.jpg",
+      "titleKo": "바다에서 가장 헌신적인 상어 보모를 만나보세요 🦈 아기 상어를 키우는 데에는 상당한 어려움이 따릅니다. 하지만 헌신적인 상어에게는…",
+      "summaryKo": "Raja Ampat의 보모들, 작별 인사는 아마도…",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgShyLmMoO1",
       "kind": "video",
       "lang": "en",
@@ -1532,7 +1548,8 @@
       "thumb": "/social/ig/DgP8-mjsb86.jpg",
       "titleKo": "수중익스프레스에 모두 탑승하세요!",
       "summaryKo": "🪼 살프 사슬 타기부터 리프트 타기까지…",
-      "translator": "google"
+      "translator": "google",
+      "collectedAt": "2026-11-29T23:05:59.377Z"
     },
     {
       "id": "ig-DgNYyFPTUel",
@@ -1544,7 +1561,7 @@
       "source": "Instagram @bbcearth",
       "category": "인기",
       "publishedAt": "2026-11-25T15:00:00.000Z",
-      "likes": "905",
+      "likes": "986",
       "thumb": "/social/ig/DgNYyFPTUel.jpg",
       "titleKo": "퇴비화를 위한 4가지 필수 요소 🪴 🌬️Air 💧Water 🌱 Nitrogen 🪨 탄소 퇴비화는 음식물 쓰레기가 매립지로 들어가는 것을 방지하고…",
       "summaryKo": "메탄 배출을 막는 소각장…",
@@ -1614,23 +1631,6 @@
       "collectedAt": "2026-11-23T11:06:06.011Z",
       "titleKo": "수중 패션의 최신 트렌드 🦪 🐚 수중 서식지가 변화함에 따라 성게는 놀라운 방식으로 적응하고 있습니다.",
       "summaryKo": "수천 개의 작은 관발의 도움으로 그들은…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgAgSo0CN1C",
-      "kind": "video",
-      "lang": "en",
-      "title": "Just another day at the office...",
-      "summary": "covered in crabs 🦀 With over 200 million crabs…",
-      "link": "https://www.instagram.com/bbcearth/reel/DgAgSo0CN1C/",
-      "source": "Instagram @bbcearth",
-      "category": "인기",
-      "publishedAt": "2026-11-20T15:00:00.000Z",
-      "likes": "18K",
-      "thumb": "/social/ig/DgAgSo0CN1C.jpg",
-      "collectedAt": "2026-11-28T13:06:10.622Z",
-      "titleKo": "또 하루만 사무실에...",
-      "summaryKo": "게로 뒤덮여 있습니다 🦀 2억 마리가 넘는 게로…",
       "translator": "google"
     }
   ]
