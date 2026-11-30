@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-11-30T11:08:02.319Z",
+  "updatedAt": "2026-11-30T11:11:13.651Z",
   "items": [
+    {
+      "id": "64f0decba988",
+      "kind": "news",
+      "lang": "en",
+      "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
+      "summary": "Genetic information is sturdy, but its physical…",
+      "detail": "Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries…",
+      "link": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
+      "source": "Quanta Magazine",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DNA-Repair-cr-Ada-Zejun-Shen-Default.webp",
+      "category": "해외",
+      "publishedAt": "2026-11-23T15:27:11.000Z",
+      "collectedAt": "2026-11-30T11:11:13.651Z",
+      "titleKo": "믿을 수 없을 정도로 우아한 DNA 복구 시스템으로 유전자 편집이 가능해졌습니다",
+      "summaryKo": "유전 정보는 견고하지만 물리적으로는…",
+      "translator": "google",
+      "detailKo": "유전정보는 견고하지만 물리적 구조는 민감합니다. 매일 발생하는 수천 건의 세포 손상을 복구하기 위한 천연 도구…",
+      "thumb": "/thumbs/64f0decba988.jpg"
+    },
     {
       "id": "1daec035a13a",
       "kind": "news",
@@ -2453,24 +2472,6 @@
       "summaryKo": "11 대부분의 연방 기관 및 연구 보조금에 자금을 지원합니다…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n2yzks56pp2c.webp"
-    },
-    {
-      "id": "165e78c227e6",
-      "kind": "news",
-      "lang": "en",
-      "title": "Traces of deepest-known explosive volcanism found near the Challenger Deep",
-      "summary": "Water escaping magma as a supercritical fluid may drive…",
-      "detail": "Water escaping magma as a supercritical fluid may drive unexpected eruptions on the Mariana Trench wall The post Traces of deepest-known…",
-      "link": "https://physicsworld.com/a/traces-of-deepest-known-explosive-volcanism-found-near-the-challenger-deep/",
-      "source": "Physics World",
-      "category": "해외",
-      "publishedAt": "2026-11-23T16:00:11.000Z",
-      "collectedAt": "2026-11-23T23:08:39.049Z",
-      "titleKo": "챌린저 딥 근처에서 발견된 가장 깊은 폭발성 화산 활동의 흔적",
-      "summaryKo": "초임계 유체로서 마그마가 빠져나가는 물은…",
-      "translator": "google",
-      "detailKo": "초임계 액체인 마그마에서 물이 빠져나오면 마리아나 해구 벽에서 예상치 못한 폭발이 일어날 수 있습니다.",
-      "thumb": "/thumbs/165e78c227e6.jpg"
     }
   ]
 }
