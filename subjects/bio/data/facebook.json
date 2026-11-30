@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-11-30T11:16:16.613Z",
+  "updatedAt": "2026-11-30T23:15:20.349Z",
   "items": [
+    {
+      "id": "fb-684c64404ff0",
+      "kind": "video",
+      "lang": "en",
+      "title": "The beauty of the world beneath",
+      "summary": "",
+      "link": "https://www.facebook.com/reel/1037243719407211/",
+      "source": "Facebook BBC Earth",
+      "category": "인기",
+      "publishedAt": "2026-11-30T15:15:20.322Z",
+      "thumb": "/social/fb/fb-684c64404ff0.jpg",
+      "refs": [],
+      "collectedAt": "2026-11-30T23:15:20.349Z",
+      "titleKo": "아래 세상의 아름다움",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-ce4615d1f20b",
       "kind": "news",
@@ -19,20 +36,20 @@
       "translator": "google"
     },
     {
-      "id": "fb-9a4e0f7ced49",
+      "id": "fb-abfa29f23327",
       "kind": "news",
       "lang": "en",
-      "title": "Our final Thankful Thursday goes out to the donors behind the Friends of SfN Fund.",
-      "summary": "",
-      "link": "https://www.facebook.com/societyforneuroscience/posts/pfbid02faPisSufn7J3niv7D2fJhZTMsRwmTyq36noqPCPP5GN9bbuEjEoeJMYKymq2dvSql",
-      "source": "Facebook Society for Neuroscience",
+      "title": "For centuries, the Moriori of the Chatham Islands followed a strict, sacred law: no matter the conflict, killing was forbidden.",
+      "summary": "But this rule was put to the test when h",
+      "link": "https://www.facebook.com/Kurzgesagt/posts/pfbid0NrpuEcunz7irfd2XBDE4bRr5hpMoG5BYtmbDsEzoWvhhWbd2fqt6BAUwaa96a4M7l",
+      "source": "Facebook Kurzgesagt",
       "category": "인기",
-      "publishedAt": "2026-11-27T11:15:56.904Z",
-      "thumb": "/social/fb/fb-9a4e0f7ced49.jpg",
+      "publishedAt": "2026-11-26T23:15:09.655Z",
+      "thumb": "/social/fb/fb-abfa29f23327.jpg",
       "refs": [],
-      "collectedAt": "2026-11-30T11:16:16.613Z",
-      "titleKo": "마지막 감사 목요일은 Friends of SfN Fund 뒤에 있는 기부자들에게 나갑니다.",
-      "summaryKo": "",
+      "collectedAt": "2026-11-30T23:15:20.349Z",
+      "titleKo": "수세기 동안 채텀 제도의 모리오리족은 엄격하고 신성한 법을 따랐습니다. 분쟁이 있어도 살인은 금지되었습니다.",
+      "summaryKo": "그러나 이 규칙은 다음과 같은 상황에서 시험대에 올랐습니다.",
       "translator": "google"
     },
     {

@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-11-30T23:08:35.071Z",
+  "updatedAt": "2026-11-30T23:11:23.877Z",
   "items": [
+    {
+      "id": "2a27d11fad5a",
+      "kind": "video",
+      "lang": "ko",
+      "title": "간이수영장에 물을 넣고 방치한지 어느덧 6개월! 들어가서 뜰채질을 해봤는데...",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=G_1Q9EC4gzs",
+      "source": "TV생물도감",
+      "image": "https://i4.ytimg.com/vi/G_1Q9EC4gzs/hqdefault.jpg",
+      "views": 942599,
+      "category": "인기",
+      "publishedAt": "2026-11-21T02:00:19.000Z",
+      "collectedAt": "2026-11-30T23:11:23.877Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/2a27d11fad5a.jpg"
+    },
     {
       "id": "bsky-3n3khsamxms2a",
       "kind": "news",
@@ -146,7 +163,7 @@
       "category": "연구",
       "publishedAt": "2026-11-30T02:30:00.000Z",
       "collectedAt": "2026-11-30T23:08:35.071Z",
-      "thumb": "/thumbs/82b13d0fdf38.jpg"
+      "thumb": "/thumbs/82b13d0fdf38.png"
     },
     {
       "id": "87f41dea73b3",
@@ -164,7 +181,7 @@
       "summaryKo": "양자 컴퓨팅은 다음 분야의 개발을 지원하기 시작했습니다",
       "translator": "google",
       "detailKo": "양자 컴퓨팅은 생명 과학의 발전을 지원하기 시작했으며 킬러 애플리케이션을 찾았을 수도 있습니다.",
-      "thumb": "/thumbs/87f41dea73b3.jpg"
+      "thumb": "/thumbs/87f41dea73b3.png"
     },
     {
       "id": "1cc323cfc4a4",
@@ -182,7 +199,7 @@
       "summaryKo": "노벨상 수상에 대한 파격적인 설명…",
       "translator": "google",
       "detailKo": "노벨상 수상 화학자의 삶과 경력에 대한 색다른 설명은 문학적 아이디어가 어떻게 생물학적 발견을 주도했는지 보여줍니다.",
-      "thumb": "/thumbs/1cc323cfc4a4.jpg"
+      "thumb": "/thumbs/1cc323cfc4a4.png"
     },
     {
       "id": "0f9b43868871",
@@ -200,7 +217,7 @@
       "summaryKo": "AI, 위성 인터넷 및 로봇 공학을 사용하면…",
       "translator": "google",
       "detailKo": "AI, 위성 인터넷 및 로봇 공학을 사용하면 균형이 맞춰지면 온난화 기후에서 어획량을 늘리고 종을 보호할 수 있습니다.",
-      "thumb": "/thumbs/0f9b43868871.jpg"
+      "thumb": "/thumbs/0f9b43868871.png"
     },
     {
       "id": "eeb18a10eb37",
@@ -1254,7 +1271,7 @@
       "summaryKo": "살아있는 인간에게서 채취한 희귀 뉴런이 도움이 되고 있습니다…",
       "translator": "google",
       "detailKo": "살아있는 인간에게서 채취한 희귀 뉴런은 연구자들이 뇌 세포가 자연 환경에서 어떻게 행동하는지 테스트하는 데 도움을 줍니다.",
-      "thumb": "/thumbs/125a8388c465.jpg"
+      "thumb": "/thumbs/125a8388c465.png"
     },
     {
       "id": "bsky-3n3adgfgykh22",
@@ -1446,7 +1463,7 @@
       "summaryKo": "베르니케 영역은 말을 처리하는 것으로 알려져 있습니다",
       "translator": "google",
       "detailKo": "베르니케의 영역은 말을 처리하는 것으로 알려져 있지만, 뇌 기록에 따르면 이 영역은 관련...",
-      "thumb": "/thumbs/7df86c812435.jpg"
+      "thumb": "/thumbs/7df86c812435.png"
     },
     {
       "id": "74f2770fd892",
@@ -1464,7 +1481,7 @@
       "summaryKo": "개념 증명 연구에서 과학자들은…",
       "translator": "google",
       "detailKo": "개념 증명 연구에서 과학자들은 화학요법 약물인 파클리탁셀을 합성하기 위해 담배 관련 식물을 유도했습니다.",
-      "thumb": "/thumbs/74f2770fd892.jpg"
+      "thumb": "/thumbs/74f2770fd892.png"
     },
     {
       "id": "9b0b10fc9a63",
@@ -2055,7 +2072,7 @@
       "summaryKo": "쥐를 대상으로 테스트한 시스템은 단백질을 모방하여…",
       "translator": "google",
       "detailKo": "쥐를 대상으로 테스트한 시스템은 나이가 들수록 감소하는 단백질을 모방하여 향후 불임 치료를 개선하는 데 도움이 될 수 있습니다.",
-      "thumb": "/thumbs/3e70ca4b66e5.jpg"
+      "thumb": "/thumbs/3e70ca4b66e5.png"
     },
     {
       "id": "7aa80c15c423",
@@ -2404,19 +2421,6 @@
       "publishedAt": "2026-11-25T21:53:10.000Z",
       "collectedAt": "2026-11-26T12:24:58.154Z",
       "thumb": "/thumbs/06b7feeb8b5c.jpg"
-    },
-    {
-      "id": "d751fa5ee09b",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국립호남권생물자원관, 멸종위기 '석곡' 확인",
-      "summary": "전남광주통합특별시 신안군 홍도 해안 절벽에서 드론을 활용한 식물 조사를 통해 멸종위기 야생생물",
-      "link": "https://www.msn.com/ko-kr/news/other/%EA%B5%AD%EB%A6%BD%ED%98%B8%EB%82%A8%EA%B6%8C%EC%83%9D%EB%AC%BC%EC%9E%90%EC%9B%90%EA%B4%80-%EB%A9%B8%EC%A2%85%EC%9C%84%EA%B8%B0-%EC%84%9D%EA%B3%A1-%ED%99%95%EC%9D%B8/ar-AA2ifDW0",
-      "source": "광주매일신문",
-      "category": "생태·환경",
-      "publishedAt": "2026-11-25T21:10:01.000Z",
-      "collectedAt": "2026-11-26T12:24:58.154Z",
-      "thumb": "/thumbs/d751fa5ee09b.png"
     }
   ]
 }

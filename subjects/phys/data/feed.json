@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-11-30T23:08:35.071Z",
+  "updatedAt": "2026-11-30T23:11:23.888Z",
   "items": [
+    {
+      "id": "bsky-3n3jwysk2622h",
+      "kind": "video",
+      "lang": "en",
+      "title": "CERN invites you to its 2027 Open Days ✨ On 25 and 26 September 2027, CERN will open its doors to the public for two exceptional days of…",
+      "summary": "visits, events and activities",
+      "link": "https://bsky.app/profile/cern.bsky.social/post/3n3jwysk2622h",
+      "source": "Bluesky CERN",
+      "image": "https://video.bsky.app/watch/did%3Aplc%3A2vrfekwr4jo7zufnlt7qlrqq/bafkreif7p6nkilrdle5ip55gbthe3iwgjwbdflxpk7ek6m6xck5dq5bvym/thumbnail.jpg",
+      "likes": "46",
+      "category": "인기",
+      "publishedAt": "2026-11-30T14:29:41.328Z",
+      "collectedAt": "2026-11-30T23:11:23.888Z",
+      "titleKo": "CERN이 2027년 오픈 데이에 여러분을 초대합니다 ✨ 2027년 9월 25일과 26일에 CERN은 두 번의 특별한 날 동안 대중에게 문을 열 것입니다…",
+      "summaryKo": "방문, 행사 및 활동",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n3jwysk2622h.jpg"
+    },
+    {
+      "id": "07362a3c3931",
+      "kind": "news",
+      "lang": "ko",
+      "title": "SDT-아이온큐, 전략적 투자 추진…양자업계 초미 관심",
+      "summary": "한국 양자기술 대표기업 SDT와 미국 이온 트랩 양자컴퓨팅 선도기업 아이온큐(IonQ)가 전략적인…",
+      "detail": "한국 양자기술 대표기업 SDT와 미국 이온 트랩 양자컴퓨팅 선도기업 아이온큐(IonQ)가 전략적인 투자 방안을 협의 중인 것으로 알려져 귀추가 주목된다.한동안 정체 상태에 놓여있던 국내 양자컴퓨팅 산업이 글로벌 제조 및 공급망에 처음으로 진입, 국내…",
+      "link": "https://zdnet.co.kr/view/?no=20261127193423",
+      "source": "지디넷코리아",
+      "image": "http://www.bing.com/th?id=ONUT.rguU7-MkG6kfzWA4ga293A&pid=News",
+      "category": "양자·첨단",
+      "publishedAt": "2026-11-30T03:04:00.000Z",
+      "collectedAt": "2026-11-30T23:11:23.888Z",
+      "thumb": "/thumbs/07362a3c3931.jpg"
+    },
+    {
+      "id": "1307b0772360",
+      "kind": "video",
+      "lang": "ko",
+      "title": "우주가 빅뱅과 함께 시작됐다면, 그 이전에는 무엇이 있었을까",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/shorts/62zAELWR5DM",
+      "source": "지식보관소",
+      "image": "https://i3.ytimg.com/vi/62zAELWR5DM/hqdefault.jpg",
+      "views": 369934,
+      "category": "인기",
+      "publishedAt": "2026-11-15T11:57:59.000Z",
+      "collectedAt": "2026-11-30T23:11:23.888Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/1307b0772360.jpg"
+    },
     {
       "id": "bsky-3n3kbjngaz525",
       "kind": "news",
@@ -109,24 +159,6 @@
       "translator": "google",
       "detailKo": "Alaina G Levine은 경력을 쌓을 때 네트워킹의 가치를 탐구합니다. '서비스 지향적' 네트워킹이 어떻게 숨겨진 것을 드러내는 데 도움이 될 수 있는지…",
       "thumb": "/thumbs/2b43274764cc.jpg"
-    },
-    {
-      "id": "bsky-3n3jwysk2622h",
-      "kind": "video",
-      "lang": "en",
-      "title": "CERN invites you to its 2027 Open Days ✨ On 25 and 26 September 2027, CERN will open its doors to the public for two exceptional days of…",
-      "summary": "visits, events and activities",
-      "link": "https://bsky.app/profile/cern.bsky.social/post/3n3jwysk2622h",
-      "source": "Bluesky CERN",
-      "image": "https://video.bsky.app/watch/did%3Aplc%3A2vrfekwr4jo7zufnlt7qlrqq/bafkreif7p6nkilrdle5ip55gbthe3iwgjwbdflxpk7ek6m6xck5dq5bvym/thumbnail.jpg",
-      "likes": "46",
-      "category": "인기",
-      "publishedAt": "2026-11-30T14:29:41.328Z",
-      "collectedAt": "2026-11-30T23:08:35.071Z",
-      "titleKo": "CERN이 2027년 오픈 데이에 여러분을 초대합니다 ✨ 2027년 9월 25일과 26일에 CERN은 두 번의 특별한 날 동안 대중에게 문을 열 것입니다…",
-      "summaryKo": "방문, 행사 및 활동",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3jwysk2622h.jpg"
     },
     {
       "id": "99060e9da14e",
@@ -242,7 +274,7 @@
       "publishedAt": "2026-11-06T16:01:57.000Z",
       "collectedAt": "2026-11-30T23:08:35.071Z",
       "titleKo": "위험한 가짜 비디오 #실험 #전기 #재밌음",
-      "summaryKo": "인터넷에서 보는거 믿지 마시고 시도해 보세요..",
+      "summaryKo": "인터넷에서 보는거 믿지 마시고 시도해 보세요.",
       "translator": "google",
       "detailKo": "인터넷에서 보는 것, 특히 위험한 것들은 믿지 말고 시도해보세요!",
       "thumb": "/thumbs/7d7809160ea3.jpg"
@@ -2460,36 +2492,6 @@
       "translator": "google",
       "detailKo": "능면체 그래핀에 대한 이전 연구는 강한 전류에 의해 분리된 단일 토폴로지 및 평면 전도대 또는 가전자대에 초점을 맞췄습니다.",
       "thumb": "/thumbs/fccd8e91d40b.png"
-    },
-    {
-      "id": "445d883d0a13",
-      "kind": "news",
-      "lang": "ko",
-      "title": "핵융합로 개념 자동화 설계위한 AI플랫폼 구축 '정상궤도'",
-      "summary": "핵융합로 개념 설계 자동화를 위한 AI 플랫폼 구축 사업이 정상 궤도에 올랐다",
-      "detail": "핵융합로 개념 설계 자동화를 위한 AI 플랫폼 구축 사업이 정상 궤도에 올랐다. 한국핵융합에너지연구원은 24일 대전 본원에서 ‘AI 기반 디지털 가상 핵융합로 플랫폼 개발사업 성과 교류회’를 개최했다. 교류회에서는 핵융합로 설계·가상화와 AI 기반…",
-      "link": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%ED%95%B5%EC%9C%B5%ED%95%A9%EB%A1%9C-%EA%B0%9C%EB%85%90-%EC%9E%90%EB%8F%99%ED%99%94-%EC%84%A4%EA%B3%84%EC%9C%84%ED%95%9C-ai%ED%94%8C%EB%9E%AB%ED%8F%BC-%EA%B5%AC%EC%B6%95-%EC%A0%95%EC%83%81%EA%B6%A4%EB%8F%84/ar-AA2i5ZTM",
-      "source": "지디넷코리아",
-      "image": "http://www.bing.com/th?id=ONUT.0wZrV4wmtC1IwbQ68DvXYg&pid=News",
-      "category": "양자·첨단",
-      "publishedAt": "2026-11-23T23:25:19.000Z",
-      "collectedAt": "2026-11-24T11:13:12.882Z",
-      "thumb": "/thumbs/445d883d0a13.jpg"
-    },
-    {
-      "id": "43aa540a5977",
-      "kind": "news",
-      "lang": "ko",
-      "title": "핵융합에너지연구원, 핵융합로 설계운전 기술 혁신 ‘앞장’",
-      "summary": "핵융합에너지연구원이 핵융합로 설계운전 기술 혁신을 위해 산학연간 연구성과를 공유하는 자리를…",
-      "detail": "핵융합에너지연구원이 핵융합로 설계운전 기술 혁신을 위해 산학연간 연구성과를 공유하는 자리를 마련했다.한국핵융합에너지연구원(원장 오영국, 이하 핵융합(연))은 24일 대전 본원에서 ‘AI 기반 디지털 가상 핵융합로 플랫폼 개발사업 성과 교류회’를…",
-      "link": "https://www.e-platform.net/news/articleView.html?idxno=107259",
-      "source": "에너지플랫폼뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.EDtnyRXcMqYLWRygef2TBg&pid=News",
-      "category": "양자·첨단",
-      "publishedAt": "2026-11-23T21:20:00.000Z",
-      "collectedAt": "2026-11-24T11:13:12.882Z",
-      "thumb": "/thumbs/43aa540a5977.jpg"
     }
   ]
 }
