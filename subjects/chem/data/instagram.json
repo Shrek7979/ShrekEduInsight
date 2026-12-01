@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:05:06.397Z",
+  "updatedAt": "2026-12-01T11:05:29.030Z",
   "items": [
     {
       "id": "ig-De18I50CC_3",
@@ -189,6 +189,23 @@
       "collectedAt": "2026-11-26T00:05:27.896Z"
     },
     {
+      "id": "ig-DgZhhbcuJQQ",
+      "kind": "video",
+      "lang": "en",
+      "title": "It’s December, which means it’s Chem Advent time!",
+      "summary": "🎄 If you want to know the chemistry behind why some…",
+      "link": "https://www.instagram.com/compoundchem/reel/DgZhhbcuJQQ/",
+      "source": "Instagram @compoundchem",
+      "category": "인기",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "likes": "60",
+      "thumb": "/social/ig/DgZhhbcuJQQ.jpg",
+      "collectedAt": "2026-12-01T11:05:29.030Z",
+      "titleKo": "12월, 즉 화학강림절이 다가왔습니다!",
+      "summaryKo": "🎄 왜 어떤 이유 뒤에 숨어있는 화학을 알고 싶다면…",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgFodwWiDQz",
       "kind": "news",
       "lang": "en",
@@ -207,6 +224,23 @@
     }
   ],
   "pool": [
+    {
+      "id": "ig-DgZhhbcuJQQ",
+      "kind": "video",
+      "lang": "en",
+      "title": "It’s December, which means it’s Chem Advent time!",
+      "summary": "🎄 If you want to know the chemistry behind why some…",
+      "link": "https://www.instagram.com/compoundchem/reel/DgZhhbcuJQQ/",
+      "source": "Instagram @compoundchem",
+      "category": "인기",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "likes": "60",
+      "thumb": "/social/ig/DgZhhbcuJQQ.jpg",
+      "collectedAt": "2026-12-01T11:05:29.030Z",
+      "titleKo": "12월, 즉 화학강림절이 다가왔습니다!",
+      "summaryKo": "🎄 왜 어떤 이유 뒤에 숨어있는 화학을 알고 싶다면…",
+      "translator": "google"
+    },
     {
       "id": "ig-DgS1hImCkfm",
       "kind": "news",
