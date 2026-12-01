@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-01T23:11:03.325Z",
+  "updatedAt": "2026-12-01T23:15:31.036Z",
   "items": [
+    {
+      "id": "7fbcd6c8903d",
+      "kind": "news",
+      "lang": "ko",
+      "title": "국립부산과학관, 에티오피아·르완다 과학교육 지원 강화",
+      "summary": "국립부산과학관이 아프리카 현지 학교를 대상으로 과학교육과 디지털 교육을 확대하고 있다",
+      "detail": "국립부산과학관이 아프리카 현지 학교를 대상으로 과학교육과 디지털 교육을 확대하고 있다. 과학시설 지원과 교사 연수를 연계해 현지 교육 역량을 높이는 방식으로 국제협력 사업을 추진하고 있다.국립부산과학관은 지난 11월 25일부터 30일까지 에티오피아와…",
+      "link": "https://www.greened.kr/news/articleView.html?idxno=356032",
+      "source": "녹색경제신문",
+      "image": "http://www.bing.com/th?id=ONUT.54PeHfH-NlRFuoLxHbPRxA&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-01T05:42:00.000Z",
+      "collectedAt": "2026-12-01T23:15:31.036Z",
+      "thumb": "/thumbs/7fbcd6c8903d.jpg"
+    },
+    {
+      "id": "bsky-3n3jwysk2622h",
+      "kind": "video",
+      "lang": "en",
+      "title": "CERN invites you to its 2027 Open Days ✨ On 25 and 26 September 2027, CERN will open its doors to the public for two exceptional days of…",
+      "summary": "visits, events and activities",
+      "link": "https://bsky.app/profile/cern.bsky.social/post/3n3jwysk2622h",
+      "source": "Bluesky CERN",
+      "image": "https://video.bsky.app/watch/did%3Aplc%3A2vrfekwr4jo7zufnlt7qlrqq/bafkreif7p6nkilrdle5ip55gbthe3iwgjwbdflxpk7ek6m6xck5dq5bvym/thumbnail.jpg",
+      "likes": "55",
+      "category": "인기",
+      "publishedAt": "2026-11-30T14:29:41.328Z",
+      "collectedAt": "2026-12-01T23:15:31.036Z",
+      "titleKo": "CERN이 2027년 오픈 데이에 여러분을 초대합니다 ✨ 2027년 9월 25일과 26일에 CERN은 두 번의 특별한 날 동안 대중에게 문을 열 것입니다…",
+      "summaryKo": "방문, 행사 및 활동",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n3jwysk2622h.jpg"
+    },
     {
       "id": "bsky-3n3ms5ukxae2y",
       "kind": "news",
@@ -166,24 +199,6 @@
       "publishedAt": "2026-12-01T03:40:00.000Z",
       "collectedAt": "2026-12-01T23:11:03.325Z",
       "thumb": "/thumbs/2cf3f572701d.jpg"
-    },
-    {
-      "id": "bsky-3n3jwysk2622h",
-      "kind": "video",
-      "lang": "en",
-      "title": "CERN invites you to its 2027 Open Days ✨ On 25 and 26 September 2027, CERN will open its doors to the public for two exceptional days of…",
-      "summary": "visits, events and activities",
-      "link": "https://bsky.app/profile/cern.bsky.social/post/3n3jwysk2622h",
-      "source": "Bluesky CERN",
-      "image": "https://video.bsky.app/watch/did%3Aplc%3A2vrfekwr4jo7zufnlt7qlrqq/bafkreif7p6nkilrdle5ip55gbthe3iwgjwbdflxpk7ek6m6xck5dq5bvym/thumbnail.jpg",
-      "likes": "55",
-      "category": "인기",
-      "publishedAt": "2026-11-30T14:29:41.328Z",
-      "collectedAt": "2026-12-01T23:11:03.325Z",
-      "titleKo": "CERN이 2027년 오픈 데이에 여러분을 초대합니다 ✨ 2027년 9월 25일과 26일에 CERN은 두 번의 특별한 날 동안 대중에게 문을 열 것입니다…",
-      "summaryKo": "방문, 행사 및 활동",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3jwysk2622h.jpg"
     },
     {
       "id": "0bafec4e528a",
@@ -2458,24 +2473,6 @@
       "translator": "google",
       "detailKo": "고체 네온 표면의 전자는 고품질의 개별 큐비트로 확립되었습니다. 이제 2큐비트 게이트가 시연되었습니다…",
       "thumb": "/thumbs/d0ebb43fa690.png"
-    },
-    {
-      "id": "bbde3e57c380",
-      "kind": "news",
-      "lang": "en",
-      "title": "Supersolid crystals of dipolar excitons in a lattice",
-      "summary": "Supersolids have previously been observed in weakly…",
-      "detail": "Supersolids have previously been observed in weakly interacting scenarios. Now several supersolid phases are demonstrated in a strongly…",
-      "link": "https://www.nature.com/articles/s41567-026-03522-x",
-      "source": "Nature Physics",
-      "category": "연구",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "collectedAt": "2026-11-25T12:09:04.676Z",
-      "titleKo": "격자에 있는 쌍극자 엑시톤의 초고체 결정",
-      "summaryKo": "초고체는 이전에 약하게 관찰되었습니다…",
-      "translator": "google",
-      "detailKo": "초고체는 이전에 약하게 상호 작용하는 시나리오에서 관찰되었습니다. 이제 여러 초고체 상이 강력하게 시연됩니다…",
-      "thumb": "/thumbs/bbde3e57c380.png"
     }
   ]
 }

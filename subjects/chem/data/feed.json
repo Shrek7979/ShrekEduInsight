@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-01T23:11:03.325Z",
+  "updatedAt": "2026-12-01T23:15:30.990Z",
   "items": [
+    {
+      "id": "4e346d024fc1",
+      "kind": "news",
+      "lang": "ko",
+      "title": "경남교육청, 올해의 과학교사상 3명 배출",
+      "summary": "경남교육청은 ‘2026년 올해의 과학교사상’에서 도내 초등학교 교사 3명이 수상자로 선정돼 전국…",
+      "detail": "경남교육청은 ‘2026년 올해의 과학교사상’에서 도내 초등학교 교사 3명이 수상자로 선정돼 전국 시도 가운데 가장 많은 수상자를 배출했다고 1일 밝혔다.올해의 과학교사상은 과학기술정보통신부와 한국과학창의재단이 과학교육 활성화와 과학문화 확산에 기여한…",
+      "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317890",
+      "source": "전국매일신문",
+      "image": "http://www.bing.com/th?id=ONUT.EhugIAUXO-K1G3eG0xrXhQ&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-01T06:54:00.000Z",
+      "collectedAt": "2026-12-01T23:15:30.990Z",
+      "thumb": "/thumbs/4e346d024fc1.jpg"
+    },
+    {
+      "id": "7fbcd6c8903d",
+      "kind": "news",
+      "lang": "ko",
+      "title": "국립부산과학관, 에티오피아·르완다 과학교육 지원 강화",
+      "summary": "국립부산과학관이 아프리카 현지 학교를 대상으로 과학교육과 디지털 교육을 확대하고 있다",
+      "detail": "국립부산과학관이 아프리카 현지 학교를 대상으로 과학교육과 디지털 교육을 확대하고 있다. 과학시설 지원과 교사 연수를 연계해 현지 교육 역량을 높이는 방식으로 국제협력 사업을 추진하고 있다.국립부산과학관은 지난 11월 25일부터 30일까지 에티오피아와…",
+      "link": "https://www.greened.kr/news/articleView.html?idxno=356032",
+      "source": "녹색경제신문",
+      "image": "http://www.bing.com/th?id=ONUT.54PeHfH-NlRFuoLxHbPRxA&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-01T05:42:00.000Z",
+      "collectedAt": "2026-12-01T23:15:30.990Z",
+      "thumb": "/thumbs/7fbcd6c8903d.jpg"
+    },
+    {
+      "id": "1bef1883fcaa",
+      "kind": "news",
+      "lang": "ko",
+      "title": "경산동부초 권유지 교사 등 30명에 '올해의 과학교사상'",
+      "summary": "권유지 경산동부초 교사 등 올해 수상자 30명은 생성형 인공지능 (AI)·데이터 기반 탐구 수업,…",
+      "detail": "권유지 경산동부초 교사 등 올해 수상자 30명은 생성형 인공지능 (AI)·데이터 기반 탐구 수업, 첨단 과학실 활용 수업 등 미래형 과학 수업 모델을 연구해 적용하고 현장에 확산하는 데 기여했다고 과기정통부는 설명했다.",
+      "link": "https://www.yna.co.kr/view/AKR20261201068000017",
+      "source": "연합뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.RSynvXvHlbEoJDitatv8dg&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-01T04:05:00.000Z",
+      "collectedAt": "2026-12-01T23:15:30.990Z",
+      "thumb": "/thumbs/1bef1883fcaa.jpg"
+    },
     {
       "id": "bsky-3n3nclnnuq22m",
       "kind": "news",
@@ -2420,54 +2465,6 @@
       "publishedAt": "2026-11-26T08:10:00.000Z",
       "collectedAt": "2026-11-26T12:24:58.069Z",
       "thumb": "/thumbs/fab8568b402c.png"
-    },
-    {
-      "id": "9c54919d4c13",
-      "kind": "news",
-      "lang": "ko",
-      "title": "에너지연, 암모니아 생산량 1.6배 높인 루테늄 촉매 개발",
-      "summary": "한국에너지기술연구원 (이하 에너지연)은 청정연료연구단 윤형철 박사 연구진이 암모니아 생산량을…",
-      "detail": "한국에너지기술연구원 (이하 에너지연)은 청정연료연구단 윤형철 박사 연구진이 암모니아 생산량을 기존보다 약 1.6배로 늘리는 루테늄 촉매를 개발했다고 26일 밝혔다. 연구진은 촉매 제조 과정에서 귀금속 루테늄이 기체로 날아가 사라지는 현상을 처음으로…",
-      "link": "https://www.energykorea.co.kr/news/articleView.html?idxno=67146",
-      "source": "energykorea.co.kr",
-      "category": "소재·에너지",
-      "publishedAt": "2026-11-26T03:23:00.000Z",
-      "collectedAt": "2026-11-26T12:24:58.069Z",
-      "thumb": "/thumbs/9c54919d4c13.jpg"
-    },
-    {
-      "id": "239f1aac69da",
-      "kind": "news",
-      "lang": "en",
-      "title": "Hofmeister Engineering Enables High‐Voltage Aqueous All‐Organic Batteries",
-      "summary": "An aqueous all-organic battery combining a PTCDI anode…",
-      "detail": "An aqueous all-organic battery combining a PTCDI anode with an organic bromine cathode achieves a high-discharge voltage of 2.0 V through…",
-      "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.3906832?af=R",
-      "source": "Angewandte Chemie",
-      "image": "https://onlinelibrary.wiley.com/cms/asset/d7db2a90-2289-465f-8337-abb4caa2b52b/anie75907-gra-0001-m.png",
-      "category": "연구",
-      "publishedAt": "2026-11-26T03:05:30.000Z",
-      "collectedAt": "2026-11-26T12:24:58.069Z",
-      "titleKo": "Hofmeister Engineering, 고전압 수성 완전 유기 배터리 구현",
-      "summaryKo": "PTCDI 양극을 결합한 수성 완전 유기 배터리…",
-      "translator": "google",
-      "detailKo": "PTCDI 양극과 유기 브롬 음극을 결합한 수성 완전 유기 배터리는 다음을 통해 2.0V의 고방전 전압을 달성합니다.",
-      "thumb": "/thumbs/239f1aac69da.png"
-    },
-    {
-      "id": "0929ede04c64",
-      "kind": "news",
-      "lang": "ko",
-      "title": "“값싼 망간·전기화학으로 원하는 이중결합만 ‘정밀 절단’”…충북대, 새 합성법 개발",
-      "summary": "【청주일보】 김문진 기자 = 충북대학교 화학과 최이삭 교수 연구팀이 값싸고 풍부한 망간 촉매와…",
-      "detail": "【청주일보】 김문진 기자 = 충북대학교 화학과 최이삭 교수 연구팀이 값싸고 풍부한 망간 촉매와 전기화학 반응을 결합해, 알켄(alkene)의 탄소–탄소 이중결합을 선택적으로 절단하면서 질소와 산소를 동시에 도입하는 새로운 유기합성법을 개발했다.이…",
-      "link": "https://www.cj-ilbo.com/news/articleView.html?idxno=1188007",
-      "source": "청주일보",
-      "image": "http://www.bing.com/th?id=ONUT.-OJAEMt0_iW_uKt4KvxYzA&pid=News",
-      "category": "소재·에너지",
-      "publishedAt": "2026-11-26T01:45:00.000Z",
-      "collectedAt": "2026-11-26T12:24:58.069Z",
-      "thumb": "/thumbs/0929ede04c64.jpg"
     }
   ]
 }

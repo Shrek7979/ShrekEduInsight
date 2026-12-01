@@ -1,6 +1,43 @@
 {
-  "updatedAt": "2026-12-01T23:11:03.689Z",
+  "updatedAt": "2026-12-01T23:15:30.956Z",
   "items": [
+    {
+      "id": "bsky-3n3kcqw2g7t24",
+      "kind": "news",
+      "lang": "en",
+      "title": "Cell Press Blue Editor-in-Chief Andy Jobbins of shares his advice on peer review.",
+      "summary": "To learn more about what happens behind the scenes…",
+      "link": "https://bsky.app/profile/cellpress.bsky.social/post/3n3kcqw2g7t24",
+      "source": "Bluesky Cell Press",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dbehouwmds4bxla5z5glados/bafkreidfdhimd6sc4kqv3pqj4ompzod2js3mcoirr2nazywfdjsnq5cmry",
+      "likes": "1",
+      "category": "인기",
+      "publishedAt": "2026-11-30T18:00:01.378Z",
+      "collectedAt": "2026-12-01T23:15:30.956Z",
+      "titleKo": "Cell Press Blue의 편집장인 Andy Jobbins가 동료 검토에 대한 조언을 공유합니다.",
+      "summaryKo": "뒤에서 무슨 일이 일어나는지 자세히 알아보려면…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n3kcqw2g7t24.webp"
+    },
+    {
+      "id": "72fb511f2f2d",
+      "kind": "video",
+      "lang": "en",
+      "title": "Zoologist Reacts to TERRIBLE (and Terribly Viral) Animal Videos",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=pA5tqT0FhD0",
+      "source": "Clint's Reptiles",
+      "image": "https://i1.ytimg.com/vi/pA5tqT0FhD0/hqdefault.jpg",
+      "views": 1282971,
+      "category": "인기",
+      "publishedAt": "2026-11-14T13:00:28.000Z",
+      "collectedAt": "2026-12-01T23:15:30.956Z",
+      "titleKo": "동물학자는 끔찍한(그리고 끔찍한 바이러스성) 동물 비디오에 반응합니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/72fb511f2f2d.jpg"
+    },
     {
       "id": "bsky-3n3n3ve4gcb2p",
       "kind": "news",
@@ -199,7 +236,7 @@
       "titleKo": "보호지역은 미래 생태계 변화를 고려해야 한다",
       "summaryKo": "",
       "translator": "google",
-      "thumb": "/thumbs/21b78f524093.png"
+      "thumb": null
     },
     {
       "id": "e90ae6d169a9",
@@ -234,7 +271,7 @@
       "summaryKo": "상업용 하드웨어는 과학자들의 작업을 더 쉽게 만들어줍니다…",
       "translator": "google",
       "detailKo": "상업용 하드웨어는 과학자들이 바이오컴퓨터 작업을 더 쉽게 만들어줍니다.",
-      "thumb": "/thumbs/e21681722199.jpg"
+      "thumb": "/thumbs/e21681722199.png"
     },
     {
       "id": "0c9708109987",
@@ -1128,7 +1165,7 @@
       "category": "연구",
       "publishedAt": "2026-11-30T02:30:00.000Z",
       "collectedAt": "2026-11-30T23:08:35.071Z",
-      "thumb": "/thumbs/82b13d0fdf38.jpg"
+      "thumb": "/thumbs/82b13d0fdf38.png"
     },
     {
       "id": "87f41dea73b3",
@@ -1146,7 +1183,7 @@
       "summaryKo": "양자 컴퓨팅은 다음 분야의 개발을 지원하기 시작했습니다",
       "translator": "google",
       "detailKo": "양자 컴퓨팅은 생명 과학의 발전을 지원하기 시작했으며 킬러 애플리케이션을 찾았을 수도 있습니다.",
-      "thumb": "/thumbs/87f41dea73b3.jpg"
+      "thumb": "/thumbs/87f41dea73b3.png"
     },
     {
       "id": "1cc323cfc4a4",
@@ -1164,7 +1201,7 @@
       "summaryKo": "노벨상 수상에 대한 파격적인 설명…",
       "translator": "google",
       "detailKo": "노벨상 수상 화학자의 삶과 경력에 대한 색다른 설명은 문학적 아이디어가 어떻게 생물학적 발견을 주도했는지 보여줍니다.",
-      "thumb": "/thumbs/1cc323cfc4a4.jpg"
+      "thumb": "/thumbs/1cc323cfc4a4.png"
     },
     {
       "id": "0f9b43868871",
@@ -1182,7 +1219,7 @@
       "summaryKo": "AI, 위성 인터넷 및 로봇 공학을 사용하면…",
       "translator": "google",
       "detailKo": "AI, 위성 인터넷 및 로봇 공학을 사용하면 균형이 맞춰지면 온난화 기후에서 어획량을 늘리고 종을 보호할 수 있습니다.",
-      "thumb": "/thumbs/0f9b43868871.jpg"
+      "thumb": "/thumbs/0f9b43868871.png"
     },
     {
       "id": "eeb18a10eb37",
@@ -2236,7 +2273,7 @@
       "summaryKo": "살아있는 인간에게서 채취한 희귀 뉴런이 도움이 되고 있습니다…",
       "translator": "google",
       "detailKo": "살아있는 인간에게서 채취한 희귀 뉴런은 연구자들이 뇌 세포가 자연 환경에서 어떻게 행동하는지 테스트하는 데 도움을 줍니다.",
-      "thumb": "/thumbs/125a8388c465.jpg"
+      "thumb": "/thumbs/125a8388c465.png"
     },
     {
       "id": "bsky-3n3adgfgykh22",
@@ -2375,42 +2412,6 @@
       "publishedAt": "2026-11-27T01:56:00.000Z",
       "collectedAt": "2026-11-27T13:08:47.464Z",
       "thumb": "/thumbs/7e563d78df98.png"
-    },
-    {
-      "id": "bf0db42776aa",
-      "kind": "news",
-      "lang": "en",
-      "title": "Scientists discover signs of a hidden extinction crisis deep beneath the ocean",
-      "summary": "The deep sea has long been considered a safe haven for…",
-      "detail": "The deep sea has long been considered a safe haven for marine life, but new genetic research suggests a hidden biodiversity crisis may be…",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045249.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-11-27T01:55:42.000Z",
-      "collectedAt": "2026-11-27T13:08:47.464Z",
-      "titleKo": "과학자들이 바다 깊은 곳에서 숨겨진 멸종 위기의 징후를 발견했습니다",
-      "summaryKo": "심해는 오랫동안 안전한 피난처로 여겨져 왔습니다",
-      "translator": "google",
-      "detailKo": "심해는 오랫동안 해양 생물의 안전한 안식처로 여겨져 왔지만, 새로운 유전학 연구에 따르면 숨겨진 생물 다양성 위기가…",
-      "thumb": "/thumbs/bf0db42776aa.webp"
-    },
-    {
-      "id": "c6b6775adac5",
-      "kind": "news",
-      "lang": "en",
-      "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-      "summary": "Giant horned mammals that emerged shortly after the…",
-      "detail": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males…",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-11-27T01:05:56.000Z",
-      "collectedAt": "2026-11-27T13:08:47.464Z",
-      "titleKo": "이 기이한 선사 시대 포유류는 150년 동안 오해를 받아왔을 수도 있습니다",
-      "summaryKo": "멸종 직후 등장한 거대 뿔포유동물…",
-      "translator": "google",
-      "detailKo": "공룡 멸종 직후 등장한 거대 뿔 포유류는 수컷 사이의 신체적 차이가 훨씬 적었을 수도 있습니다.",
-      "thumb": "/thumbs/c6b6775adac5.webp"
     }
   ]
 }
