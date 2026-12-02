@@ -1,6 +1,52 @@
 {
-  "updatedAt": "2026-12-02T23:09:07.081Z",
+  "updatedAt": "2026-12-02T23:12:51.131Z",
   "items": [
+    {
+      "id": "330c284dc40c",
+      "kind": "news",
+      "lang": "ko",
+      "title": "암세포 유전자 발현이 달라지는 이유 추적…종양 분석 도구 ‘에키드나’ 개발",
+      "summary": "종양 속 암세포의 유전자 발현 변화가 DNA 복제 수 차이와 얼마나 관련 있는지 추정하고, 치료…",
+      "detail": "종양 속 암세포의 유전자 발현 변화가 DNA 복제 수 차이와 얼마나 관련 있는지 추정하고, 치료 과정에서 어떤 암세포 집단이 늘거나 줄었는지 추적하는 분석 도구가 개발됐다.",
+      "link": "https://mdtoday.co.kr/news/articleView.html?idxno=628837",
+      "source": "메디컬투데이",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-02T10:58:00.000Z",
+      "collectedAt": "2026-12-02T23:12:51.131Z",
+      "thumb": "/thumbs/330c284dc40c.jpg"
+    },
+    {
+      "id": "db89cb09fc3f",
+      "kind": "news",
+      "lang": "en",
+      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+      "summary": "The world’s largest sea turtle may be adapting to…",
+      "detail": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline,…",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-11-28T04:03:17.000Z",
+      "collectedAt": "2026-12-02T23:12:51.131Z",
+      "titleKo": "멸종 위기에 처한 세계 최대 바다거북이 놀라운 움직임을 보이고 있다",
+      "summaryKo": "세계에서 가장 큰 바다거북이 적응 중일지도…",
+      "translator": "google",
+      "detailKo": "세계에서 가장 큰 바다거북이 에콰도르의 시원한 해안선을 따라 새로운 보금자리를 마련함으로써 기후 변화에 적응하고 있을지도 모릅니다.",
+      "thumb": "/thumbs/db89cb09fc3f.webp"
+    },
+    {
+      "id": "fd9882c84faf",
+      "kind": "news",
+      "lang": "ko",
+      "title": "종이로 피어난 겨울 숲, 생생채움에서 만나요!",
+      "summary": "안녕하세요 국립생물자원관입니다!",
+      "detail": "안녕하세요 국립생물자원관입니다! 국립생물자원관 생생채움에서 종이로 피어난 겨울 숲을 볼 수 있는 특별한 프로그램이 진행된다고 하는데요! 종이로 피어난 겨울 숲 프로그램 안내 ① 종이로 꾸며진 겨울숲에서 특별한 추억을 담아가세요! 프로그램 안내 ②…",
+      "link": "https://blog.naver.com/nibr_bio/224491111177?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생물자원관",
+      "category": "인기",
+      "publishedAt": "2026-11-25T01:22:46.000Z",
+      "collectedAt": "2026-12-02T23:12:51.131Z",
+      "thumb": "/thumbs/fd9882c84faf.png"
+    },
     {
       "id": "bsky-3n3pnuioegw2j",
       "kind": "news",
@@ -176,7 +222,7 @@
       "summaryKo": "녹음기로 무장한 새들이 정체를 드러낸다…",
       "translator": "google",
       "detailKo": "오디오 녹음기로 무장한 새들은 기능적인 송신기가 부족한 선박의 존재를 드러냅니다.",
-      "thumb": "/thumbs/32ab66a54aad.jpg"
+      "thumb": "/thumbs/32ab66a54aad.png"
     },
     {
       "id": "1f796bb51d96",
@@ -194,7 +240,7 @@
       "summaryKo": "주변에 살았던 6명의 개인에 대한 유전자 분석…",
       "translator": "google",
       "detailKo": "약 23,000~13,000년 전 현재의 프랑스 지역에 살았던 6명의 개인에 대한 유전적 분석을 통해 남부 출신의 사람들이 밝혀졌습니다.",
-      "thumb": "/thumbs/1f796bb51d96.jpg"
+      "thumb": "/thumbs/1f796bb51d96.png"
     },
     {
       "id": "39323e1bbf86",
@@ -212,7 +258,7 @@
       "summaryKo": "중앙아프리카에서는 열대우림이 발전하는 것으로 밝혀졌습니다…",
       "translator": "google",
       "detailKo": "중앙 아프리카에서 열대우림은 나무들이 불로부터 서로를 보호하는 흩어져 있는 덤불로서 사바나로 진출하는 것으로 밝혀졌습니다.…",
-      "thumb": "/thumbs/39323e1bbf86.jpg"
+      "thumb": "/thumbs/39323e1bbf86.png"
     },
     {
       "id": "a7f664abc968",
@@ -866,7 +912,7 @@
       "summaryKo": "상업용 하드웨어는 과학자들의 작업을 더 쉽게 만들어줍니다…",
       "translator": "google",
       "detailKo": "상업용 하드웨어는 과학자들이 바이오컴퓨터 작업을 더 쉽게 만들어줍니다.",
-      "thumb": "/thumbs/e21681722199.jpg"
+      "thumb": "/thumbs/e21681722199.png"
     },
     {
       "id": "0c9708109987",
@@ -1760,7 +1806,7 @@
       "category": "연구",
       "publishedAt": "2026-11-30T02:30:00.000Z",
       "collectedAt": "2026-11-30T23:08:35.071Z",
-      "thumb": "/thumbs/82b13d0fdf38.jpg"
+      "thumb": "/thumbs/82b13d0fdf38.png"
     },
     {
       "id": "87f41dea73b3",
@@ -1778,7 +1824,7 @@
       "summaryKo": "양자 컴퓨팅은 다음 분야의 개발을 지원하기 시작했습니다",
       "translator": "google",
       "detailKo": "양자 컴퓨팅은 생명 과학의 발전을 지원하기 시작했으며 킬러 애플리케이션을 찾았을 수도 있습니다.",
-      "thumb": "/thumbs/87f41dea73b3.jpg"
+      "thumb": "/thumbs/87f41dea73b3.png"
     },
     {
       "id": "1cc323cfc4a4",
@@ -1796,7 +1842,7 @@
       "summaryKo": "노벨상 수상에 대한 파격적인 설명…",
       "translator": "google",
       "detailKo": "노벨상 수상 화학자의 삶과 경력에 대한 색다른 설명은 문학적 아이디어가 어떻게 생물학적 발견을 주도했는지 보여줍니다.",
-      "thumb": "/thumbs/1cc323cfc4a4.jpg"
+      "thumb": "/thumbs/1cc323cfc4a4.png"
     },
     {
       "id": "0f9b43868871",
@@ -1814,7 +1860,7 @@
       "summaryKo": "AI, 위성 인터넷 및 로봇 공학을 사용하면…",
       "translator": "google",
       "detailKo": "AI, 위성 인터넷 및 로봇 공학을 사용하면 균형이 맞춰지면 온난화 기후에서 어획량을 늘리고 종을 보호할 수 있습니다.",
-      "thumb": "/thumbs/0f9b43868871.jpg"
+      "thumb": "/thumbs/0f9b43868871.png"
     },
     {
       "id": "eeb18a10eb37",
@@ -2343,50 +2389,6 @@
       "publishedAt": "2026-11-29T13:13:55.000Z",
       "collectedAt": "2026-11-29T23:09:06.314Z",
       "thumb": "/thumbs/83756b08faf5.jpg"
-    },
-    {
-      "id": "ef4457de9909",
-      "kind": "news",
-      "lang": "ko",
-      "title": "경남과학교육원, 큐브위성 교육 성과발표회 개최",
-      "summary": "전국에서 최초로 초중고 학생들이 직접 설계하고 제작한 큐브위성 모형을 전시하고 구동하는 시연회가…",
-      "detail": "전국에서 최초로 초중고 학생들이 직접 설계하고 제작한 큐브위성 모형을 전시하고 구동하는 시연회가 진주에서 열린다. 경남교육청 과학교육원은 12월 15일 오후 2시 경상국립대학교 칠암캠퍼스 내 경남 이스포츠 상설경기장에서 ‘2026. 큐브위성 교육…",
-      "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=650517",
-      "source": "경남일보",
-      "image": "http://www.bing.com/th?id=ONUT.xaa8ydl-urtKEpuQggf0YA&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-11-29T12:15:00.000Z",
-      "collectedAt": "2026-11-29T23:09:06.314Z",
-      "thumb": "/thumbs/ef4457de9909.png"
-    },
-    {
-      "id": "581189a288f9",
-      "kind": "news",
-      "lang": "ko",
-      "title": "성균관대학교 강민용 교수팀, 암세포 공격하는 면역세포 ‘최종 탈진’ 신호 규명…면역항암제 효과 예측 길 열어",
-      "summary": "의과대학 연구진이 암세포를 공격하는 면역세포가 장기간 활동하면서 기능을 완전히 상실하는 이른바…",
-      "detail": "의과대학 연구진이 암세포를 공격하는 면역세포가 장기간 활동하면서 기능을 완전히 상실하는 이른바 ‘최종 탈진’ 상태를 구별할 수 있는 핵심 바이오마커를 세계 최초로 밝혀냈다. 이번 연구는 신장암 환자의 질병 중증도를 평가하고 면역항암제 치료 반응을…",
-      "link": "https://www.lecturernews.com/news/articleView.html?idxno=214709",
-      "source": "한국강사신문",
-      "image": "http://www.bing.com/th?id=ONUT.GRcc3Zlq_qH-0NZYA2HKgw&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-11-29T02:21:00.000Z",
-      "collectedAt": "2026-11-29T23:09:06.314Z",
-      "thumb": "/thumbs/581189a288f9.png"
-    },
-    {
-      "id": "94f45dd88ed0",
-      "kind": "news",
-      "lang": "ko",
-      "title": "\"수면장애 이해할 새 단서\"···KAIST, 단백질과 생체시계 관계 규명",
-      "summary": "국내 연구진이 세포 내 단백질 조절 시스템이 생체리듬을 조절한다는 사실을 발견했다",
-      "detail": "국내 연구진이 세포 내 단백질 조절 시스템이 생체리듬을 조절한다는 사실을 발견했다. 노화·퇴행성 뇌질환에 따른 수면리듬 이상의 원인을 이해하는 단서가 될 전망이다.KAIST(총장 배충식)는 이종빈 KAIST 줄기세포연구센터 연구교수와 임정훈…",
-      "link": "http://www.hellodd.com/news/articleView.html?idxno=114012",
-      "source": "헬로디디",
-      "category": "연구",
-      "publishedAt": "2026-11-25T07:20:00.000Z",
-      "collectedAt": "2026-11-29T23:09:06.314Z",
-      "thumb": "/thumbs/94f45dd88ed0.jpg"
     }
   ]
 }
