@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:05:49.458Z",
+  "updatedAt": "2026-12-02T23:06:50.368Z",
   "items": [
     {
       "id": "ig-Dfa5-jix5gw",
@@ -28,7 +28,7 @@
       "source": "Instagram @bbcearth",
       "category": "인기",
       "publishedAt": "2026-11-30T15:00:00.000Z",
-      "likes": "87K",
+      "likes": "99K",
       "thumb": "/social/ig/DgaQLyaiGxT.jpg",
       "collectedAt": "2026-12-01T23:06:30.937Z",
       "titleKo": "David Attenborough 경의 메시지 💌 최초의 Blue Planet이 탄생한 지 25년이 지난 지금, 우리는 바다에 대해 많은 것을 발견했지만…",
@@ -117,7 +117,7 @@
       "thumb": "/social/ig/DgVvtAZM8Mb.jpg",
       "collectedAt": "2026-11-30T23:06:19.912Z",
       "titleKo": "바다에서 가장 헌신적인 상어 보모를 만나보세요 🦈 아기 상어를 키우는 데에는 상당한 어려움이 따릅니다. 하지만 헌신적인 상어에게는…",
-      "summaryKo": "Raja Ampat의 보모들, 작별 인사는 아마도…",
+      "summaryKo": "Raja Ampat의 유모들, 작별 인사를 하는 것은 아마도…",
       "translator": "google"
     },
     {
@@ -365,7 +365,7 @@
       "source": "Instagram @cellpress",
       "category": "인기",
       "publishedAt": "2026-11-10T15:00:00.000Z",
-      "likes": "358",
+      "likes": "359",
       "thumb": "/social/ig/DfncfUXEQcZ.jpg",
       "collectedAt": "2026-11-19T00:06:32.090Z",
       "titleKo": "뉴런 특별호: 인간 줄기세포 신경과학 표지: 신경과학에서 가장 관련성이 높은 인간 생물학은 종종…",
@@ -424,20 +424,6 @@
       "collectedAt": "2026-11-28T01:06:15.768Z"
     },
     {
-      "id": "ig-DgZ_iJ6hyHl",
-      "kind": "video",
-      "lang": "ko",
-      "title": "생태원 일일 직원 이시아에게 다음 출근을 물었더니...",
-      "summary": "",
-      "link": "https://www.instagram.com/nie_korea/reel/DgZ_iJ6hyHl/",
-      "source": "Instagram @nie_korea",
-      "category": "인기",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
-      "likes": "148",
-      "thumb": "/social/ig/DgZ_iJ6hyHl.jpg",
-      "collectedAt": "2026-12-01T23:06:30.937Z"
-    },
-    {
       "id": "ig-DgOgNEJQdSJ",
       "kind": "news",
       "lang": "ko",
@@ -450,6 +436,20 @@
       "likes": "82",
       "thumb": "/social/ig/DgOgNEJQdSJ.jpg",
       "collectedAt": "2026-12-01T11:06:47.617Z"
+    },
+    {
+      "id": "ig-Dgck3o5hE7p",
+      "kind": "video",
+      "lang": "ko",
+      "title": "생태원 홍보 걸고 이시아님이랑 스타해봄",
+      "summary": "",
+      "link": "https://www.instagram.com/nie_korea/reel/Dgck3o5hE7p/",
+      "source": "Instagram @nie_korea",
+      "category": "인기",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "likes": "70",
+      "thumb": "/social/ig/Dgck3o5hE7p.jpg",
+      "collectedAt": "2026-12-02T23:06:50.368Z"
     },
     {
       "id": "ig-DfX-sVmF31l",
@@ -644,7 +644,7 @@
       "source": "Instagram @cellpress",
       "category": "인기",
       "publishedAt": "2026-11-18T15:00:00.000Z",
-      "likes": "46",
+      "likes": "48",
       "thumb": "/social/ig/Df5vdztpVZV.jpg",
       "titleKo": "Cell Press 연구가 과학 분야에서 AI에 대한 대화를 형성하는 방법 지난 70년 동안 인공 지능(AI)은 다음과 같이 발전해 왔습니다.",
       "summaryKo": "급성장하는 분야에 대한 수학적 개념…",
@@ -676,7 +676,7 @@
       "source": "Instagram @cellpress",
       "category": "인기",
       "publishedAt": "2026-11-10T15:00:00.000Z",
-      "likes": "358",
+      "likes": "359",
       "thumb": "/social/ig/DfncfUXEQcZ.jpg",
       "collectedAt": "2026-11-19T00:06:32.090Z",
       "titleKo": "뉴런 특별호: 인간 줄기세포 신경과학 표지: 신경과학에서 가장 관련성이 높은 인간 생물학은 종종…",
@@ -918,6 +918,38 @@
       "translator": "google"
     },
     {
+      "id": "ig-DgdDhZ9iJAD",
+      "kind": "video",
+      "lang": "en",
+      "title": "During his time in Mexico’s El Triunfo Biosphere Reserve, trying to photograph a quetzal for his National Geographic Picture of the Year…",
+      "summary": "2026 entry, Nat Geo photographer and Explorer…",
+      "link": "https://www.instagram.com/natgeoanimals/reel/DgdDhZ9iJAD/",
+      "source": "Instagram @natgeoanimals",
+      "category": "인기",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "likes": "2,345",
+      "thumb": "/social/ig/DgdDhZ9iJAD.jpg",
+      "titleKo": "멕시코의 엘 트리운포 생물권보전지역에서 내셔널 지오그래픽 올해의 사진을 위해 케찰 사진을 찍으려고 노력하는 동안…",
+      "summaryKo": "2026년 출품작, Nat Geo 사진작가이자 탐험가…",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DgcuF67iPwF",
+      "kind": "video",
+      "lang": "en",
+      "title": "In the Maldives, paradise has a surprisingly humble architect: the parrotfish.",
+      "summary": "They are some of the reef’s most important sand makers",
+      "link": "https://www.instagram.com/natgeoanimals/reel/DgcuF67iPwF/",
+      "source": "Instagram @natgeoanimals",
+      "category": "인기",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "likes": "13K",
+      "thumb": "/social/ig/DgcuF67iPwF.jpg",
+      "titleKo": "몰디브의 낙원에는 놀랍도록 겸손한 건축가인 비늘돔이 있습니다.",
+      "summaryKo": "그들은 산호초의 가장 중요한 모래 생산자 중 일부입니다.",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgatkxziB9_",
       "kind": "video",
       "lang": "en",
@@ -943,7 +975,7 @@
       "source": "Instagram @natgeoanimals",
       "category": "인기",
       "publishedAt": "2026-11-30T15:00:00.000Z",
-      "likes": "8,170",
+      "likes": "9,114",
       "thumb": "/social/ig/DgX5xtIH8No.jpg",
       "titleKo": "📸 사진: @daisygilardini / 한때 북미 동부에 서식했던 막대부엉이는 지난 세기에 걸쳐 범위를 서쪽으로 확장했습니다…",
       "summaryKo": "이제는 BC주 숲에 잘 자리잡았습니다.🦉🌲 그…",
@@ -983,50 +1015,18 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgTixSFjyBl",
-      "kind": "news",
-      "lang": "en",
-      "title": "📸 Photo by @daisygilardini / The wood duck is one of the most beautiful waterfowl in the world.",
-      "summary": "The male’s crest shimmers with iridescent greens and…",
-      "link": "https://www.instagram.com/natgeoanimals/p/DgTixSFjyBl/",
-      "source": "Instagram @natgeoanimals",
-      "category": "인기",
-      "publishedAt": "2026-11-28T15:00:00.000Z",
-      "likes": "7,473",
-      "thumb": "/social/ig/DgTixSFjyBl.jpg",
-      "titleKo": "📸 @daisygilardini 사진 / 나무오리는 세계에서 가장 아름다운 물새 중 하나입니다.",
-      "summaryKo": "수컷의 볏은 무지개 빛깔의 녹색으로 반짝거리고…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgRfP5Whxiu",
-      "kind": "video",
-      "lang": "en",
-      "title": "Those eagles are putting on quite the show—but the kids are stealing it 😉 Hostile Planet is available on @DisneyPlus.",
-      "summary": "",
-      "link": "https://www.instagram.com/natgeofamily/reel/DgRfP5Whxiu/",
-      "source": "Instagram @natgeoanimals",
-      "category": "인기",
-      "publishedAt": "2026-11-27T15:00:00.000Z",
-      "likes": "4,084",
-      "thumb": "/social/ig/DgRfP5Whxiu.jpg",
-      "titleKo": "저 독수리들이 멋진 쇼를 펼치고 있는데 아이들이 그걸 훔쳐가고 있어요 😉 Hostile Planet은 @DisneyPlus에서 볼 수 있습니다.",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgZ_iJ6hyHl",
+      "id": "ig-Dgck3o5hE7p",
       "kind": "video",
       "lang": "ko",
-      "title": "생태원 일일 직원 이시아에게 다음 출근을 물었더니...",
+      "title": "생태원 홍보 걸고 이시아님이랑 스타해봄",
       "summary": "",
-      "link": "https://www.instagram.com/nie_korea/reel/DgZ_iJ6hyHl/",
+      "link": "https://www.instagram.com/nie_korea/reel/Dgck3o5hE7p/",
       "source": "Instagram @nie_korea",
       "category": "인기",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
-      "likes": "148",
-      "thumb": "/social/ig/DgZ_iJ6hyHl.jpg",
-      "collectedAt": "2026-12-01T23:06:30.937Z"
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "likes": "70",
+      "thumb": "/social/ig/Dgck3o5hE7p.jpg",
+      "collectedAt": "2026-12-02T23:06:50.368Z"
     },
     {
       "id": "ig-DgWR1CnPZ3i",
@@ -1055,6 +1055,22 @@
       "likes": "82",
       "thumb": "/social/ig/DgOgNEJQdSJ.jpg",
       "collectedAt": "2026-12-01T11:06:47.617Z"
+    },
+    {
+      "id": "ig-Dgc07qbjQpH",
+      "kind": "news",
+      "lang": "en",
+      "title": "Despite its soft, blue look, Neptune is one of the scariest and most mysterious planets that we know of, and it may be much weirder than we…",
+      "summary": "thought",
+      "link": "https://www.instagram.com/kurzgesagt/p/Dgc07qbjQpH/",
+      "source": "Instagram @kurzgesagt",
+      "category": "인기",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "likes": "3,324",
+      "thumb": "/social/ig/Dgc07qbjQpH.jpg",
+      "titleKo": "부드럽고 푸른 모습에도 불구하고 해왕성은 우리가 아는 가장 무섭고 신비한 행성 중 하나이며, 우리보다 훨씬 더 이상할 수도 있습니다.",
+      "summaryKo": "생각",
+      "translator": "google"
     },
     {
       "id": "ig-DgaQNIMgFBf",
@@ -1319,6 +1335,22 @@
       "collectedAt": "2026-11-26T00:06:43.372Z"
     },
     {
+      "id": "ig-DgawyXCPcuy",
+      "kind": "video",
+      "lang": "en",
+      "title": "Did you know that giving back is good for you?",
+      "summary": "Be happier this holiday season with science!",
+      "link": "https://www.instagram.com/asapscience/reel/DgawyXCPcuy/",
+      "source": "Instagram @asapscience",
+      "category": "인기",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "likes": "241",
+      "thumb": "/social/ig/DgawyXCPcuy.jpg",
+      "titleKo": "기부하는 것이 당신에게 좋다는 것을 알고 계셨습니까?",
+      "summaryKo": "이번 연휴는 과학과 함께 더욱 행복해지세요!",
+      "translator": "google"
+    },
+    {
       "id": "ig-Df453mIhj1_",
       "kind": "video",
       "lang": "en",
@@ -1434,6 +1466,22 @@
       "translator": "google"
     },
     {
+      "id": "ig-Dgc6z5momok",
+      "kind": "video",
+      "lang": "en",
+      "title": "Blue Planet or another planet?",
+      "summary": "🌎👽 Think you can tell these deep sea creatures apart…",
+      "link": "https://www.instagram.com/bbcearth/reel/Dgc6z5momok/",
+      "source": "Instagram @bbcearth",
+      "category": "인기",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "likes": "1,429",
+      "thumb": "/social/ig/Dgc6z5momok.jpg",
+      "titleKo": "푸른 행성인가, 아니면 다른 행성인가?",
+      "summaryKo": "🌎👽 이 심해 생물들을 구별할 수 있다고 생각해보세요…",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgaQLyaiGxT",
       "kind": "news",
       "lang": "en",
@@ -1443,7 +1491,7 @@
       "source": "Instagram @bbcearth",
       "category": "인기",
       "publishedAt": "2026-11-30T15:00:00.000Z",
-      "likes": "87K",
+      "likes": "99K",
       "thumb": "/social/ig/DgaQLyaiGxT.jpg",
       "collectedAt": "2026-12-01T23:06:30.937Z",
       "titleKo": "David Attenborough 경의 메시지 💌 최초의 Blue Planet이 탄생한 지 25년이 지난 지금, 우리는 바다에 대해 많은 것을 발견했지만…",
@@ -1481,7 +1529,7 @@
       "thumb": "/social/ig/DgVvtAZM8Mb.jpg",
       "collectedAt": "2026-11-30T23:06:19.912Z",
       "titleKo": "바다에서 가장 헌신적인 상어 보모를 만나보세요 🦈 아기 상어를 키우는 데에는 상당한 어려움이 따릅니다. 하지만 헌신적인 상어에게는…",
-      "summaryKo": "Raja Ampat의 보모들, 작별 인사는 아마도…",
+      "summaryKo": "Raja Ampat의 유모들, 작별 인사를 하는 것은 아마도…",
       "translator": "google"
     },
     {
@@ -1527,7 +1575,7 @@
       "source": "Instagram @bbcearth",
       "category": "인기",
       "publishedAt": "2026-11-25T15:00:00.000Z",
-      "likes": "1,099",
+      "likes": "1,112",
       "thumb": "/social/ig/DgNYyFPTUel.jpg",
       "titleKo": "퇴비화를 위한 4가지 필수 요소 🪴 🌬️Air 💧Water 🌱 Nitrogen 🪨 탄소 퇴비화는 음식물 쓰레기가 매립지로 들어가는 것을 방지하고…",
       "summaryKo": "메탄 배출을 막는 소각장…",
@@ -1549,22 +1597,6 @@
       "summaryKo": "하지만 남극이 따뜻해지고 젠투펭귄의 수가 늘어나면서…",
       "translator": "google",
       "collectedAt": "2026-11-29T01:08:31.873Z"
-    },
-    {
-      "id": "ig-DgIOkhNMkIz",
-      "kind": "video",
-      "lang": "en",
-      "title": "@jadethirlwall really goes through all the emotions with this one 😂 Discover more of ocean’s weird and wonderful wildlife in Blue Planet…",
-      "summary": "III",
-      "link": "https://www.instagram.com/bbcearth/reel/DgIOkhNMkIz/",
-      "source": "Instagram @bbcearth",
-      "category": "인기",
-      "publishedAt": "2026-11-23T15:00:00.000Z",
-      "likes": "1,594",
-      "thumb": "/social/ig/DgIOkhNMkIz.jpg",
-      "titleKo": "@jadethirlwall은 이 사진으로 정말 모든 감정을 다 겪습니다 😂 Blue Planet에서 바다의 이상하고 멋진 야생동물을 더 많이 발견해보세요…",
-      "summaryKo": "III",
-      "translator": "google"
     }
   ]
 }
