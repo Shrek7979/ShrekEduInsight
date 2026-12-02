@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-01T11:18:13.562Z",
+  "updatedAt": "2026-12-02T11:14:46.736Z",
   "items": [
+    {
+      "id": "fb-777db16d3820",
+      "kind": "news",
+      "lang": "en",
+      "title": "The countdown to RSCPoster 2027 starts here!",
+      "summary": "",
+      "link": "https://www.facebook.com/RoyalSocietyofChemistry/posts/pfbid02CmExbvmBUdAythKJSLW19Dqj6DFPid256JfH6cYw2KXgbF1LpS7ZvZdqSdWALbGvl",
+      "source": "Facebook Royal Society of Chemistry",
+      "category": "인기",
+      "publishedAt": "2026-12-02T08:14:35.561Z",
+      "thumb": "/social/fb/fb-777db16d3820.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-02T11:14:46.736Z",
+      "titleKo": "RSCPoster 2027의 카운트다운이 여기에서 시작됩니다!",
+      "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "fb-9169cdaab7ea",
+      "kind": "video",
+      "lang": "en",
+      "title": "Carolyn Bertozzi, Ph.D., has won just about every award there is to win in her field.",
+      "summary": "Yet, she continues to look ahead to the progress that…",
+      "link": "https://www.facebook.com/reel/1144726628530194/",
+      "source": "Facebook American Chemical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-01T17:13:58.316Z",
+      "thumb": "/social/fb/fb-9169cdaab7ea.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-02T11:14:46.736Z",
+      "titleKo": "Carolyn Bertozzi 박사는 자신의 분야에서 수상할 수 있는 거의 모든 상을 수상했습니다.",
+      "summaryKo": "그러나 그녀는 계속해서 앞으로의 발전을 내다보고 있습니다.",
+      "translator": "google"
+    },
     {
       "id": "fb-d74eeacf6f62",
       "kind": "news",

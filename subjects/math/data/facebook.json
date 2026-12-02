@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-11-26T13:13:04.651Z",
+  "updatedAt": "2026-12-02T11:16:44.268Z",
   "items": [
+    {
+      "id": "fb-3b732a75125d",
+      "kind": "video",
+      "lang": "en",
+      "title": "Learn creative coding With Wolfram.",
+      "summary": "Wolfram U's Creative Computation course pairs video…",
+      "link": "https://www.facebook.com/reel/1505178575160133/",
+      "source": "Facebook Wolfram Research",
+      "category": "인기",
+      "publishedAt": "2026-12-01T23:16:21.854Z",
+      "thumb": "/social/fb/fb-3b732a75125d.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-02T11:16:44.268Z",
+      "titleKo": "Wolfram과 함께 창의적인 코딩을 배워보세요.",
+      "summaryKo": "Wolfram U의 창의적 계산 과정은 비디오와 짝을 이룹니다…",
+      "translator": "google"
+    },
     {
       "id": "fb-fd922622982c",
       "kind": "news",
@@ -50,23 +67,6 @@
       "collectedAt": "2026-11-03T01:59:30.516Z",
       "titleKo": "James Munro의 '대학 수학 입문' 과정의 마지막 강의가 이제 무료로 방송됩니다.",
       "summaryKo": "부정적인 내용이 많이 포함되어 있습니다",
-      "translator": "google"
-    },
-    {
-      "id": "fb-e723a52aadf7",
-      "kind": "video",
-      "lang": "en",
-      "title": "This year at the Wolfram Tech Conf: What happens when mathematical computation breaks the dimension barrier?",
-      "summary": "",
-      "link": "https://www.facebook.com/reel/1785483926047812/",
-      "source": "Facebook Wolfram Research",
-      "category": "인기",
-      "publishedAt": "2026-10-27T17:53:06.731Z",
-      "thumb": "/social/fb/fb-e723a52aadf7.jpg",
-      "refs": [],
-      "collectedAt": "2026-10-28T01:53:28.682Z",
-      "titleKo": "올해 Wolfram Tech Conf에서: 수학적 계산이 차원 장벽을 무너뜨리면 무슨 일이 일어날까요?",
-      "summaryKo": "",
       "translator": "google"
     }
   ]

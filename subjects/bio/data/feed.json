@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-02T11:07:47.943Z",
+  "updatedAt": "2026-12-02T11:10:32.764Z",
   "items": [
+    {
+      "id": "a7f664abc968",
+      "kind": "news",
+      "lang": "ko",
+      "title": "한전-국립생태원 ‘뱀 접촉 정전 예방·멸종위기종 보호’ 맞손",
+      "summary": "한국전력 (한전)과 국립생태원이 전력 공급의 안정성을 확보하는 동시에 멸종위기 야생생물을 지키기…",
+      "detail": "한국전력 (한전)과 국립생태원이 전력 공급의 안정성을 확보하는 동시에 멸종위기 야생생물을 지키기 위해 손을 맞잡았다. 2일 한전에 따르면 양 기관은 최근 ‘뱀 접촉 정전 예방 및 멸종위기종 보호를 위한 업무협약’을 체결했다.",
+      "link": "https://www.namdonews.com/news/articleView.html?idxno=931150",
+      "source": "남도일보",
+      "image": "http://www.bing.com/th?id=ONUT.i9CmQg607I5Xx7_XqOiIMg&pid=News",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-01T19:50:00.000Z",
+      "collectedAt": "2026-12-02T11:10:32.764Z",
+      "thumb": "/thumbs/a7f664abc968.jpg"
+    },
+    {
+      "id": "bsky-3n2oajj4bhs2x",
+      "kind": "news",
+      "lang": "en",
+      "title": "“Nothing is written in stone, and even my own discoveries will eventually be challenged; that’s exactly how science should work.” – quote…",
+      "summary": "from our latest interview with @sgribaldo.bsky.social",
+      "link": "https://bsky.app/profile/currentbiology.bsky.social/post/3n2oajj4bhs2x",
+      "source": "Bluesky Current Biology",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iwhwhmcrfrlmpme5ybe6tdoh/bafkreibkpuvjqdzt6lkkr3bpd6qo4ie7mzlzjtpo5uzsfsxa7jcxn2woua",
+      "likes": "51",
+      "category": "인기",
+      "publishedAt": "2026-11-19T14:05:32.867Z",
+      "collectedAt": "2026-12-02T11:10:32.764Z",
+      "titleKo": "\"아무것도 돌에 쓰여 있지 않으며 심지어 나 자신의 발견도 결국 도전을 받게 될 것입니다. 이것이 바로 과학이 작동하는 방식입니다.\" - 인용하다…",
+      "summaryKo": "@sgribaldo.bsky.social과의 최근 인터뷰에서",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n2oajj4bhs2x.png"
+    },
     {
       "id": "bsky-3n3og3bnomt2h",
       "kind": "news",
@@ -620,7 +653,7 @@
       "summaryKo": "상업용 하드웨어는 과학자들의 작업을 더 쉽게 만들어줍니다…",
       "translator": "google",
       "detailKo": "상업용 하드웨어는 과학자들이 바이오컴퓨터 작업을 더 쉽게 만들어줍니다.",
-      "thumb": "/thumbs/e21681722199.jpg"
+      "thumb": "/thumbs/e21681722199.png"
     },
     {
       "id": "0c9708109987",
@@ -1514,7 +1547,7 @@
       "category": "연구",
       "publishedAt": "2026-11-30T02:30:00.000Z",
       "collectedAt": "2026-11-30T23:08:35.071Z",
-      "thumb": "/thumbs/82b13d0fdf38.jpg"
+      "thumb": "/thumbs/82b13d0fdf38.png"
     },
     {
       "id": "87f41dea73b3",
@@ -1532,7 +1565,7 @@
       "summaryKo": "양자 컴퓨팅은 다음 분야의 개발을 지원하기 시작했습니다",
       "translator": "google",
       "detailKo": "양자 컴퓨팅은 생명 과학의 발전을 지원하기 시작했으며 킬러 애플리케이션을 찾았을 수도 있습니다.",
-      "thumb": "/thumbs/87f41dea73b3.jpg"
+      "thumb": "/thumbs/87f41dea73b3.png"
     },
     {
       "id": "1cc323cfc4a4",
@@ -1550,7 +1583,7 @@
       "summaryKo": "노벨상 수상에 대한 파격적인 설명…",
       "translator": "google",
       "detailKo": "노벨상 수상 화학자의 삶과 경력에 대한 색다른 설명은 문학적 아이디어가 어떻게 생물학적 발견을 주도했는지 보여줍니다.",
-      "thumb": "/thumbs/1cc323cfc4a4.jpg"
+      "thumb": "/thumbs/1cc323cfc4a4.png"
     },
     {
       "id": "0f9b43868871",
@@ -1568,7 +1601,7 @@
       "summaryKo": "AI, 위성 인터넷 및 로봇 공학을 사용하면…",
       "translator": "google",
       "detailKo": "AI, 위성 인터넷 및 로봇 공학을 사용하면 균형이 맞춰지면 온난화 기후에서 어획량을 늘리고 종을 보호할 수 있습니다.",
-      "thumb": "/thumbs/0f9b43868871.jpg"
+      "thumb": "/thumbs/0f9b43868871.png"
     },
     {
       "id": "eeb18a10eb37",
@@ -2353,36 +2386,6 @@
       "publishedAt": "2026-11-27T13:20:00.000Z",
       "collectedAt": "2026-11-28T13:08:18.545Z",
       "thumb": "/thumbs/fc432603aafd.jpg"
-    },
-    {
-      "id": "2adbe5f9c567",
-      "kind": "news",
-      "lang": "ko",
-      "title": "장내 상재균 ‘엔테로코쿠스 파이칼리스’, 호중구 에너지 대사 억제해 면역기능 무력화",
-      "summary": "엔테로코쿠스 파이칼리스는 인체의 장내에 존재하는 대표적인 상재균 가운데 하나로 다른 신체 부위에…",
-      "detail": "엔테로코쿠스 파이칼리스는 인체의 장내에 존재하는 대표적인 상재균 가운데 하나로 다른 신체 부위에 침입하면 만성 상처 감염과 감염성 심내막염 및 카테터 관련 요로감염 등을 유발할 수 있다.",
-      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=627788",
-      "source": "메디컬투데이",
-      "image": "http://www.bing.com/th?id=ONUT.L7JGZfJz8pw4W_w3eUWf2A&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-11-26T10:10:00.000Z",
-      "collectedAt": "2026-11-28T13:08:18.545Z",
-      "thumb": "/thumbs/2adbe5f9c567.jpg"
-    },
-    {
-      "id": "037e150afe0b",
-      "kind": "news",
-      "lang": "ko",
-      "title": "서울대 농업생명과학 청소년 캠프 고1 40명 모집.. 30일 오후 6시 마감",
-      "summary": "서울대 농업생명과학대학이 고등학교 1학년 재학생 40명을 대상으로 ‘제11기 농업생명과학 청소년…",
-      "detail": "서울대 농업생명과학대학이 고등학교 1학년 재학생 40명을 대상으로 ‘제11기 농업생명과학 청소년 캠프’를 연다. 신청은 11월 30일 오후 6시까지 받는다. 학교장 추천이 필요하며, 학교별 추천 인원은 1명이다. 캠프는 2027년 1월 11일부터…",
-      "link": "https://www.hanibnews.com/news/articleView.html?idxno=1364",
-      "source": "hanibnews.com",
-      "image": "http://www.bing.com/th?id=ONUT.E5qSs-L63X8kiEdEMniIEA&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-11-26T05:41:00.000Z",
-      "collectedAt": "2026-11-28T13:08:18.545Z",
-      "thumb": "/thumbs/037e150afe0b.jpg"
     }
   ]
 }

@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-11-30T23:15:20.349Z",
+  "updatedAt": "2026-12-02T11:15:40.709Z",
   "items": [
+    {
+      "id": "fb-1943ad5650c7",
+      "kind": "news",
+      "lang": "en",
+      "title": "A message from Sir David Attenborough",
+      "summary": "",
+      "link": "https://www.facebook.com/bbcearth/posts/pfbid0WGtx9xhNkBn9bwFHMmC6VdTtZxgZG3hcjeTNRLb3akSyCjS4XsShttnQpuf8xDutl",
+      "source": "Facebook BBC Earth",
+      "category": "인기",
+      "publishedAt": "2026-12-01T15:15:40.600Z",
+      "thumb": "/social/fb/fb-1943ad5650c7.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-02T11:15:40.709Z",
+      "titleKo": "David Attenborough 경의 메시지",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-684c64404ff0",
       "kind": "video",
@@ -423,23 +440,6 @@
       "refs": [],
       "collectedAt": "2026-11-03T01:58:13.414Z",
       "titleKo": "커뮤니티와 공유하고 싶은 흥미로운 신경과학 연구를 진행 중이신가요?",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-494029bc1df7",
-      "kind": "news",
-      "lang": "en",
-      "title": "Meet Biophysical Journal author Mindaugas Šnipas and hear about why they chose Biophysical Journal to publish their research",
-      "summary": "",
-      "link": "https://www.facebook.com/cellpress/posts/pfbid0d49PfGh7rj7qEGimR2qWrLVQzCKC38wParq9TU6hWE2txV1Zq1orYeD3ETvw9KKRl",
-      "source": "Facebook Cell Press",
-      "category": "인기",
-      "publishedAt": "2026-11-01T15:26:16.839Z",
-      "thumb": "/social/fb/fb-494029bc1df7.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-02T09:26:57.445Z",
-      "titleKo": "생물물리학 저널의 저자 Mindaugas Šnipas를 만나 그들이 연구 출판을 위해 생물물리학 저널을 선택한 이유에 대해 들어보세요.",
       "summaryKo": "",
       "translator": "google"
     }
