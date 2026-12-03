@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-03T11:15:40.959Z",
+  "updatedAt": "2026-12-03T23:14:04.196Z",
   "items": [
+    {
+      "id": "fb-03f91e64c7b9",
+      "kind": "news",
+      "lang": "en",
+      "title": "Your next chapter in physics starts with the connections you make today.",
+      "summary": "",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid0D2eBvCMmVESTUqyZLPN2SMpipAkzgmMJ7msf5hh9fF8H5HG4y6KkhEcMWiPsmKjEl",
+      "source": "Facebook American Physical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-03T12:13:40.389Z",
+      "thumb": "/social/fb/fb-03f91e64c7b9.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-03T23:14:04.196Z",
+      "titleKo": "물리학의 다음 장은 오늘 연결하는 것부터 시작됩니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-6b9e2fb7678e",
       "kind": "news",
@@ -53,18 +70,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-583edef1ce69",
+      "id": "fb-f18fcf0e7ce2",
       "kind": "news",
       "lang": "en",
       "title": "New Video!",
       "summary": "Guitar Harmonics are WEIRD",
-      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid02fxZdtJ3DkvZoD1s6pcQ3vozBNWAYdwXz9FWUaRuTExiCAHQWPmjbTwsVX6SMGtfql",
+      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid02gGNA9oLgm9BfSZm9DtuFV9Mnz97yS1L2pi9rNdaUMoXW4cL3bzMaTRXPfRTfyJg4l",
       "source": "Facebook minutephysics",
       "category": "인기",
-      "publishedAt": "2026-12-01T17:14:34.744Z",
-      "thumb": "/social/fb/fb-583edef1ce69.jpg",
+      "publishedAt": "2026-12-01T23:14:04.104Z",
+      "thumb": "/social/fb/fb-f18fcf0e7ce2.jpg",
       "refs": [],
-      "collectedAt": "2026-12-02T11:14:34.851Z",
+      "collectedAt": "2026-12-03T23:14:04.196Z",
       "titleKo": "새로운 비디오!",
       "summaryKo": "기타 하모닉스는 이상합니다",
       "translator": "google"

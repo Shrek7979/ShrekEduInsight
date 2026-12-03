@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026-12-03T23:08:48.409Z",
+  "updatedAt": "2026-12-03T23:11:11.998Z",
   "items": [
+    {
+      "id": "9b832cc7b45a",
+      "kind": "news",
+      "lang": "ko",
+      "title": "QAI, 생명연과 첨단바이오 양자 알고리즘 실증 착수",
+      "summary": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼…",
+      "detail": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 ‘데이터랩’에서 볼 수 있습니다. ] 양자 AI(인공지능) 기술 기업 큐에이아이(이하 QAI)가 한국생명공학연구원과 첨단바이오 분야 양자 알고리즘…",
+      "link": "https://www.unicornfactory.co.kr/article/2026120209282528159",
+      "source": "unicornfactory",
+      "category": "교육",
+      "publishedAt": "2026-12-02T10:00:00.000Z",
+      "collectedAt": "2026-12-03T23:11:11.998Z",
+      "thumb": "/thumbs/9b832cc7b45a.jpg"
+    },
+    {
+      "id": "af1c3976707f",
+      "kind": "news",
+      "lang": "en",
+      "title": "A pincer attack to take down cancer",
+      "summary": "In this issue of Cell, Qiang et al",
+      "detail": "In this issue of Cell, Qiang et al. explore a new combination therapy that attacks pancreatic cancer from two angles. The therapy uses a…",
+      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01323-1?rss=yes",
+      "source": "Cell",
+      "category": "연구",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "collectedAt": "2026-12-03T23:11:11.998Z",
+      "titleKo": "암을 쓰러뜨리기 위한 협공",
+      "summaryKo": "이번 호 Cell에서는 Qiang et al",
+      "translator": "google",
+      "detailKo": "이번 호 Cell에서는 Qiang et al. 두 가지 각도에서 췌장암을 공격하는 새로운 병용요법을 탐구합니다. 이 치료법은 다음과 같은 방법을 사용합니다.",
+      "thumb": "/thumbs/af1c3976707f.png"
+    },
+    {
+      "id": "00810156f66d",
+      "kind": "news",
+      "lang": "en",
+      "title": "Revisiting the chemical alphabet of nucleic acids",
+      "summary": "Nearly two decades after the discovery of natural…",
+      "detail": "Nearly two decades after the discovery of natural phosphorothioates in bacterial DNA, Maman et al. now demonstrate their existence in…",
+      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01335-8?rss=yes",
+      "source": "Cell",
+      "category": "연구",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "collectedAt": "2026-12-03T23:11:11.998Z",
+      "titleKo": "핵산의 화학적 알파벳 재검토",
+      "summaryKo": "자연 현상이 발견된 지 거의 20년이 지났습니다",
+      "translator": "google",
+      "detailKo": "박테리아 DNA에서 천연 포스포로티오에이트가 발견된 지 거의 20년이 지난 후 Maman et al. 이제 그들의 존재를 보여주세요…",
+      "thumb": "/thumbs/00810156f66d.png"
+    },
+    {
+      "id": "eb0e69873194",
+      "kind": "video",
+      "lang": "en",
+      "title": "The Most Metal Dinosaurs | Lindsay Nikole",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=moi5U3FNVpE",
+      "source": "Lindsay Nikole",
+      "image": "https://i2.ytimg.com/vi/moi5U3FNVpE/hqdefault.jpg",
+      "views": 579094,
+      "category": "인기",
+      "publishedAt": "2026-11-21T21:00:38.000Z",
+      "collectedAt": "2026-12-03T23:11:11.998Z",
+      "titleKo": "가장 금속인 공룡 | 린제이 니콜",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/eb0e69873194.jpg"
+    },
+    {
+      "id": "bsky-3n2qh2j7e3c2n",
+      "kind": "news",
+      "lang": "en",
+      "title": "A propos...",
+      "summary": "Thibaut Brunet",
+      "link": "https://bsky.app/profile/currentbiology.bsky.social/post/3n2qh2j7e3c2n",
+      "source": "Bluesky Current Biology",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iwhwhmcrfrlmpme5ybe6tdoh/bafkreig62m4a2vvrnxs2cnsvqfwpydbmlipvotd4mq27qskthshtodblv4",
+      "likes": "9",
+      "category": "인기",
+      "publishedAt": "2026-11-20T11:07:45.320Z",
+      "collectedAt": "2026-12-03T23:11:11.998Z",
+      "titleKo": "제안...",
+      "summaryKo": "티보 브루넷",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n2qh2j7e3c2n.png"
+    },
+    {
+      "id": "a6b394294ac8",
+      "kind": "video",
+      "lang": "ko",
+      "title": "등딱지를 버린 장수거북은 어떻게 극한의 파충류가 됐을까?",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=4PlRY-DUGZg",
+      "source": "과학드림",
+      "image": "https://i1.ytimg.com/vi/4PlRY-DUGZg/hqdefault.jpg",
+      "views": 527654,
+      "category": "인기",
+      "publishedAt": "2026-11-06T09:00:22.000Z",
+      "collectedAt": "2026-12-03T23:11:11.998Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/a6b394294ac8.jpg"
+    },
     {
       "id": "3da040dc413a",
       "kind": "news",
@@ -215,7 +319,7 @@
       "summaryKo": "이달의 가장 날카로운 과학 사진이 선정되었습니다",
       "translator": "google",
       "detailKo": "네이처 사진팀이 선정한 이달의 가장 선명한 과학 사진.",
-      "thumb": "/thumbs/bb59d0c67ce8.jpg"
+      "thumb": "/thumbs/bb59d0c67ce8.png"
     },
     {
       "id": "86b795de7ff1",
@@ -740,7 +844,7 @@
       "summaryKo": "녹음기로 무장한 새들이 정체를 드러낸다…",
       "translator": "google",
       "detailKo": "오디오 녹음기로 무장한 새들은 기능적인 송신기가 부족한 선박의 존재를 드러냅니다.",
-      "thumb": "/thumbs/32ab66a54aad.jpg"
+      "thumb": "/thumbs/32ab66a54aad.png"
     },
     {
       "id": "1f796bb51d96",
@@ -758,7 +862,7 @@
       "summaryKo": "주변에 살았던 6명의 개인에 대한 유전자 분석…",
       "translator": "google",
       "detailKo": "약 23,000~13,000년 전 현재의 프랑스 지역에 살았던 6명의 개인에 대한 유전적 분석을 통해 남부 출신의 사람들이 밝혀졌습니다.",
-      "thumb": "/thumbs/1f796bb51d96.jpg"
+      "thumb": "/thumbs/1f796bb51d96.png"
     },
     {
       "id": "39323e1bbf86",
@@ -776,7 +880,7 @@
       "summaryKo": "중앙아프리카에서는 열대우림이 발전하는 것으로 밝혀졌습니다…",
       "translator": "google",
       "detailKo": "중앙 아프리카에서 열대우림은 나무들이 불로부터 서로를 보호하는 흩어져 있는 덤불로서 사바나로 진출하는 것으로 밝혀졌습니다.…",
-      "thumb": "/thumbs/39323e1bbf86.jpg"
+      "thumb": "/thumbs/39323e1bbf86.png"
     },
     {
       "id": "a7f664abc968",
@@ -1430,7 +1534,7 @@
       "summaryKo": "상업용 하드웨어는 과학자들의 작업을 더 쉽게 만들어줍니다…",
       "translator": "google",
       "detailKo": "상업용 하드웨어는 과학자들이 바이오컴퓨터 작업을 더 쉽게 만들어줍니다.",
-      "thumb": "/thumbs/e21681722199.jpg"
+      "thumb": "/thumbs/e21681722199.png"
     },
     {
       "id": "0c9708109987",
@@ -2281,104 +2385,6 @@
       "publishedAt": "2026-11-30T09:27:00.000Z",
       "collectedAt": "2026-11-30T23:08:35.071Z",
       "thumb": "/thumbs/ff411ef509c3.jpg"
-    },
-    {
-      "id": "608314cde82e",
-      "kind": "news",
-      "lang": "ko",
-      "title": "멸종위기종 6종 더 찾았다…'생태보고' 금정산 재조명",
-      "summary": "금정산 국립공원의 첫 공원 자원 조사 결과가 발표됐는데요",
-      "detail": "금정산 국립공원의 첫 공원 자원 조사 결과가 발표됐는데요. 기존에 확인되지 않았던 6종의 멸종위기종이 추가로 발견됐습니다. 학계에 보고된 적 없는 신종 거미까지 발견되면서 금정산의 생태적 가치가 재조명되고 있습니다.",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869839",
-      "source": "SBS 뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.d-yk6RXteo7AO_KjN2yXlg&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-11-30T05:54:00.000Z",
-      "collectedAt": "2026-11-30T23:08:35.071Z",
-      "thumb": "/thumbs/608314cde82e.jpg"
-    },
-    {
-      "id": "4171470057ec",
-      "kind": "news",
-      "lang": "ko",
-      "title": "경희대, 유전체 연구부터 치료제 개발까지… 국제공동심포지엄 개최",
-      "summary": "경희대학교가 유전체 연구 성과를 치료제 개발로 연결하기 위한 국제 학술 교류와 공동연구 확대에…",
-      "detail": "경희대학교가 유전체 연구 성과를 치료제 개발로 연결하기 위한 국제 학술 교류와 공동연구 확대에 나섰다.경희대 융합약학연구소(소장 안효진 약학과 교수)와 규제과학혁신연구센터(IRIS·센터장 서혜선 약학과 교수)는 지난 26일 경희대 약학관 대강당에서…",
-      "link": "https://www.dhinsight.co.kr/news/articleView.html?idxno=27679",
-      "source": "dhinsight.co.kr",
-      "image": "http://www.bing.com/th?id=ONUT.IERQympDycm-OSXhPeNO1g&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-11-30T05:26:00.000Z",
-      "collectedAt": "2026-11-30T23:08:35.071Z",
-      "thumb": "/thumbs/4171470057ec.jpg"
-    },
-    {
-      "id": "82b13d0fdf38",
-      "kind": "news",
-      "lang": "ko",
-      "title": "日노벨생리의학상 수상자 사카구치 시몬 교수 타이완 방문…바이오메디컬 협력 모색",
-      "summary": "2025년 노벨생리의학상 수상자인 사카구치 시몬 일본 오사카대 명예교수가 중화민국 교육부 초청으로…",
-      "detail": "2025년 노벨생리의학상 수상자인 사카구치 시몬 일본 오사카대 명예교수가 중화민국 교육부 초청으로 지난 23일(월)부터 28일(토)까지 타이완을 방문해 학술 교류 일정을 소화했다. 2025년 노벨생리의학상은 자가면역질환에 대한 핵심 메커니즘을…",
-      "link": "https://www.rti.org.tw/kr/news?uid=3&pid=1054616",
-      "source": "Radio Taiwan International",
-      "category": "연구",
-      "publishedAt": "2026-11-30T02:30:00.000Z",
-      "collectedAt": "2026-11-30T23:08:35.071Z",
-      "thumb": "/thumbs/82b13d0fdf38.jpg"
-    },
-    {
-      "id": "87f41dea73b3",
-      "kind": "news",
-      "lang": "en",
-      "title": "Biologists are learning to love quantum computers. Here’s why",
-      "summary": "Quantum computing is starting to assist developments in…",
-      "detail": "Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application.",
-      "link": "https://www.nature.com/articles/d41586-026-03882-7",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "collectedAt": "2026-11-30T23:08:35.071Z",
-      "titleKo": "생물학자들은 양자 컴퓨터를 사랑하는 법을 배우고 있습니다. 이유는 다음과 같습니다",
-      "summaryKo": "양자 컴퓨팅은 다음 분야의 개발을 지원하기 시작했습니다",
-      "translator": "google",
-      "detailKo": "양자 컴퓨팅은 생명 과학의 발전을 지원하기 시작했으며 킬러 애플리케이션을 찾았을 수도 있습니다.",
-      "thumb": "/thumbs/87f41dea73b3.jpg"
-    },
-    {
-      "id": "1cc323cfc4a4",
-      "kind": "news",
-      "lang": "en",
-      "title": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
-      "summary": "An unconventional account of the Nobel-prizewinning…",
-      "detail": "An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery.",
-      "link": "https://www.nature.com/articles/d41586-026-03883-6",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "collectedAt": "2026-11-30T23:08:35.071Z",
-      "titleKo": "생물학의 '무한한 도서관'의 격차가 Frances Arnold의 수상작에 어떻게 영감을 주었나요?",
-      "summaryKo": "노벨상 수상에 대한 파격적인 설명…",
-      "translator": "google",
-      "detailKo": "노벨상 수상 화학자의 삶과 경력에 대한 색다른 설명은 문학적 아이디어가 어떻게 생물학적 발견을 주도했는지 보여줍니다.",
-      "thumb": "/thumbs/1cc323cfc4a4.jpg"
-    },
-    {
-      "id": "0f9b43868871",
-      "kind": "news",
-      "lang": "en",
-      "title": "Fisheries are smarter — but will they be sustainable?",
-      "summary": "Use of AI, satellite Internet and robotics can boost…",
-      "detail": "Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
-      "link": "https://www.nature.com/articles/d41586-026-03886-3",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "collectedAt": "2026-11-30T23:08:35.071Z",
-      "titleKo": "어업은 더 똑똑해졌습니다. 하지만 지속 가능할까요?",
-      "summaryKo": "AI, 위성 인터넷 및 로봇 공학을 사용하면…",
-      "translator": "google",
-      "detailKo": "AI, 위성 인터넷 및 로봇 공학을 사용하면 균형이 맞춰지면 온난화 기후에서 어획량을 늘리고 종을 보호할 수 있습니다.",
-      "thumb": "/thumbs/0f9b43868871.jpg"
     }
   ]
 }

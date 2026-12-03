@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-02T23:15:43.443Z",
+  "updatedAt": "2026-12-03T23:14:15.782Z",
   "items": [
+    {
+      "id": "fb-df6a056c6b04",
+      "kind": "news",
+      "lang": "en",
+      "title": "Strengthen your chemistry knowledge and classroom practice with flexible self-led CPD courses.",
+      "summary": "Save 50% when you sign up or log in to your Teach…",
+      "link": "https://www.facebook.com/RoyalSocietyofChemistry/posts/pfbid02HFGjNBhsSbRrhzgkNZbhrSKKdEUNfc3LAnxFMNZAoDX7hsJuqJJ7m7fKGm6a1L8dl",
+      "source": "Facebook Royal Society of Chemistry",
+      "category": "인기",
+      "publishedAt": "2026-12-03T16:14:04.668Z",
+      "thumb": "/social/fb/fb-df6a056c6b04.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-03T23:14:15.782Z",
+      "titleKo": "유연한 자기주도 CPD 과정을 통해 화학 지식과 교실 실습을 강화하세요.",
+      "summaryKo": "Teach에 가입하거나 로그인하면 50% 할인을 받을 수 있습니다.",
+      "translator": "google"
+    },
+    {
+      "id": "fb-eb301c20503d",
+      "kind": "news",
+      "lang": "en",
+      "title": "To enable us to address global scientific challenges, we need to foster accessible science education and continuous learning.",
+      "summary": "In support of our strategic goal to empowe",
+      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid0265DeNKU8f23K6NmqUWGZmebq6MaZm9j236eqtSiBFu5tCH8rHSwFqzeQiybDyZSnl",
+      "source": "Facebook American Chemical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-02T23:13:26.982Z",
+      "thumb": "/social/fb/fb-eb301c20503d.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-03T23:14:15.782Z",
+      "titleKo": "글로벌 과학 과제를 해결하려면 접근 가능한 과학 교육과 지속적인 학습을 육성해야 합니다.",
+      "summaryKo": "역량을 강화하려는 우리의 전략적 목표를 지원하기 위해",
+      "translator": "google"
+    },
     {
       "id": "fb-777db16d3820",
       "kind": "news",
