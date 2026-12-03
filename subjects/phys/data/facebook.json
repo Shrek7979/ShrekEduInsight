@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-02T23:15:36.481Z",
+  "updatedAt": "2026-12-03T11:15:40.959Z",
   "items": [
+    {
+      "id": "fb-6b9e2fb7678e",
+      "kind": "news",
+      "lang": "en",
+      "title": "A peacock's tail of electronics",
+      "summary": "",
+      "link": "https://www.facebook.com/cern/posts/pfbid02J7cmQNzsaiGJLxoFpyovf3sCQr7Y1Ywz5p9XfsoK9QPSFb7AXoqeXxwrNpDD84hPl",
+      "source": "Facebook CERN",
+      "category": "인기",
+      "publishedAt": "2026-12-03T10:15:30.326Z",
+      "thumb": "/social/fb/fb-6b9e2fb7678e.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-03T11:15:40.959Z",
+      "titleKo": "공작의 꼬리 전자제품",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-04e508bb34d2",
       "kind": "news",
