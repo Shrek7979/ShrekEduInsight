@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-04T11:08:43.986Z",
+  "updatedAt": "2026-12-04T11:12:00.882Z",
   "items": [
+    {
+      "id": "1595c3e4ecef",
+      "kind": "news",
+      "lang": "en",
+      "title": "Genetic encoding of backbone-constrained amino acids expands the protein Ramachandran…",
+      "summary": "Ribosomal incorporation of backbone-modified amino…",
+      "detail": "Ribosomal incorporation of backbone-modified amino acids remains challenging. Now it has been shown that α-aminoisobutyric acid, used as an…",
+      "link": "https://www.nature.com/articles/s41557-026-02313-4",
+      "source": "Nature Chemistry",
+      "category": "연구",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "collectedAt": "2026-12-04T11:12:00.882Z",
+      "titleKo": "골격이 제한된 아미노산의 유전적 인코딩은 Ramachandran 단백질을 확장합니다.",
+      "summaryKo": "백본 변형 아미노의 리보솜 결합…",
+      "translator": "google",
+      "detailKo": "백본 변형 아미노산의 리보솜 결합은 여전히 ​​어려운 과제입니다. 이제 α-아미노이소부티르산이 다음과 같이 사용되는 것으로 나타났습니다.",
+      "thumb": "/thumbs/1595c3e4ecef.png"
+    },
+    {
+      "id": "2aea980e29be",
+      "kind": "news",
+      "lang": "ko",
+      "title": "울산대 \"대기업 화학·안전관리 노하우 중소기업에 전수\"",
+      "summary": "구미현 기자 = 울산대학교가 대기업의 화학·안전관리 노하우를 지역 중소기업에 전수해 산업현장의…",
+      "detail": "구미현 기자 = 울산대학교가 대기업의 화학·안전관리 노하우를 지역 중소기업에 전수해 산업현장의 화학사고 예방과 안전관리 역량 강화에 나섰다.울산대는 낙동강유역환경청 울산화학재난합동방재센터와 함께 지난 3일 교내 시청각교육관 비전홀에서 '2026년…",
+      "link": "https://www.newsis.com/view/NISX20261204_0003895879",
+      "source": "뉴시스",
+      "image": "http://www.bing.com/th?id=ONUT.9Ln5S4TZvDBf57QJHWCvUw&pid=News",
+      "category": "환경·안전",
+      "publishedAt": "2026-12-03T15:13:00.000Z",
+      "collectedAt": "2026-12-04T11:12:00.882Z",
+      "thumb": "/thumbs/2aea980e29be.jpg"
+    },
     {
       "id": "bsky-3n3tldkzp7c2s",
       "kind": "news",
@@ -2417,36 +2450,6 @@
       "publishedAt": "2026-11-30T02:00:00.000Z",
       "collectedAt": "2026-11-30T11:08:02.319Z",
       "thumb": "/thumbs/65de064f6e46.png"
-    },
-    {
-      "id": "dbc1e65191ab",
-      "kind": "news",
-      "lang": "ko",
-      "title": "“골칫덩이 CO₂가 항공유로 변신”…에너지硏, 생산성 4배 ‘촉매기술’ 확보",
-      "summary": "국내 연구진이 이산화탄소를 친환경 항공유로 바꾸는 핵심 촉매의 작동 원리를 밝혀냈다",
-      "detail": "국내 연구진이 이산화탄소를 친환경 항공유로 바꾸는 핵심 촉매의 작동 원리를 밝혀냈다. 이 촉매는 기존 촉매와 달리 높은 압력에서도 스스로 활성화되며, 합성연료 원료 생산성을 약 4배 높인다. 별도의 촉매 활성화 공정을 줄일 수 있어 친환경 항공유…",
-      "link": "https://biz.heraldcorp.com/article/10953349",
-      "source": "헤럴드경제",
-      "image": "http://www.bing.com/th?id=ONUT.8r01qRzNT18Y-eBxCaC3Nw&pid=News",
-      "category": "소재·에너지",
-      "publishedAt": "2026-11-30T01:24:00.000Z",
-      "collectedAt": "2026-11-30T11:08:02.319Z",
-      "thumb": "/thumbs/dbc1e65191ab.jpg"
-    },
-    {
-      "id": "800040f1fcec",
-      "kind": "news",
-      "lang": "ko",
-      "title": "경희대 김태우 교수팀 레이저 유도 합성 반응 과정 실시간 포착.. '맞춤형 금속 촉매 설계 길 열어'",
-      "summary": "경희대 응용화학과 김태우 교수팀이 레이저를 쬐는 순간 1000도 이상으로 가열된 입자 내부에서…",
-      "detail": "경희대 응용화학과 김태우 교수팀이 레이저를 쬐는 순간 1000도 이상으로 가열된 입자 내부에서 산화물이 금속 합금으로 변하는 과정을 실시간으로 관찰하는 데 성공했다. 그동안 직접 확인할 수 없었던 반응 원리를 원자 수준에서 규명해, 원하는 특성의…",
-      "link": "https://www.veritas-a.com/news/articleView.html?idxno=639918",
-      "source": "베리타스알파",
-      "image": "http://www.bing.com/th?id=ONUT.YEOCO9KZRwFsdUjaoOjSyQ&pid=News",
-      "category": "소재·에너지",
-      "publishedAt": "2026-11-30T00:47:00.000Z",
-      "collectedAt": "2026-11-30T11:08:02.319Z",
-      "thumb": "/thumbs/800040f1fcec.jpg"
     }
   ]
 }

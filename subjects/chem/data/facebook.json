@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:14:15.782Z",
+  "updatedAt": "2026-12-04T11:15:24.308Z",
   "items": [
     {
       "id": "fb-df6a056c6b04",
@@ -19,18 +19,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-eb301c20503d",
+      "id": "fb-ff3456b00d22",
       "kind": "news",
       "lang": "en",
       "title": "To enable us to address global scientific challenges, we need to foster accessible science education and continuous learning.",
       "summary": "In support of our strategic goal to empowe",
-      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid0265DeNKU8f23K6NmqUWGZmebq6MaZm9j236eqtSiBFu5tCH8rHSwFqzeQiybDyZSnl",
+      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid023cvtWGZz8Lmb4ktwWgmpLf5XYnP88J7qfR8g5aePK9XFyGyv6spczXNyP31c1UYl",
       "source": "Facebook American Chemical Society",
       "category": "인기",
-      "publishedAt": "2026-12-02T23:13:26.982Z",
-      "thumb": "/social/fb/fb-eb301c20503d.jpg",
+      "publishedAt": "2026-12-03T11:14:39.123Z",
+      "thumb": "/social/fb/fb-ff3456b00d22.jpg",
       "refs": [],
-      "collectedAt": "2026-12-03T23:14:15.782Z",
+      "collectedAt": "2026-12-04T11:15:24.308Z",
       "titleKo": "글로벌 과학 과제를 해결하려면 접근 가능한 과학 교육과 지속적인 학습을 육성해야 합니다.",
       "summaryKo": "역량을 강화하려는 우리의 전략적 목표를 지원하기 위해",
       "translator": "google"
@@ -339,23 +339,6 @@
       "collectedAt": "2026-11-28T13:11:44.360Z",
       "titleKo": "휴대폰 화면이 터치에 민감한 이유는 무엇이며 폴더블 디스플레이를 만들 수 있는 재료는 무엇입니까?",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-58f0d4837425",
-      "kind": "video",
-      "lang": "en",
-      "title": "Grateful for someone who brought you to STEM?",
-      "summary": "Pass it on",
-      "link": "https://www.facebook.com/reel/4549383881874813/",
-      "source": "Facebook American Chemical Society",
-      "category": "인기",
-      "publishedAt": "2026-11-03T23:41:03.649Z",
-      "thumb": "/social/fb/fb-58f0d4837425.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-04T23:41:47.215Z",
-      "titleKo": "당신을 STEM에 데려온 사람에게 감사합니까?",
-      "summaryKo": "전달하세요",
       "translator": "google"
     }
   ]

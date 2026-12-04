@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-04T11:08:43.986Z",
+  "updatedAt": "2026-12-04T11:12:01.080Z",
   "items": [
+    {
+      "id": "bsky-3n3jwysk2622h",
+      "kind": "video",
+      "lang": "en",
+      "title": "CERN invites you to its 2027 Open Days ✨ On 25 and 26 September 2027, CERN will open its doors to the public for two exceptional days of…",
+      "summary": "visits, events and activities",
+      "link": "https://bsky.app/profile/cern.bsky.social/post/3n3jwysk2622h",
+      "source": "Bluesky CERN",
+      "image": "https://video.bsky.app/watch/did%3Aplc%3A2vrfekwr4jo7zufnlt7qlrqq/bafkreif7p6nkilrdle5ip55gbthe3iwgjwbdflxpk7ek6m6xck5dq5bvym/thumbnail.jpg",
+      "likes": "58",
+      "category": "인기",
+      "publishedAt": "2026-11-30T14:29:41.328Z",
+      "collectedAt": "2026-12-04T11:12:01.080Z",
+      "titleKo": "CERN이 2027년 오픈 데이에 여러분을 초대합니다 ✨ 2027년 9월 25일과 26일에 CERN은 두 번의 특별한 날 동안 대중에게 문을 열 것입니다…",
+      "summaryKo": "방문, 행사 및 활동",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n3jwysk2622h.jpg"
+    },
+    {
+      "id": "36beb4c26ba7",
+      "kind": "video",
+      "lang": "en",
+      "title": "Why do deserts get cold at night?",
+      "summary": "The desert ground is blistering hot in the day but just…",
+      "detail": "The desert ground is blistering hot in the day but just a few hours after nightfall, it's freezing.",
+      "link": "https://www.youtube.com/shorts/rL0qEmTRI-I",
+      "source": "Veritasium",
+      "image": "https://i3.ytimg.com/vi/rL0qEmTRI-I/hqdefault.jpg",
+      "views": 2083767,
+      "category": "인기",
+      "publishedAt": "2026-11-06T14:00:17.000Z",
+      "collectedAt": "2026-12-04T11:12:01.080Z",
+      "titleKo": "사막은 왜 밤에 추워지는 걸까요?",
+      "summaryKo": "사막지대는 낮에는 덥지만…",
+      "translator": "google",
+      "detailKo": "사막 땅은 낮에는 덥지만 해가 진 지 몇 시간만 지나도 얼어붙습니다.",
+      "thumb": "/thumbs/36beb4c26ba7.jpg"
+    },
     {
       "id": "e793e6fae0ee",
       "kind": "news",
@@ -138,24 +176,6 @@
       "collectedAt": "2026-12-04T11:08:43.986Z",
       "summaryKo": "",
       "thumb": "/thumbs/5972fc145db0.jpg"
-    },
-    {
-      "id": "bsky-3n3jwysk2622h",
-      "kind": "video",
-      "lang": "en",
-      "title": "CERN invites you to its 2027 Open Days ✨ On 25 and 26 September 2027, CERN will open its doors to the public for two exceptional days of…",
-      "summary": "visits, events and activities",
-      "link": "https://bsky.app/profile/cern.bsky.social/post/3n3jwysk2622h",
-      "source": "Bluesky CERN",
-      "image": "https://video.bsky.app/watch/did%3Aplc%3A2vrfekwr4jo7zufnlt7qlrqq/bafkreif7p6nkilrdle5ip55gbthe3iwgjwbdflxpk7ek6m6xck5dq5bvym/thumbnail.jpg",
-      "likes": "58",
-      "category": "인기",
-      "publishedAt": "2026-11-30T14:29:41.328Z",
-      "collectedAt": "2026-12-04T11:08:43.986Z",
-      "titleKo": "CERN이 2027년 오픈 데이에 여러분을 초대합니다 ✨ 2027년 9월 25일과 26일에 CERN은 두 번의 특별한 날 동안 대중에게 문을 열 것입니다…",
-      "summaryKo": "방문, 행사 및 활동",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3jwysk2622h.jpg"
     },
     {
       "id": "d3e81fae3bf1",
@@ -390,7 +410,7 @@
       "category": "교육",
       "publishedAt": "2026-12-02T19:13:00.000Z",
       "collectedAt": "2026-12-03T11:11:04.290Z",
-      "thumb": "/thumbs/13d4b57beb3d.jpg"
+      "thumb": "/thumbs/13d4b57beb3d.png"
     },
     {
       "id": "e865067bbac4",
@@ -2423,24 +2443,6 @@
       "publishedAt": "2026-11-28T01:32:00.000Z",
       "collectedAt": "2026-11-29T01:12:59.101Z",
       "thumb": "/thumbs/4ed71a4e14c9.jpg"
-    },
-    {
-      "id": "bsky-3n3exxdpfa62a",
-      "kind": "news",
-      "lang": "en",
-      "title": "Some physicists believe dark matter could consist of dozens or hundreds of axionlike particles.",
-      "summary": "To search for them, researchers are currently upgrading…",
-      "link": "https://bsky.app/profile/quantamagazine.org/post/3n3exxdpfa62a",
-      "source": "Bluesky Quanta Magazine",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:vfktz6qe6vy7serr3wqutpzt/bafkreid75tqptoqx7pfmvz5hspbskum7nvzwmemmuqwybdro25dxdestqa",
-      "likes": "16",
-      "category": "인기",
-      "publishedAt": "2026-11-28T15:03:27.250Z",
-      "collectedAt": "2026-11-29T01:10:31.971Z",
-      "titleKo": "일부 물리학자들은 암흑 물질이 수십 또는 수백 개의 액시온 같은 입자로 구성될 수 있다고 믿습니다.",
-      "summaryKo": "이를 검색하기 위해 연구원들은 현재 업그레이드 중입니다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3exxdpfa62a.webp"
     }
   ]
 }

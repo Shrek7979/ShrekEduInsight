@@ -1,6 +1,91 @@
 {
-  "updatedAt": "2026-12-04T11:08:43.986Z",
+  "updatedAt": "2026-12-04T11:12:01.108Z",
   "items": [
+    {
+      "id": "9e4d39293764",
+      "kind": "news",
+      "lang": "ko",
+      "title": "대구 교사 4명 ‘올해의 과학교사상’… 전국 공동 최다 배출",
+      "summary": "전국 공동 최다 배출, 탐구 수업과 과학 문화 확산 기여대구 지역 교사 4명이 2026년 올해의…",
+      "detail": "전국 공동 최다 배출, 탐구 수업과 과학 문화 확산 기여대구 지역 교사 4명이 2026년 올해의 과학교사상 수상자로 선정됐다. 대구시교육청은 전국 수상자 30명 가운데 대구 소속 초등교사 2명과 중등교사 2명이 포함됐으며 이는 전국 공동 최다…",
+      "link": "https://sports.donga.com/region/article/all/20261204/135144037/1",
+      "source": "스포츠동아",
+      "category": "교육",
+      "publishedAt": "2026-12-03T17:24:00.000Z",
+      "collectedAt": "2026-12-04T11:12:01.108Z",
+      "thumb": "/thumbs/9e4d39293764.png"
+    },
+    {
+      "id": "15335233144a",
+      "kind": "news",
+      "lang": "en",
+      "title": "Ancient skulls challenge decades of thinking about human evolution",
+      "summary": "An extensive analysis of ancient skulls suggests that…",
+      "detail": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward…",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-01T01:32:12.000Z",
+      "collectedAt": "2026-12-04T11:12:01.108Z",
+      "titleKo": "고대 두개골은 인간 진화에 대한 수십 년의 사고에 도전합니다",
+      "summaryKo": "고대 두개골에 대한 광범위한 분석에 따르면…",
+      "translator": "google",
+      "detailKo": "고대 두개골에 대한 광범위한 분석은 더 큰 인간 두뇌와 더 작은 얼굴의 진화가 훨씬 덜 간단했음을 시사합니다.",
+      "thumb": "/thumbs/15335233144a.webp"
+    },
+    {
+      "id": "52a6acc930b7",
+      "kind": "news",
+      "lang": "en",
+      "title": "Does Behavior Emerge From Beyond the Physical World?",
+      "summary": "The ‘Platonic space hypothesis,’ a provocative theory…",
+      "detail": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms…",
+      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "source": "Quanta Magazine",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp",
+      "category": "해외",
+      "publishedAt": "2026-11-30T15:14:15.000Z",
+      "collectedAt": "2026-12-04T11:12:01.108Z",
+      "titleKo": "행동은 물리적 세계 너머에서 나타나는가?",
+      "summaryKo": "도발적인 이론 '플라톤 공간 가설'…",
+      "translator": "google",
+      "detailKo": "도발적인 생물학자의 도발적인 이론인 '플라톤 공간 가설'은 새로운 생명체의 창발적 행동을 설명하는 것을 목표로 합니다.",
+      "thumb": "/thumbs/52a6acc930b7.webp"
+    },
+    {
+      "id": "2a27d11fad5a",
+      "kind": "video",
+      "lang": "ko",
+      "title": "간이수영장에 물을 넣고 방치한지 어느덧 6개월! 들어가서 뜰채질을 해봤는데...",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=G_1Q9EC4gzs",
+      "source": "TV생물도감",
+      "image": "https://i4.ytimg.com/vi/G_1Q9EC4gzs/hqdefault.jpg",
+      "views": 1019151,
+      "category": "인기",
+      "publishedAt": "2026-11-21T02:00:19.000Z",
+      "collectedAt": "2026-12-04T11:12:01.108Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/2a27d11fad5a.jpg"
+    },
+    {
+      "id": "91f4fe0bb60f",
+      "kind": "video",
+      "lang": "ko",
+      "title": "방치된지 6개월된 간이수영장! 센서카메라를 설치했더니 수상한게 찍혔다!!",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=Ol1EXaDDP-8",
+      "source": "TV생물도감",
+      "image": "https://i4.ytimg.com/vi/Ol1EXaDDP-8/hqdefault.jpg",
+      "views": 331064,
+      "category": "인기",
+      "publishedAt": "2026-11-10T09:30:10.000Z",
+      "collectedAt": "2026-12-04T11:12:01.108Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/91f4fe0bb60f.jpg"
+    },
     {
       "id": "bsky-3n3tjw3u2432l",
       "kind": "news",
@@ -337,7 +422,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-03T18:20:00.000Z",
       "collectedAt": "2026-12-04T11:08:43.986Z",
-      "thumb": "/thumbs/ca822e698caa.png"
+      "thumb": "/thumbs/ca822e698caa.jpg"
     },
     {
       "id": "c200c70db8a6",
@@ -751,7 +836,7 @@
       "summaryKo": "이달의 가장 날카로운 과학 사진이 선정되었습니다",
       "translator": "google",
       "detailKo": "네이처 사진팀이 선정한 이달의 가장 선명한 과학 사진.",
-      "thumb": "/thumbs/bb59d0c67ce8.jpg"
+      "thumb": "/thumbs/bb59d0c67ce8.png"
     },
     {
       "id": "86b795de7ff1",
@@ -1276,7 +1361,7 @@
       "summaryKo": "녹음기로 무장한 새들이 정체를 드러낸다…",
       "translator": "google",
       "detailKo": "오디오 녹음기로 무장한 새들은 기능적인 송신기가 부족한 선박의 존재를 드러냅니다.",
-      "thumb": "/thumbs/32ab66a54aad.jpg"
+      "thumb": "/thumbs/32ab66a54aad.png"
     },
     {
       "id": "1f796bb51d96",
@@ -1294,7 +1379,7 @@
       "summaryKo": "주변에 살았던 6명의 개인에 대한 유전자 분석…",
       "translator": "google",
       "detailKo": "약 23,000~13,000년 전 현재의 프랑스 지역에 살았던 6명의 개인에 대한 유전적 분석을 통해 남부 출신의 사람들이 밝혀졌습니다.",
-      "thumb": "/thumbs/1f796bb51d96.jpg"
+      "thumb": "/thumbs/1f796bb51d96.png"
     },
     {
       "id": "39323e1bbf86",
@@ -1312,7 +1397,7 @@
       "summaryKo": "중앙아프리카에서는 열대우림이 발전하는 것으로 밝혀졌습니다…",
       "translator": "google",
       "detailKo": "중앙 아프리카에서 열대우림은 나무들이 불로부터 서로를 보호하는 흩어져 있는 덤불로서 사바나로 진출하는 것으로 밝혀졌습니다.…",
-      "thumb": "/thumbs/39323e1bbf86.jpg"
+      "thumb": "/thumbs/39323e1bbf86.png"
     },
     {
       "id": "a7f664abc968",
@@ -1966,7 +2051,7 @@
       "summaryKo": "상업용 하드웨어는 과학자들의 작업을 더 쉽게 만들어줍니다…",
       "translator": "google",
       "detailKo": "상업용 하드웨어는 과학자들이 바이오컴퓨터 작업을 더 쉽게 만들어줍니다.",
-      "thumb": "/thumbs/e21681722199.jpg"
+      "thumb": "/thumbs/e21681722199.png"
     },
     {
       "id": "0c9708109987",
@@ -2308,79 +2393,6 @@
       "publishedAt": "2026-12-01T07:08:53.000Z",
       "collectedAt": "2026-12-01T11:09:07.434Z",
       "thumb": "/thumbs/070aa4c385b8.jpg"
-    },
-    {
-      "id": "cf2b033936fa",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[서평] 배움은 ‘왜’에서 시작된다 .. 김창준의 ‘야생 학습’",
-      "summary": "우리는 오랫동안 배움을 ‘정해진 순서대로 차근차근 쌓아 올리는 일’로 여겨 왔다",
-      "detail": "우리는 오랫동안 배움을 ‘정해진 순서대로 차근차근 쌓아 올리는 일’로 여겨 왔다. 교재의 1단원을 끝내야 2단원으로 넘어가고, 기초를 다 다진 뒤에야 응용으로 나아갈 수 있다고 믿었다.「함께 자라기」로 많은 독자에게 학습과 성장에 대한 통찰을 건넸던…",
-      "link": "https://www.edupress.kr/news/articleView.html?idxno=30697",
-      "source": "에듀프레스",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-01T04:33:57.000Z",
-      "collectedAt": "2026-12-01T11:09:07.434Z",
-      "thumb": "/thumbs/cf2b033936fa.png"
-    },
-    {
-      "id": "ad8738abf0f4",
-      "kind": "news",
-      "lang": "ko",
-      "title": "어게인생태원 - <어린왕자> 포토 부스 발견하고 인증샷을 찰칵!",
-      "summary": "국립생태원과의 추억을 다시 꺼내보는 시간 어게인 생태원 12월, 올 겨울 국립생태원 에코리움에…",
-      "detail": "국립생태원과의 추억을 다시 꺼내보는 시간 어게인 생태원 12월, 올 겨울 국립생태원 에코리움에 <어린왕자> 가 찾아왔어요!⭐ 에코리움 로비를 비롯해 곳곳에 어린왕자와 함께하는 포토 스팟이 있어요! 지금 에코리움에 방문해 <어린왕자>를 발견하고,…",
-      "link": "https://blog.naver.com/nie_korea/224494671173?fromRss=true&trackingCode=rss",
-      "source": "네이버 블로그 국립생태원",
-      "category": "인기",
-      "publishedAt": "2026-12-01T04:00:00.000Z",
-      "collectedAt": "2026-12-01T11:09:07.434Z",
-      "thumb": "/thumbs/ad8738abf0f4.png"
-    },
-    {
-      "id": "48e4ed1e724b",
-      "kind": "news",
-      "lang": "ko",
-      "title": "대전교육청, 과학기술정보통신부 주최 '올해의 과학교사상' 4명 배출... …전국 시도 최다",
-      "summary": "대전시교육청이 지난 8월 '대한민국 과학교육상'에 이어 '2026년 올해의 과학교사상'에서도 전국…",
-      "detail": "대전시교육청이 지난 8월 '대한민국 과학교육상'에 이어 '2026년 올해의 과학교사상'에서도 전국 시도 최다 수상자를 배출하며 과학교육 중심지의 저력을 입증했다.대전시교육청은 과학기술정보통신부가 주최하고 한국과학창의재단이 주관한 '2026년 올해의…",
-      "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/01/2026120150118.html",
-      "source": "뉴데일리 충청세종",
-      "image": "http://www.bing.com/th?id=ONUT.MAntdZEMldfCcrS5YCPTiA&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-01T02:58:00.000Z",
-      "collectedAt": "2026-12-01T11:09:07.434Z",
-      "thumb": "/thumbs/48e4ed1e724b.jpg"
-    },
-    {
-      "id": "dff17d2150c3",
-      "kind": "news",
-      "lang": "ko",
-      "title": "식이섬유 섭취하면 혈압 낮아지는 이유 밝혀져…장내 산성 환경이 핵심",
-      "summary": "식이섬유 섭취가 장내 산성 환경의 변화를 통해 혈압 상승을 유발하는 염증반응을 억제한다는 연구…",
-      "detail": "식이섬유 섭취가 장내 산성 환경의 변화를 통해 혈압 상승을 유발하는 염증반응을 억제한다는 연구 결과가 나왔다. 호주 모나쉬대학교 연구팀의 이 같은 연구 결과가 국제학술지 ‘네이처 카디오바스큘러 리서치 (Nature Cardiovascular…",
-      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628562",
-      "source": "메디컬투데이",
-      "image": "http://www.bing.com/th?id=ONUT.K0Qk47tM6EWxSRTZUG_kpg&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-01T02:03:00.000Z",
-      "collectedAt": "2026-12-01T11:09:07.434Z",
-      "thumb": "/thumbs/dff17d2150c3.jpg"
-    },
-    {
-      "id": "ae96c87e065c",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국립해양생물자원관, 갯벌 염생식물 ‘칠면초’ 유전체 지도 구축",
-      "summary": "충남 서천군에 위치한 국립해양생물자원관은 성균관대학교와 공동연구를 통해 갯벌에 서식하는 염생식물…",
-      "detail": "충남 서천군에 위치한 국립해양생물자원관은 성균관대학교와 공동연구를 통해 갯벌에 서식하는 염생식물 칠면초의 염색체 수준 유전체 지도를 구축했다고 밝혔다.칠면초는 우리나라 서해안과 남해안 등 동아시아 연안에 분포하며, 바닷물이 드나드는 염분이 높은…",
-      "link": "https://www.chungnamilbo.co.kr/news/articleView.html?idxno=924063",
-      "source": "충남일보",
-      "image": "http://www.bing.com/th?id=ONUT.aQTa5Gy1w913gxmaLVbPOA&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-01T02:01:00.000Z",
-      "collectedAt": "2026-12-01T11:09:07.434Z",
-      "thumb": "/thumbs/ae96c87e065c.png"
     }
   ]
 }

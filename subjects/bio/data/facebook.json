@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-03T11:16:51.801Z",
+  "updatedAt": "2026-12-04T11:16:22.156Z",
   "items": [
+    {
+      "id": "fb-411e48d48498",
+      "kind": "news",
+      "lang": "en",
+      "title": "As we work on our next content video (alternation of generations!), check out our most recent Amoeba Sisters newsletter!",
+      "summary": "You'll find it at the top of our linktree HER",
+      "link": "https://www.facebook.com/AmoebaSisters/posts/pfbid026SQXW7AcSXsgbyVQfzTZ76NQXWmrjb13pXk1zF73s7ykSHeXB1REPoSkiwAwMdkNl",
+      "source": "Facebook The Amoeba Sisters",
+      "category": "인기",
+      "publishedAt": "2026-12-03T11:15:06.317Z",
+      "thumb": "/social/fb/fb-411e48d48498.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-04T11:16:22.156Z",
+      "titleKo": "다음 콘텐츠 비디오(세대 교체!)를 작업하는 동안 최신 Amoeba Sisters 뉴스레터를 확인하세요!",
+      "summaryKo": "링크트리 HER 상단에서 찾을 수 있습니다.",
+      "translator": "google"
+    },
     {
       "id": "fb-1943ad5650c7",
       "kind": "news",
@@ -407,23 +424,6 @@
       "collectedAt": "2026-11-05T11:43:10.803Z",
       "titleKo": "\"간헐적 단식은 EDA2R-NIK-myomixer 축을 통해 근육 재생을 향상시킵니다.\"",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-60a68f33540a",
-      "kind": "news",
-      "lang": "en",
-      "title": "In The News: Human laughter has evolved in two distinct pathways: one for unexpected outbursts, and another for the voluntary laughter we…",
-      "summary": "use in conversation",
-      "link": "https://www.facebook.com/cellpress/posts/pfbid0Xht3RCQhszm6ii8UXxvsgghaZ7bChSEoGxRxwd7ziUnsaFqyq7himbcDWEwh9hTsl",
-      "source": "Facebook Cell Press",
-      "category": "인기",
-      "publishedAt": "2026-11-03T17:59:23.500Z",
-      "thumb": "/social/fb/fb-60a68f33540a.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-04T10:00:04.258Z",
-      "titleKo": "뉴스에서: 인간의 웃음은 두 가지 뚜렷한 경로로 진화했습니다. 하나는 예상치 못한 폭발을 위한 경로이고 다른 하나는 자발적인 웃음을 위한 경로입니다.",
-      "summaryKo": "대화에 사용",
       "translator": "google"
     }
   ]
