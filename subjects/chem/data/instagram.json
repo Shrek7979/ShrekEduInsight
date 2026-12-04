@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T23:05:24.144Z",
+  "updatedAt": "2026-12-04T23:04:57.242Z",
   "items": [
     {
       "id": "ig-De18I50CC_3",
@@ -138,6 +138,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-DginzGcAOJE",
+      "kind": "news",
+      "lang": "en",
+      "title": "We heard this is the trendy color, so we thought we’d splash some aqua across your Friday feed, science style.",
+      "summary": "🩵🌊 Image and video credits: 1 - ACS Applied Materials…",
+      "link": "https://www.instagram.com/amerchemsociety/p/DginzGcAOJE/",
+      "source": "Instagram @amerchemsociety",
+      "category": "인기",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "likes": "138",
+      "thumb": "/social/ig/DginzGcAOJE.jpg",
+      "collectedAt": "2026-12-04T23:04:57.242Z",
+      "titleKo": "이것이 유행하는 색상이라고 해서 여러분의 금요일 피드, 과학 스타일에 아쿠아색을 뿌려볼까 생각했습니다.",
+      "summaryKo": "🩵🌊 이미지 및 비디오 크레딧: 1 - ACS Applied Materials…",
+      "translator": "google"
+    },
+    {
       "id": "ig-Dgc0WH2vwLd",
       "kind": "video",
       "lang": "en",
@@ -170,23 +187,6 @@
       "titleKo": "근육통?",
       "summaryKo": "월경통?",
       "translator": "google"
-    },
-    {
-      "id": "ig-DgIqSS0HTAg",
-      "kind": "news",
-      "lang": "en",
-      "title": "We're coming to New Orleans!",
-      "summary": "Experience groundbreaking science alongside the food,…",
-      "link": "https://www.instagram.com/amerchemsociety/p/DgIqSS0HTAg/",
-      "source": "Instagram @amerchemsociety",
-      "category": "인기",
-      "publishedAt": "2026-11-23T15:00:00.000Z",
-      "likes": "66",
-      "thumb": "/social/ig/DgIqSS0HTAg.jpg",
-      "titleKo": "우리는 뉴올리언스에 오고 있어요!",
-      "summaryKo": "음식과 함께 획기적인 과학을 경험해보세요.",
-      "translator": "google",
-      "collectedAt": "2026-12-02T23:05:24.144Z"
     },
     {
       "id": "ig-DgZhhbcuJQQ",
@@ -276,6 +276,39 @@
       "translator": "google"
     },
     {
+      "id": "ig-DginzGcAOJE",
+      "kind": "news",
+      "lang": "en",
+      "title": "We heard this is the trendy color, so we thought we’d splash some aqua across your Friday feed, science style.",
+      "summary": "🩵🌊 Image and video credits: 1 - ACS Applied Materials…",
+      "link": "https://www.instagram.com/amerchemsociety/p/DginzGcAOJE/",
+      "source": "Instagram @amerchemsociety",
+      "category": "인기",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "likes": "138",
+      "thumb": "/social/ig/DginzGcAOJE.jpg",
+      "collectedAt": "2026-12-04T23:04:57.242Z",
+      "titleKo": "이것이 유행하는 색상이라고 해서 여러분의 금요일 피드, 과학 스타일에 아쿠아색을 뿌려볼까 생각했습니다.",
+      "summaryKo": "🩵🌊 이미지 및 비디오 크레딧: 1 - ACS Applied Materials…",
+      "translator": "google"
+    },
+    {
+      "id": "ig-Dgh--W2G3GV",
+      "kind": "news",
+      "lang": "en",
+      "title": "Carolyn Bertozzi, Ph.D., believes progress begins with curiosity.",
+      "summary": "When we open our minds to new possibilities, change can…",
+      "link": "https://www.instagram.com/amerchemsociety/p/Dgh--W2G3GV/",
+      "source": "Instagram @amerchemsociety",
+      "category": "인기",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "likes": "69",
+      "thumb": "/social/ig/Dgh--W2G3GV.jpg",
+      "titleKo": "Carolyn Bertozzi 박사는 발전이 호기심에서 시작된다고 믿습니다.",
+      "summaryKo": "우리가 새로운 가능성에 마음을 열 때 변화는…",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgdC7qVIWh0",
       "kind": "news",
       "lang": "en",
@@ -358,36 +391,20 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgKeJ6chR7f",
+      "id": "ig-DgiMTiFlku-",
       "kind": "video",
       "lang": "en",
-      "title": "🌋 Could a “pile of dirt” at Pompeii hold the secret to the durability of Roman concrete?!",
-      "summary": "Safe to say, this is now our Roman Empire",
-      "link": "https://www.instagram.com/acspodcasts/reel/DgKeJ6chR7f/",
-      "source": "Instagram @amerchemsociety",
+      "title": "This meteorite looks insane under a microscope",
+      "summary": "",
+      "link": "https://www.instagram.com/nile.red/reel/DgiMTiFlku-/",
+      "source": "Instagram @nile.red",
       "category": "인기",
-      "publishedAt": "2026-11-24T15:00:00.000Z",
-      "thumb": "/social/ig/DgKeJ6chR7f.jpg",
-      "titleKo": "🌋 폼페이의 '흙더미'가 로마 콘크리트의 내구성 비결을 담고 있을까요?!",
-      "summaryKo": "이제 이곳은 우리의 로마제국이라고 해도 과언이 아닙니다.",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "likes": "4,855",
+      "thumb": "/social/ig/DgiMTiFlku-.jpg",
+      "titleKo": "이 운석은 현미경으로 보면 미친 것처럼 보입니다",
+      "summaryKo": "",
       "translator": "google"
-    },
-    {
-      "id": "ig-DgIqSS0HTAg",
-      "kind": "news",
-      "lang": "en",
-      "title": "We're coming to New Orleans!",
-      "summary": "Experience groundbreaking science alongside the food,…",
-      "link": "https://www.instagram.com/amerchemsociety/p/DgIqSS0HTAg/",
-      "source": "Instagram @amerchemsociety",
-      "category": "인기",
-      "publishedAt": "2026-11-23T15:00:00.000Z",
-      "likes": "66",
-      "thumb": "/social/ig/DgIqSS0HTAg.jpg",
-      "titleKo": "우리는 뉴올리언스에 오고 있어요!",
-      "summaryKo": "음식과 함께 획기적인 과학을 경험해보세요.",
-      "translator": "google",
-      "collectedAt": "2026-12-02T23:05:24.144Z"
     },
     {
       "id": "ig-DgQKr4pFAoB",
