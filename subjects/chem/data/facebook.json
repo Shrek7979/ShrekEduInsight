@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-04T11:15:24.308Z",
+  "updatedAt": "2026-12-04T23:15:11.332Z",
   "items": [
+    {
+      "id": "fb-89604e5ff26c",
+      "kind": "video",
+      "lang": "en",
+      "title": "Carolyn Bertozzi, Ph.D., has won just about every award there is to win in her field.",
+      "summary": "Yet, she continues to look ahead to the progress that…",
+      "link": "https://www.facebook.com/reel/2168870023728703/",
+      "source": "Facebook American Chemical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-04T16:14:27.193Z",
+      "thumb": "/social/fb/fb-89604e5ff26c.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-04T23:15:11.332Z",
+      "titleKo": "Carolyn Bertozzi 박사는 자신의 분야에서 수상할 수 있는 거의 모든 상을 수상했습니다.",
+      "summaryKo": "그러나 그녀는 계속해서 앞으로의 발전을 내다보고 있습니다.",
+      "translator": "google"
+    },
     {
       "id": "fb-df6a056c6b04",
       "kind": "news",
@@ -50,23 +67,6 @@
       "collectedAt": "2026-12-02T11:14:46.736Z",
       "titleKo": "RSCPoster 2027의 카운트다운이 여기에서 시작됩니다!",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-9169cdaab7ea",
-      "kind": "video",
-      "lang": "en",
-      "title": "Carolyn Bertozzi, Ph.D., has won just about every award there is to win in her field.",
-      "summary": "Yet, she continues to look ahead to the progress that…",
-      "link": "https://www.facebook.com/reel/1144726628530194/",
-      "source": "Facebook American Chemical Society",
-      "category": "인기",
-      "publishedAt": "2026-12-01T17:13:58.316Z",
-      "thumb": "/social/fb/fb-9169cdaab7ea.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-02T11:14:46.736Z",
-      "titleKo": "Carolyn Bertozzi 박사는 자신의 분야에서 수상할 수 있는 거의 모든 상을 수상했습니다.",
-      "summaryKo": "그러나 그녀는 계속해서 앞으로의 발전을 내다보고 있습니다.",
       "translator": "google"
     },
     {
@@ -321,23 +321,6 @@
       "refs": [],
       "collectedAt": "2026-11-05T11:42:56.697Z",
       "titleKo": "무엇을 개발하고 싶나요?",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-b6726a4e7780",
-      "kind": "news",
-      "lang": "en",
-      "title": "What makes your phone screen touch sensitive, and what materials make it possible to create foldable displays?",
-      "summary": "",
-      "link": "https://www.facebook.com/compoundchem/posts/pfbid02vUTkkV6KMmYfcwPPtJ8Nq6ycNGb5kzLm9X9fmAWpm1E9nBKBs5SMWS4y7FzjJujzl",
-      "source": "Facebook Compound Interest",
-      "category": "인기",
-      "publishedAt": "2026-11-04T12:00:00.000Z",
-      "thumb": "/social/fb/fb-b6726a4e7780.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-28T13:11:44.360Z",
-      "titleKo": "휴대폰 화면이 터치에 민감한 이유는 무엇이며 폴더블 디스플레이를 만들 수 있는 재료는 무엇입니까?",
       "summaryKo": "",
       "translator": "google"
     }

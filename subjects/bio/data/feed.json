@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-04T23:08:39.598Z",
+  "updatedAt": "2026-12-04T23:11:15.976Z",
   "items": [
+    {
+      "id": "7673f131fdc7",
+      "kind": "news",
+      "lang": "ko",
+      "title": "국립호남권생물자원관 ‘환경R&D 우수성과 20선’에 2건 선정",
+      "summary": "‘2026년도 환경R&D 우수성과 20선’에 호남권생물자원관 최경민 선진화연구단 단장의 ‘섬 특화…",
+      "detail": "‘2026년도 환경R&D 우수성과 20선’에 호남권생물자원관 최경민 선진화연구단 단장의 ‘섬 특화 야생생물 소재 확보 및 유용성 정보 체계 구축’이 환경개선분야에 선정됐다./사진제공=국립호남권생물자원관 ‘2026년도 환경R&D 우수성과 20선’에…",
+      "link": "https://www.anewsa.com/detail.php?number=3225070",
+      "source": "아시아뉴스통신",
+      "category": "연구",
+      "publishedAt": "2026-12-04T05:23:00.000Z",
+      "collectedAt": "2026-12-04T23:11:15.976Z",
+      "thumb": null
+    },
+    {
+      "id": "1172647ccef3",
+      "kind": "news",
+      "lang": "ko",
+      "title": "어은중 김해리·대전과고 강석태 등 올해의 과학교사 30명 선정",
+      "summary": "과학기술정보통신부(장관 배경훈)가 '2026 올해의 과학교사 30명'을 선정하고 1일…",
+      "detail": "과학기술정보통신부(장관 배경훈)가 '2026 올해의 과학교사 30명'을 선정하고 1일 국립과천과학관에서 시상식을 가졌다고 밝혔다. '올해의 과학교사상'은 과학교육 활성화와 과학문화 확산에 공헌한 과학 교사를 선정해 시상하는 상이다. 지원자 137명…",
+      "link": "http://www.hellodd.com/news/articleView.html?idxno=114077",
+      "source": "헬로디디",
+      "category": "교육",
+      "publishedAt": "2026-12-01T08:40:00.000Z",
+      "collectedAt": "2026-12-04T23:11:15.976Z",
+      "thumb": "/thumbs/1172647ccef3.png"
+    },
+    {
+      "id": "70157ce3b1a3",
+      "kind": "news",
+      "lang": "ko",
+      "title": "겨울 간식의 주인공! 붕어빵? 잉어빵? 잉어 vs 붕어",
+      "summary": "날씨가 점점 쌀쌀해지면 길거리에서 하나둘 모습을 드러내는 따끈따끈한 간식들이 있죠!",
+      "detail": "날씨가 점점 쌀쌀해지면 길거리에서 하나둘 모습을 드러내는 따끈따끈한 간식들이 있죠! 그중에서도 지나치기 어려운 간식은 바로 달콤한 팥소가 가득한 붕어빵인데요! 그런데 길을 걷다 보면 붕어빵과 비슷하게 생긴 ‘잉어빵’도 만날 수 있습니다. 붕어빵과…",
+      "link": "https://blog.naver.com/nibr_bio/224499989041?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생물자원관",
+      "category": "인기",
+      "publishedAt": "2026-12-01T08:25:16.000Z",
+      "collectedAt": "2026-12-04T23:11:15.976Z",
+      "thumb": "/thumbs/70157ce3b1a3.png"
+    },
+    {
+      "id": "5905cd0e8cf1",
+      "kind": "video",
+      "lang": "en",
+      "title": "Why Do We Have 3 Or 4 Holes?",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=wfGo-1kM9OQ",
+      "source": "MinuteEarth",
+      "image": "https://i4.ytimg.com/vi/wfGo-1kM9OQ/hqdefault.jpg",
+      "views": 2325333,
+      "category": "인기",
+      "publishedAt": "2026-11-13T18:32:06.000Z",
+      "collectedAt": "2026-12-04T23:11:15.976Z",
+      "titleKo": "왜 구멍이 3~4개 있나요?",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/5905cd0e8cf1.jpg"
+    },
+    {
+      "id": "2f3784d3b203",
+      "kind": "video",
+      "lang": "en",
+      "title": "There Was A Crisis Before The Great Dying",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=yGf78wc6jIU",
+      "source": "PBS Eons",
+      "image": "https://i2.ytimg.com/vi/yGf78wc6jIU/hqdefault.jpg",
+      "views": 653091,
+      "category": "인기",
+      "publishedAt": "2026-11-10T15:00:37.000Z",
+      "collectedAt": "2026-12-04T23:11:15.976Z",
+      "titleKo": "대죽음 이전에 위기가 있었다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/2f3784d3b203.jpg"
+    },
     {
       "id": "bsky-3n3uvfhebsy2b",
       "kind": "news",
@@ -155,7 +235,7 @@
       "titleKo": "'흥미진진한 시대': 심부전 줄기세포 치료 가능성 입증",
       "summaryKo": "손상된 심장을 위한 공학적 조직 개발 경쟁…",
       "translator": "google",
-      "thumb": "/thumbs/4104f631d512.jpg"
+      "thumb": "/thumbs/4104f631d512.png"
     },
     {
       "id": "3985fbb348a7",
@@ -607,7 +687,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-03T18:20:00.000Z",
       "collectedAt": "2026-12-04T11:08:43.986Z",
-      "thumb": "/thumbs/ca822e698caa.png"
+      "thumb": "/thumbs/ca822e698caa.jpg"
     },
     {
       "id": "c200c70db8a6",
@@ -1021,7 +1101,7 @@
       "summaryKo": "이달의 가장 날카로운 과학 사진이 선정되었습니다",
       "translator": "google",
       "detailKo": "네이처 사진팀이 선정한 이달의 가장 선명한 과학 사진.",
-      "thumb": "/thumbs/bb59d0c67ce8.jpg"
+      "thumb": "/thumbs/bb59d0c67ce8.png"
     },
     {
       "id": "86b795de7ff1",
@@ -1546,7 +1626,7 @@
       "summaryKo": "녹음기로 무장한 새들이 정체를 드러낸다…",
       "translator": "google",
       "detailKo": "오디오 녹음기로 무장한 새들은 기능적인 송신기가 부족한 선박의 존재를 드러냅니다.",
-      "thumb": "/thumbs/32ab66a54aad.jpg"
+      "thumb": "/thumbs/32ab66a54aad.png"
     },
     {
       "id": "1f796bb51d96",
@@ -1564,7 +1644,7 @@
       "summaryKo": "주변에 살았던 6명의 개인에 대한 유전자 분석…",
       "translator": "google",
       "detailKo": "약 23,000~13,000년 전 현재의 프랑스 지역에 살았던 6명의 개인에 대한 유전적 분석을 통해 남부 출신의 사람들이 밝혀졌습니다.",
-      "thumb": "/thumbs/1f796bb51d96.jpg"
+      "thumb": "/thumbs/1f796bb51d96.png"
     },
     {
       "id": "39323e1bbf86",
@@ -1582,7 +1662,7 @@
       "summaryKo": "중앙아프리카에서는 열대우림이 발전하는 것으로 밝혀졌습니다…",
       "translator": "google",
       "detailKo": "중앙 아프리카에서 열대우림은 나무들이 불로부터 서로를 보호하는 흩어져 있는 덤불로서 사바나로 진출하는 것으로 밝혀졌습니다.…",
-      "thumb": "/thumbs/39323e1bbf86.jpg"
+      "thumb": "/thumbs/39323e1bbf86.png"
     },
     {
       "id": "a7f664abc968",
@@ -2236,7 +2316,7 @@
       "summaryKo": "상업용 하드웨어는 과학자들의 작업을 더 쉽게 만들어줍니다…",
       "translator": "google",
       "detailKo": "상업용 하드웨어는 과학자들이 바이오컴퓨터 작업을 더 쉽게 만들어줍니다.",
-      "thumb": "/thumbs/e21681722199.jpg"
+      "thumb": "/thumbs/e21681722199.png"
     },
     {
       "id": "0c9708109987",
@@ -2318,89 +2398,6 @@
       "collectedAt": "2026-12-01T23:11:03.689Z",
       "summaryKo": "",
       "thumb": "/thumbs/4a44bd0fa350.jpg"
-    },
-    {
-      "id": "283a0b19ad89",
-      "kind": "video",
-      "lang": "ko",
-      "title": "마약 제조범들은 왜 냄새 때문에 잡힐까?",
-      "summary": "닥터프렌즈 영상 보시고 기분 좋은 하루 되세요 😁",
-      "link": "https://www.youtube.com/shorts/uPFWMmWGHXU",
-      "source": "닥터프렌즈",
-      "image": "https://i2.ytimg.com/vi/uPFWMmWGHXU/hqdefault.jpg",
-      "views": 1167788,
-      "category": "인기",
-      "publishedAt": "2026-11-16T12:00:01.000Z",
-      "collectedAt": "2026-12-01T23:11:03.689Z",
-      "thumb": "/thumbs/283a0b19ad89.jpg"
-    },
-    {
-      "id": "a5ba9ebe33e4",
-      "kind": "video",
-      "lang": "en",
-      "title": "Dying Is Complicated",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=fEjvSbI_PT4",
-      "source": "Kurzgesagt",
-      "image": "https://i3.ytimg.com/vi/fEjvSbI_PT4/hqdefault.jpg",
-      "views": 6868555,
-      "category": "인기",
-      "publishedAt": "2026-11-10T15:00:01.000Z",
-      "collectedAt": "2026-12-01T23:11:03.689Z",
-      "titleKo": "죽는 것은 복잡하다",
-      "summaryKo": "",
-      "translator": "google",
-      "thumb": "/thumbs/a5ba9ebe33e4.jpg"
-    },
-    {
-      "id": "9e98ae2bb57c",
-      "kind": "news",
-      "lang": "ko",
-      "title": "암젠·한국과학기술한림원, 제6회 암젠한림생명공학상 시상",
-      "summary": "올해 차세대과학자 부문에는 대구경북과학기술원 (DGIST) 뇌과학과 엄지원 교수가, 박사후연구원…",
-      "detail": "올해 차세대과학자 부문에는 대구경북과학기술원 (DGIST) 뇌과학과 엄지원 교수가, 박사후연구원 부문에는 기초과학연구원 (IBS) 혈관연구단 홍선표 연구위원이 선정됐다. 수상자에게는 상패와 상금이 수여됐다.",
-      "link": "https://www.yakup.com/news/?mode=view&cat=12&cat2=121&cat3=0&nid=335955",
-      "source": "약업닷컴",
-      "image": "http://www.bing.com/th?id=ONUT.Xyyi1y71bsoixYky7zbuyw&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-01T03:10:00.000Z",
-      "collectedAt": "2026-12-01T11:13:14.942Z",
-      "thumb": "/thumbs/9e98ae2bb57c.jpg"
-    },
-    {
-      "id": "7d966e2a141b",
-      "kind": "news",
-      "lang": "ko",
-      "title": "청소년기 우울증 관련 유전자 56개 규명…성인 우울증과 차이 확인",
-      "summary": "연구팀은 추가적인 분석을 통해 청소년기 우울증과 관련된 56개의 단백질 암호화 유전자를 찾아냈다",
-      "detail": "연구팀은 추가적인 분석을 통해 청소년기 우울증과 관련된 56개의 단백질 암호화 유전자를 찾아냈다. 이 가운데 38개는 전 생애에 걸친 우울증을 대상으로 한 기존 유전 연구와 구별되는 특성을 보였으며 11개는 여러 분석 방법에서 일관된 연관성이…",
-      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628689",
-      "source": "메디컬투데이",
-      "image": "http://www.bing.com/th?id=ONUT.Fn9w5REn88q3SOUCN4MzEg&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-11-30T18:00:00.000Z",
-      "collectedAt": "2026-12-01T11:13:14.942Z",
-      "thumb": "/thumbs/7d966e2a141b.jpg"
-    },
-    {
-      "id": "64f0decba988",
-      "kind": "news",
-      "lang": "en",
-      "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
-      "summary": "Genetic information is sturdy, but its physical…",
-      "detail": "Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries…",
-      "link": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
-      "source": "Quanta Magazine",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DNA-Repair-cr-Ada-Zejun-Shen-Default.webp",
-      "category": "해외",
-      "publishedAt": "2026-11-23T15:27:11.000Z",
-      "collectedAt": "2026-12-01T11:13:14.942Z",
-      "titleKo": "놀랍고 우아한 DNA 복구 시스템으로 유전자 편집 작업 가능",
-      "summaryKo": "유전 정보는 견고하지만 물리적으로는…",
-      "translator": "google",
-      "detailKo": "유전정보는 견고하지만 물리적 구조는 민감합니다. 매일 발생하는 수천 건의 세포 손상을 복구하기 위한 천연 도구…",
-      "thumb": "/thumbs/64f0decba988.jpg"
     }
   ]
 }

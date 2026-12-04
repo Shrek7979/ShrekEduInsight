@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-04T23:08:39.598Z",
+  "updatedAt": "2026-12-04T23:11:16.046Z",
   "items": [
+    {
+      "id": "b05df5eb7eb4",
+      "kind": "video",
+      "lang": "ko",
+      "title": "[화학연의 시간, 연구로 잇다] EP2. 소재 만드는 연구원들의 그때와 지금",
+      "summary": "새로운 소재를 만드는 연구원들의 그때와 지금!",
+      "link": "https://www.youtube.com/watch?v=h0kk1K2pJQM",
+      "source": "한국화학연구원 KRICT",
+      "image": "https://i1.ytimg.com/vi/h0kk1K2pJQM/hqdefault.jpg",
+      "views": 14961,
+      "category": "인기",
+      "publishedAt": "2026-11-11T09:00:18.000Z",
+      "collectedAt": "2026-12-04T23:11:16.046Z",
+      "thumb": "/thumbs/b05df5eb7eb4.jpg"
+    },
+    {
+      "id": "9a04a511a83b",
+      "kind": "video",
+      "lang": "en",
+      "title": "3D-printed, alcohol-powered, Einstein-Szilard absorption refrigerator",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=doZ5e4YVdEs",
+      "source": "Applied Science",
+      "image": "https://i1.ytimg.com/vi/doZ5e4YVdEs/hqdefault.jpg",
+      "views": 415776,
+      "category": "인기",
+      "publishedAt": "2026-10-28T20:26:11.000Z",
+      "collectedAt": "2026-12-04T23:11:16.046Z",
+      "titleKo": "3D 프린팅된 알코올 구동식 아인슈타인-실라드 흡수식 냉장고",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/9a04a511a83b.jpg"
+    },
     {
       "id": "1f162a9ecb4e",
       "kind": "news",
@@ -2431,39 +2465,6 @@
       "publishedAt": "2026-11-30T01:46:00.000Z",
       "collectedAt": "2026-11-30T23:08:35.072Z",
       "thumb": "/thumbs/6db070a16ec0.jpg"
-    },
-    {
-      "id": "de3f61c257ef",
-      "kind": "news",
-      "lang": "ko",
-      "title": "日스미토모화학, 韓에 개발센터…\"삼성·SK 반도체 증산 부응\"",
-      "summary": "일본 반도체 소재 기업 스미토모화학이 반도체 세정 공정에 쓰이는 고순도 화학약품 개발을 위한 전용…",
-      "detail": "일본 반도체 소재 기업 스미토모화학이 반도체 세정 공정에 쓰이는 고순도 화학약품 개발을 위한 전용 실험 설비를 한국에 짓고 한국 반도체 제조사들의 증산 계획에 발맞출 계획이라고 니혼게이자이신문 (닛케이)이 30일 보도했다.",
-      "link": "https://www.yna.co.kr/view/AKR20261130033900073",
-      "source": "연합뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.807j2sfqq9qtSyeMfHDWVg&pid=News",
-      "category": "소재·에너지",
-      "publishedAt": "2026-11-30T01:19:00.000Z",
-      "collectedAt": "2026-11-30T23:08:35.072Z",
-      "thumb": "/thumbs/de3f61c257ef.jpg"
-    },
-    {
-      "id": "a63df0839a72",
-      "kind": "news",
-      "lang": "en",
-      "title": "Carbazole the hydrocarbon impostor",
-      "summary": "Weibin Xie and Ryosuke Matsubara trace carbazole’s…",
-      "detail": "Weibin Xie and Ryosuke Matsubara trace carbazole’s journey from a hydrocarbon-like curiosity in nineteenth-century coal tar to a versatile…",
-      "link": "https://www.nature.com/articles/s41557-026-02294-4",
-      "source": "Nature Chemistry",
-      "category": "연구",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "collectedAt": "2026-11-30T23:08:35.072Z",
-      "titleKo": "탄화수소 사기꾼 카바졸",
-      "summaryKo": "웨이빈 시에(Weibin Xie)와 마츠바라 료스케(Ryosuke Matsubara)가 카르바졸의…",
-      "translator": "google",
-      "detailKo": "Weibin Xie와 Ryosuke Matsubara는 19세기 콜타르의 탄화수소와 같은 호기심에서 다양한 용도로 사용되는 카르바졸의 여정을 추적합니다.",
-      "thumb": "/thumbs/a63df0839a72.png"
     }
   ]
 }

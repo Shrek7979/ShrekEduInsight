@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:15:11.261Z",
+  "updatedAt": "2026-12-04T23:15:03.293Z",
   "items": [
     {
       "id": "fb-e45e487fc64f",
@@ -104,18 +104,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-f18fcf0e7ce2",
+      "id": "fb-8c7ced8a901c",
       "kind": "news",
       "lang": "en",
       "title": "New Video!",
       "summary": "Guitar Harmonics are WEIRD",
-      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid02gGNA9oLgm9BfSZm9DtuFV9Mnz97yS1L2pi9rNdaUMoXW4cL3bzMaTRXPfRTfyJg4l",
+      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid0cEmSfz986AHhRo76cmsyMNhLHwHuQ2JqyGeSC6egi7Di5Cy5uSqWzJZeVCGFqnT3l",
       "source": "Facebook minutephysics",
       "category": "인기",
-      "publishedAt": "2026-12-01T23:14:04.104Z",
-      "thumb": "/social/fb/fb-f18fcf0e7ce2.jpg",
+      "publishedAt": "2026-12-01T23:15:03.257Z",
+      "thumb": "/social/fb/fb-8c7ced8a901c.jpg",
       "refs": [],
-      "collectedAt": "2026-12-03T23:14:04.196Z",
+      "collectedAt": "2026-12-04T23:15:03.293Z",
       "titleKo": "새로운 비디오!",
       "summaryKo": "기타 하모닉스는 이상합니다",
       "translator": "google"
@@ -695,23 +695,6 @@
       "refs": [],
       "collectedAt": "2026-11-06T00:13:01.152Z",
       "titleKo": "직업은 경력 여정의 한 부분일 뿐입니다.",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-2e3b70b8a854",
-      "kind": "news",
-      "lang": "en",
-      "title": "How much more can one sample reveal when you examine it from multiple perspectives?",
-      "summary": "",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid02ncPRfXdbG2AcjMvxo4g3jJyBkHGLPUAaS7w98JY1EkZM2df27igtvEoMTHMvZdBzl",
-      "source": "Facebook Physics World",
-      "category": "인기",
-      "publishedAt": "2026-11-04T11:42:15.389Z",
-      "thumb": "/social/fb/fb-2e3b70b8a854.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-05T11:42:58.931Z",
-      "titleKo": "하나의 샘플을 다양한 관점에서 조사하면 얼마나 더 많은 정보를 얻을 수 있나요?",
       "summaryKo": "",
       "translator": "google"
     }
