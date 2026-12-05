@@ -1,6 +1,43 @@
 {
-  "updatedAt": "2026-12-05T23:09:26.426Z",
+  "updatedAt": "2026-12-05T23:11:14.638Z",
   "items": [
+    {
+      "id": "52a6acc930b7",
+      "kind": "news",
+      "lang": "en",
+      "title": "Does Behavior Emerge From Beyond the Physical World?",
+      "summary": "The ‘Platonic space hypothesis,’ a provocative theory…",
+      "detail": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms…",
+      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "source": "Quanta Magazine",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp",
+      "category": "해외",
+      "publishedAt": "2026-11-30T15:14:15.000Z",
+      "collectedAt": "2026-12-05T23:11:14.638Z",
+      "titleKo": "행동은 물리적 세계 너머에서 나타나는가?",
+      "summaryKo": "도발적인 이론 '플라톤 공간 가설'…",
+      "translator": "google",
+      "detailKo": "도발적인 생물학자의 도발적인 이론인 '플라톤 공간 가설'은 새로운 생명체의 창발적 행동을 설명하는 것을 목표로 합니다.",
+      "thumb": "/thumbs/52a6acc930b7.webp"
+    },
+    {
+      "id": "bsky-3n3jwysk2622h",
+      "kind": "video",
+      "lang": "en",
+      "title": "CERN invites you to its 2027 Open Days ✨ On 25 and 26 September 2027, CERN will open its doors to the public for two exceptional days of…",
+      "summary": "visits, events and activities",
+      "link": "https://bsky.app/profile/cern.bsky.social/post/3n3jwysk2622h",
+      "source": "Bluesky CERN",
+      "image": "https://video.bsky.app/watch/did%3Aplc%3A2vrfekwr4jo7zufnlt7qlrqq/bafkreif7p6nkilrdle5ip55gbthe3iwgjwbdflxpk7ek6m6xck5dq5bvym/thumbnail.jpg",
+      "likes": "58",
+      "category": "인기",
+      "publishedAt": "2026-11-30T14:29:41.328Z",
+      "collectedAt": "2026-12-05T23:11:14.638Z",
+      "titleKo": "CERN이 2027년 오픈 데이에 여러분을 초대합니다 ✨ 2027년 9월 25일과 26일에 CERN은 두 번의 특별한 날 동안 대중에게 문을 열 것입니다…",
+      "summaryKo": "방문, 행사 및 활동",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n3jwysk2622h.jpg"
+    },
     {
       "id": "bsky-3n3wvcffcqg2q",
       "kind": "news",
@@ -82,24 +119,6 @@
       "thumb": "/thumbs/68e3e55bde3c.png"
     },
     {
-      "id": "bsky-3n3jwysk2622h",
-      "kind": "video",
-      "lang": "en",
-      "title": "CERN invites you to its 2027 Open Days ✨ On 25 and 26 September 2027, CERN will open its doors to the public for two exceptional days of…",
-      "summary": "visits, events and activities",
-      "link": "https://bsky.app/profile/cern.bsky.social/post/3n3jwysk2622h",
-      "source": "Bluesky CERN",
-      "image": "https://video.bsky.app/watch/did%3Aplc%3A2vrfekwr4jo7zufnlt7qlrqq/bafkreif7p6nkilrdle5ip55gbthe3iwgjwbdflxpk7ek6m6xck5dq5bvym/thumbnail.jpg",
-      "likes": "58",
-      "category": "인기",
-      "publishedAt": "2026-11-30T14:29:41.328Z",
-      "collectedAt": "2026-12-05T23:09:26.426Z",
-      "titleKo": "CERN이 2027년 오픈 데이에 여러분을 초대합니다 ✨ 2027년 9월 25일과 26일에 CERN은 두 번의 특별한 날 동안 대중에게 문을 열 것입니다…",
-      "summaryKo": "방문, 행사 및 활동",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3jwysk2622h.jpg"
-    },
-    {
       "id": "aff31140e312",
       "kind": "news",
       "lang": "ko",
@@ -112,7 +131,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-11-30T05:39:00.000Z",
       "collectedAt": "2026-12-05T11:10:06.758Z",
-      "thumb": "/thumbs/aff31140e312.jpg"
+      "thumb": "/thumbs/aff31140e312.png"
     },
     {
       "id": "7d7809160ea3",
@@ -129,7 +148,7 @@
       "publishedAt": "2026-11-06T16:01:57.000Z",
       "collectedAt": "2026-12-05T11:10:06.758Z",
       "titleKo": "위험한 가짜 동영상 #실험 #전기 #재미있음",
-      "summaryKo": "인터넷에서 보는거 믿지 마시고 시도해 보세요.",
+      "summaryKo": "인터넷에서 보는거 믿지 마시고 시도해 보세요",
       "translator": "google",
       "detailKo": "인터넷에서 보는 것, 특히 위험한 것들은 믿지 말고 시도해보세요!",
       "thumb": "/thumbs/7d7809160ea3.jpg"
@@ -839,7 +858,7 @@
       "category": "교육",
       "publishedAt": "2026-12-02T19:13:00.000Z",
       "collectedAt": "2026-12-03T11:11:04.290Z",
-      "thumb": "/thumbs/13d4b57beb3d.jpg"
+      "thumb": "/thumbs/13d4b57beb3d.png"
     },
     {
       "id": "e865067bbac4",
@@ -2418,25 +2437,6 @@
       "summaryKo": "하늘을 가로지르는 엔비디아의 복귀 CEO는…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n3kbjngaz525.webp"
-    },
-    {
-      "id": "bsky-3n3kajfl4kw27",
-      "kind": "video",
-      "lang": "en",
-      "title": "The heartbeat and other bodily processes play a surprising role in shaping perception and cognition.",
-      "summary": "",
-      "link": "https://bsky.app/profile/quantamagazine.org/post/3n3kajfl4kw27",
-      "source": "Bluesky Quanta Magazine",
-      "image": "https://video.bsky.app/watch/did%3Aplc%3Avfktz6qe6vy7serr3wqutpzt/bafkreibrvvdamkfjabmozjq5whwchza5z3je43cygab4zhuopkvswuikgq/thumbnail.jpg",
-      "likes": "6",
-      "category": "인기",
-      "publishedAt": "2026-11-30T17:20:01.817Z",
-      "collectedAt": "2026-11-30T23:08:35.071Z",
-      "titleKo": "심장 박동과 기타 신체 과정은 인식과 인지를 형성하는 데 놀라운 역할을 합니다.",
-      "summaryKo": "",
-      "translator": "google",
-      "detail": "",
-      "thumb": null
     }
   ]
 }

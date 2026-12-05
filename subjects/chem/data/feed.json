@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-05T23:09:26.426Z",
+  "updatedAt": "2026-12-05T23:11:14.565Z",
   "items": [
+    {
+      "id": "0b685ca68a3e",
+      "kind": "news",
+      "lang": "ko",
+      "title": "볼타전지 원리와 실험, 산화·환원 반응부터 분극 현상까지 LED로 확인하기",
+      "summary": "KRICT 200여 년 전 전지로 LED를 켤 수 있을까?",
+      "detail": "KRICT 200여 년 전 전지로 LED를 켤 수 있을까? 리모컨과 장난감 속 건전지부터 스마트폰과 전기차의 배터리까지. 전지는 우리 생활 곳곳에서 너무나 편리하게 쓰이고 있습니다. 그렇다면 인류 최초의 화학 전지는 어떤 모습이었을까요? 그 주인공은…",
+      "link": "https://blog.naver.com/krictblog/224498831558?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 한국화학연구원",
+      "category": "인기",
+      "publishedAt": "2026-11-30T14:30:00.000Z",
+      "collectedAt": "2026-12-05T23:11:14.565Z",
+      "thumb": "/thumbs/0b685ca68a3e.png"
+    },
+    {
+      "id": "e81eabc90b86",
+      "kind": "news",
+      "lang": "ko",
+      "title": "플라스틱의 역사와 종류, 셀룰로이드·베이클라이트부터 친환경 플라스틱까지",
+      "summary": "KRICT 코끼리를 살린 신소재, 플라스틱의 역사와 미래 스마트폰 케이스와 의자, 음료 컵과…",
+      "detail": "KRICT 코끼리를 살린 신소재, 플라스틱의 역사와 미래 스마트폰 케이스와 의자, 음료 컵과 포장재, 옷의 단추까지. 우리는 하루에도 수없이 플라스틱을 만지며 살아갑니다. 너무 익숙해서 의식조차 하지 못하는 재료지만, 플라스틱이 세상에 처음 등장한…",
+      "link": "https://blog.naver.com/krictblog/224498826401?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 한국화학연구원",
+      "category": "인기",
+      "publishedAt": "2026-11-30T12:53:26.000Z",
+      "collectedAt": "2026-12-05T23:11:14.565Z",
+      "thumb": "/thumbs/e81eabc90b86.png"
+    },
     {
       "id": "bsky-3n3xbvcn5h22f",
       "kind": "news",
@@ -2444,41 +2472,6 @@
       "translator": "google",
       "detailKo": "중앙과학은 실험실 밖의 많은 요인에도 불구하고 이에 대응하여 혁신하고 적응했습니다.",
       "thumb": "/thumbs/bd6ff149983f.webp"
-    },
-    {
-      "id": "bsky-3n3jzngzx5c2q",
-      "kind": "news",
-      "lang": "en",
-      "title": "We’ve gathered some of the record-breaking, unusual and long anticipated chemical discoveries of the year that caught our eye into a…",
-      "summary": "shortlist & we’d love to hear your thoughts",
-      "link": "https://bsky.app/profile/chemistryworld.com/post/3n3jzngzx5c2q",
-      "source": "Bluesky Chemistry World",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6v2nwmzy4dozxcftobscktc3/bafkreicme33mnbvhdp3wfws2dpddtnbauxzi3xgfbdu3kwqaqazaeouvni",
-      "category": "인기",
-      "publishedAt": "2026-11-30T15:17:01.392Z",
-      "collectedAt": "2026-11-30T23:08:35.072Z",
-      "titleKo": "우리는 우리의 눈길을 사로잡은 올해의 기록을 깨고 특이하며 오랫동안 기다려온 화학적 발견 중 일부를 모았습니다.",
-      "summaryKo": "최종 후보 목록 및 귀하의 생각을 듣고 싶습니다",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3jzngzx5c2q.webp"
-    },
-    {
-      "id": "2a6d271ed403",
-      "kind": "news",
-      "lang": "en",
-      "title": "The year in chemistry through pictures",
-      "summary": "From the peeling paint of DC’s Reflecting Pool to smoky…",
-      "detail": "From the peeling paint of DC’s Reflecting Pool to smoky skies worldwide, 2026 offered striking visuals",
-      "link": "https://cen.acs.org/education/science-communication/year-chemistry-through-pictures/104/web/2026/11?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "source": "C&EN",
-      "category": "해외",
-      "publishedAt": "2026-11-30T14:30:01.000Z",
-      "collectedAt": "2026-11-30T23:08:35.072Z",
-      "titleKo": "사진으로 보는 화학의 해",
-      "summaryKo": "DC 반사 풀의 벗겨지는 페인트부터 스모키까지…",
-      "translator": "google",
-      "detailKo": "DC 반사 풀의 벗겨지는 페인트부터 전 세계 연기가 자욱한 하늘까지, 2026년은 눈에 띄는 영상을 제공했습니다.",
-      "thumb": "/thumbs/2a6d271ed403.webp"
     }
   ]
 }
