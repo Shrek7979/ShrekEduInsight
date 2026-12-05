@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-05T11:10:06.852Z",
+  "updatedAt": "2026-12-05T23:09:26.426Z",
   "items": [
+    {
+      "id": "bsky-3n3wgtrs3kw2h",
+      "kind": "news",
+      "lang": "en",
+      "title": "The study investigates the function of insect rhodopsin-7 (Rh7) and presents compelling results.",
+      "summary": "The work provides fundamental new insights into the…",
+      "link": "https://bsky.app/profile/elife.bsky.social/post/3n3wgtrs3kw2h",
+      "source": "Bluesky eLife",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreidqoovk26bte5zfmeb7r467fhkfppkldky626rpn3vdgcbcv2buwq",
+      "likes": "6",
+      "category": "인기",
+      "publishedAt": "2026-12-05T13:45:08.969Z",
+      "collectedAt": "2026-12-05T23:09:26.426Z",
+      "titleKo": "이 연구는 곤충 로돕신-7(Rh7)의 기능을 조사하고 주목할만한 결과를 제시합니다.",
+      "summaryKo": "이 작업은 다음에 대한 근본적이고 새로운 통찰력을 제공합니다",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n3wgtrs3kw2h.webp"
+    },
     {
       "id": "f257d5709536",
       "kind": "video",
@@ -443,7 +461,7 @@
       "titleKo": "'흥미진진한 시대': 심부전 줄기세포 치료 가능성 입증",
       "summaryKo": "손상된 심장을 위한 공학적 조직 개발 경쟁…",
       "translator": "google",
-      "thumb": "/thumbs/4104f631d512.png"
+      "thumb": "/thumbs/4104f631d512.jpg"
     },
     {
       "id": "3985fbb348a7",
@@ -895,7 +913,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-03T18:20:00.000Z",
       "collectedAt": "2026-12-04T11:08:43.986Z",
-      "thumb": "/thumbs/ca822e698caa.jpg"
+      "thumb": "/thumbs/ca822e698caa.png"
     },
     {
       "id": "c200c70db8a6",
@@ -1309,7 +1327,7 @@
       "summaryKo": "이달의 가장 날카로운 과학 사진이 선정되었습니다",
       "translator": "google",
       "detailKo": "네이처 사진팀이 선정한 이달의 가장 선명한 과학 사진.",
-      "thumb": "/thumbs/bb59d0c67ce8.png"
+      "thumb": "/thumbs/bb59d0c67ce8.jpg"
     },
     {
       "id": "86b795de7ff1",
@@ -1834,7 +1852,7 @@
       "summaryKo": "녹음기로 무장한 새들이 정체를 드러낸다…",
       "translator": "google",
       "detailKo": "오디오 녹음기로 무장한 새들은 기능적인 송신기가 부족한 선박의 존재를 드러냅니다.",
-      "thumb": "/thumbs/32ab66a54aad.png"
+      "thumb": "/thumbs/32ab66a54aad.jpg"
     },
     {
       "id": "1f796bb51d96",
@@ -1852,7 +1870,7 @@
       "summaryKo": "주변에 살았던 6명의 개인에 대한 유전자 분석…",
       "translator": "google",
       "detailKo": "약 23,000~13,000년 전 현재의 프랑스 지역에 살았던 6명의 개인에 대한 유전적 분석을 통해 남부 출신의 사람들이 밝혀졌습니다.",
-      "thumb": "/thumbs/1f796bb51d96.png"
+      "thumb": "/thumbs/1f796bb51d96.jpg"
     },
     {
       "id": "39323e1bbf86",
@@ -1870,7 +1888,7 @@
       "summaryKo": "중앙아프리카에서는 열대우림이 발전하는 것으로 밝혀졌습니다…",
       "translator": "google",
       "detailKo": "중앙 아프리카에서 열대우림은 나무들이 불로부터 서로를 보호하는 흩어져 있는 덤불로서 사바나로 진출하는 것으로 밝혀졌습니다.…",
-      "thumb": "/thumbs/39323e1bbf86.png"
+      "thumb": "/thumbs/39323e1bbf86.jpg"
     },
     {
       "id": "a7f664abc968",
@@ -2380,25 +2398,6 @@
       "summaryKo": "이미징 및 정량 분석은 견고하고…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n3mjky76xh2d.jpg"
-    },
-    {
-      "id": "474fd4f0ff41",
-      "kind": "news",
-      "lang": "en",
-      "title": "This fossilized bird was no night owl",
-      "summary": "Evidence from a 47-million-year-old owl fossil could…",
-      "detail": "Evidence from a 47-million-year-old owl fossil could help scientists narrow down when the birds of prey switched from daytime to nighttime…",
-      "link": "https://www.sciencenews.org/article/fossil-owl-nocturnal-diurnal-47-million",
-      "source": "Science News",
-      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/111326_SM_ancient-owl_main.jpg?w=800",
-      "category": "해외",
-      "publishedAt": "2026-12-01T14:00:00.000Z",
-      "collectedAt": "2026-12-01T23:11:03.689Z",
-      "titleKo": "이 화석화된 새는 올빼미가 아니었습니다",
-      "summaryKo": "4,700만년 된 올빼미 화석에서 나온 증거는…",
-      "translator": "google",
-      "detailKo": "4,700만 년 된 올빼미 화석의 증거는 과학자들이 맹금류가 낮에서 밤으로 전환되는 시점을 좁히는 데 도움이 될 수 있습니다.",
-      "thumb": "/thumbs/474fd4f0ff41.jpg"
     }
   ]
 }
