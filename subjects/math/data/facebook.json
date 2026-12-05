@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-02T11:16:44.268Z",
+  "updatedAt": "2026-12-05T11:14:16.300Z",
   "items": [
+    {
+      "id": "fb-b9960b3b9014",
+      "kind": "news",
+      "lang": "en",
+      "title": "35% off Mathematica + AI Access Pro—the AI assistant that turns conversation into Wolfram Language code.",
+      "summary": "Valid until December 6",
+      "link": "https://www.facebook.com/wolframresearch/posts/pfbid02Td8UsZL3NFzSFBwyjnHFEnEGhFcLJtZSJr9Bg9TGRp2m7xsr1SoQWbN4FYSUoNTtl",
+      "source": "Facebook Wolfram Research",
+      "category": "인기",
+      "publishedAt": "2026-12-04T21:13:55.079Z",
+      "thumb": "/social/fb/fb-b9960b3b9014.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-05T11:14:16.300Z",
+      "titleKo": "Mathematica + AI Access Pro 35% 할인—대화를 Wolfram 언어 코드로 변환하는 AI 보조자.",
+      "summaryKo": "12월 6일까지 유효",
+      "translator": "google"
+    },
     {
       "id": "fb-3b732a75125d",
       "kind": "video",
@@ -50,23 +67,6 @@
       "collectedAt": "2026-11-19T01:15:03.979Z",
       "titleKo": "수년, 심지어 수십 년 동안 큰 진전 없이 문제를 해결하는 것이 수학자들의 운명입니다.",
       "summaryKo": "그런데 예상치 못한 협력자가 등장한다.",
-      "translator": "google"
-    },
-    {
-      "id": "fb-12f83f6157dd",
-      "kind": "news",
-      "lang": "en",
-      "title": "The final lecture in James Munro's 'Introduction to University Mathematics' course is now free-to-air.",
-      "summary": "It contains a lot of negativity",
-      "link": "https://www.facebook.com/OxfordMathematics/posts/pfbid02VQKFLsq5DBfDGrk8HP6YpU3DAEXFTC72awVd3A7E7HPYZqiUB5iu6pVqiUPoiVJUl",
-      "source": "Facebook Oxford Mathematics",
-      "category": "인기",
-      "publishedAt": "2026-11-02T17:58:28.268Z",
-      "thumb": "/social/fb/fb-12f83f6157dd.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-03T01:59:30.516Z",
-      "titleKo": "James Munro의 '대학 수학 입문' 과정의 마지막 강의가 이제 무료로 방송됩니다.",
-      "summaryKo": "부정적인 내용이 많이 포함되어 있습니다",
       "translator": "google"
     }
   ]

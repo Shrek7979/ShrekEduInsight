@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-05T11:08:05.935Z",
+  "updatedAt": "2026-12-05T11:10:06.852Z",
   "items": [
+    {
+      "id": "f257d5709536",
+      "kind": "video",
+      "lang": "en",
+      "title": "Geologists Blame Everything on Theia",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=IAVZ8p_igiU",
+      "source": "SciShow",
+      "image": "https://i2.ytimg.com/vi/IAVZ8p_igiU/hqdefault.jpg",
+      "views": 671734,
+      "category": "인기",
+      "publishedAt": "2026-11-27T18:00:08.000Z",
+      "collectedAt": "2026-12-05T11:10:06.852Z",
+      "titleKo": "지질학자들은 테이아의 모든 것을 비난합니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/f257d5709536.jpg"
+    },
+    {
+      "id": "e1fadfe54632",
+      "kind": "video",
+      "lang": "ko",
+      "title": "“탯줄은 엄마 DNA일까, 아기 DNA일까?” 직접 검사해봤습니다",
+      "summary": "엄마와 아기를 이어주던 탯줄, 과연 누구의 DNA가 나올까요?",
+      "link": "https://www.youtube.com/watch?v=X4hXxVUaKO0",
+      "source": "수상한생선 Life Science",
+      "image": "https://i1.ytimg.com/vi/X4hXxVUaKO0/hqdefault.jpg",
+      "views": 365361,
+      "category": "인기",
+      "publishedAt": "2026-11-26T08:00:06.000Z",
+      "collectedAt": "2026-12-05T11:10:06.852Z",
+      "thumb": "/thumbs/e1fadfe54632.jpg"
+    },
+    {
+      "id": "4a44bd0fa350",
+      "kind": "video",
+      "lang": "ko",
+      "title": "조현병은 왜 '귀신 들린 병'이 됐을까 | 정신과 의사가 말하는 의학의 역사",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=jWSFypZq2R8",
+      "source": "닥터프렌즈",
+      "image": "https://i3.ytimg.com/vi/jWSFypZq2R8/hqdefault.jpg",
+      "views": 1280931,
+      "category": "인기",
+      "publishedAt": "2026-11-22T08:00:26.000Z",
+      "collectedAt": "2026-12-05T11:10:06.852Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/4a44bd0fa350.jpg"
+    },
     {
       "id": "fe6c1c121d33",
       "kind": "news",
@@ -392,7 +443,7 @@
       "titleKo": "'흥미진진한 시대': 심부전 줄기세포 치료 가능성 입증",
       "summaryKo": "손상된 심장을 위한 공학적 조직 개발 경쟁…",
       "translator": "google",
-      "thumb": "/thumbs/4104f631d512.jpg"
+      "thumb": "/thumbs/4104f631d512.png"
     },
     {
       "id": "3985fbb348a7",
@@ -844,7 +895,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-03T18:20:00.000Z",
       "collectedAt": "2026-12-04T11:08:43.986Z",
-      "thumb": "/thumbs/ca822e698caa.png"
+      "thumb": "/thumbs/ca822e698caa.jpg"
     },
     {
       "id": "c200c70db8a6",
@@ -1258,7 +1309,7 @@
       "summaryKo": "이달의 가장 날카로운 과학 사진이 선정되었습니다",
       "translator": "google",
       "detailKo": "네이처 사진팀이 선정한 이달의 가장 선명한 과학 사진.",
-      "thumb": "/thumbs/bb59d0c67ce8.jpg"
+      "thumb": "/thumbs/bb59d0c67ce8.png"
     },
     {
       "id": "86b795de7ff1",
@@ -1783,7 +1834,7 @@
       "summaryKo": "녹음기로 무장한 새들이 정체를 드러낸다…",
       "translator": "google",
       "detailKo": "오디오 녹음기로 무장한 새들은 기능적인 송신기가 부족한 선박의 존재를 드러냅니다.",
-      "thumb": "/thumbs/32ab66a54aad.jpg"
+      "thumb": "/thumbs/32ab66a54aad.png"
     },
     {
       "id": "1f796bb51d96",
@@ -1801,7 +1852,7 @@
       "summaryKo": "주변에 살았던 6명의 개인에 대한 유전자 분석…",
       "translator": "google",
       "detailKo": "약 23,000~13,000년 전 현재의 프랑스 지역에 살았던 6명의 개인에 대한 유전적 분석을 통해 남부 출신의 사람들이 밝혀졌습니다.",
-      "thumb": "/thumbs/1f796bb51d96.jpg"
+      "thumb": "/thumbs/1f796bb51d96.png"
     },
     {
       "id": "39323e1bbf86",
@@ -1819,7 +1870,7 @@
       "summaryKo": "중앙아프리카에서는 열대우림이 발전하는 것으로 밝혀졌습니다…",
       "translator": "google",
       "detailKo": "중앙 아프리카에서 열대우림은 나무들이 불로부터 서로를 보호하는 흩어져 있는 덤불로서 사바나로 진출하는 것으로 밝혀졌습니다.…",
-      "thumb": "/thumbs/39323e1bbf86.jpg"
+      "thumb": "/thumbs/39323e1bbf86.png"
     },
     {
       "id": "a7f664abc968",
@@ -2348,50 +2399,6 @@
       "translator": "google",
       "detailKo": "4,700만 년 된 올빼미 화석의 증거는 과학자들이 맹금류가 낮에서 밤으로 전환되는 시점을 좁히는 데 도움이 될 수 있습니다.",
       "thumb": "/thumbs/474fd4f0ff41.jpg"
-    },
-    {
-      "id": "142031d1ae34",
-      "kind": "news",
-      "lang": "ko",
-      "title": "경남과학고등학교, 2027학년도 신입생 예비소집 12월 28일 실시… 불참 연락은 12월 4일까지",
-      "summary": "경남과학고등학교가 2026년 11월 30일 2027학년도 신입생 예비소집 일정을 안내했다",
-      "detail": "경남과학고등학교가 2026년 11월 30일 2027학년도 신입생 예비소집 일정을 안내했다. 예비소집은 2026년 12월 28일 월요일 오전 9시부터 낮 12시 30분까지 본교 4층 소강당에서 열린다. 최종 합격 학생과 학부모 모두 참여 대상이며,…",
-      "link": "https://www.kyobit.com/news/articleView.html?idxno=8480",
-      "source": "kyobit",
-      "category": "교육",
-      "publishedAt": "2026-12-01T13:58:00.000Z",
-      "collectedAt": "2026-12-01T23:11:03.689Z",
-      "thumb": "/thumbs/142031d1ae34.png"
-    },
-    {
-      "id": "86c6f828e180",
-      "kind": "news",
-      "lang": "ko",
-      "title": "해양생물자원관, 해양바이오 특허 5개 기업에 이전",
-      "summary": "국립해양생물자원관(관장 김현태)이 양식 해조류 참김 유전정보를 활용해 개발한 기능성 펩타이드 소재…",
-      "detail": "국립해양생물자원관(관장 김현태)이 양식 해조류 참김 유전정보를 활용해 개발한 기능성 펩타이드 소재 등 해양바이오 특허 기술을 5개 민간 기업에 이전했다.국립해양생물자원관은 1일 화장품·바이오·해양환경 분야 5개 기업과 특허기술 이전 계약을 체결했다고…",
-      "link": "https://www.dailian.co.kr/news/view/1722001/%ED%95%B4%EC%96%91%EC%83%9D%EB%AC%BC%EC%9E%90%EC%9B%90%EA%B4%80-%ED%95%B4%EC%96%91%EB%B0%94%EC%9D%B4%EC%98%A4-%ED%8A%B9%ED%97%88-5%EA%B0%9C-2026",
-      "source": "데일리안",
-      "image": "http://www.bing.com/th?id=ONUT.uJDBxoQNRL3A-2SmO5_MSw&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-01T07:40:00.000Z",
-      "collectedAt": "2026-12-01T23:11:03.689Z",
-      "thumb": "/thumbs/86c6f828e180.jpg"
-    },
-    {
-      "id": "7fbcd6c8903d",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국립부산과학관, 에티오피아·르완다 과학교육 지원 강화",
-      "summary": "국립부산과학관이 아프리카 현지 학교를 대상으로 과학교육과 디지털 교육을 확대하고 있다",
-      "detail": "국립부산과학관이 아프리카 현지 학교를 대상으로 과학교육과 디지털 교육을 확대하고 있다. 과학시설 지원과 교사 연수를 연계해 현지 교육 역량을 높이는 방식으로 국제협력 사업을 추진하고 있다.국립부산과학관은 지난 11월 25일부터 30일까지 에티오피아와…",
-      "link": "https://www.greened.kr/news/articleView.html?idxno=356032",
-      "source": "녹색경제신문",
-      "image": "http://www.bing.com/th?id=ONUT.54PeHfH-NlRFuoLxHbPRxA&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-01T05:42:00.000Z",
-      "collectedAt": "2026-12-01T23:11:03.689Z",
-      "thumb": "/thumbs/7fbcd6c8903d.jpg"
     }
   ]
 }

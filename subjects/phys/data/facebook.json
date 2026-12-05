@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-04T23:15:03.293Z",
+  "updatedAt": "2026-12-05T11:12:20.309Z",
   "items": [
+    {
+      "id": "fb-06014508fa78",
+      "kind": "news",
+      "lang": "en",
+      "title": "Your next chapter in physics starts with the connections you make today.",
+      "summary": "",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid0CrVBd462ffRKgYvT3iye49A39uMpKyqjabbLZcHRKeZqw53HcUFUeP9eJp6UhLNFl",
+      "source": "Facebook American Physical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-04T11:11:58.239Z",
+      "thumb": "/social/fb/fb-06014508fa78.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-05T11:12:20.309Z",
+      "titleKo": "물리학의 다음 장은 오늘 연결하는 것부터 시작됩니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-e45e487fc64f",
       "kind": "video",
@@ -32,23 +49,6 @@
       "refs": [],
       "collectedAt": "2026-12-04T11:15:11.261Z",
       "titleKo": "지속 가능한 가속기 개발로 권위 있는 교수직을 수상한 가속기 물리학자 Carsten Welsch를 만나보세요.",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-446ea0355084",
-      "kind": "news",
-      "lang": "en",
-      "title": "Your next chapter in physics starts with the connections you make today.",
-      "summary": "",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid02GQ8NYDiPWsJRmQHpF57T143DoHNWs2rxenhuVXZxX34Ds3QbnHgCF4UP943szQb3l",
-      "source": "Facebook American Physical Society",
-      "category": "인기",
-      "publishedAt": "2026-12-03T12:14:47.496Z",
-      "thumb": "/social/fb/fb-446ea0355084.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-04T11:15:11.261Z",
-      "titleKo": "물리학의 다음 장은 오늘 연결하는 것부터 시작됩니다.",
       "summaryKo": "",
       "translator": "google"
     },
