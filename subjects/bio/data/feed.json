@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-05T23:11:14.518Z",
+  "updatedAt": "2026-12-06T11:08:29.631Z",
   "items": [
+    {
+      "id": "aa4a0dea65fd",
+      "kind": "news",
+      "lang": "ko",
+      "title": "국립생물자원관 생생채움서 맹금류 표본 팝업전",
+      "summary": "국립생물자원관 생생채움에서 맹금류 표본 팝업전시가 열리고 있다",
+      "detail": "국립생물자원관 생생채움에서 맹금류 표본 팝업전시가 열리고 있다. 전시는 2027년 2월 28일까지 진행된다. 전시명은 ‘빠르게 바뀌는 표본전시 숏플 vol.3 하늘의 제왕들, 매력(力)발산 맹금류’다. 국립생물자원관 전시 안내에 따르면 전시장소는…",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=417224",
+      "source": "vegannews",
+      "category": "대회·행사",
+      "publishedAt": "2026-12-06T02:15:00.000Z",
+      "collectedAt": "2026-12-06T11:08:29.631Z",
+      "thumb": "/thumbs/aa4a0dea65fd.jpg"
+    },
+    {
+      "id": "696371bbad3e",
+      "kind": "news",
+      "lang": "ko",
+      "title": "청주동물원, 아무르표범 도입…멸종위기종 보전 나선다",
+      "summary": "이도근 기자 = 충북 청주동물원에 국제적 멸종위기종인 아무르표범 수컷 1마리가 영국에서…",
+      "detail": "이도근 기자 = 충북 청주동물원에 국제적 멸종위기종인 아무르표범 수컷 1마리가 영국에서 들어온다.6일 청주시에 따르면 영국의 한 동물원에서 사육 중인 수컷 아무르표범 1마리(2016년생)가 내년 초 청주동물원에 반입된다.아무르표범은 국제적…",
+      "link": "https://www.newsis.com/view/NISX20261204_0003896515",
+      "source": "뉴시스",
+      "image": "http://www.bing.com/th?id=ONUT.g2P6MJ7DvbgqYR76J1PuJA&pid=News",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-06T01:00:00.000Z",
+      "collectedAt": "2026-12-06T11:08:29.631Z",
+      "thumb": "/thumbs/696371bbad3e.jpg"
+    },
+    {
+      "id": "5fe732425b59",
+      "kind": "news",
+      "lang": "ko",
+      "title": "청주동물원에 멸종위기 아무르표범 온다…2028년 번식 추진",
+      "summary": "충북 청주동물원이 국제 멸종위기종인 아무르표범을 들여와 종 보전과 번식에 나선다",
+      "detail": "충북 청주동물원이 국제 멸종위기종인 아무르표범을 들여와 종 보전과 번식에 나선다. 청주시는 유럽동물원수족관협회(EAZA)의 멸종위기종 보전 프로그램(EEP)으로 영국의 한 동물원에서 수컷 아무르표범 1마리를 무상으로 도입한다고 6일 밝혔다.…",
+      "link": "https://www.fnnews.com/news/202612061515019035",
+      "source": "파이낸셜뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.sC00PCMuQU3ysyAvwYP3gg&pid=News",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-05T17:14:00.000Z",
+      "collectedAt": "2026-12-06T11:08:29.631Z",
+      "thumb": "/thumbs/5fe732425b59.jpg"
+    },
     {
       "id": "bsky-3n3wgtrs3kw2h",
       "kind": "news",
@@ -461,7 +505,7 @@
       "titleKo": "'흥미진진한 시대': 심부전 줄기세포 치료 가능성 입증",
       "summaryKo": "손상된 심장을 위한 공학적 조직 개발 경쟁…",
       "translator": "google",
-      "thumb": "/thumbs/4104f631d512.png"
+      "thumb": "/thumbs/4104f631d512.jpg"
     },
     {
       "id": "3985fbb348a7",
@@ -913,7 +957,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-03T18:20:00.000Z",
       "collectedAt": "2026-12-04T11:08:43.986Z",
-      "thumb": "/thumbs/ca822e698caa.jpg"
+      "thumb": "/thumbs/ca822e698caa.png"
     },
     {
       "id": "c200c70db8a6",
@@ -1327,7 +1371,7 @@
       "summaryKo": "이달의 가장 날카로운 과학 사진이 선정되었습니다",
       "translator": "google",
       "detailKo": "네이처 사진팀이 선정한 이달의 가장 선명한 과학 사진.",
-      "thumb": "/thumbs/bb59d0c67ce8.png"
+      "thumb": "/thumbs/bb59d0c67ce8.jpg"
     },
     {
       "id": "86b795de7ff1",
@@ -1852,7 +1896,7 @@
       "summaryKo": "녹음기로 무장한 새들이 정체를 드러낸다…",
       "translator": "google",
       "detailKo": "오디오 녹음기로 무장한 새들은 기능적인 송신기가 부족한 선박의 존재를 드러냅니다.",
-      "thumb": "/thumbs/32ab66a54aad.png"
+      "thumb": "/thumbs/32ab66a54aad.jpg"
     },
     {
       "id": "1f796bb51d96",
@@ -1870,7 +1914,7 @@
       "summaryKo": "주변에 살았던 6명의 개인에 대한 유전자 분석…",
       "translator": "google",
       "detailKo": "약 23,000~13,000년 전 현재의 프랑스 지역에 살았던 6명의 개인에 대한 유전적 분석을 통해 남부 출신의 사람들이 밝혀졌습니다.",
-      "thumb": "/thumbs/1f796bb51d96.png"
+      "thumb": "/thumbs/1f796bb51d96.jpg"
     },
     {
       "id": "39323e1bbf86",
@@ -1888,7 +1932,7 @@
       "summaryKo": "중앙아프리카에서는 열대우림이 발전하는 것으로 밝혀졌습니다…",
       "translator": "google",
       "detailKo": "중앙 아프리카에서 열대우림은 나무들이 불로부터 서로를 보호하는 흩어져 있는 덤불로서 사바나로 진출하는 것으로 밝혀졌습니다.…",
-      "thumb": "/thumbs/39323e1bbf86.png"
+      "thumb": "/thumbs/39323e1bbf86.jpg"
     },
     {
       "id": "a7f664abc968",
@@ -2343,61 +2387,6 @@
       "summaryKo": "Neuron에서 자세히 알아보기: Yonggui Yuan, Bing Han, Honghong…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n3mpukznyz2b.webp"
-    },
-    {
-      "id": "36fa86132f1a",
-      "kind": "news",
-      "lang": "en",
-      "title": "A newfound compound may slow the rampage of a brain-eating amoeba",
-      "summary": "A deep-sea bacteria compound inhibited growth of the…",
-      "detail": "A deep-sea bacteria compound inhibited growth of the amoeba in cell experiments, raising hope for a new treatment for the rare but often…",
-      "link": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
-      "source": "Science News",
-      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/111926_AS_brain-eating-amoeba_main.jpg?w=800",
-      "category": "해외",
-      "publishedAt": "2026-12-01T16:00:00.000Z",
-      "collectedAt": "2026-12-01T23:11:03.689Z",
-      "titleKo": "새로 발견된 화합물은 뇌를 먹는 아메바의 날뛰는 속도를 늦출 수 있습니다",
-      "summaryKo": "심해 박테리아 화합물이 박테리아의 성장을 억제했습니다",
-      "translator": "google",
-      "detailKo": "심해 박테리아 화합물이 세포 실험에서 아메바의 성장을 억제하여 희귀하지만 종종 발생하는 질병에 대한 새로운 치료법에 대한 희망을 불러일으켰습니다.",
-      "thumb": "/thumbs/36fa86132f1a.jpg"
-    },
-    {
-      "id": "e165fe8a2803",
-      "kind": "video",
-      "lang": "en",
-      "title": "Something Is Very Wrong Inside Neptune",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
-      "source": "Kurzgesagt",
-      "image": "https://i4.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
-      "views": 1444268,
-      "category": "인기",
-      "publishedAt": "2026-12-01T15:11:25.000Z",
-      "collectedAt": "2026-12-01T23:11:03.689Z",
-      "titleKo": "해왕성 내부에 뭔가 매우 잘못되었습니다",
-      "summaryKo": "",
-      "translator": "google",
-      "thumb": "/thumbs/e165fe8a2803.jpg"
-    },
-    {
-      "id": "bsky-3n3mjky76xh2d",
-      "kind": "video",
-      "lang": "en",
-      "title": "This important study reports the relative importance of Tie1 and Tie2 signaling for atrial versus ventricular trabeculation.",
-      "summary": "The imaging and quantitative analyses use solid and…",
-      "link": "https://bsky.app/profile/elife.bsky.social/post/3n3mjky76xh2d",
-      "source": "Bluesky eLife",
-      "image": "https://video.bsky.app/watch/did%3Aplc%3A4irghgzlsjk6ugrekoqyl7km/bafkreicy5ig7fl533amasw2kmvuasxe6mabkabaktyocd2jz7hx6nasmrm/thumbnail.jpg",
-      "category": "인기",
-      "publishedAt": "2026-12-01T15:07:18.055Z",
-      "collectedAt": "2026-12-01T23:11:03.689Z",
-      "titleKo": "이 중요한 연구는 심방 대 심실 소주에 대한 Tie1 및 Tie2 신호 전달의 상대적 중요성을 보고합니다.",
-      "summaryKo": "이미징 및 정량 분석은 견고하고…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3mjky76xh2d.jpg"
     }
   ]
 }
