@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-06T23:08:42.594Z",
+  "updatedAt": "2026-12-06T23:09:51.772Z",
   "items": [
+    {
+      "id": "1c5f574439f5",
+      "kind": "news",
+      "lang": "ko",
+      "title": "경기도교육청과학교육원 1,000여 명이 참여한 융합과학체험·탐구나눔 해피온데이",
+      "summary": "경기도교육청미래과학교육원이 5일 교육원 전시관·연수관과 경기과학고등학교 과학영재연구센터 일원에서…",
+      "detail": "경기도교육청미래과학교육원이 5일 교육원 전시관·연수관과 경기과학고등학교 과학영재연구센터 일원에서 ‘2026 융합과학체험·탐구나눔 해피온데이’를 열었습니다.이번 행사는 경기교육가족이 한 해를 마무리하며 융합교육 프로그램을 체험하고 과학탐구대회의 과정을…",
+      "link": "https://www.ksw-news.com/news/articleView.html?idxno=3072910",
+      "source": "한국사회복지저널",
+      "image": "http://www.bing.com/th?id=ONUT.nl5FxMYgpjkpBM7xV6D6eQ&pid=News",
+      "category": "대회·행사",
+      "publishedAt": "2026-12-06T12:10:00.000Z",
+      "collectedAt": "2026-12-06T23:09:51.772Z",
+      "thumb": "/thumbs/1c5f574439f5.jpg"
+    },
+    {
+      "id": "72fb511f2f2d",
+      "kind": "video",
+      "lang": "en",
+      "title": "Zoologist Reacts to TERRIBLE (and Terribly Viral) Animal Videos",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=pA5tqT0FhD0",
+      "source": "Clint's Reptiles",
+      "image": "https://i1.ytimg.com/vi/pA5tqT0FhD0/hqdefault.jpg",
+      "views": 1362597,
+      "category": "인기",
+      "publishedAt": "2026-11-14T13:00:28.000Z",
+      "collectedAt": "2026-12-06T23:09:51.772Z",
+      "titleKo": "동물학자는 끔찍한(그리고 끔찍한 바이러스성) 동물 비디오에 반응합니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/72fb511f2f2d.jpg"
+    },
     {
       "id": "c2d65b1b0d94",
       "kind": "news",
@@ -602,7 +636,7 @@
       "titleKo": "'흥미진진한 시대': 심부전 줄기세포 치료 가능성 입증",
       "summaryKo": "손상된 심장을 위한 공학적 조직 개발 경쟁…",
       "translator": "google",
-      "thumb": "/thumbs/4104f631d512.jpg"
+      "thumb": "/thumbs/4104f631d512.png"
     },
     {
       "id": "3985fbb348a7",
@@ -1054,7 +1088,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-03T18:20:00.000Z",
       "collectedAt": "2026-12-04T11:08:43.986Z",
-      "thumb": "/thumbs/ca822e698caa.png"
+      "thumb": "/thumbs/ca822e698caa.jpg"
     },
     {
       "id": "c200c70db8a6",
@@ -1468,7 +1502,7 @@
       "summaryKo": "이달의 가장 날카로운 과학 사진이 선정되었습니다",
       "translator": "google",
       "detailKo": "네이처 사진팀이 선정한 이달의 가장 선명한 과학 사진.",
-      "thumb": "/thumbs/bb59d0c67ce8.jpg"
+      "thumb": "/thumbs/bb59d0c67ce8.png"
     },
     {
       "id": "86b795de7ff1",
@@ -1993,7 +2027,7 @@
       "summaryKo": "녹음기로 무장한 새들이 정체를 드러낸다…",
       "translator": "google",
       "detailKo": "오디오 녹음기로 무장한 새들은 기능적인 송신기가 부족한 선박의 존재를 드러냅니다.",
-      "thumb": "/thumbs/32ab66a54aad.jpg"
+      "thumb": "/thumbs/32ab66a54aad.png"
     },
     {
       "id": "1f796bb51d96",
@@ -2011,7 +2045,7 @@
       "summaryKo": "주변에 살았던 6명의 개인에 대한 유전자 분석…",
       "translator": "google",
       "detailKo": "약 23,000~13,000년 전 현재의 프랑스 지역에 살았던 6명의 개인에 대한 유전적 분석을 통해 남부 출신의 사람들이 밝혀졌습니다.",
-      "thumb": "/thumbs/1f796bb51d96.jpg"
+      "thumb": "/thumbs/1f796bb51d96.png"
     },
     {
       "id": "39323e1bbf86",
@@ -2029,7 +2063,7 @@
       "summaryKo": "중앙아프리카에서는 열대우림이 발전하는 것으로 밝혀졌습니다…",
       "translator": "google",
       "detailKo": "중앙 아프리카에서 열대우림은 나무들이 불로부터 서로를 보호하는 흩어져 있는 덤불로서 사바나로 진출하는 것으로 밝혀졌습니다.…",
-      "thumb": "/thumbs/39323e1bbf86.jpg"
+      "thumb": "/thumbs/39323e1bbf86.png"
     },
     {
       "id": "a7f664abc968",
@@ -2347,35 +2381,6 @@
       "publishedAt": "2026-12-01T14:30:00.000Z",
       "collectedAt": "2026-12-02T11:07:47.943Z",
       "thumb": "/thumbs/c352d001c7b7.png"
-    },
-    {
-      "id": "8c2a1395f99e",
-      "kind": "news",
-      "lang": "ko",
-      "title": "MLD 유전자 치료제 '리브멜디' 日 승인 취득",
-      "summary": "리브멜디는 교와기린이 지난 2024년 인수한 영국 오차드 테라퓨틱스가 개발한 조혈모세포…",
-      "detail": "리브멜디는 교와기린이 지난 2024년 인수한 영국 오차드 테라퓨틱스가 개발한 조혈모세포 유전자치료로, 임상소견 발현 전 후기 유아형 MLD, 임상소견 발현 전 조기 약년형 MLD, 임상소견 발현 후 조기 약년형 MLD 환자가 대상이다.",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017753",
-      "source": "의학신문",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-01T14:10:00.000Z",
-      "collectedAt": "2026-12-02T11:07:47.943Z",
-      "thumb": "/thumbs/8c2a1395f99e.png"
-    },
-    {
-      "id": "8bb3e4c4d954",
-      "kind": "news",
-      "lang": "ko",
-      "title": "치매 관련 보호 단백질, 구리·산소 반응에 기능 상실…원리 규명",
-      "summary": "KAIST·DGIST 공동연구팀, 단백질 변형·응집 과정 분자 수준 분석 치매 단백질 손상 초기사인…",
-      "detail": "KAIST·DGIST 공동연구팀, 단백질 변형·응집 과정 분자 수준 분석 치매 단백질 손상 초기사인 규명, 신경퇴행성 질환 이해에 기여 기대 알츠하이머병과 관련된 독성 단백질의 응집을 억제하는 보호 단백질이 구리와 산소의 화학반응으로 변형돼 신경세포…",
-      "link": "https://www.news1.kr/local/daejeon-chungnam/6373217",
-      "source": "뉴스1",
-      "image": "http://www.bing.com/th?id=ONUT.ixpsbeKAXnr_1Qmv7aQ7Fw&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-01T13:16:00.000Z",
-      "collectedAt": "2026-12-02T11:07:47.943Z",
-      "thumb": "/thumbs/8bb3e4c4d954.jpg"
     }
   ]
 }
