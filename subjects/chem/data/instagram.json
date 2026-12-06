@@ -1,23 +1,6 @@
 {
-  "updatedAt": "2026-12-04T23:04:57.242Z",
+  "updatedAt": "2026-12-06T23:04:57.986Z",
   "items": [
-    {
-      "id": "ig-De18I50CC_3",
-      "kind": "video",
-      "lang": "en",
-      "title": "This magnet machine is scary",
-      "summary": "",
-      "link": "https://www.instagram.com/nile.red/reel/De18I50CC_3/",
-      "source": "Instagram @nile.red",
-      "category": "인기",
-      "publishedAt": "2026-10-22T15:00:00.000Z",
-      "likes": "11K",
-      "thumb": "/social/ig/De18I50CC_3.jpg",
-      "collectedAt": "2026-11-19T00:05:02.328Z",
-      "titleKo": "이 자석 기계는 무섭습니다",
-      "summaryKo": "",
-      "translator": "google"
-    },
     {
       "id": "ig-DfsHkb1j4LB",
       "kind": "video",
@@ -51,6 +34,23 @@
       "summaryKo": "",
       "translator": "google",
       "collectedAt": "2026-11-29T23:04:50.898Z"
+    },
+    {
+      "id": "ig-DfaF-OUG59E",
+      "kind": "video",
+      "lang": "en",
+      "title": "This weird mushroom tastes like chicken",
+      "summary": "",
+      "link": "https://www.instagram.com/nile.red/reel/DfaF-OUG59E/",
+      "source": "Instagram @nile.red",
+      "category": "인기",
+      "publishedAt": "2026-11-05T15:00:00.000Z",
+      "likes": "7,990",
+      "thumb": "/social/ig/DfaF-OUG59E.jpg",
+      "titleKo": "이 이상한 버섯은 닭고기 맛이 나네요",
+      "summaryKo": "",
+      "translator": "google",
+      "collectedAt": "2026-12-06T23:04:57.986Z"
     },
     {
       "id": "ig-DfAI2HFxxae",
@@ -470,7 +470,8 @@
       "thumb": "/social/ig/DfaF-OUG59E.jpg",
       "titleKo": "이 이상한 버섯은 닭고기 맛이 나네요",
       "summaryKo": "",
-      "translator": "google"
+      "translator": "google",
+      "collectedAt": "2026-12-06T23:04:57.986Z"
     },
     {
       "id": "ig-DfH9oZYkYsK",
@@ -485,23 +486,6 @@
       "likes": "6,765",
       "thumb": "/social/ig/DfH9oZYkYsK.jpg",
       "titleKo": "이 이상한 식물은 입을 마비시킵니다",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "ig-De18I50CC_3",
-      "kind": "video",
-      "lang": "en",
-      "title": "This magnet machine is scary",
-      "summary": "",
-      "link": "https://www.instagram.com/nile.red/reel/De18I50CC_3/",
-      "source": "Instagram @nile.red",
-      "category": "인기",
-      "publishedAt": "2026-10-22T15:00:00.000Z",
-      "likes": "11K",
-      "thumb": "/social/ig/De18I50CC_3.jpg",
-      "collectedAt": "2026-11-19T00:05:02.328Z",
-      "titleKo": "이 자석 기계는 무섭습니다",
       "summaryKo": "",
       "translator": "google"
     },

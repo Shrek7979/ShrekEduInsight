@@ -1,6 +1,65 @@
 {
-  "updatedAt": "2026-12-06T11:10:49.432Z",
+  "updatedAt": "2026-12-06T23:08:42.594Z",
   "items": [
+    {
+      "id": "c2d65b1b0d94",
+      "kind": "news",
+      "lang": "ko",
+      "title": "‘비만약’ 경쟁, RNAi로 확전…애로우헤드·로슈·올릭스, 신약 개발 잰걸음",
+      "summary": "글로벌 제약바이오기업들의 ‘비만 치료제’ 개발 경쟁이 지방 대사에 관여하는 유전자의 발현을 억제하는…",
+      "detail": "글로벌 제약바이오기업들의 ‘비만 치료제’ 개발 경쟁이 지방 대사에 관여하는 유전자의 발현을 억제하는 ‘리보핵산 간섭(RNAi)’ 기술로 확대되고 있다. 기업들은 체지방의 선택적 감소와 제지방 보존, 투여 간격 연장 등에 주목하고 있다. 아울러 기존…",
+      "link": "https://www.thebionews.net/news/articleView.html?idxno=31088",
+      "source": "더바이오",
+      "image": "http://www.bing.com/th?id=ONUT.epbuOnhUX5lNDuOl0x36Bg&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-06T08:20:00.000Z",
+      "collectedAt": "2026-12-06T23:08:42.594Z",
+      "thumb": "/thumbs/c2d65b1b0d94.jpg"
+    },
+    {
+      "id": "4b0324e54796",
+      "kind": "news",
+      "lang": "ko",
+      "title": "재생의료 R&D 6년… \"체내 주입 유전자치료제 지원 추진\"",
+      "summary": "범부처재생의료기술개발사업단이 내년부터 제품화·상용화 단계에 돌입한다",
+      "detail": "범부처재생의료기술개발사업단이 내년부터 제품화·상용화 단계에 돌입한다. 2030년까지 재생의료 치료제 품목허가 3건을 목표로 사업화 가능성이 높은 기업 8곳을 집중 지원하는 한편, 기존 국가 연구개발(R&D) 사업의 칸막이를 해소하고 체내 직접 주입…",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81410",
+      "source": "히트뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.IJQJjdt3SaTPHqaWs2wtFw&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-06T08:16:00.000Z",
+      "collectedAt": "2026-12-06T23:08:42.594Z",
+      "thumb": "/thumbs/4b0324e54796.jpg"
+    },
+    {
+      "id": "f5841d797ddb",
+      "kind": "news",
+      "lang": "ko",
+      "title": "국립생물자원관, 지평주조와 토종 효모 활용 양조용 소재 개발",
+      "summary": "국립생물자원관이 지평주조와 손잡고 우리나라 자생 효모 등을 활용한 양조용 소재 개발에…",
+      "detail": "국립생물자원관이 지평주조와 손잡고 우리나라 자생 효모 등을 활용한 양조용 소재 개발에 나선다.기후에너지환경부 소속 국립생물자원관은 7일 서울 중구 법무법인 지평에서 지평주조, 법무법인 지평과 자생생물의 산업적 활용 확대를 위한 업무협약을…",
+      "link": "https://www.dailian.co.kr/news/view/1723744/%EA%B5%AD%EB%A6%BD%EC%83%9D%EB%AC%BC%EC%9E%90%EC%9B%90%EA%B4%80-%EC%A7%80%ED%8F%89%EC%A3%BC%EC%A1%B0-%ED%86%A0%EC%A2%85-%ED%9A%A8%EB%AA%A8-%ED%99%9C-2026",
+      "source": "데일리안",
+      "category": "연구",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "collectedAt": "2026-12-06T23:08:42.594Z",
+      "thumb": "/thumbs/f5841d797ddb.jpg"
+    },
+    {
+      "id": "06c5cc30b96d",
+      "kind": "news",
+      "lang": "ko",
+      "title": "토종 효모로 술 빚는다…생물자원관·지평주조 기술 협력",
+      "summary": "법무법인 지평 참여…소재 가공·안전성 검증·법률 자문 자생 미생물 활용한 주류 제조 기술·제품 개발…",
+      "detail": "법무법인 지평 참여…소재 가공·안전성 검증·법률 자문 자생 미생물 활용한 주류 제조 기술·제품 개발 추진 국내 자생 미생물을 활용한 주류 제조 기술과 제품 개발이 추진된다. 국립생물자원관이 확보한 토종 효모 등 생물자원을 민간 양조기업의 제품 개발과…",
+      "link": "https://www.news1.kr/society/general-society/6377229",
+      "source": "뉴스1",
+      "image": "http://www.bing.com/th?id=ONUT.ZghYDfwQOSYac8x2Fgic8Q&pid=News",
+      "category": "연구",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "collectedAt": "2026-12-06T23:08:42.594Z",
+      "thumb": "/thumbs/06c5cc30b96d.jpg"
+    },
     {
       "id": "36fa86132f1a",
       "kind": "news",
@@ -543,7 +602,7 @@
       "titleKo": "'흥미진진한 시대': 심부전 줄기세포 치료 가능성 입증",
       "summaryKo": "손상된 심장을 위한 공학적 조직 개발 경쟁…",
       "translator": "google",
-      "thumb": "/thumbs/4104f631d512.png"
+      "thumb": "/thumbs/4104f631d512.jpg"
     },
     {
       "id": "3985fbb348a7",
@@ -995,7 +1054,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-03T18:20:00.000Z",
       "collectedAt": "2026-12-04T11:08:43.986Z",
-      "thumb": "/thumbs/ca822e698caa.jpg"
+      "thumb": "/thumbs/ca822e698caa.png"
     },
     {
       "id": "c200c70db8a6",
@@ -1409,7 +1468,7 @@
       "summaryKo": "이달의 가장 날카로운 과학 사진이 선정되었습니다",
       "translator": "google",
       "detailKo": "네이처 사진팀이 선정한 이달의 가장 선명한 과학 사진.",
-      "thumb": "/thumbs/bb59d0c67ce8.png"
+      "thumb": "/thumbs/bb59d0c67ce8.jpg"
     },
     {
       "id": "86b795de7ff1",
@@ -1934,7 +1993,7 @@
       "summaryKo": "녹음기로 무장한 새들이 정체를 드러낸다…",
       "translator": "google",
       "detailKo": "오디오 녹음기로 무장한 새들은 기능적인 송신기가 부족한 선박의 존재를 드러냅니다.",
-      "thumb": "/thumbs/32ab66a54aad.png"
+      "thumb": "/thumbs/32ab66a54aad.jpg"
     },
     {
       "id": "1f796bb51d96",
@@ -1952,7 +2011,7 @@
       "summaryKo": "주변에 살았던 6명의 개인에 대한 유전자 분석…",
       "translator": "google",
       "detailKo": "약 23,000~13,000년 전 현재의 프랑스 지역에 살았던 6명의 개인에 대한 유전적 분석을 통해 남부 출신의 사람들이 밝혀졌습니다.",
-      "thumb": "/thumbs/1f796bb51d96.png"
+      "thumb": "/thumbs/1f796bb51d96.jpg"
     },
     {
       "id": "39323e1bbf86",
@@ -1970,7 +2029,7 @@
       "summaryKo": "중앙아프리카에서는 열대우림이 발전하는 것으로 밝혀졌습니다…",
       "translator": "google",
       "detailKo": "중앙 아프리카에서 열대우림은 나무들이 불로부터 서로를 보호하는 흩어져 있는 덤불로서 사바나로 진출하는 것으로 밝혀졌습니다.…",
-      "thumb": "/thumbs/39323e1bbf86.png"
+      "thumb": "/thumbs/39323e1bbf86.jpg"
     },
     {
       "id": "a7f664abc968",
@@ -2317,79 +2376,6 @@
       "publishedAt": "2026-12-01T13:16:00.000Z",
       "collectedAt": "2026-12-02T11:07:47.943Z",
       "thumb": "/thumbs/8bb3e4c4d954.jpg"
-    },
-    {
-      "id": "8ca9def1290a",
-      "kind": "news",
-      "lang": "en",
-      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-      "summary": "A mysterious deep-sea creature has evolved a remarkable…",
-      "detail": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive…",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-11-30T02:03:01.000Z",
-      "collectedAt": "2026-12-02T11:07:47.943Z",
-      "titleKo": "과학자들이 신비한 심해 생물 속에서 미세한 '드래곤볼'을 발견했습니다.",
-      "summaryKo": "신비한 심해 생물이 놀라운 진화를 이루었습니다…",
-      "translator": "google",
-      "detailKo": "신비한 심해 생물이 영양분을 생성하는 박테리아를 수용하는 놀라운 세포 구조를 진화시켜 생존할 수 있게 되었습니다…",
-      "thumb": "/thumbs/8ca9def1290a.webp"
-    },
-    {
-      "id": "c6b6775adac5",
-      "kind": "news",
-      "lang": "en",
-      "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-      "summary": "Giant horned mammals that emerged shortly after the…",
-      "detail": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males…",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-11-27T01:05:56.000Z",
-      "collectedAt": "2026-12-02T11:07:47.943Z",
-      "titleKo": "이 기이한 선사 시대 포유류는 150년 동안 오해를 받아왔을 수도 있습니다",
-      "summaryKo": "멸종 직후 등장한 거대 뿔포유동물…",
-      "translator": "google",
-      "detailKo": "공룡 멸종 직후 등장한 거대 뿔 포유류는 수컷 사이의 신체적 차이가 훨씬 적었을 수도 있습니다.",
-      "thumb": "/thumbs/c6b6775adac5.webp"
-    },
-    {
-      "id": "bsky-3n3kcqw2g7t24",
-      "kind": "news",
-      "lang": "en",
-      "title": "Cell Press Blue Editor-in-Chief Andy Jobbins of shares his advice on peer review.",
-      "summary": "To learn more about what happens behind the scenes…",
-      "link": "https://bsky.app/profile/cellpress.bsky.social/post/3n3kcqw2g7t24",
-      "source": "Bluesky Cell Press",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dbehouwmds4bxla5z5glados/bafkreidfdhimd6sc4kqv3pqj4ompzod2js3mcoirr2nazywfdjsnq5cmry",
-      "likes": "1",
-      "category": "인기",
-      "publishedAt": "2026-11-30T18:00:01.378Z",
-      "collectedAt": "2026-12-01T23:15:30.956Z",
-      "titleKo": "Cell Press Blue의 편집장인 Andy Jobbins가 동료 검토에 대한 조언을 공유합니다.",
-      "summaryKo": "뒤에서 무슨 일이 일어나는지 자세히 알아보려면…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3kcqw2g7t24.webp"
-    },
-    {
-      "id": "72fb511f2f2d",
-      "kind": "video",
-      "lang": "en",
-      "title": "Zoologist Reacts to TERRIBLE (and Terribly Viral) Animal Videos",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=pA5tqT0FhD0",
-      "source": "Clint's Reptiles",
-      "image": "https://i1.ytimg.com/vi/pA5tqT0FhD0/hqdefault.jpg",
-      "views": 1282971,
-      "category": "인기",
-      "publishedAt": "2026-11-14T13:00:28.000Z",
-      "collectedAt": "2026-12-01T23:15:30.956Z",
-      "titleKo": "동물학자는 끔찍한(그리고 끔찍한 바이러스성) 동물 비디오에 반응합니다",
-      "summaryKo": "",
-      "translator": "google",
-      "thumb": "/thumbs/72fb511f2f2d.jpg"
     }
   ]
 }
