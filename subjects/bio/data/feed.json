@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-06T11:08:29.631Z",
+  "updatedAt": "2026-12-06T11:10:49.432Z",
   "items": [
+    {
+      "id": "36fa86132f1a",
+      "kind": "news",
+      "lang": "en",
+      "title": "A newfound compound may slow the rampage of a brain-eating amoeba",
+      "summary": "A deep-sea bacteria compound inhibited growth of the…",
+      "detail": "A deep-sea bacteria compound inhibited growth of the amoeba in cell experiments, raising hope for a new treatment for the rare but often…",
+      "link": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
+      "source": "Science News",
+      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/111926_AS_brain-eating-amoeba_main.jpg?w=800",
+      "category": "해외",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "collectedAt": "2026-12-06T11:10:49.432Z",
+      "titleKo": "새로 발견된 화합물은 뇌를 먹는 아메바의 날뛰는 속도를 늦출 수 있습니다",
+      "summaryKo": "심해 박테리아 화합물이 박테리아의 성장을 억제했습니다…",
+      "translator": "google",
+      "detailKo": "심해 박테리아 화합물이 세포 실험에서 아메바의 성장을 억제하여 희귀하지만 종종 발생하는 질병에 대한 새로운 치료법에 대한 희망을 불러일으켰습니다.",
+      "thumb": "/thumbs/36fa86132f1a.jpg"
+    },
+    {
+      "id": "e165fe8a2803",
+      "kind": "video",
+      "lang": "en",
+      "title": "Something Is Very Wrong Inside Neptune",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
+      "source": "Kurzgesagt",
+      "image": "https://i4.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
+      "views": 6475166,
+      "category": "인기",
+      "publishedAt": "2026-12-01T15:11:25.000Z",
+      "collectedAt": "2026-12-06T11:10:49.432Z",
+      "titleKo": "해왕성 내부에 뭔가 매우 잘못되었습니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/e165fe8a2803.jpg"
+    },
     {
       "id": "aa4a0dea65fd",
       "kind": "news",
@@ -505,7 +543,7 @@
       "titleKo": "'흥미진진한 시대': 심부전 줄기세포 치료 가능성 입증",
       "summaryKo": "손상된 심장을 위한 공학적 조직 개발 경쟁…",
       "translator": "google",
-      "thumb": "/thumbs/4104f631d512.jpg"
+      "thumb": "/thumbs/4104f631d512.png"
     },
     {
       "id": "3985fbb348a7",
@@ -957,7 +995,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-03T18:20:00.000Z",
       "collectedAt": "2026-12-04T11:08:43.986Z",
-      "thumb": "/thumbs/ca822e698caa.png"
+      "thumb": "/thumbs/ca822e698caa.jpg"
     },
     {
       "id": "c200c70db8a6",
@@ -1371,7 +1409,7 @@
       "summaryKo": "이달의 가장 날카로운 과학 사진이 선정되었습니다",
       "translator": "google",
       "detailKo": "네이처 사진팀이 선정한 이달의 가장 선명한 과학 사진.",
-      "thumb": "/thumbs/bb59d0c67ce8.jpg"
+      "thumb": "/thumbs/bb59d0c67ce8.png"
     },
     {
       "id": "86b795de7ff1",
@@ -1896,7 +1934,7 @@
       "summaryKo": "녹음기로 무장한 새들이 정체를 드러낸다…",
       "translator": "google",
       "detailKo": "오디오 녹음기로 무장한 새들은 기능적인 송신기가 부족한 선박의 존재를 드러냅니다.",
-      "thumb": "/thumbs/32ab66a54aad.jpg"
+      "thumb": "/thumbs/32ab66a54aad.png"
     },
     {
       "id": "1f796bb51d96",
@@ -1914,7 +1952,7 @@
       "summaryKo": "주변에 살았던 6명의 개인에 대한 유전자 분석…",
       "translator": "google",
       "detailKo": "약 23,000~13,000년 전 현재의 프랑스 지역에 살았던 6명의 개인에 대한 유전적 분석을 통해 남부 출신의 사람들이 밝혀졌습니다.",
-      "thumb": "/thumbs/1f796bb51d96.jpg"
+      "thumb": "/thumbs/1f796bb51d96.png"
     },
     {
       "id": "39323e1bbf86",
@@ -1932,7 +1970,7 @@
       "summaryKo": "중앙아프리카에서는 열대우림이 발전하는 것으로 밝혀졌습니다…",
       "translator": "google",
       "detailKo": "중앙 아프리카에서 열대우림은 나무들이 불로부터 서로를 보호하는 흩어져 있는 덤불로서 사바나로 진출하는 것으로 밝혀졌습니다.…",
-      "thumb": "/thumbs/39323e1bbf86.jpg"
+      "thumb": "/thumbs/39323e1bbf86.png"
     },
     {
       "id": "a7f664abc968",
@@ -2352,41 +2390,6 @@
       "summaryKo": "",
       "translator": "google",
       "thumb": "/thumbs/72fb511f2f2d.jpg"
-    },
-    {
-      "id": "bsky-3n3n3ve4gcb2p",
-      "kind": "news",
-      "lang": "en",
-      "title": "A single compound holds promise for targeting a brain-eating amoeba that leaves almost no survivors.",
-      "summary": "A newfound compound may slow the rampage of a…",
-      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n3n3ve4gcb2p",
-      "source": "Bluesky Science News",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreigsl6gjgiyefthat4oogqsrnp7cspxo7cshij5276h5scd2xlm2ay",
-      "likes": "5",
-      "category": "인기",
-      "publishedAt": "2026-12-01T20:35:12.893Z",
-      "collectedAt": "2026-12-01T23:11:03.689Z",
-      "titleKo": "단일 화합물은 생존자가 거의 없는 뇌를 먹는 아메바를 목표로 삼을 가능성이 있습니다.",
-      "summaryKo": "새로 발견된 화합물은 광란의 속도를 늦출 수 있습니다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3n3ve4gcb2p.webp"
-    },
-    {
-      "id": "bsky-3n3mpukznyz2b",
-      "kind": "news",
-      "lang": "en",
-      "title": "\"A cold-responsive hypothalamic-adrenal circuit restores sympathetic tone to alleviate depressive symptoms in mice and human patients.\"…",
-      "summary": "Learn more in Neuron: Yonggui Yuan, Bing Han, Honghong…",
-      "link": "https://bsky.app/profile/cellpress.bsky.social/post/3n3mpukznyz2b",
-      "source": "Bluesky Cell Press",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dbehouwmds4bxla5z5glados/bafkreibwoaudabek4wzhttskjqiybvsjqaj3rohdbbvhjgzra5q252qkcu",
-      "category": "인기",
-      "publishedAt": "2026-12-01T17:00:02.000Z",
-      "collectedAt": "2026-12-01T23:11:03.689Z",
-      "titleKo": "\"저온 반응 시상하부-부신 회로는 교감신경을 회복시켜 쥐와 인간 환자의 우울증 증상을 완화시킵니다.\"…",
-      "summaryKo": "Neuron에서 자세히 알아보기: Yonggui Yuan, Bing Han, Honghong…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3mpukznyz2b.webp"
     }
   ]
 }

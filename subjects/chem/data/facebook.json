@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:12:31.422Z",
+  "updatedAt": "2026-12-06T11:13:33.065Z",
   "items": [
     {
       "id": "fb-89604e5ff26c",
@@ -305,23 +305,6 @@
       "collectedAt": "2026-11-07T22:24:57.209Z",
       "titleKo": "Anjana Iyer는 학생들이 진정한 자아가 될 수 있는 안전한 공간을 만듭니다.",
       "summaryKo": "교사로서 그녀는 학생들이 자신의 생각에 의지하도록 격려합니다.",
-      "translator": "google"
-    },
-    {
-      "id": "fb-337bf49182d8",
-      "kind": "news",
-      "lang": "en",
-      "title": "What would you like to develop?",
-      "summary": "",
-      "link": "https://www.facebook.com/RoyalSocietyofChemistry/posts/pfbid02sPLvTVe3bya81qT63SJ87xySffdmqrS3UjXhTpJ1u3CSV1NxGws42SdwdFfAxrmnl",
-      "source": "Facebook Royal Society of Chemistry",
-      "category": "인기",
-      "publishedAt": "2026-11-05T11:21:46.325Z",
-      "thumb": "/social/fb/fb-337bf49182d8.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-05T11:42:56.697Z",
-      "titleKo": "무엇을 개발하고 싶나요?",
-      "summaryKo": "",
       "translator": "google"
     }
   ]

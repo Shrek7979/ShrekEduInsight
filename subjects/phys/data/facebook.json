@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-05T11:12:20.309Z",
+  "updatedAt": "2026-12-06T11:13:21.015Z",
   "items": [
     {
-      "id": "fb-06014508fa78",
+      "id": "fb-b539db7af122",
       "kind": "news",
       "lang": "en",
       "title": "Your next chapter in physics starts with the connections you make today.",
       "summary": "",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid0CrVBd462ffRKgYvT3iye49A39uMpKyqjabbLZcHRKeZqw53HcUFUeP9eJp6UhLNFl",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid02Ghvtoj1rWyWp2rLmEXXz5rL15qm8Q75dQhEp4Amn1GqcxQuvDFjva8NJmWu9YCsRl",
       "source": "Facebook American Physical Society",
       "category": "인기",
-      "publishedAt": "2026-12-04T11:11:58.239Z",
-      "thumb": "/social/fb/fb-06014508fa78.jpg",
+      "publishedAt": "2026-12-04T11:12:57.324Z",
+      "thumb": "/social/fb/fb-b539db7af122.jpg",
       "refs": [],
-      "collectedAt": "2026-12-05T11:12:20.309Z",
+      "collectedAt": "2026-12-06T11:13:21.015Z",
       "titleKo": "물리학의 다음 장은 오늘 연결하는 것부터 시작됩니다.",
       "summaryKo": "",
       "translator": "google"
@@ -662,40 +662,6 @@
       "collectedAt": "2026-11-08T15:09:49.487Z",
       "titleKo": "양자 물질의 특성 조사부터 운영 양자 데이터 센터 지원에 이르기까지 극저온 기술은…",
       "summaryKo": "점점 더 중요한 역할 나",
-      "translator": "google"
-    },
-    {
-      "id": "fb-4a47c8fb322b",
-      "kind": "news",
-      "lang": "en",
-      "title": "Looking to grow your physics network?",
-      "summary": "Discover a global community where you can share ideas,…",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid0b1DcPyd9u6BPYorjixb7nwuYgbARofcdzdcgs3Aju6mrLiw31qwb3jQsF26M7xMJl",
-      "source": "Facebook American Physical Society",
-      "category": "인기",
-      "publishedAt": "2026-11-05T21:21:51.108Z",
-      "thumb": "/social/fb/fb-4a47c8fb322b.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-06T15:22:20.875Z",
-      "titleKo": "물리 네트워크를 성장시키고 싶으십니까?",
-      "summaryKo": "아이디어를 공유할 수 있는 글로벌 커뮤니티를 찾아보세요…",
-      "translator": "google"
-    },
-    {
-      "id": "fb-ee4b1b86e762",
-      "kind": "news",
-      "lang": "en",
-      "title": "Jobs are just one part of your career journey.",
-      "summary": "",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid02edSqPex3jsGa3jYzAyhqTP2hPdKD6zvqZDEW1Lg6QJZNjatm5fiAEjN9ju5isVytl",
-      "source": "Facebook Physics World",
-      "category": "인기",
-      "publishedAt": "2026-11-05T15:12:16.196Z",
-      "thumb": "/social/fb/fb-ee4b1b86e762.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-06T00:13:01.152Z",
-      "titleKo": "직업은 경력 여정의 한 부분일 뿐입니다.",
-      "summaryKo": "",
       "translator": "google"
     }
   ]

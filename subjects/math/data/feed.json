@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-06T11:08:29.756Z",
+  "updatedAt": "2026-12-06T11:10:49.422Z",
   "items": [
+    {
+      "id": "d47aaaed4112",
+      "kind": "news",
+      "lang": "ko",
+      "title": "수학·과학부터 발명·정보까지 대전 영재교육 1000명 선발",
+      "summary": "다양한 분야에서 학생들의 잠재력과 재능을 발굴하기 위한 선발 절차가 진행된다",
+      "detail": "다양한 분야에서 학생들의 잠재력과 재능을 발굴하기 위한 선발 절차가 진행된다. 수학·과학뿐 아니라 발명과 정보, 융합 등으로 교육 분야를 넓혀 다양한 분야의 인재를 조기에 발굴한다는 취지다. 대전교육청은 2027년도 영재교육대상자 선..",
+      "link": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%88%98%ED%95%99-%EA%B3%BC%ED%95%99%EB%B6%80%ED%84%B0-%EB%B0%9C%EB%AA%85-%EC%A0%95%EB%B3%B4%EA%B9%8C%EC%A7%80-%EB%8C%80%EC%A0%84-%EC%98%81%EC%9E%AC%EA%B5%90%EC%9C%A1-1000%EB%AA%85-%EC%84%A0%EB%B0%9C/ar-AA2iWYPU",
+      "source": "중도일보",
+      "image": "http://www.bing.com/th?id=ONUT.c9UM1zdnM2Ap3XYkcpjUhw&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-05T22:26:35.000Z",
+      "collectedAt": "2026-12-06T11:10:49.422Z",
+      "thumb": "/thumbs/d47aaaed4112.jpg"
+    },
     {
       "id": "7f71d9725c9f",
       "kind": "news",
@@ -154,7 +169,7 @@
       "link": "https://www.youtube.com/watch?v=Frwu_zSalsk",
       "source": "blackpenredpen",
       "image": "https://i3.ytimg.com/vi/Frwu_zSalsk/hqdefault.jpg",
-      "views": 121031,
+      "views": 121170,
       "category": "문제·증명",
       "publishedAt": "2026-12-03T18:56:22.000Z",
       "collectedAt": "2026-12-06T11:08:29.756Z",
@@ -211,7 +226,7 @@
       "link": "https://www.youtube.com/watch?v=GUww8Y4Sexc",
       "source": "Stand-up Maths",
       "image": "https://i4.ytimg.com/vi/GUww8Y4Sexc/hqdefault.jpg",
-      "views": 614154,
+      "views": 614121,
       "category": "인기",
       "publishedAt": "2026-11-20T21:08:58.000Z",
       "collectedAt": "2026-12-06T11:08:29.756Z",
@@ -230,7 +245,7 @@
       "link": "https://www.youtube.com/watch?v=RvwZ28LOv88",
       "source": "수학GOAT🐐",
       "image": "https://i3.ytimg.com/vi/RvwZ28LOv88/hqdefault.jpg",
-      "views": 1416262,
+      "views": 1416266,
       "category": "인기",
       "publishedAt": "2026-11-13T08:27:46.000Z",
       "collectedAt": "2026-12-06T11:08:29.756Z",
@@ -264,7 +279,7 @@
       "link": "https://www.youtube.com/watch?v=FWlra3KzSdI",
       "source": "수학강사 이정환",
       "image": "https://i3.ytimg.com/vi/FWlra3KzSdI/hqdefault.jpg",
-      "views": 120022,
+      "views": 120015,
       "category": "인기",
       "publishedAt": "2026-11-12T07:07:55.000Z",
       "collectedAt": "2026-12-06T11:08:29.756Z",
@@ -288,7 +303,7 @@
       "summaryKo": "올해 채용: 위원회의 조언과 변화,…",
       "translator": "google",
       "detailKo": "올해 채용: 위원회의 조언 및 변경 사항, Proofs and Prompts Coalition Letter: Restore the Office of Technology…",
-      "thumb": "/thumbs/8fce6affe5cb.jpg"
+      "thumb": "/thumbs/8fce6affe5cb.png"
     },
     {
       "id": "f1417545f6ba",
@@ -343,7 +358,7 @@
       "link": "https://www.youtube.com/shorts/ViE5z-I_uFU",
       "source": "Math Scribbles",
       "image": "https://i3.ytimg.com/vi/ViE5z-I_uFU/hqdefault.jpg",
-      "views": 220750,
+      "views": 220989,
       "category": "인기",
       "publishedAt": "2026-12-04T19:19:48.000Z",
       "collectedAt": "2026-12-05T23:09:26.453Z",
@@ -362,7 +377,7 @@
       "link": "https://www.youtube.com/shorts/spq05OQN9yY",
       "source": "Mathematical Visual Proofs",
       "image": "https://i4.ytimg.com/vi/spq05OQN9yY/hqdefault.jpg",
-      "views": 52137,
+      "views": 52141,
       "category": "문제·증명",
       "publishedAt": "2026-11-26T13:00:00.000Z",
       "collectedAt": "2026-12-05T23:09:26.453Z",
@@ -500,7 +515,7 @@
       "link": "https://www.youtube.com/shorts/g8PCG1ZZqKg",
       "source": "조조쌤수학 JoJo Math",
       "image": "https://i4.ytimg.com/vi/g8PCG1ZZqKg/hqdefault.jpg",
-      "views": 127259,
+      "views": 127423,
       "category": "문제·증명",
       "publishedAt": "2026-11-29T11:30:19.000Z",
       "collectedAt": "2026-12-05T11:08:05.951Z",
@@ -562,7 +577,7 @@
       "summaryKo": "수학자 알레산드로 마술로(Alessandro Masullo)는 10년 넘게…",
       "translator": "google",
       "detailKo": "10년 넘게 수학자 알레산드로 마술로(Alessandro Masullo)는 유명한 이론인 리만 가설의 일반화를 증명하는 데 전념했습니다.",
-      "thumb": "/thumbs/49268e0c0819.png"
+      "thumb": "/thumbs/49268e0c0819.jpg"
     },
     {
       "id": "cf9581600305",
@@ -716,7 +731,7 @@
       "link": "https://www.youtube.com/watch?v=_YFGnQJxDKQ",
       "source": "달콤수학Dalcom",
       "image": "https://i4.ytimg.com/vi/_YFGnQJxDKQ/hqdefault.jpg",
-      "views": 95000,
+      "views": 95004,
       "category": "인기",
       "publishedAt": "2026-11-20T11:40:36.000Z",
       "collectedAt": "2026-12-04T23:08:39.617Z",
@@ -934,7 +949,7 @@
       "link": "https://www.youtube.com/shorts/a3j1GXmAgR4",
       "source": "MrGee Math",
       "image": "https://i2.ytimg.com/vi/a3j1GXmAgR4/hqdefault.jpg",
-      "views": 1551214,
+      "views": 1551373,
       "category": "인기",
       "publishedAt": "2026-11-17T14:38:49.000Z",
       "collectedAt": "2026-12-03T23:08:48.433Z",
@@ -1092,7 +1107,7 @@
       "link": "https://www.youtube.com/watch?v=225xAY1GU8w",
       "source": "The Math Sorcerer",
       "image": "https://i3.ytimg.com/vi/225xAY1GU8w/hqdefault.jpg",
-      "views": 276029,
+      "views": 276077,
       "category": "인기",
       "publishedAt": "2026-12-02T22:13:55.000Z",
       "collectedAt": "2026-12-03T11:08:25.642Z",
@@ -1157,7 +1172,7 @@
       "link": "https://www.youtube.com/shorts/02KBl_qCzH4",
       "source": "MrGee Math",
       "image": "https://i1.ytimg.com/vi/02KBl_qCzH4/hqdefault.jpg",
-      "views": 2093712,
+      "views": 2093763,
       "category": "인기",
       "publishedAt": "2026-11-16T14:00:38.000Z",
       "collectedAt": "2026-12-02T23:12:51.068Z",
@@ -1285,7 +1300,7 @@
       "link": "https://www.youtube.com/shorts/2rFYBoIkpmE",
       "source": "Oxford Mathematics",
       "image": "https://i3.ytimg.com/vi/2rFYBoIkpmE/hqdefault.jpg",
-      "views": 106368,
+      "views": 106372,
       "category": "인기",
       "publishedAt": "2026-11-25T16:05:11.000Z",
       "collectedAt": "2026-12-02T23:09:07.113Z",
@@ -1402,7 +1417,7 @@
       "link": "https://www.youtube.com/watch?v=E32_98a1M4k",
       "source": "수능 수학은 이동준",
       "image": "https://i2.ytimg.com/vi/E32_98a1M4k/hqdefault.jpg",
-      "views": 105579,
+      "views": 105586,
       "category": "인기",
       "publishedAt": "2026-11-25T14:58:00.000Z",
       "collectedAt": "2026-12-02T11:07:47.902Z",
@@ -1554,7 +1569,7 @@
       "category": "수업",
       "publishedAt": "2026-11-30T05:39:00.000Z",
       "collectedAt": "2026-12-01T11:13:14.709Z",
-      "thumb": "/thumbs/918d6f24f19c.jpg"
+      "thumb": "/thumbs/918d6f24f19c.png"
     },
     {
       "id": "c53e569342bc",
@@ -1850,7 +1865,7 @@
       "link": "https://www.youtube.com/watch?v=beWipV80nRw",
       "source": "Stand-up Maths",
       "image": "https://i3.ytimg.com/vi/beWipV80nRw/hqdefault.jpg",
-      "views": 612045,
+      "views": 612038,
       "category": "인기",
       "publishedAt": "2026-11-17T18:17:03.000Z",
       "collectedAt": "2026-11-30T23:11:23.961Z",
@@ -1869,7 +1884,7 @@
       "link": "https://www.youtube.com/watch?v=_4DPACc3wqc",
       "source": "수학하는 땅우",
       "image": "https://i4.ytimg.com/vi/_4DPACc3wqc/hqdefault.jpg",
-      "views": 4007448,
+      "views": 4007462,
       "category": "인기",
       "publishedAt": "2026-11-16T14:43:16.000Z",
       "collectedAt": "2026-11-30T23:11:23.961Z",
@@ -1910,7 +1925,7 @@
       "summaryKo": "AI 교사가 학생들에게 더 많은 노력을 하도록 독려했습니다",
       "translator": "google",
       "detailKo": "AI 교사는 학생들에게 어려운 수학 문제를 해결하기 위해 더 많은 노력을 쏟도록 강요했지만 인간의 더 넓은 이점을 충족시키지 못했습니다.",
-      "thumb": "/thumbs/a011acfcc605.png"
+      "thumb": "/thumbs/a011acfcc605.jpg"
     },
     {
       "id": "2864927bf287",
@@ -1928,7 +1943,7 @@
       "summaryKo": "알렉산더 대왕은 어떻게 역사상의 땅을 정복했나요?",
       "translator": "google",
       "detailKo": "알렉산더 대왕은 역사상 가장 큰 제국 중 하나를 어떻게 정복했습니까? 새로운 수학적 연구에 따르면 현지 지원 및 접근이…",
-      "thumb": "/thumbs/2864927bf287.png"
+      "thumb": "/thumbs/2864927bf287.jpg"
     },
     {
       "id": "9ea6c8fffa4c",
@@ -2171,7 +2186,7 @@
       "category": "AI·에듀테크",
       "publishedAt": "2026-11-29T09:32:00.000Z",
       "collectedAt": "2026-11-29T23:09:06.228Z",
-      "thumb": "/thumbs/01528ce352ac.jpg"
+      "thumb": "/thumbs/01528ce352ac.png"
     },
     {
       "id": "f421ed7a451b",
@@ -2183,7 +2198,7 @@
       "link": "https://www.youtube.com/watch?v=K_uiDuNNWQc",
       "source": "Andy Math",
       "image": "https://i4.ytimg.com/vi/K_uiDuNNWQc/hqdefault.jpg",
-      "views": 83372,
+      "views": 83370,
       "category": "문제·증명",
       "publishedAt": "2026-11-19T22:43:35.000Z",
       "collectedAt": "2026-11-29T23:09:06.228Z",
