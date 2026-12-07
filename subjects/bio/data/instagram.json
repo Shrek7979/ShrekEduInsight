@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:06:19.123Z",
+  "updatedAt": "2026-12-07T11:06:44.830Z",
   "items": [
     {
       "id": "ig-DgaQLyaiGxT",
@@ -11,7 +11,7 @@
       "source": "Instagram @bbcearth",
       "category": "인기",
       "publishedAt": "2026-11-30T15:00:00.000Z",
-      "likes": "113K",
+      "likes": "114K",
       "thumb": "/social/ig/DgaQLyaiGxT.jpg",
       "collectedAt": "2026-12-01T23:06:30.937Z",
       "titleKo": "David Attenborough 경의 메시지 💌 최초의 Blue Planet이 탄생한 지 25년이 지난 지금, 우리는 바다에 대해 많은 것을 발견했지만…",
@@ -28,7 +28,7 @@
       "source": "Instagram @natgeoanimals",
       "category": "인기",
       "publishedAt": "2026-11-25T15:00:00.000Z",
-      "likes": "59K",
+      "likes": "60K",
       "thumb": "/social/ig/DgNnJ3Cimbw.jpg",
       "collectedAt": "2026-12-03T23:06:32.965Z",
       "titleKo": "그녀는 코코넛 문어일지도 모르지만 휴대용 은신처를 만들고 배고픈 것으로부터 자신을 보호하기 위해 마음대로 무엇이든 사용할 것입니다…",
@@ -48,7 +48,7 @@
       "likes": "30K",
       "thumb": "/social/ig/Df11dZBl-sY.jpg",
       "collectedAt": "2026-11-20T13:06:35.364Z",
-      "titleKo": "야생 동물은 사진을 찍기 위해 포즈를 취하지 않습니다. 따라서 이와 같은 순간을 포착하려면 재능과 인내심이 필요하며 정확한 시간에 올바른 장소에 있어야 합니다.",
+      "titleKo": "야생 동물은 사진을 찍기 위해 포즈를 취하지 않습니다. 따라서 이와 같은 순간을 포착하려면 재능과 인내심이 필요하며 정확한 위치에 있어야 합니다.",
       "summaryKo": "적절한 시간",
       "translator": "google"
     },
@@ -130,7 +130,7 @@
       "source": "Instagram @kurzgesagt",
       "category": "인기",
       "publishedAt": "2026-12-01T15:00:00.000Z",
-      "likes": "6,486",
+      "likes": "6,637",
       "thumb": "/social/ig/Dgc07qbjQpH.jpg",
       "collectedAt": "2026-12-04T23:06:14.394Z",
       "titleKo": "부드럽고 푸른 모습에도 불구하고 해왕성은 우리가 아는 가장 무섭고 신비한 행성 중 하나이며, 우리보다 훨씬 더 이상할 수도 있습니다.",
@@ -223,6 +223,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-DgoOcQUywck",
+      "kind": "video",
+      "lang": "en",
+      "title": "Same Sisters, New Edition!",
+      "summary": "🎉 Only 30 days until our second edition drops!",
+      "link": "https://www.instagram.com/amoebasistersofficial/reel/DgoOcQUywck/",
+      "source": "Instagram @amoebasistersofficial",
+      "category": "인기",
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "likes": "1,660",
+      "thumb": "/social/ig/DgoOcQUywck.jpg",
+      "collectedAt": "2026-12-07T11:06:44.830Z",
+      "titleKo": "같은 자매, 새로운 버전!",
+      "summaryKo": "🎉 두 번째 에디션 출시까지 단 30일 남았습니다!",
+      "translator": "google"
+    },
+    {
       "id": "ig-De7_9vymW0a",
       "kind": "news",
       "lang": "en",
@@ -257,6 +274,20 @@
       "translator": "google"
     },
     {
+      "id": "ig-DgWR1CnPZ3i",
+      "kind": "news",
+      "lang": "ko",
+      "title": "🏆 제5회 시민참여 전국자연환경조사 사진 공모전 수상작 발표!",
+      "summary": "🎉 국립생태원이 선정한 놓치기 아까운 자연의 순간 6!",
+      "link": "https://www.instagram.com/nie_korea/p/DgWR1CnPZ3i/",
+      "source": "Instagram @nie_korea",
+      "category": "인기",
+      "publishedAt": "2026-11-28T15:00:00.000Z",
+      "likes": "1,007",
+      "thumb": "/social/ig/DgWR1CnPZ3i.jpg",
+      "collectedAt": "2026-12-07T11:06:44.830Z"
+    },
+    {
       "id": "ig-DgaFNMukWqA",
       "kind": "news",
       "lang": "en",
@@ -289,23 +320,6 @@
       "titleKo": "첫 번째 창고!",
       "summaryKo": "",
       "translator": "google"
-    },
-    {
-      "id": "ig-DfKq4_oGV8k",
-      "kind": "news",
-      "lang": "en",
-      "title": "Petunia's Review: The ending is predictable, but the ride is still pretty great.",
-      "summary": "🎃 Happy Halloween!",
-      "link": "https://www.instagram.com/amoebasistersofficial/p/DfKq4_oGV8k/",
-      "source": "Instagram @amoebasistersofficial",
-      "category": "인기",
-      "publishedAt": "2026-10-31T00:00:00.000Z",
-      "likes": "461",
-      "thumb": "/social/ig/DfKq4_oGV8k.jpg",
-      "titleKo": "Petunia의 리뷰: 결말은 예측 가능하지만 승차감은 여전히 ​​꽤 훌륭합니다.",
-      "summaryKo": "🎃 해피 할로윈!",
-      "translator": "google",
-      "collectedAt": "2026-12-05T11:05:51.757Z"
     },
     {
       "id": "ig-Df2vUjYig0F",
@@ -382,7 +396,7 @@
       "source": "Instagram @cellpress",
       "category": "인기",
       "publishedAt": "2026-12-02T15:00:00.000Z",
-      "likes": "241",
+      "likes": "247",
       "thumb": "/social/ig/DgegH21D45K.jpg",
       "collectedAt": "2026-12-04T23:06:14.394Z",
       "titleKo": "인간 흉선은 새로운 면역 세포를 훈련시키기 위해 세포 의상을 입습니다👗👚 많은 어린이 TV 쇼에서 배우들은 의상을 입고…",
@@ -421,20 +435,6 @@
       "titleKo": "미국의 영구 일광 절약 시간제는 K~12 어린이를 더 큰 위험에 빠뜨릴 것이라고 보고서는 밝혔습니다.",
       "summaryKo": "2026년 7월, 미국 하원은 다음과 같은 법안을 통과시켰습니다.",
       "translator": "google",
-      "collectedAt": "2026-12-05T23:07:03.965Z"
-    },
-    {
-      "id": "ig-DghuhrdBDm-",
-      "kind": "video",
-      "lang": "ko",
-      "title": "코모도왕도마뱀 사람 잡아먹나요?",
-      "summary": "",
-      "link": "https://www.instagram.com/nie_korea/reel/DghuhrdBDm-/",
-      "source": "Instagram @nie_korea",
-      "category": "인기",
-      "publishedAt": "2026-12-04T15:00:00.000Z",
-      "likes": "86",
-      "thumb": "/social/ig/DghuhrdBDm-.jpg",
       "collectedAt": "2026-12-05T23:07:03.965Z"
     },
     {
@@ -487,6 +487,23 @@
     }
   ],
   "pool": [
+    {
+      "id": "ig-DgoOcQUywck",
+      "kind": "video",
+      "lang": "en",
+      "title": "Same Sisters, New Edition!",
+      "summary": "🎉 Only 30 days until our second edition drops!",
+      "link": "https://www.instagram.com/amoebasistersofficial/reel/DgoOcQUywck/",
+      "source": "Instagram @amoebasistersofficial",
+      "category": "인기",
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "likes": "1,660",
+      "thumb": "/social/ig/DgoOcQUywck.jpg",
+      "collectedAt": "2026-12-07T11:06:44.830Z",
+      "titleKo": "같은 자매, 새로운 버전!",
+      "summaryKo": "🎉 두 번째 에디션 출시까지 단 30일 남았습니다!",
+      "translator": "google"
+    },
     {
       "id": "ig-Df8bQb8mWZd",
       "kind": "news",
@@ -555,22 +572,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-De2C3kxmZk3",
-      "kind": "news",
-      "lang": "en",
-      "title": "Bringing back an oldie because this happens every ding dong Halloween, PETUNIA.",
-      "summary": "",
-      "link": "https://www.instagram.com/amoebasistersofficial/p/De2C3kxmZk3/",
-      "source": "Instagram @amoebasistersofficial",
-      "category": "인기",
-      "publishedAt": "2026-10-23T00:00:00.000Z",
-      "likes": "438",
-      "thumb": "/social/ig/De2C3kxmZk3.jpg",
-      "titleKo": "딩동 할로윈마다 이런 일이 일어나기 때문에 오래된 것을 다시 가져오는 것, PETUNIA.",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
       "id": "ig-DgegH21D45K",
       "kind": "news",
       "lang": "en",
@@ -580,7 +581,7 @@
       "source": "Instagram @cellpress",
       "category": "인기",
       "publishedAt": "2026-12-02T15:00:00.000Z",
-      "likes": "241",
+      "likes": "247",
       "thumb": "/social/ig/DgegH21D45K.jpg",
       "collectedAt": "2026-12-04T23:06:14.394Z",
       "titleKo": "인간 흉선은 새로운 면역 세포를 훈련시키기 위해 세포 의상을 입습니다👗👚 많은 어린이 TV 쇼에서 배우들은 의상을 입고…",
@@ -877,7 +878,7 @@
       "source": "Instagram @natgeoanimals",
       "category": "인기",
       "publishedAt": "2026-11-25T15:00:00.000Z",
-      "likes": "59K",
+      "likes": "60K",
       "thumb": "/social/ig/DgNnJ3Cimbw.jpg",
       "collectedAt": "2026-12-03T23:06:32.965Z",
       "titleKo": "그녀는 코코넛 문어일지도 모르지만 휴대용 은신처를 만들고 배고픈 것으로부터 자신을 보호하기 위해 마음대로 무엇이든 사용할 것입니다…",
@@ -914,7 +915,7 @@
       "likes": "30K",
       "thumb": "/social/ig/Df11dZBl-sY.jpg",
       "collectedAt": "2026-11-20T13:06:35.364Z",
-      "titleKo": "야생 동물은 사진을 찍기 위해 포즈를 취하지 않습니다. 따라서 이와 같은 순간을 포착하려면 재능과 인내심이 필요하며 정확한 시간에 올바른 장소에 있어야 합니다.",
+      "titleKo": "야생 동물은 사진을 찍기 위해 포즈를 취하지 않습니다. 따라서 이와 같은 순간을 포착하려면 재능과 인내심이 필요하며 정확한 위치에 있어야 합니다.",
       "summaryKo": "적절한 시간",
       "translator": "google"
     },
@@ -999,31 +1000,17 @@
       "translator": "google"
     },
     {
-      "id": "ig-DghuhrdBDm-",
-      "kind": "video",
+      "id": "ig-DgpFOGGv2r4",
+      "kind": "news",
       "lang": "ko",
-      "title": "코모도왕도마뱀 사람 잡아먹나요?",
-      "summary": "",
-      "link": "https://www.instagram.com/nie_korea/reel/DghuhrdBDm-/",
+      "title": "나무 사이를 자유롭게 활공하는 작은 동물, 혹시 하늘다람쥐를 아시나요?",
+      "summary": "🐿️🌳 멸종위기 야생생물 Ⅱ급 하늘다람쥐는 주로 나무구멍을 보금자리로 이용하는 야행성 포유류예요",
+      "link": "https://www.instagram.com/nie_korea/p/DgpFOGGv2r4/",
       "source": "Instagram @nie_korea",
       "category": "인기",
-      "publishedAt": "2026-12-04T15:00:00.000Z",
-      "likes": "86",
-      "thumb": "/social/ig/DghuhrdBDm-.jpg",
-      "collectedAt": "2026-12-05T23:07:03.965Z"
-    },
-    {
-      "id": "ig-DgfJsY0BKCK",
-      "kind": "video",
-      "lang": "ko",
-      "title": "여배우의 손에 💩을...😂",
-      "summary": "",
-      "link": "https://www.instagram.com/nie_korea/reel/DgfJsY0BKCK/",
-      "source": "Instagram @nie_korea",
-      "category": "인기",
-      "publishedAt": "2026-12-03T15:00:00.000Z",
-      "likes": "59",
-      "thumb": "/social/ig/DgfJsY0BKCK.jpg"
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "likes": "64",
+      "thumb": "/social/ig/DgpFOGGv2r4.jpg"
     },
     {
       "id": "ig-DghB-RHzvbt",
@@ -1054,6 +1041,20 @@
       "collectedAt": "2026-12-03T11:06:16.223Z"
     },
     {
+      "id": "ig-DgWR1CnPZ3i",
+      "kind": "news",
+      "lang": "ko",
+      "title": "🏆 제5회 시민참여 전국자연환경조사 사진 공모전 수상작 발표!",
+      "summary": "🎉 국립생태원이 선정한 놓치기 아까운 자연의 순간 6!",
+      "link": "https://www.instagram.com/nie_korea/p/DgWR1CnPZ3i/",
+      "source": "Instagram @nie_korea",
+      "category": "인기",
+      "publishedAt": "2026-11-28T15:00:00.000Z",
+      "likes": "1,007",
+      "thumb": "/social/ig/DgWR1CnPZ3i.jpg",
+      "collectedAt": "2026-12-07T11:06:44.830Z"
+    },
+    {
       "id": "ig-DgnIEpSGdBV",
       "kind": "video",
       "lang": "en",
@@ -1080,7 +1081,7 @@
       "source": "Instagram @kurzgesagt",
       "category": "인기",
       "publishedAt": "2026-12-04T15:00:00.000Z",
-      "likes": "993",
+      "likes": "1,039",
       "thumb": "/social/ig/DgkjYjyDLCN.jpg",
       "titleKo": "이것은 우리가 제공한 것 중 가장 내부적인 접근입니다. 새로운 Space 비디오 아트북으로 우리의 창작 과정을 엿보세요 ✨ 보여드리겠습니다…",
       "summaryKo": "어떻게…",
@@ -1112,7 +1113,7 @@
       "source": "Instagram @kurzgesagt",
       "category": "인기",
       "publishedAt": "2026-12-01T15:00:00.000Z",
-      "likes": "6,486",
+      "likes": "6,637",
       "thumb": "/social/ig/Dgc07qbjQpH.jpg",
       "collectedAt": "2026-12-04T23:06:14.394Z",
       "titleKo": "부드럽고 푸른 모습에도 불구하고 해왕성은 우리가 아는 가장 무섭고 신비한 행성 중 하나이며, 우리보다 훨씬 더 이상할 수도 있습니다.",
@@ -1366,22 +1367,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgawyXCPcuy",
-      "kind": "video",
-      "lang": "en",
-      "title": "Did you know that giving back is good for you?",
-      "summary": "Be happier this holiday season with science!",
-      "link": "https://www.instagram.com/asapscience/reel/DgawyXCPcuy/",
-      "source": "Instagram @asapscience",
-      "category": "인기",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
-      "likes": "294",
-      "thumb": "/social/ig/DgawyXCPcuy.jpg",
-      "titleKo": "기부하는 것이 당신에게 좋다는 것을 알고 계셨습니까?",
-      "summaryKo": "이번 연휴는 과학과 함께 더욱 행복해지세요!",
-      "translator": "google"
-    },
-    {
       "id": "ig-Df453mIhj1_",
       "kind": "video",
       "lang": "en",
@@ -1489,7 +1474,7 @@
       "source": "Instagram @bbcearth",
       "category": "인기",
       "publishedAt": "2026-12-04T15:00:00.000Z",
-      "likes": "5,447",
+      "likes": "5,734",
       "thumb": "/social/ig/DgkjSXEs3G6.jpg",
       "titleKo": "미지의 세계를 발견하는 예술 ✍️ 🐙 @factsandfineliners는 복잡한 일러스트레이션을 통해 바다의…",
       "summaryKo": "덜 알려진 문어: 아르고호(Argonaut)",
@@ -1570,7 +1555,7 @@
       "source": "Instagram @bbcearth",
       "category": "인기",
       "publishedAt": "2026-11-30T15:00:00.000Z",
-      "likes": "113K",
+      "likes": "114K",
       "thumb": "/social/ig/DgaQLyaiGxT.jpg",
       "collectedAt": "2026-12-01T23:06:30.937Z",
       "titleKo": "David Attenborough 경의 메시지 💌 최초의 Blue Planet이 탄생한 지 25년이 지난 지금, 우리는 바다에 대해 많은 것을 발견했지만…",
