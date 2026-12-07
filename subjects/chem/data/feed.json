@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-07T11:09:08.780Z",
+  "updatedAt": "2026-12-07T11:11:37.380Z",
   "items": [
+    {
+      "id": "c509dd1abf80",
+      "kind": "news",
+      "lang": "ko",
+      "title": "카이스트, 탄소 자원화·수소 생산 모두 가능한 다기능 세라믹 촉매 개발",
+      "summary": "KAIST 연구진이 이산화탄소(CO₂)를 산업용 화학원료로 전환하고, 물을 분해해 수소를 생산하는…",
+      "detail": "KAIST 연구진이 이산화탄소(CO₂)를 산업용 화학원료로 전환하고, 물을 분해해 수소를 생산하는 두 가지 기능을 하나의 촉매로 구현하는 데 성공했다. 온실가스를 유용한 자원으로 활용하면서 청정수소 생산까지 가능하게 하는 기술로, 탄소중립 산업공정의…",
+      "link": "https://www.energyprosumer.info/6914",
+      "source": "energyprosumer",
+      "category": "소재·에너지",
+      "publishedAt": "2026-12-06T14:48:00.000Z",
+      "collectedAt": "2026-12-07T11:11:37.380Z",
+      "thumb": null
+    },
     {
       "id": "bsky-3n433ni5prc2s",
       "kind": "news",
@@ -2456,20 +2470,6 @@
       "publishedAt": "2026-12-01T02:58:00.000Z",
       "collectedAt": "2026-12-01T11:09:07.434Z",
       "thumb": "/thumbs/48e4ed1e724b.jpg"
-    },
-    {
-      "id": "af489a2df957",
-      "kind": "news",
-      "lang": "ko",
-      "title": "카이스트 이강택 교수팀, 이산화탄소는 산업용 원료로·물은 수소로…두 가지 기능 갖춘 차세대 촉매 개발",
-      "summary": "KAIST 연구진이 산업 현장에서 배출되는 이산화탄소를 유용한 화학원료로 전환하고, 물을 분해해…",
-      "detail": "KAIST 연구진이 산업 현장에서 배출되는 이산화탄소를 유용한 화학원료로 전환하고, 물을 분해해 청정에너지 연료인 수소를 생산할 수 있는 차세대 촉매를 개발했다. 하나의 소재로 탄소 자원화와 수소 생산이라는 서로 다른 에너지 전환 반응을 수행할 수…",
-      "link": "https://www.lecturernews.com/news/articleView.html?idxno=214809",
-      "source": "한국강사신문",
-      "category": "소재·에너지",
-      "publishedAt": "2026-12-01T02:36:00.000Z",
-      "collectedAt": "2026-12-01T11:09:07.434Z",
-      "thumb": "/thumbs/af489a2df957.jpg"
     }
   ]
 }
