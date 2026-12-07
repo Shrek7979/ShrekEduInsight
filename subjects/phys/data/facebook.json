@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-07T11:15:32.636Z",
+  "updatedAt": "2026-12-07T23:15:48.224Z",
   "items": [
+    {
+      "id": "fb-53099710345e",
+      "kind": "news",
+      "lang": "en",
+      "title": "We live in an era where generative AI can help obtain results that were previously unattainable.",
+      "summary": "How should Physical Review Letters evolve?",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid0fcUNxsYZFCh1zVPkHGp3fWNqFLBgwhKgGmgJ3a1wEY56Krim6P9kP7287LnwRwjol",
+      "source": "Facebook American Physical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-07T18:15:26.684Z",
+      "thumb": "/social/fb/fb-53099710345e.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-07T23:15:48.224Z",
+      "titleKo": "우리는 생성 AI가 이전에 달성할 수 없었던 결과를 얻는 데 도움을 줄 수 있는 시대에 살고 있습니다.",
+      "summaryKo": "실제 검토 편지는 어떻게 발전해야 합니까?",
+      "translator": "google"
+    },
     {
       "id": "fb-414e04f7ae7a",
       "kind": "news",
@@ -611,23 +628,6 @@
       "collectedAt": "2026-11-09T11:27:24.898Z",
       "titleKo": "1895년 OTD, 빌헬름 뢴트겐(Wilhelm Röntgen)이 엑스레이를 발견했습니다.",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-1203103ac346",
-      "kind": "news",
-      "lang": "en",
-      "title": "Marie Curie (1867), Lise Meitner (1878), and C.V. Raman (1888) were all born on Nov.",
-      "summary": "7",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid0wHJWgyeKCAk2HPK5AWiNSBa8wSkCqMHhmaRq9wXQMp6xakc7LKSPG7gfiwPt55DDl",
-      "source": "Facebook American Physical Society",
-      "category": "인기",
-      "publishedAt": "2026-11-07T16:24:29.048Z",
-      "thumb": "/social/fb/fb-1203103ac346.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-07T22:24:58.366Z",
-      "titleKo": "마리 퀴리(1867), 리즈 마이트너(1878), C.V. 라만(Raman, 1888)은 모두 11월 1일에 태어났다.",
-      "summaryKo": "7",
       "translator": "google"
     }
   ]

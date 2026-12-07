@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T23:09:08.725Z",
+  "updatedAt": "2026-12-07T23:11:39.736Z",
   "items": [
+    {
+      "id": "63a1f6347b00",
+      "kind": "video",
+      "lang": "en",
+      "title": "Super powerful laser gun vs grass",
+      "summary": "Allen Pan has tasked us to see how well our ridiculous…",
+      "detail": "Allen Pan has tasked us to see how well our ridiculous and super powerful laser gun can cut grass.",
+      "link": "https://www.youtube.com/shorts/ni7l4DzbFcQ",
+      "source": "NileBlue",
+      "image": "https://i3.ytimg.com/vi/ni7l4DzbFcQ/hqdefault.jpg",
+      "views": 1106620,
+      "category": "인기",
+      "publishedAt": "2026-11-05T17:22:17.000Z",
+      "collectedAt": "2026-12-07T23:11:39.736Z",
+      "titleKo": "초강력 레이저 총 대 잔디",
+      "summaryKo": "Allen Pan은 우리의 말도 안되는 일이 얼마나 잘되는지 확인하도록 임무를 부여했습니다",
+      "translator": "google",
+      "detailKo": "Allen Pan은 우리의 우스꽝스럽고 강력한 레이저 총이 잔디를 얼마나 잘 자를 수 있는지 알아보는 임무를 맡았습니다.",
+      "thumb": "/thumbs/63a1f6347b00.jpg"
+    },
     {
       "id": "33a5dfbb3f89",
       "kind": "news",
@@ -2470,24 +2490,6 @@
       "translator": "google",
       "detailKo": "Chem과의 인터뷰에서 화학 및 에너지 분야 Philip Wong Wilson Wong 교수인 Vivian Wing-Wah Yam 교수는 다음에 대한 조언을 공유합니다.",
       "thumb": "/thumbs/415df024fdcf.png"
-    },
-    {
-      "id": "e791c30246d2",
-      "kind": "news",
-      "lang": "en",
-      "title": "Chem at 10: Omar M. Yaghi",
-      "summary": "In an interview with Chem, Prof",
-      "detail": "In an interview with Chem, Prof. Omar Yaghi, the Xinghua Distinguished Chair Professor at Tsinghua University, talks about his passion for…",
-      "link": "https://www.cell.com/chem/fulltext/S2451-9294(26)00403-1?rss=yes",
-      "source": "Chem (Cell Press)",
-      "category": "연구",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "collectedAt": "2026-12-01T11:13:15.170Z",
-      "titleKo": "Chem at 10: Omar M. Yaghi",
-      "summaryKo": "Chem 교수와의 인터뷰에서",
-      "translator": "google",
-      "detailKo": "Chem과의 인터뷰에서 Tsinghua University의 Xinghua 석좌교수인 Omar Yaghi 교수는…",
-      "thumb": "/thumbs/e791c30246d2.png"
     }
   ]
 }
