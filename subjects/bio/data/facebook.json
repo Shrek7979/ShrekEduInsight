@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-07T23:16:54.708Z",
+  "updatedAt": "2026-12-08T11:19:34.102Z",
   "items": [
+    {
+      "id": "fb-1254a82e4b16",
+      "kind": "news",
+      "lang": "en",
+      "title": "Organelle dysfunction is a central feature of neurodegenerative diseases.",
+      "summary": "",
+      "link": "https://www.facebook.com/asbmb/posts/pfbid0BNYH6VfoQ6SaG94Boapg2gpMzdQy5BD3eJzcXbJjhntUiDUrvv3g7MuRv8sMXqBRl",
+      "source": "Facebook ASBMB",
+      "category": "인기",
+      "publishedAt": "2026-12-08T00:19:03.343Z",
+      "thumb": "/social/fb/fb-1254a82e4b16.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-08T11:19:34.102Z",
+      "titleKo": "소기관 기능 장애는 신경퇴행성 질환의 핵심 특징입니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-fafa1065d75f",
       "kind": "video",
@@ -15,6 +32,23 @@
       "refs": [],
       "collectedAt": "2026-12-07T23:16:54.708Z",
       "titleKo": "지구상에서 가장 거친 바다에서 100마리 이상의 고래로 둘러싸여 있습니다 T",
+      "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "fb-8b93dcbadd4f",
+      "kind": "news",
+      "lang": "en",
+      "title": "How much does our environment shape not just our own health, but the generations that follow?",
+      "summary": "",
+      "link": "https://www.facebook.com/elifesciences/posts/pfbid0FRLkgzi9Z9icuNKW8VHGexHXczktmxpQ68Ucm826rAXnzX7Spy5ySfh572s3FBKel",
+      "source": "Facebook eLife",
+      "category": "인기",
+      "publishedAt": "2026-12-07T16:18:41.925Z",
+      "thumb": "/social/fb/fb-8b93dcbadd4f.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-08T11:19:34.102Z",
+      "titleKo": "우리의 환경은 우리 자신뿐만 아니라 다음 세대의 건강에도 얼마나 영향을 미치나요?",
       "summaryKo": "",
       "translator": "google"
     },

@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-08T11:09:29.957Z",
+  "updatedAt": "2026-12-08T11:13:16.053Z",
   "items": [
+    {
+      "id": "c53e569342bc",
+      "kind": "video",
+      "lang": "en",
+      "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=zqzk43bSdDI",
+      "source": "3Blue1Brown",
+      "image": "https://i3.ytimg.com/vi/zqzk43bSdDI/hqdefault.jpg",
+      "views": 3941755,
+      "category": "인기",
+      "publishedAt": "2026-11-22T02:02:12.000Z",
+      "collectedAt": "2026-12-08T11:13:16.053Z",
+      "titleKo": "우리는 “AI가 리만 가설을 풀면 어떨까요?”라고 질문해 왔습니다.",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/c53e569342bc.jpg"
+    },
     {
       "id": "84fd8ddf3e7e",
       "kind": "news",
@@ -49,7 +68,7 @@
       "summaryKo": "OpenAI가 지난 9월 자율주행을 발표했을 때…",
       "translator": "google",
       "detailKo": "OpenAI가 9월에 자율 인공 지능 에이전트가 수십 년 전의 교착 상태를 깨뜨렸다고 발표했을 때…",
-      "thumb": "/thumbs/3556a7f0d32f.png"
+      "thumb": "/thumbs/3556a7f0d32f.jpg"
     },
     {
       "id": "4c5c004b2bfa",
@@ -141,7 +160,7 @@
       "summaryKo": "속성(Ωπ)은 정확한 관계를 식별합니다",
       "translator": "google",
       "detailKo": "속성(Ωπ)은 운영자의 표준 스펙트럼과 상위 반프레드홀름 간의 차이 등 정확한 관계를 식별합니다.",
-      "thumb": "/thumbs/6654141a8382.png"
+      "thumb": "/thumbs/6654141a8382.jpg"
     },
     {
       "id": "ad8fa5ea0905",
@@ -200,7 +219,7 @@
       "category": "AI·에듀테크",
       "publishedAt": "2026-12-07T18:05:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/50c92f227c21.png"
+      "thumb": null
     },
     {
       "id": "bd1f0375eb14",
@@ -215,7 +234,7 @@
       "category": "연구",
       "publishedAt": "2026-12-07T17:28:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/bd1f0375eb14.webp"
+      "thumb": "/thumbs/bd1f0375eb14.jpg"
     },
     {
       "id": "0104174fde59",
@@ -302,7 +321,7 @@
       "link": "https://www.youtube.com/watch?v=EP8aPpTvyuQ",
       "source": "Ray 수학",
       "image": "https://i2.ytimg.com/vi/EP8aPpTvyuQ/hqdefault.jpg",
-      "views": 67530,
+      "views": 67549,
       "category": "인기",
       "publishedAt": "2026-12-05T03:00:19.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
@@ -321,7 +340,7 @@
       "category": "수업",
       "publishedAt": "2026-12-04T10:20:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/81124358326e.png"
+      "thumb": "/thumbs/81124358326e.jpg"
     },
     {
       "id": "16ce66cdde64",
@@ -578,7 +597,7 @@
       "link": "https://www.youtube.com/watch?v=PjGlt3y-Nco",
       "source": "Numberphile",
       "image": "https://i1.ytimg.com/vi/PjGlt3y-Nco/hqdefault.jpg",
-      "views": 2046253,
+      "views": 2046210,
       "category": "인기",
       "publishedAt": "2026-11-23T17:06:53.000Z",
       "collectedAt": "2026-12-07T23:09:08.820Z",
@@ -598,7 +617,7 @@
       "link": "https://www.youtube.com/shorts/a-n_KSVC2ec",
       "source": "MrGee Math",
       "image": "https://i2.ytimg.com/vi/a-n_KSVC2ec/hqdefault.jpg",
-      "views": 1197783,
+      "views": 1197789,
       "category": "인기",
       "publishedAt": "2026-11-19T21:04:21.000Z",
       "collectedAt": "2026-12-07T23:09:08.820Z",
@@ -617,7 +636,7 @@
       "link": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
       "source": "3Blue1Brown",
       "image": "https://i2.ytimg.com/vi/qbsb9DpdZ6s/hqdefault.jpg",
-      "views": 1913087,
+      "views": 1913112,
       "category": "인기",
       "publishedAt": "2026-11-17T16:43:16.000Z",
       "collectedAt": "2026-12-07T23:09:08.820Z",
@@ -975,7 +994,7 @@
       "link": "https://www.youtube.com/watch?v=P7P0f83aXIM",
       "source": "TabletClass Math",
       "image": "https://i1.ytimg.com/vi/P7P0f83aXIM/hqdefault.jpg",
-      "views": 179632,
+      "views": 179693,
       "category": "인기",
       "publishedAt": "2026-12-02T22:14:51.000Z",
       "collectedAt": "2026-12-06T23:08:42.630Z",
@@ -1011,7 +1030,7 @@
       "link": "https://www.youtube.com/watch?v=RqWhvhod20U",
       "source": "bprp math basics",
       "image": "https://i3.ytimg.com/vi/RqWhvhod20U/hqdefault.jpg",
-      "views": 36015,
+      "views": 36011,
       "category": "문제·증명",
       "publishedAt": "2026-11-17T13:00:11.000Z",
       "collectedAt": "2026-12-06T23:08:42.630Z",
@@ -1262,7 +1281,7 @@
       "link": "https://www.youtube.com/watch?v=4D_6ihECQEg",
       "source": "수학하는 땅우",
       "image": "https://i1.ytimg.com/vi/4D_6ihECQEg/hqdefault.jpg",
-      "views": 582021,
+      "views": 582054,
       "category": "인기",
       "publishedAt": "2026-11-12T13:30:30.000Z",
       "collectedAt": "2026-12-06T11:08:29.756Z",
@@ -1303,7 +1322,7 @@
       "summaryKo": "올해 채용: 위원회의 조언과 변화,…",
       "translator": "google",
       "detailKo": "올해 채용: 위원회의 조언 및 변경 사항, Proofs and Prompts Coalition Letter: Restore the Office of Technology…",
-      "thumb": "/thumbs/8fce6affe5cb.jpg"
+      "thumb": "/thumbs/8fce6affe5cb.png"
     },
     {
       "id": "f1417545f6ba",
@@ -1515,7 +1534,7 @@
       "link": "https://www.youtube.com/shorts/g8PCG1ZZqKg",
       "source": "조조쌤수학 JoJo Math",
       "image": "https://i4.ytimg.com/vi/g8PCG1ZZqKg/hqdefault.jpg",
-      "views": 152790,
+      "views": 152809,
       "category": "문제·증명",
       "publishedAt": "2026-11-29T11:30:19.000Z",
       "collectedAt": "2026-12-05T11:08:05.951Z",
@@ -1577,7 +1596,7 @@
       "summaryKo": "수학자 알레산드로 마술로(Alessandro Masullo)는 10년 넘게…",
       "translator": "google",
       "detailKo": "10년 넘게 수학자 알레산드로 마술로(Alessandro Masullo)는 유명한 이론인 리만 가설의 일반화를 증명하는 데 전념했습니다.",
-      "thumb": "/thumbs/49268e0c0819.png"
+      "thumb": "/thumbs/49268e0c0819.jpg"
     },
     {
       "id": "cf9581600305",
@@ -1731,7 +1750,7 @@
       "link": "https://www.youtube.com/watch?v=_YFGnQJxDKQ",
       "source": "달콤수학Dalcom",
       "image": "https://i4.ytimg.com/vi/_YFGnQJxDKQ/hqdefault.jpg",
-      "views": 95101,
+      "views": 95103,
       "category": "인기",
       "publishedAt": "2026-11-20T11:40:36.000Z",
       "collectedAt": "2026-12-04T23:08:39.617Z",
@@ -1930,7 +1949,7 @@
       "link": "https://www.youtube.com/shorts/a3j1GXmAgR4",
       "source": "MrGee Math",
       "image": "https://i2.ytimg.com/vi/a3j1GXmAgR4/hqdefault.jpg",
-      "views": 1569816,
+      "views": 1569857,
       "category": "인기",
       "publishedAt": "2026-11-17T14:38:49.000Z",
       "collectedAt": "2026-12-03T23:08:48.433Z",
@@ -2088,7 +2107,7 @@
       "link": "https://www.youtube.com/watch?v=225xAY1GU8w",
       "source": "The Math Sorcerer",
       "image": "https://i3.ytimg.com/vi/225xAY1GU8w/hqdefault.jpg",
-      "views": 281669,
+      "views": 281672,
       "category": "인기",
       "publishedAt": "2026-12-02T22:13:55.000Z",
       "collectedAt": "2026-12-03T11:08:25.642Z",
@@ -2243,7 +2262,7 @@
       "link": "https://www.youtube.com/watch?v=wDtjP4OeMMs",
       "source": "MindYourDecisions",
       "image": "https://i4.ytimg.com/vi/wDtjP4OeMMs/hqdefault.jpg",
-      "views": 118588,
+      "views": 118584,
       "category": "문제·증명",
       "publishedAt": "2026-11-19T21:32:08.000Z",
       "collectedAt": "2026-12-02T23:09:07.113Z",
@@ -2340,7 +2359,7 @@
       "link": "https://www.youtube.com/watch?v=E32_98a1M4k",
       "source": "수능 수학은 이동준",
       "image": "https://i2.ytimg.com/vi/E32_98a1M4k/hqdefault.jpg",
-      "views": 107591,
+      "views": 107592,
       "category": "인기",
       "publishedAt": "2026-11-25T14:58:00.000Z",
       "collectedAt": "2026-12-02T11:07:47.902Z",
@@ -2406,25 +2425,6 @@
       "publishedAt": "2026-11-30T22:58:00.000Z",
       "collectedAt": "2026-12-01T23:11:04.378Z",
       "thumb": "/thumbs/43300763d46a.png"
-    },
-    {
-      "id": "6c0fcb59ec79",
-      "kind": "news",
-      "lang": "en",
-      "title": "How M.C. Escher’s Art Creates Bizarre Mathematical Worlds",
-      "summary": "The artist had no formal math education, yet as a new…",
-      "detail": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration…",
-      "link": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
-      "source": "Quanta Magazine",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2042/11/ImageGallery_EscherMath-crSEENOTES-Default.webp",
-      "category": "해외",
-      "publishedAt": "2026-11-18T15:51:40.000Z",
-      "collectedAt": "2026-12-01T23:11:04.378Z",
-      "titleKo": "어떻게 M.C. Escher의 예술은 기괴한 수학 세계를 창조합니다",
-      "summaryKo": "작가는 정규 수학 교육을 받은 적이 없지만, 신입생으로서…",
-      "translator": "google",
-      "detailKo": "작가는 정규 수학 교육을 받은 적이 없지만 새로운 전시회에서 알 수 있듯이 그의 작품에서 드러난 통찰력은 지속적인 영감이 되었습니다…",
-      "thumb": "/thumbs/6c0fcb59ec79.webp"
     }
   ]
 }

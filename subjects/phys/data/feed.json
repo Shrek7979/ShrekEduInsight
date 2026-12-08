@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-08T11:09:29.945Z",
+  "updatedAt": "2026-12-08T11:13:16.142Z",
   "items": [
+    {
+      "id": "113065b23f13",
+      "kind": "news",
+      "lang": "ko",
+      "title": "기보, 연말 사회공헌주간 운영…과학교육·전통시장 소비 지원",
+      "summary": "장애인 가정 100세대 김장김치 지원·청년예술가 저작권료 지급 기술보증기금(기보)이 연말을 맞아…",
+      "detail": "장애인 가정 100세대 김장김치 지원·청년예술가 저작권료 지급 기술보증기금(기보)이 연말을 맞아 지역 유관기관과 함께 과학교육 기부와 전통시장 소비 촉진, 청년예술가 후원 등 사회공헌활동을 진행한다. 기보는 7일부터 11일까지를 ‘기보…",
+      "link": "https://www.msn.com/ko-kr/news/other/%EA%B8%B0%EB%B3%B4-%EC%97%B0%EB%A7%90-%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%EC%A3%BC%EA%B0%84-%EC%9A%B4%EC%98%81-%EA%B3%BC%ED%95%99%EA%B5%90%EC%9C%A1-%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5-%EC%86%8C%EB%B9%84-%EC%A7%80%EC%9B%90/ar-AA2j4bbH",
+      "source": "이투데이",
+      "image": "http://www.bing.com/th?id=ONUT.rmz_j4P-QElTFqgh6O-5Ew&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-07T15:47:24.000Z",
+      "collectedAt": "2026-12-08T11:13:16.142Z",
+      "thumb": "/thumbs/113065b23f13.jpg"
+    },
+    {
+      "id": "6f5a1a69b261",
+      "kind": "news",
+      "lang": "ko",
+      "title": "강원 박가람·강도경·박진선 교사 '올해의 과학교사상' 수상",
+      "summary": "'2026년 올해의 과학교사상'에 도내 초·중등 과학교사 3명이 선정됐다",
+      "detail": "'2026년 올해의 과학교사상'에 도내 초·중등 과학교사 3명이 선정됐다. 7일 강원도교육청에 따르면 지난 1일 과학기술정보통신부 주최로 열린 2026년 올해의 과학교사상에 도내에서 박가람(비두초) 교사, 강도경(장성여고) 교사, 박진선(동해삼육고)…",
+      "link": "https://www.nocutnews.co.kr/news/6617832",
+      "source": "노컷뉴스",
+      "category": "교육",
+      "publishedAt": "2026-12-07T04:50:00.000Z",
+      "collectedAt": "2026-12-08T11:13:16.142Z",
+      "thumb": "/thumbs/6f5a1a69b261.jpg"
+    },
+    {
+      "id": "bsky-3n3olssiswc2b",
+      "kind": "news",
+      "lang": "en",
+      "title": "We are hiring!",
+      "summary": "We are looking for someone with expertise in quantum…",
+      "link": "https://bsky.app/profile/natphys.nature.com/post/3n3olssiswc2b",
+      "source": "Bluesky Nature Physics",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jghqhqnjl2z2n6ad4qpffxba/bafkreibcll5qpxeebua6r7yyruuwqnjc62d7xbb5kiq5cjwtzejv5bdys4",
+      "likes": "3",
+      "category": "인기",
+      "publishedAt": "2026-12-02T10:52:47.493Z",
+      "collectedAt": "2026-12-08T11:13:16.142Z",
+      "titleKo": "우리는 채용 중입니다!",
+      "summaryKo": "양자 관련 전문 지식을 갖춘 분을 찾고 있습니다…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n3olssiswc2b.png"
+    },
     {
       "id": "bsky-3n45pisrgsk2p",
       "kind": "news",
@@ -1021,7 +1068,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-11-30T05:39:00.000Z",
       "collectedAt": "2026-12-05T11:10:06.758Z",
-      "thumb": "/thumbs/aff31140e312.jpg"
+      "thumb": "/thumbs/aff31140e312.png"
     },
     {
       "id": "7d7809160ea3",
@@ -1748,7 +1795,7 @@
       "category": "교육",
       "publishedAt": "2026-12-02T19:13:00.000Z",
       "collectedAt": "2026-12-03T11:11:04.290Z",
-      "thumb": "/thumbs/13d4b57beb3d.jpg"
+      "thumb": "/thumbs/13d4b57beb3d.png"
     },
     {
       "id": "e865067bbac4",
@@ -2418,56 +2465,6 @@
       "publishedAt": "2026-12-01T17:43:00.000Z",
       "collectedAt": "2026-12-02T11:10:33.121Z",
       "thumb": "/thumbs/e38b329ede5f.jpg"
-    },
-    {
-      "id": "21a4cf07ca5f",
-      "kind": "news",
-      "lang": "en",
-      "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
-      "summary": "Positrons are the antimatter counterpart of an electron",
-      "detail": "Positrons are the antimatter counterpart of an electron. Physicists trapped a positron and cooled it to temperatures near absolute zero.…",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-11-25T10:06:22.000Z",
-      "collectedAt": "2026-12-02T11:10:33.121Z",
-      "titleKo": "물리학자들은 우주가 존재하는 이유를 설명할 수 있는 획기적인 방법으로 반물질을 가두었습니다.",
-      "summaryKo": "양전자는 전자의 반물질 대응물이다",
-      "translator": "google",
-      "detailKo": "양전자는 전자의 반물질 대응물입니다. 물리학자들은 양전자를 가두어 절대 영도에 가까운 온도로 냉각시켰습니다.…",
-      "thumb": "/thumbs/21a4cf07ca5f.webp"
-    },
-    {
-      "id": "1ad7569208c6",
-      "kind": "video",
-      "lang": "ko",
-      "title": "스포츠카 디자인의 일반 승용차는 왜 안 만들까?",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=QVV3KupUU98",
-      "source": "사물궁이 잡학지식",
-      "image": "https://i2.ytimg.com/vi/QVV3KupUU98/hqdefault.jpg",
-      "views": 409816,
-      "category": "인기",
-      "publishedAt": "2026-11-13T09:30:20.000Z",
-      "collectedAt": "2026-12-02T11:10:33.121Z",
-      "summaryKo": "",
-      "thumb": "/thumbs/1ad7569208c6.jpg"
-    },
-    {
-      "id": "10674bbb14b4",
-      "kind": "video",
-      "lang": "ko",
-      "title": "생닭을 왜 물에 씻으면 안 될까?",
-      "summary": "스푸트니크로부터 원고를 제공 받아 제작된 영상입니다",
-      "link": "https://www.youtube.com/shorts/Iaj8L3uaeMQ",
-      "source": "사물궁이 잡학지식",
-      "image": "https://i2.ytimg.com/vi/Iaj8L3uaeMQ/hqdefault.jpg",
-      "views": 450041,
-      "category": "인기",
-      "publishedAt": "2026-11-10T09:06:01.000Z",
-      "collectedAt": "2026-12-02T11:10:33.121Z",
-      "thumb": "/thumbs/10674bbb14b4.jpg"
     }
   ]
 }

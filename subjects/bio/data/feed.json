@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-08T11:09:29.866Z",
+  "updatedAt": "2026-12-08T11:13:16.081Z",
   "items": [
+    {
+      "id": "113065b23f13",
+      "kind": "news",
+      "lang": "ko",
+      "title": "기보, 연말 사회공헌주간 운영…과학교육·전통시장 소비 지원",
+      "summary": "장애인 가정 100세대 김장김치 지원·청년예술가 저작권료 지급 기술보증기금(기보)이 연말을 맞아…",
+      "detail": "장애인 가정 100세대 김장김치 지원·청년예술가 저작권료 지급 기술보증기금(기보)이 연말을 맞아 지역 유관기관과 함께 과학교육 기부와 전통시장 소비 촉진, 청년예술가 후원 등 사회공헌활동을 진행한다. 기보는 7일부터 11일까지를 ‘기보…",
+      "link": "https://www.msn.com/ko-kr/news/other/%EA%B8%B0%EB%B3%B4-%EC%97%B0%EB%A7%90-%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%EC%A3%BC%EA%B0%84-%EC%9A%B4%EC%98%81-%EA%B3%BC%ED%95%99%EA%B5%90%EC%9C%A1-%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5-%EC%86%8C%EB%B9%84-%EC%A7%80%EC%9B%90/ar-AA2j4bbH",
+      "source": "이투데이",
+      "image": "http://www.bing.com/th?id=ONUT.rmz_j4P-QElTFqgh6O-5Ew&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-07T15:47:24.000Z",
+      "collectedAt": "2026-12-08T11:13:16.081Z",
+      "thumb": "/thumbs/113065b23f13.jpg"
+    },
     {
       "id": "bsky-3n45p3uumtq27",
       "kind": "news",
@@ -173,7 +188,7 @@
       "summaryKo": "4분의 1세기에 해당하는 멸종 위험…",
       "translator": "google",
       "detailKo": "25년 동안의 멸종 위험 평가를 통해 전 세계 산호초에 대한 위협이 증가하고 있음이 밝혀졌으며 이에 대한 자극이 두 배로 증가했습니다.",
-      "thumb": "/thumbs/3bcf746e8e22.jpg"
+      "thumb": "/thumbs/3bcf746e8e22.png"
     },
     {
       "id": "251721f89080",
@@ -473,7 +488,7 @@
       "summaryKo": "면역 분자는 치명적인 화합물로부터 쥐를 보호합니다…",
       "translator": "google",
       "detailKo": "면역 분자는 일부 종의 코브라와 맘바가 만들어내는 치명적인 화합물로부터 쥐를 보호합니다.",
-      "thumb": "/thumbs/6780196110db.jpg"
+      "thumb": "/thumbs/6780196110db.png"
     },
     {
       "id": "739a6b2593ef",
@@ -489,7 +504,7 @@
       "titleKo": "Cracked — 연구자들이 달걀 껍질의 역설을 해결하다",
       "summaryKo": "튼튼하지만 깨지기 쉬운 새알이 자신의 비밀을 털어놓는다",
       "translator": "google",
-      "thumb": "/thumbs/739a6b2593ef.jpg"
+      "thumb": "/thumbs/739a6b2593ef.png"
     },
     {
       "id": "53ccb2b209da",
@@ -507,7 +522,7 @@
       "summaryKo": "Mohammed Khallaf는 Nature's 10의 일부입니다",
       "translator": "google",
       "detailKo": "모하메드 칼라프(Mohammed Khallaf)는 2026년 과학을 이끈 인물 목록인 네이처(Nature)의 10인 중 일부입니다.",
-      "thumb": "/thumbs/53ccb2b209da.jpg"
+      "thumb": "/thumbs/53ccb2b209da.png"
     },
     {
       "id": "58d7e016c4d7",
@@ -616,7 +631,7 @@
       "summaryKo": "맞춤형 흑색종 백신의 놀라운 결과…",
       "translator": "google",
       "detailKo": "맞춤형 흑색종 백신의 놀라운 결과는 암 치료의 새로운 시대를 알리는 신호일 수 있습니다. 하지만 암백신은 개발되어야 하는데...",
-      "thumb": "/thumbs/9b70e90c0427.jpg"
+      "thumb": "/thumbs/9b70e90c0427.png"
     },
     {
       "id": "bc6d840a34dd",
@@ -1340,7 +1355,7 @@
       "titleKo": "'흥미진진한 시대': 심부전 줄기세포 치료 가능성 입증",
       "summaryKo": "손상된 심장을 위한 공학적 조직 개발 경쟁…",
       "translator": "google",
-      "thumb": "/thumbs/4104f631d512.jpg"
+      "thumb": "/thumbs/4104f631d512.png"
     },
     {
       "id": "3985fbb348a7",
@@ -1792,7 +1807,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-03T18:20:00.000Z",
       "collectedAt": "2026-12-04T11:08:43.986Z",
-      "thumb": "/thumbs/ca822e698caa.png"
+      "thumb": "/thumbs/ca822e698caa.jpg"
     },
     {
       "id": "c200c70db8a6",
@@ -2206,7 +2221,7 @@
       "summaryKo": "이달의 가장 날카로운 과학 사진이 선정되었습니다",
       "translator": "google",
       "detailKo": "네이처 사진팀이 선정한 이달의 가장 선명한 과학 사진.",
-      "thumb": "/thumbs/bb59d0c67ce8.jpg"
+      "thumb": "/thumbs/bb59d0c67ce8.png"
     },
     {
       "id": "86b795de7ff1",
@@ -2378,21 +2393,6 @@
       "publishedAt": "2026-12-02T20:00:05.000Z",
       "collectedAt": "2026-12-03T11:08:25.624Z",
       "thumb": "/thumbs/957c0fb4c56c.png"
-    },
-    {
-      "id": "96e73844ebdd",
-      "kind": "news",
-      "lang": "ko",
-      "title": "“저산소 암 조직만 골라 면역 깨운다”…고려대 배준범 부교수 연구팀, 고형암 겨냥 새 ‘세포치료제’ 개발",
-      "summary": "면역항암제는 국내 투여 환자가 2017년부터 2022년 사이 약 13배 늘 정도로 빠르게…",
-      "detail": "면역항암제는 국내 투여 환자가 2017년부터 2022년 사이 약 13배 늘 정도로 빠르게 확산했지만, 단독 투여 시 치료 반응률은 약 20%에 그친다. 암을 공격하던 면역세포(T세포)가 장기전 끝에 지치는 ‘T세포 탈진’이 주요 원인으로 꼽히는…",
-      "link": "http://www.popcornnews.net/news/articleView.html?idxno=142674",
-      "source": "팝콘뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.Zpv4YhBPsZD5PZVGPhHq-A&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-02T20:00:00.000Z",
-      "collectedAt": "2026-12-03T11:08:25.624Z",
-      "thumb": "/thumbs/96e73844ebdd.jpg"
     }
   ]
 }
