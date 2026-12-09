@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-08T11:18:26.408Z",
+  "updatedAt": "2026-12-09T00:05:06.578Z",
   "items": [
+    {
+      "id": "fb-c7c0b245bf73",
+      "kind": "news",
+      "lang": "en",
+      "title": "We're thrilled to award Marvin Cohen the APS Medal for Exceptional Achievement in Research.",
+      "summary": "His computational methods changed how physicists…",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid021EzJ8vJ9LXpNtxfHUQEgjJJA2Hs6sZwZSSe5mCcGe51dVQ4Zi2vhRDVrsWUMJ2TEl",
+      "source": "Facebook American Physical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-08T22:04:45.926Z",
+      "thumb": "/social/fb/fb-c7c0b245bf73.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-09T00:05:06.578Z",
+      "titleKo": "Marvin Cohen에게 뛰어난 연구 성과로 APS 메달을 수여하게 되어 매우 기쁩니다.",
+      "summaryKo": "그의 계산 방법은 물리학자들의 방식을 변화시켰습니다.",
+      "translator": "google"
+    },
+    {
+      "id": "fb-c476e443cfcb",
+      "kind": "news",
+      "lang": "en",
+      "title": "Andrew Robinson reviews David Dunmur's biography of Frederick Lindemann, exploring the science and politics behind one of the most dramatic…",
+      "summary": "periods of Europe's history",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid0xAKZsMYrXNfkrCFWT7q36NdarrdSTae5Sgkh4CrZbXE1Hu5MnAKYvWx4hT6ST8TCl",
+      "source": "Facebook Physics World",
+      "category": "인기",
+      "publishedAt": "2026-12-08T17:04:33.066Z",
+      "thumb": "/social/fb/fb-c476e443cfcb.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-09T00:05:06.578Z",
+      "titleKo": "Andrew Robinson은 David Dunmur의 Frederick Lindemann 전기를 검토하여 가장 극적인 사건 뒤에 숨은 과학과 정치를 탐구합니다.",
+      "summaryKo": "유럽 ​​역사의 시대",
+      "translator": "google"
+    },
     {
       "id": "fb-ef79b7bace29",
       "kind": "news",
@@ -628,23 +662,6 @@
       "collectedAt": "2026-11-09T11:27:24.898Z",
       "titleKo": "이것이 무엇인지 추측할 수 있나요?",
       "summaryKo": "힌트: 중성미자를 연구하는 실험과 연결되어 있습니다.",
-      "translator": "google"
-    },
-    {
-      "id": "fb-b95440410412",
-      "kind": "news",
-      "lang": "en",
-      "title": "OTD in 1895, Wilhelm Röntgen discovered X-rays.",
-      "summary": "",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid02JYqAuM1py5aJiLSKeSSBrRN4GhCJ7jqYuArBFw6ZbUoWYB6sRS8mHbvenD6jWhLJl",
-      "source": "Facebook American Physical Society",
-      "category": "인기",
-      "publishedAt": "2026-11-08T16:26:53.525Z",
-      "thumb": "/social/fb/fb-b95440410412.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-09T11:27:24.898Z",
-      "titleKo": "1895년 OTD, 빌헬름 뢴트겐(Wilhelm Röntgen)이 엑스레이를 발견했습니다.",
-      "summaryKo": "",
       "translator": "google"
     }
   ]

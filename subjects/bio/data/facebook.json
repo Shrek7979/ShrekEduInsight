@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-08T11:19:34.102Z",
+  "updatedAt": "2026-12-09T00:05:56.773Z",
   "items": [
+    {
+      "id": "fb-700efae5cb81",
+      "kind": "news",
+      "lang": "en",
+      "title": "Putting the finishing touches on your ASBMB 2027 abstract?",
+      "summary": "",
+      "link": "https://www.facebook.com/asbmb/posts/pfbid0acxUaqP7yZMZNZERK6jZ9QJ2viaE6tFC6Cv2PdD17vVuiJD1TJ6Jhw2jJeLQ9R2ql",
+      "source": "Facebook ASBMB",
+      "category": "인기",
+      "publishedAt": "2026-12-08T22:05:24.676Z",
+      "thumb": "/social/fb/fb-700efae5cb81.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-09T00:05:56.773Z",
+      "titleKo": "ASBMB 2027 초록을 마무리하고 계신가요?",
+      "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "fb-6ee0788940f6",
+      "kind": "news",
+      "lang": "en",
+      "title": "e Neuro: Comparing 3 stimulation protocols in the same inhibitory neurons in mouse visual cortex, Yang found relationships among individual…",
+      "summary": "cells changed substantially,",
+      "link": "https://www.facebook.com/societyforneuroscience/posts/pfbid02Aa8DNNeXFKpgQ6XdRzsQCMLw5YVaqtU1JntWqm1KyxyjswnnUSsT35XaoAYjG6Shl",
+      "source": "Facebook Society for Neuroscience",
+      "category": "인기",
+      "publishedAt": "2026-12-08T21:05:35.303Z",
+      "thumb": "/social/fb/fb-6ee0788940f6.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-09T00:05:56.773Z",
+      "titleKo": "e 신경: 쥐 시각 피질의 동일한 억제 뉴런에서 3가지 자극 프로토콜을 비교하면서 Yang은 개별적인…",
+      "summaryKo": "세포가 크게 변했고,",
+      "translator": "google"
+    },
     {
       "id": "fb-1254a82e4b16",
       "kind": "news",

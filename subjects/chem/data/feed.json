@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:00:16.103Z",
+  "updatedAt": "2026-12-09T00:02:17.996Z",
   "items": [
     {
       "id": "75a605287254",
@@ -12,12 +12,41 @@
       "source": "C&EN",
       "category": "해외",
       "publishedAt": "2026-12-08T22:46:24.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
+      "collectedAt": "2026-12-09T00:02:17.996Z",
       "titleKo": "'Journal of Organic Chemistry', 차기 편집장 임명",
       "summaryKo": "윤태식 서울대 교수…",
       "translator": "google",
       "detailKo": "윤태식 위스콘신대 매디슨 교수가 1월 1일부터 저널을 이끌게 된다.",
       "thumb": "/thumbs/75a605287254.webp"
+    },
+    {
+      "id": "fb5bf5e41c7f",
+      "kind": "news",
+      "lang": "ko",
+      "title": "'2026 올해의 과학교사상'에 강원 교사 3명 선정",
+      "summary": "강원특별자치도교육청은 이달 초 과학기술정보통신부가 주최하고 한국과학창의재단이 주관한 '2026년…",
+      "detail": "강원특별자치도교육청은 이달 초 과학기술정보통신부가 주최하고 한국과학창의재단이 주관한 '2026년 올해의 과학교사상'에 도내 초·중등 교사 3명이 선정됐다고 7일 밝혔다. 올해의 과학교사상은 과학교육 활성화에 공헌한 교사를 발굴해 시상하는 상으로,…",
+      "link": "https://www.yna.co.kr/view/AKR20261207112600062",
+      "source": "연합뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.fH7TuMTuYMlMoW-3Z9NO0w&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-07T07:08:00.000Z",
+      "collectedAt": "2026-12-09T00:02:17.996Z",
+      "thumb": "/thumbs/fb5bf5e41c7f.jpg"
+    },
+    {
+      "id": "6f5a1a69b261",
+      "kind": "news",
+      "lang": "ko",
+      "title": "강원 박가람·강도경·박진선 교사 '올해의 과학교사상' 수상",
+      "summary": "'2026년 올해의 과학교사상'에 도내 초·중등 과학교사 3명이 선정됐다",
+      "detail": "'2026년 올해의 과학교사상'에 도내 초·중등 과학교사 3명이 선정됐다. 7일 강원도교육청에 따르면 지난 1일 과학기술정보통신부 주최로 열린 2026년 올해의 과학교사상에 도내에서 박가람(비두초) 교사, 강도경(장성여고) 교사, 박진선(동해삼육고)…",
+      "link": "https://www.nocutnews.co.kr/news/6617832",
+      "source": "노컷뉴스",
+      "category": "교육",
+      "publishedAt": "2026-12-07T04:50:00.000Z",
+      "collectedAt": "2026-12-09T00:02:17.996Z",
+      "thumb": "/thumbs/6f5a1a69b261.jpg"
     },
     {
       "id": "bsky-3n46uets4ws2t",
@@ -2460,42 +2489,6 @@
       "summaryKo": "여기에서 퍼즐을 즐기고 사진이나 스캔을 보내세요",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n3pa2i72as2u.webp"
-    },
-    {
-      "id": "bsky-3n3p5h6xg3l2d",
-      "kind": "news",
-      "lang": "en",
-      "title": "📢 Applications are now open for two ACS undergraduate scholarships: the Catalyst Scholarship and the Covalent Scholarship.",
-      "summary": "These programs offer both need-based and…",
-      "link": "https://bsky.app/profile/acs.org/post/3n3p5h6xg3l2d",
-      "source": "Bluesky American Chemical Society",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3etshrnlom5cvnvb7udqp3zo/bafkreidf3ksh2obi6pdxwauxxjqvhcgydjqjtubg6ndo25tghbhcaomun4",
-      "likes": "1",
-      "category": "인기",
-      "publishedAt": "2026-12-02T16:08:25.048Z",
-      "collectedAt": "2026-12-02T23:09:07.081Z",
-      "titleKo": "📢 이제 Catalyst 장학금과 Covalent 장학금이라는 두 가지 ACS 학부 장학금 신청이 가능합니다.",
-      "summaryKo": "이 프로그램은 필요 기반과…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3p5h6xg3l2d.webp"
-    },
-    {
-      "id": "8377bb0d7cbc",
-      "kind": "news",
-      "lang": "en",
-      "title": "My Chemical Story: From stage and screen to organic synthesis",
-      "summary": "Working as child actor gave me the creativity and…",
-      "detail": "Working as child actor gave me the creativity and persistence to succeed in research",
-      "link": "https://cen.acs.org/people/profiles/chemical-story-stage-screen-organic/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "source": "C&EN",
-      "category": "해외",
-      "publishedAt": "2026-12-02T15:37:40.000Z",
-      "collectedAt": "2026-12-02T23:09:07.081Z",
-      "titleKo": "나의 화학 이야기: 무대와 스크린에서 유기합성까지",
-      "summaryKo": "아역배우로 활동하면서 창의력도 생기고…",
-      "translator": "google",
-      "detailKo": "아역 배우로 일하면서 연구에 성공할 수 있는 창의성과 끈기가 생겼습니다.",
-      "thumb": "/thumbs/8377bb0d7cbc.webp"
     }
   ]
 }

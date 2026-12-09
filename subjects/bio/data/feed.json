@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-09T00:00:16.103Z",
+  "updatedAt": "2026-12-09T00:02:17.999Z",
   "items": [
+    {
+      "id": "d563cae753cb",
+      "kind": "news",
+      "lang": "en",
+      "title": "Carrier snails are picky decorators",
+      "summary": "Captured carrier snails and samples of their…",
+      "detail": "Captured carrier snails and samples of their surroundings reveal the critters have preferences for the objects to affix permanently to…",
+      "link": "https://www.sciencenews.org/article/carrier-snails-picky-decorators-shells",
+      "source": "Science News",
+      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120826_EG_snails_main.jpg?w=800",
+      "category": "해외",
+      "publishedAt": "2026-12-09T00:01:00.000Z",
+      "collectedAt": "2026-12-09T00:02:17.999Z",
+      "titleKo": "캐리어 달팽이는 까다로운 장식자입니다",
+      "summaryKo": "포획된 운반달팽이와 그 샘플…",
+      "translator": "google",
+      "detailKo": "포획한 운반달팽이와 주변 환경 샘플을 통해 동물들은 물체를 영구적으로 부착하는 것을 선호하는 것으로 나타났습니다.",
+      "thumb": "/thumbs/d563cae753cb.jpg"
+    },
+    {
+      "id": "fd6ac5e525df",
+      "kind": "news",
+      "lang": "ko",
+      "title": "겨울의 세 번째 절기 대설,임금님도 기다렸던 과일의 정체는?",
+      "summary": "안녕하세요!",
+      "detail": "안녕하세요! 국립생태원의 척척박사, 펭이예요 자연의 리듬을 따라 절기와 함께 생태 이야기를 전해드리는 〈책으로 보는 생태〉 시간입니다! 12월, 한 해의 마지막 달이 찾아왔어요. ☃️ 아침저녁으로 불어오는 차가운 바람에 두꺼운 외투와 목도리가…",
+      "link": "https://blog.naver.com/nie_korea/224502387140?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생태원",
+      "category": "인기",
+      "publishedAt": "2026-12-03T02:14:10.000Z",
+      "collectedAt": "2026-12-09T00:02:17.999Z",
+      "thumb": "/thumbs/fd6ac5e525df.png"
+    },
+    {
+      "id": "33adaaded141",
+      "kind": "news",
+      "lang": "ko",
+      "title": "해외에 사는 야생생물을 우리나라로 들여오려면 꼭 확인해야하는 절차!",
+      "summary": "해외 야생동물을 들여오고 싶다구요?",
+      "detail": "해외 야생동물을 들여오고 싶다구요? 일타강사 삐오가 준비한 오늘의 강의 백색목록 입니다~! 국내로 들여올 수 있는 야생동물을 정한 ‘백색목록’에 담긴 이야기 ‘인스타툰’으로 확인해 보세요! 일타강사 삐오 '여름철 불청객, 모기는 왜 나만 물까요?'…",
+      "link": "https://blog.naver.com/nibr_bio/224491761652?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생물자원관",
+      "category": "인기",
+      "publishedAt": "2026-11-25T08:17:45.000Z",
+      "collectedAt": "2026-12-09T00:02:17.999Z",
+      "thumb": "/thumbs/33adaaded141.png"
+    },
     {
       "id": "bsky-3n46qnskatg2g",
       "kind": "news",
@@ -162,10 +209,10 @@
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "collectedAt": "2026-12-09T00:00:16.103Z",
       "titleKo": "해산물 양식장으로 인해 하천의 약물 내성 미생물이 급증합니다.",
-      "summaryKo": "클래스에 저항성을 일으킬 수 있는 유전자.",
+      "summaryKo": "클래스에 저항성을 일으킬 수 있는 유전자",
       "translator": "google",
       "detailKo": "페니실린을 포함하는 항생제 계열에 대한 내성을 유발할 수 있는 유전자는 전 세계에서 채취한 샘플의 거의 80%에서 발견되었습니다.",
-      "thumb": "/thumbs/87d6619bddfc.jpg"
+      "thumb": "/thumbs/87d6619bddfc.png"
     },
     {
       "id": "39eef744dc4f",
@@ -183,7 +230,7 @@
       "summaryKo": "생명공학자들은 특수 미생물을 개발하고 있습니다",
       "translator": "google",
       "detailKo": "생명공학자들은 광산에서 남은 광석에서 주요 금속을 추출하기 위한 특수 미생물을 개발하고 있습니다.",
-      "thumb": "/thumbs/39eef744dc4f.jpg"
+      "thumb": "/thumbs/39eef744dc4f.png"
     },
     {
       "id": "0f93fc36b06b",
@@ -407,7 +454,7 @@
       "summaryKo": "4분의 1세기에 해당하는 멸종 위험…",
       "translator": "google",
       "detailKo": "25년 동안의 멸종 위험 평가를 통해 전 세계 산호초에 대한 위협이 증가하고 있음이 밝혀졌으며 이에 대한 자극이 두 배로 증가했습니다.",
-      "thumb": "/thumbs/3bcf746e8e22.jpg"
+      "thumb": "/thumbs/3bcf746e8e22.png"
     },
     {
       "id": "251721f89080",
@@ -707,7 +754,7 @@
       "summaryKo": "면역 분자는 치명적인 화합물로부터 쥐를 보호합니다…",
       "translator": "google",
       "detailKo": "면역 분자는 일부 종의 코브라와 맘바가 만들어내는 치명적인 화합물로부터 쥐를 보호합니다.",
-      "thumb": "/thumbs/6780196110db.jpg"
+      "thumb": "/thumbs/6780196110db.png"
     },
     {
       "id": "739a6b2593ef",
@@ -723,7 +770,7 @@
       "titleKo": "Cracked — 연구자들이 달걀 껍질의 역설을 해결하다",
       "summaryKo": "튼튼하지만 깨지기 쉬운 새알이 자신의 비밀을 털어놓는다",
       "translator": "google",
-      "thumb": "/thumbs/739a6b2593ef.jpg"
+      "thumb": "/thumbs/739a6b2593ef.png"
     },
     {
       "id": "53ccb2b209da",
@@ -741,7 +788,7 @@
       "summaryKo": "Mohammed Khallaf는 Nature's 10의 일부입니다",
       "translator": "google",
       "detailKo": "모하메드 칼라프(Mohammed Khallaf)는 2026년 과학을 이끈 인물 목록인 네이처(Nature)의 10인 중 일부입니다.",
-      "thumb": "/thumbs/53ccb2b209da.jpg"
+      "thumb": "/thumbs/53ccb2b209da.png"
     },
     {
       "id": "58d7e016c4d7",
@@ -850,7 +897,7 @@
       "summaryKo": "맞춤형 흑색종 백신의 놀라운 결과…",
       "translator": "google",
       "detailKo": "맞춤형 흑색종 백신의 놀라운 결과는 암 치료의 새로운 시대를 알리는 신호일 수 있습니다. 하지만 암백신은 개발되어야 하는데...",
-      "thumb": "/thumbs/9b70e90c0427.jpg"
+      "thumb": "/thumbs/9b70e90c0427.png"
     },
     {
       "id": "bc6d840a34dd",
@@ -1574,7 +1621,7 @@
       "titleKo": "'흥미진진한 시대': 심부전 줄기세포 치료 가능성 입증",
       "summaryKo": "손상된 심장을 위한 공학적 조직 개발 경쟁…",
       "translator": "google",
-      "thumb": "/thumbs/4104f631d512.jpg"
+      "thumb": "/thumbs/4104f631d512.png"
     },
     {
       "id": "3985fbb348a7",
@@ -2026,7 +2073,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-03T18:20:00.000Z",
       "collectedAt": "2026-12-04T11:08:43.986Z",
-      "thumb": "/thumbs/ca822e698caa.png"
+      "thumb": "/thumbs/ca822e698caa.jpg"
     },
     {
       "id": "c200c70db8a6",
@@ -2365,50 +2412,6 @@
       "publishedAt": "2026-12-03T10:50:00.000Z",
       "collectedAt": "2026-12-03T23:08:48.409Z",
       "thumb": "/thumbs/c0694e55335b.png"
-    },
-    {
-      "id": "d6cd4edd7e68",
-      "kind": "news",
-      "lang": "ko",
-      "title": "전남생명과학고-대동, 첨단 농업기술·직업교육 협력 모델 구축",
-      "summary": "전남생명과학고등학교(교장 김일식)가 국내 대표 미래농업 기업인 ㈜대동과 손잡고 첨단 농업기술과 학교…",
-      "detail": "전남생명과학고등학교(교장 김일식)가 국내 대표 미래농업 기업인 ㈜대동과 손잡고 첨단 농업기술과 학교 교육과정을 연계한 현장 중심의 산학협력 교육모델 구축에 나섰다. 전남생명과학고는 지난 12월 2일 교내 NCS실습동에서 교내기업관인 ‘스마트농업…",
-      "link": "https://www.ihopenews.com/news/articleView.html?idxno=258247",
-      "source": "호남교육신문",
-      "category": "교육",
-      "publishedAt": "2026-12-03T10:00:00.000Z",
-      "collectedAt": "2026-12-03T23:08:48.409Z",
-      "thumb": "/thumbs/d6cd4edd7e68.jpg"
-    },
-    {
-      "id": "e6af7840b36a",
-      "kind": "news",
-      "lang": "ko",
-      "title": "케비젠, 미생물 발효·캡슐화 기술로 특별상…건강관리 소재 개발 [코어 이노베이션 코리아 2026]",
-      "summary": "김희정 케비젠 상무가 3일 서울 여의도 한국거래소에서 열린 ‘제6회 코어 이노베이션 코리아…",
-      "detail": "김희정 케비젠 상무가 3일 서울 여의도 한국거래소에서 열린 ‘제6회 코어 이노베이션 코리아 2026’에서 특별상을 수상하고 있다. 장혁준 기자 케비젠이 3일 국민일보와 쿠키뉴스가 주최한 ‘코어 이노베이션 코리아 2026’에서 특별상인…",
-      "link": "https://www.kukinews.com/article/view/kuk202612030044",
-      "source": "쿠키뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.jME18wsg-6o7AqC17mSIUA&pid=News",
-      "category": "연구",
-      "publishedAt": "2026-12-03T09:00:00.000Z",
-      "collectedAt": "2026-12-03T23:08:48.409Z",
-      "thumb": "/thumbs/e6af7840b36a.jpg"
-    },
-    {
-      "id": "e33a226cfb39",
-      "kind": "news",
-      "lang": "ko",
-      "title": "쓰리빌리언, 신약 표적 탐색 AI 에이전트 개발…유전체 데이터 활용 확대",
-      "summary": "쓰리빌리언이 신약 치료 표적을 탐색하는 인공지능(AI) 에이전트를 개발했다",
-      "detail": "쓰리빌리언이 신약 치료 표적을 탐색하는 인공지능(AI) 에이전트를 개발했다. 희귀질환 진단 사업으로 축적한 12만건 이상의 환자 유전체 데이터에 AI 기반 문헌 분석 기술을 결합해 신약개발 역량을 강화한다. 쓰리빌리언은 오는 6~12일 호주…",
-      "link": "https://www.etnews.com/20261203000384",
-      "source": "전자신문",
-      "image": "http://www.bing.com/th?id=ONUT.PhCtlHo1LzD2ntPfDZLltA&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-03T08:02:00.000Z",
-      "collectedAt": "2026-12-03T23:08:48.409Z",
-      "thumb": "/thumbs/e33a226cfb39.jpg"
     }
   ]
 }

@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-09T00:00:16.127Z",
+  "updatedAt": "2026-12-09T00:02:17.747Z",
   "items": [
+    {
+      "id": "2089793d4012",
+      "kind": "video",
+      "lang": "ko",
+      "title": "이날만을 기다렸습니다. (2028 이동준T OT)",
+      "summary": "🔻2028 이동준T 인강 / 현강 신청하기🔻",
+      "link": "https://www.youtube.com/watch?v=E32_98a1M4k",
+      "source": "수능 수학은 이동준",
+      "image": "https://i2.ytimg.com/vi/E32_98a1M4k/hqdefault.jpg",
+      "views": 107870,
+      "category": "인기",
+      "publishedAt": "2026-11-25T14:58:00.000Z",
+      "collectedAt": "2026-12-09T00:02:17.747Z",
+      "thumb": "/thumbs/2089793d4012.jpg"
+    },
     {
       "id": "6064950ec8ad",
       "kind": "news",
@@ -117,7 +132,7 @@
       "link": "https://www.youtube.com/shorts/jDa0PE8k-5o",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg",
-      "views": 267726,
+      "views": 267694,
       "category": "문제·증명",
       "publishedAt": "2026-11-30T21:30:49.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -155,7 +170,7 @@
       "link": "https://www.youtube.com/watch?v=zqzk43bSdDI",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/zqzk43bSdDI/hqdefault.jpg",
-      "views": 3950377,
+      "views": 3950092,
       "category": "인기",
       "publishedAt": "2026-11-22T02:02:12.000Z",
       "collectedAt": "2026-12-08T11:13:16.053Z",
@@ -212,7 +227,7 @@
       "summaryKo": "OpenAI가 지난 9월 자율주행을 발표했을 때…",
       "translator": "google",
       "detailKo": "OpenAI가 9월에 자율 인공 지능 에이전트가 수십 년 전의 교착 상태를 깨뜨렸다고 발표했을 때…",
-      "thumb": "/thumbs/3556a7f0d32f.png"
+      "thumb": "/thumbs/3556a7f0d32f.jpg"
     },
     {
       "id": "4c5c004b2bfa",
@@ -304,7 +319,7 @@
       "summaryKo": "속성(Ωπ)은 정확한 관계를 식별합니다",
       "translator": "google",
       "detailKo": "속성(Ωπ)은 운영자의 표준 스펙트럼과 상위 반프레드홀름 간의 차이 등 정확한 관계를 식별합니다.",
-      "thumb": "/thumbs/6654141a8382.png"
+      "thumb": "/thumbs/6654141a8382.jpg"
     },
     {
       "id": "ad8fa5ea0905",
@@ -378,7 +393,7 @@
       "category": "연구",
       "publishedAt": "2026-12-07T17:28:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/bd1f0375eb14.webp"
+      "thumb": "/thumbs/bd1f0375eb14.jpg"
     },
     {
       "id": "0104174fde59",
@@ -484,7 +499,7 @@
       "category": "수업",
       "publishedAt": "2026-12-04T10:20:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/81124358326e.png"
+      "thumb": "/thumbs/81124358326e.jpg"
     },
     {
       "id": "16ce66cdde64",
@@ -702,7 +717,7 @@
       "link": "https://www.youtube.com/shorts/2rFYBoIkpmE",
       "source": "Oxford Mathematics",
       "image": "https://i3.ytimg.com/vi/2rFYBoIkpmE/hqdefault.jpg",
-      "views": 110291,
+      "views": 110288,
       "category": "인기",
       "publishedAt": "2026-11-25T16:05:11.000Z",
       "collectedAt": "2026-12-07T23:09:08.820Z",
@@ -722,7 +737,7 @@
       "link": "https://www.youtube.com/watch?v=PjGlt3y-Nco",
       "source": "Numberphile",
       "image": "https://i1.ytimg.com/vi/PjGlt3y-Nco/hqdefault.jpg",
-      "views": 2051637,
+      "views": 2051455,
       "category": "인기",
       "publishedAt": "2026-11-23T17:06:53.000Z",
       "collectedAt": "2026-12-07T23:09:08.820Z",
@@ -742,7 +757,7 @@
       "link": "https://www.youtube.com/shorts/a-n_KSVC2ec",
       "source": "MrGee Math",
       "image": "https://i2.ytimg.com/vi/a-n_KSVC2ec/hqdefault.jpg",
-      "views": 1198862,
+      "views": 1198867,
       "category": "인기",
       "publishedAt": "2026-11-19T21:04:21.000Z",
       "collectedAt": "2026-12-07T23:09:08.820Z",
@@ -956,7 +971,7 @@
       "link": "https://www.youtube.com/watch?v=Frwu_zSalsk",
       "source": "blackpenredpen",
       "image": "https://i3.ytimg.com/vi/Frwu_zSalsk/hqdefault.jpg",
-      "views": 153476,
+      "views": 153497,
       "category": "문제·증명",
       "publishedAt": "2026-12-03T18:56:22.000Z",
       "collectedAt": "2026-12-07T11:09:08.799Z",
@@ -994,7 +1009,7 @@
       "link": "https://www.youtube.com/watch?v=K_uiDuNNWQc",
       "source": "Andy Math",
       "image": "https://i4.ytimg.com/vi/K_uiDuNNWQc/hqdefault.jpg",
-      "views": 83783,
+      "views": 83779,
       "category": "문제·증명",
       "publishedAt": "2026-11-19T22:43:35.000Z",
       "collectedAt": "2026-12-06T23:09:51.738Z",
@@ -1118,7 +1133,7 @@
       "link": "https://www.youtube.com/watch?v=8b6cVodSGmA",
       "source": "어피셜 수학",
       "image": "https://i1.ytimg.com/vi/8b6cVodSGmA/hqdefault.jpg",
-      "views": 107740,
+      "views": 107742,
       "category": "인기",
       "publishedAt": "2026-11-19T13:15:01.000Z",
       "collectedAt": "2026-12-06T23:08:42.630Z",
@@ -1135,7 +1150,7 @@
       "link": "https://www.youtube.com/watch?v=RqWhvhod20U",
       "source": "bprp math basics",
       "image": "https://i3.ytimg.com/vi/RqWhvhod20U/hqdefault.jpg",
-      "views": 36136,
+      "views": 36131,
       "category": "문제·증명",
       "publishedAt": "2026-11-17T13:00:11.000Z",
       "collectedAt": "2026-12-06T23:08:42.630Z",
@@ -1369,7 +1384,7 @@
       "link": "https://www.youtube.com/watch?v=RvwZ28LOv88",
       "source": "수학GOAT🐐",
       "image": "https://i3.ytimg.com/vi/RvwZ28LOv88/hqdefault.jpg",
-      "views": 1420699,
+      "views": 1420711,
       "category": "인기",
       "publishedAt": "2026-11-13T08:27:46.000Z",
       "collectedAt": "2026-12-06T11:08:29.756Z",
@@ -1427,7 +1442,7 @@
       "summaryKo": "올해 채용: 위원회의 조언과 변화,…",
       "translator": "google",
       "detailKo": "올해 채용: 위원회의 조언 및 변경 사항, Proofs and Prompts Coalition Letter: Restore the Office of Technology…",
-      "thumb": "/thumbs/8fce6affe5cb.jpg"
+      "thumb": "/thumbs/8fce6affe5cb.png"
     },
     {
       "id": "f1417545f6ba",
@@ -1639,7 +1654,7 @@
       "link": "https://www.youtube.com/shorts/g8PCG1ZZqKg",
       "source": "조조쌤수학 JoJo Math",
       "image": "https://i4.ytimg.com/vi/g8PCG1ZZqKg/hqdefault.jpg",
-      "views": 155106,
+      "views": 155211,
       "category": "문제·증명",
       "publishedAt": "2026-11-29T11:30:19.000Z",
       "collectedAt": "2026-12-05T11:08:05.951Z",
@@ -1701,7 +1716,7 @@
       "summaryKo": "수학자 알레산드로 마술로(Alessandro Masullo)는 10년 넘게…",
       "translator": "google",
       "detailKo": "10년 넘게 수학자 알레산드로 마술로(Alessandro Masullo)는 유명한 이론인 리만 가설의 일반화를 증명하는 데 전념했습니다.",
-      "thumb": "/thumbs/49268e0c0819.png"
+      "thumb": "/thumbs/49268e0c0819.jpg"
     },
     {
       "id": "cf9581600305",
@@ -1855,7 +1870,7 @@
       "link": "https://www.youtube.com/watch?v=_YFGnQJxDKQ",
       "source": "달콤수학Dalcom",
       "image": "https://i4.ytimg.com/vi/_YFGnQJxDKQ/hqdefault.jpg",
-      "views": 95125,
+      "views": 95124,
       "category": "인기",
       "publishedAt": "2026-11-20T11:40:36.000Z",
       "collectedAt": "2026-12-04T23:08:39.617Z",
@@ -2348,7 +2363,7 @@
       "link": "https://www.youtube.com/watch?v=wDtjP4OeMMs",
       "source": "MindYourDecisions",
       "image": "https://i4.ytimg.com/vi/wDtjP4OeMMs/hqdefault.jpg",
-      "views": 118932,
+      "views": 118927,
       "category": "문제·증명",
       "publishedAt": "2026-11-19T21:32:08.000Z",
       "collectedAt": "2026-12-02T23:09:07.113Z",
@@ -2405,21 +2420,6 @@
       "publishedAt": "2026-12-01T16:57:00.000Z",
       "collectedAt": "2026-12-02T11:07:47.902Z",
       "thumb": "/thumbs/25f19f1abfb5.png"
-    },
-    {
-      "id": "95107cd30705",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[수상한 수학자 이야기] 우물 하나로 계산한 지구의 둘레",
-      "summary": "▶ 수상한 수학자 이야기 다시…",
-      "detail": "▶ 수상한 수학자 이야기 다시 보기https://mid.ebs.co.kr/course/view?courseId=100007226&left=series▶ 중학프리미엄…",
-      "link": "https://www.msn.com/ko-kr/news/other/%EC%88%98%EC%83%81%ED%95%9C-%EC%88%98%ED%95%99%EC%9E%90-%EC%9D%B4%EC%95%BC%EA%B8%B0-%EC%9A%B0%EB%AC%BC-%ED%95%98%EB%82%98%EB%A1%9C-%EA%B3%84%EC%82%B0%ED%95%9C-%EC%A7%80%EA%B5%AC%EC%9D%98-%EB%91%98%EB%A0%88/vi-AA2iEwuK",
-      "source": "EBS 다큐",
-      "image": "http://www.bing.com/th?id=ONUT.veB6BY_GBxmXaIm02XetoQ&pid=News",
-      "category": "연구",
-      "publishedAt": "2026-12-01T15:30:09.000Z",
-      "collectedAt": "2026-12-02T11:07:47.902Z",
-      "thumb": "/thumbs/95107cd30705.jpg"
     }
   ]
 }
