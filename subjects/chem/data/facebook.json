@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-09T00:05:03.411Z",
+  "updatedAt": "2026-12-09T11:15:00.962Z",
   "items": [
+    {
+      "id": "fb-f7d20cc887d4",
+      "kind": "news",
+      "lang": "en",
+      "title": "Heads up, RSC members!",
+      "summary": "As the year draws to a close, the window to renew your…",
+      "link": "https://www.facebook.com/RoyalSocietyofChemistry/posts/pfbid02mgTUaZ5KU56jxxDg1skPobfWyiRf8JSeuPaRuUj3KQC8zcCnckR3PGih1Pn8bXRol",
+      "source": "Facebook Royal Society of Chemistry",
+      "category": "인기",
+      "publishedAt": "2026-12-09T10:14:49.490Z",
+      "thumb": "/social/fb/fb-f7d20cc887d4.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-09T11:15:00.962Z",
+      "titleKo": "주의하세요, RSC 회원 여러분!",
+      "summaryKo": "한 해가 저물어가면서 갱신의 기회가 다가옵니다.",
+      "translator": "google"
+    },
     {
       "id": "fb-89604e5ff26c",
       "kind": "video",

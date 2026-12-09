@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:05:06.578Z",
+  "updatedAt": "2026-12-09T11:15:29.318Z",
   "items": [
     {
       "id": "fb-c7c0b245bf73",
@@ -19,18 +19,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-c476e443cfcb",
+      "id": "fb-4e4bf5bf2811",
       "kind": "news",
       "lang": "en",
       "title": "Andrew Robinson reviews David Dunmur's biography of Frederick Lindemann, exploring the science and politics behind one of the most dramatic…",
       "summary": "periods of Europe's history",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid0xAKZsMYrXNfkrCFWT7q36NdarrdSTae5Sgkh4CrZbXE1Hu5MnAKYvWx4hT6ST8TCl",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid0321mH42UgNnYP45ECF4mfXjp45JCmS9Py4B3SaZd7ZfeCAzB4hmx8NvwgFwE63PSCl",
       "source": "Facebook Physics World",
       "category": "인기",
-      "publishedAt": "2026-12-08T17:04:33.066Z",
-      "thumb": "/social/fb/fb-c476e443cfcb.jpg",
+      "publishedAt": "2026-12-08T17:14:56.752Z",
+      "thumb": "/social/fb/fb-4e4bf5bf2811.jpg",
       "refs": [],
-      "collectedAt": "2026-12-09T00:05:06.578Z",
+      "collectedAt": "2026-12-09T11:15:29.318Z",
       "titleKo": "Andrew Robinson은 David Dunmur의 Frederick Lindemann 전기를 검토하여 가장 극적인 사건 뒤에 숨은 과학과 정치를 탐구합니다.",
       "summaryKo": "유럽 ​​역사의 시대",
       "translator": "google"
@@ -645,23 +645,6 @@
       "collectedAt": "2026-11-09T11:27:24.898Z",
       "titleKo": "LHCb는 아름다움 중간자 B⁰가 뮤온과 반뮤온으로 붕괴할 수 있다는 증거를 찾아 표준 모델을 뒷받침합니다.",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-c8a59ef50022",
-      "kind": "news",
-      "lang": "en",
-      "title": "Can you guess what this is?",
-      "summary": "Hint: It's linked to an experiment to study neutrinos",
-      "link": "https://www.facebook.com/cern/posts/pfbid0ZSgfnuWPeAmdmkujyQm6fjMzGy9vdB1kPGdGHCVsjm5WQbmMQ4cnygswGCu6w19Cl",
-      "source": "Facebook CERN",
-      "category": "인기",
-      "publishedAt": "2026-11-09T08:27:04.908Z",
-      "thumb": "/social/fb/fb-c8a59ef50022.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-09T11:27:24.898Z",
-      "titleKo": "이것이 무엇인지 추측할 수 있나요?",
-      "summaryKo": "힌트: 중성미자를 연구하는 실험과 연결되어 있습니다.",
       "translator": "google"
     }
   ]
