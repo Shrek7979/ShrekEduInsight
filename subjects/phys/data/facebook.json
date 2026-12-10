@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-09T11:15:29.318Z",
+  "updatedAt": "2026-12-10T00:20:02.486Z",
   "items": [
+    {
+      "id": "fb-071909394ee3",
+      "kind": "news",
+      "lang": "en",
+      "title": "The FCC approved SpaceX's million-satellite orbital data center plan, and the climate conference COP31 ended without a global climate…",
+      "summary": "agreement",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid02RtzA1tSDFMryKuRpkkoBAM8dScHt23Bp9ghcapMruztcpz4ur83jhapCr4HLDEs8l",
+      "source": "Facebook American Physical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-09T21:19:40.811Z",
+      "thumb": "/social/fb/fb-071909394ee3.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-10T00:20:02.486Z",
+      "titleKo": "FCC는 SpaceX의 백만 개의 위성 궤도 데이터 센터 계획을 승인했고, 기후 회의 COP31은 글로벌 기후 변화 없이 끝났습니다…",
+      "summaryKo": "합의",
+      "translator": "google"
+    },
+    {
+      "id": "fb-f3cde4ce5166",
+      "kind": "news",
+      "lang": "en",
+      "title": "A ribbon of discoveries",
+      "summary": "",
+      "link": "https://www.facebook.com/cern/posts/pfbid02jpfdkX9mAYcBk84Z2viWgk7TxBKANiVL5JpdG1BqLcsSv73M2HGwgBbf5sL2RCJsl",
+      "source": "Facebook CERN",
+      "category": "인기",
+      "publishedAt": "2026-12-09T08:19:52.194Z",
+      "thumb": "/social/fb/fb-f3cde4ce5166.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-10T00:20:02.486Z",
+      "titleKo": "발견의 리본",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-c7c0b245bf73",
       "kind": "news",
@@ -627,23 +661,6 @@
       "refs": [],
       "collectedAt": "2026-11-13T00:41:07.362Z",
       "titleKo": "칼 세이건은 1934년 오늘 태어났다.",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-46ae0b947f69",
-      "kind": "news",
-      "lang": "en",
-      "title": "LHCb finds evidence that the beauty meson B⁰ can decay into a muon and an antimuon, backing the Standard Model.",
-      "summary": "",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid0WQCbkADVZCF8jPebfXB3P6qhbLaofLSxEJxkaxQgwNAd2NweUE9rhhbnEF9HkVn3l",
-      "source": "Facebook Physics World",
-      "category": "인기",
-      "publishedAt": "2026-11-09T11:20:40.413Z",
-      "thumb": "/social/fb/fb-46ae0b947f69.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-09T11:27:24.898Z",
-      "titleKo": "LHCb는 아름다움 중간자 B⁰가 뮤온과 반뮤온으로 붕괴할 수 있다는 증거를 찾아 표준 모델을 뒷받침합니다.",
       "summaryKo": "",
       "translator": "google"
     }

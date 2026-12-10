@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-10T00:10:03.538Z",
+  "updatedAt": "2026-12-10T00:16:23.388Z",
   "items": [
+    {
+      "id": "2f5de3b01a23",
+      "kind": "news",
+      "lang": "ko",
+      "title": "아이진, 50억원 수혈로 차세대 CAR-T 치료제 개발…mRNA 기술 확장",
+      "summary": "아이진이 백신 연구를 통해 축적한 메신저 리보핵산 (mRNA) 기술을 차세대 면역세포치료제 개발에…",
+      "detail": "아이진이 백신 연구를 통해 축적한 메신저 리보핵산 (mRNA) 기술을 차세대 면역세포치료제 개발에 활용한다. 최대주주인 한국비엠아이의 자금 지원을 바탕으로 환자의 체내에서 직접 CAR-T세포를 생성하는 유전자·세포치료제 개발에 착수한다.",
+      "link": "https://mdtoday.co.kr/news/articleView.html?idxno=630379",
+      "source": "메디컬투데이",
+      "image": "http://www.bing.com/th?id=ONUT.vV-5NqLT851YihruGO6yQw&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-09T06:58:00.000Z",
+      "collectedAt": "2026-12-10T00:16:23.388Z",
+      "thumb": "/thumbs/2f5de3b01a23.jpg"
+    },
+    {
+      "id": "74961c2def99",
+      "kind": "news",
+      "lang": "ko",
+      "title": "2026년 국립생물자원관 SNS 만족도 조사 이벤트 당첨자 발표 안내",
+      "summary": "2026 국립생물자원관 SNS 채널 만족도조사 EVENT 당첨자 발표 2026 국립생물자원관 SNS…",
+      "detail": "2026 국립생물자원관 SNS 채널 만족도조사 EVENT 당첨자 발표 2026 국립생물자원관 SNS 채널 만족도조사 EVENT에 참여해 주신 모든 분들께 진심으로 감사드립니다 당첨자 안내 ※당첨자 명단은 참여해주신 [이름+연락처]이며 구글폼에…",
+      "link": "https://blog.naver.com/nibr_bio/224504213147?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생물자원관",
+      "category": "인기",
+      "publishedAt": "2026-12-04T08:28:53.000Z",
+      "collectedAt": "2026-12-10T00:16:23.388Z",
+      "thumb": "/thumbs/74961c2def99.png"
+    },
+    {
+      "id": "5003f5382dd2",
+      "kind": "news",
+      "lang": "ko",
+      "title": "잎 뒤에 그려진 하얀 소용돌이, 주름나선가루이",
+      "summary": "안녕하세요!",
+      "detail": "안녕하세요! 국립생태원의 아기 펭귄 펭이에요! 우리 생태계를 위협할 수 있는 불청객을 미리 알아보고 주의하는 〈유입주의 생물도감〉 스물한 번째 시간이에요! 바깥은 꽁꽁 추운 요즘, 따뜻한 온실을 노리는 작은 곤충이 있어요 잎 뒷면에 숨어 농작물의…",
+      "link": "https://blog.naver.com/nie_korea/224504031187?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생태원",
+      "category": "인기",
+      "publishedAt": "2026-12-04T06:11:32.000Z",
+      "collectedAt": "2026-12-10T00:16:23.388Z",
+      "thumb": "/thumbs/5003f5382dd2.png"
+    },
+    {
+      "id": "f5eeaef3d607",
+      "kind": "news",
+      "lang": "en",
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "summary": "Researchers have discovered that eagles prey on adult…",
+      "detail": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-03T19:37:21.000Z",
+      "collectedAt": "2026-12-10T00:16:23.388Z",
+      "titleKo": "인간 크기의 개코원숭이를 사냥하는 독수리는 우리 진화의 역사를 다시 쓸 수 있다",
+      "summaryKo": "연구자들은 독수리가 성체를 잡아먹는다는 사실을 발견했습니다…",
+      "translator": "google",
+      "detailKo": "연구자들은 독수리가 초기 인류 조상과 맞먹을 만큼 큰 성체 개코원숭이를 잡아먹는다는 사실을 발견했습니다.",
+      "thumb": "/thumbs/f5eeaef3d607.webp"
+    },
     {
       "id": "bsky-3n4axt5jzuc2p",
       "kind": "news",
@@ -233,7 +294,7 @@
       "summaryKo": "개에 대한 고대 DNA 연구가 유럽에 남아 있습니다",
       "translator": "google",
       "detailKo": "지난 4,000년 동안 유럽에 남아 있는 개 유적에 대한 고대 DNA 연구를 통해 유전적 조상이었던 개 개체군이 밝혀지기 시작했습니다.",
-      "thumb": "/thumbs/de1ec21692f1.jpg"
+      "thumb": "/thumbs/de1ec21692f1.png"
     },
     {
       "id": "d8bf096665e3",
@@ -251,7 +312,7 @@
       "summaryKo": "새로 발견된 효소가 미토콘드리아 게놈을 엽니다…",
       "translator": "google",
       "detailKo": "새로 발견된 효소가 초파리 정자에서 미토콘드리아 게놈을 열어 모체 DNA가 우세할 수 있는 길을 열었습니다.",
-      "thumb": "/thumbs/d8bf096665e3.jpg"
+      "thumb": "/thumbs/d8bf096665e3.png"
     },
     {
       "id": "e60dc111c99c",
@@ -858,7 +919,7 @@
       "summaryKo": "클래스에 저항성을 일으킬 수 있는 유전자",
       "translator": "google",
       "detailKo": "페니실린을 포함하는 항생제 계열에 대한 내성을 유발할 수 있는 유전자는 전 세계에서 채취한 샘플의 거의 80%에서 발견되었습니다.",
-      "thumb": "/thumbs/87d6619bddfc.jpg"
+      "thumb": "/thumbs/87d6619bddfc.png"
     },
     {
       "id": "39eef744dc4f",
@@ -876,7 +937,7 @@
       "summaryKo": "생명공학자들은 특수 미생물을 개발하고 있습니다",
       "translator": "google",
       "detailKo": "생명공학자들은 광산에서 남은 광석에서 주요 금속을 추출하기 위한 특수 미생물을 개발하고 있습니다.",
-      "thumb": "/thumbs/39eef744dc4f.jpg"
+      "thumb": "/thumbs/39eef744dc4f.png"
     },
     {
       "id": "0f93fc36b06b",
@@ -1100,7 +1161,7 @@
       "summaryKo": "4분의 1세기에 해당하는 멸종 위험…",
       "translator": "google",
       "detailKo": "25년 동안의 멸종 위험 평가를 통해 전 세계 산호초에 대한 위협이 증가하고 있음이 밝혀졌으며 이에 대한 자극이 두 배로 증가했습니다.",
-      "thumb": "/thumbs/3bcf746e8e22.jpg"
+      "thumb": "/thumbs/3bcf746e8e22.png"
     },
     {
       "id": "251721f89080",
@@ -1400,7 +1461,7 @@
       "summaryKo": "면역 분자는 치명적인 화합물로부터 쥐를 보호합니다…",
       "translator": "google",
       "detailKo": "면역 분자는 일부 종의 코브라와 맘바가 만들어내는 치명적인 화합물로부터 쥐를 보호합니다.",
-      "thumb": "/thumbs/6780196110db.jpg"
+      "thumb": "/thumbs/6780196110db.png"
     },
     {
       "id": "739a6b2593ef",
@@ -1416,7 +1477,7 @@
       "titleKo": "Cracked — 연구자들이 달걀 껍질의 역설을 해결하다",
       "summaryKo": "튼튼하지만 깨지기 쉬운 새알이 자신의 비밀을 털어놓는다",
       "translator": "google",
-      "thumb": "/thumbs/739a6b2593ef.jpg"
+      "thumb": "/thumbs/739a6b2593ef.png"
     },
     {
       "id": "53ccb2b209da",
@@ -1434,7 +1495,7 @@
       "summaryKo": "Mohammed Khallaf는 Nature's 10의 일부입니다",
       "translator": "google",
       "detailKo": "모하메드 칼라프(Mohammed Khallaf)는 2026년 과학을 이끈 인물 목록인 네이처(Nature)의 10인 중 일부입니다.",
-      "thumb": "/thumbs/53ccb2b209da.jpg"
+      "thumb": "/thumbs/53ccb2b209da.png"
     },
     {
       "id": "58d7e016c4d7",
@@ -1543,7 +1604,7 @@
       "summaryKo": "맞춤형 흑색종 백신의 놀라운 결과…",
       "translator": "google",
       "detailKo": "맞춤형 흑색종 백신의 놀라운 결과는 암 치료의 새로운 시대를 알리는 신호일 수 있습니다. 하지만 암백신은 개발되어야 하는데...",
-      "thumb": "/thumbs/9b70e90c0427.jpg"
+      "thumb": "/thumbs/9b70e90c0427.png"
     },
     {
       "id": "bc6d840a34dd",
@@ -2267,7 +2328,7 @@
       "titleKo": "'흥미진진한 시대': 심부전 줄기세포 치료 가능성 입증",
       "summaryKo": "손상된 심장을 위한 공학적 조직 개발 경쟁…",
       "translator": "google",
-      "thumb": "/thumbs/4104f631d512.jpg"
+      "thumb": "/thumbs/4104f631d512.png"
     },
     {
       "id": "3985fbb348a7",
@@ -2348,75 +2409,6 @@
       "translator": "google",
       "detailKo": "도발적인 생물학자의 도발적인 이론인 '플라톤 공간 가설'은 새로운 생명체의 창발적 행동을 설명하는 것을 목표로 합니다.",
       "thumb": "/thumbs/52a6acc930b7.webp"
-    },
-    {
-      "id": "2a27d11fad5a",
-      "kind": "video",
-      "lang": "ko",
-      "title": "간이수영장에 물을 넣고 방치한지 어느덧 6개월! 들어가서 뜰채질을 해봤는데...",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=G_1Q9EC4gzs",
-      "source": "TV생물도감",
-      "image": "https://i4.ytimg.com/vi/G_1Q9EC4gzs/hqdefault.jpg",
-      "views": 1019151,
-      "category": "인기",
-      "publishedAt": "2026-11-21T02:00:19.000Z",
-      "collectedAt": "2026-12-04T11:12:01.108Z",
-      "summaryKo": "",
-      "thumb": "/thumbs/2a27d11fad5a.jpg"
-    },
-    {
-      "id": "91f4fe0bb60f",
-      "kind": "video",
-      "lang": "ko",
-      "title": "방치된지 6개월된 간이수영장! 센서카메라를 설치했더니 수상한게 찍혔다!!",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=Ol1EXaDDP-8",
-      "source": "TV생물도감",
-      "image": "https://i4.ytimg.com/vi/Ol1EXaDDP-8/hqdefault.jpg",
-      "views": 331064,
-      "category": "인기",
-      "publishedAt": "2026-11-10T09:30:10.000Z",
-      "collectedAt": "2026-12-04T11:12:01.108Z",
-      "summaryKo": "",
-      "thumb": "/thumbs/91f4fe0bb60f.jpg"
-    },
-    {
-      "id": "bsky-3n3tjw3u2432l",
-      "kind": "news",
-      "lang": "en",
-      "title": "November's most-read Microbiology and Infectious Disease paper shows that Ct values from routine West Nile virus mosquito testing can help…",
-      "summary": "tell infectious mosquitoes from merely positive ones,…",
-      "link": "https://bsky.app/profile/elife.bsky.social/post/3n3tjw3u2432l",
-      "source": "Bluesky eLife",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreifeec6hnt2kqjhtne6wxp46obzt47jwlkpu3xgaguxhpaizidiswa",
-      "category": "인기",
-      "publishedAt": "2026-12-04T10:02:08.663Z",
-      "collectedAt": "2026-12-04T11:08:43.986Z",
-      "titleKo": "11월에 가장 많이 읽힌 미생물학 및 전염병 논문은 일상적인 웨스트 나일 바이러스 모기 테스트의 Ct 값이 도움이 될 수 있음을 보여줍니다.",
-      "summaryKo": "감염성 모기와 단지 긍정적인 모기를 구분하세요…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3tjw3u2432l.webp"
-    },
-    {
-      "id": "bsky-3n3thby54m52x",
-      "kind": "news",
-      "lang": "en",
-      "title": "Many bacteria kill rivals with a toxin-injecting weapon, on solid surfaces.",
-      "summary": "This study by @drdorsalomon.bsky.social…",
-      "link": "https://bsky.app/profile/plosbiology.org/post/3n3thby54m52x",
-      "source": "Bluesky PLOS Biology",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5522ztebtekoor5efelihqhb/bafkreig36r3ack3yfssqbrbwaglhxtr5kgsvtvijoe5ryerst7usy7ljau",
-      "likes": "4",
-      "category": "인기",
-      "publishedAt": "2026-12-04T09:15:06.658Z",
-      "collectedAt": "2026-12-04T11:08:43.986Z",
-      "titleKo": "많은 박테리아는 단단한 표면에서 독소 주입 무기를 사용하여 경쟁자를 죽입니다.",
-      "summaryKo": "@drdorsalomon.bsky.social의 이 연구…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3thby54m52x.webp"
     }
   ]
 }

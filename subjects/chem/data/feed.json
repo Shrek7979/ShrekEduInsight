@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-10T00:10:03.539Z",
+  "updatedAt": "2026-12-10T00:16:23.337Z",
   "items": [
+    {
+      "id": "bsky-3n4as2ev4jc24",
+      "kind": "news",
+      "lang": "en",
+      "title": "‘In any week I could be teaching 12-year-olds to balance equations, helping A-level students master the rules of electrochemistry, teaching…",
+      "summary": "organic chemistry tutorials and supervising final year…",
+      "link": "https://bsky.app/profile/chemistryworld.com/post/3n4as2ev4jc24",
+      "source": "Bluesky Chemistry World",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6v2nwmzy4dozxcftobscktc3/bafkreifka3fxdotyvspgd2pxvo77tbzphkpiai33w7zg7aaxvptmmcp72q",
+      "likes": "1",
+      "category": "인기",
+      "publishedAt": "2026-12-09T16:32:19.389Z",
+      "collectedAt": "2026-12-10T00:16:23.337Z",
+      "titleKo": "'어떤 주에든 저는 12세 아이들에게 방정식의 균형을 맞추는 법을 가르치고, A레벨 학생들이 전기화학의 규칙을 익히도록 돕고, 가르치고…",
+      "summaryKo": "유기화학 튜토리얼 및 최종 학년 감독…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4as2ev4jc24.webp"
+    },
+    {
+      "id": "47cc53fdb31d",
+      "kind": "video",
+      "lang": "en",
+      "title": "This meteorite looks insane under a microscope",
+      "summary": "This is a meteorite of crystallized iron metal, and I…",
+      "detail": "This is a meteorite of crystallized iron metal, and I really want to see what it looks like up close, with this extremely powerful…",
+      "link": "https://www.youtube.com/shorts/z9XAPeO2xQA",
+      "source": "NileBlue",
+      "image": "https://i3.ytimg.com/vi/z9XAPeO2xQA/hqdefault.jpg",
+      "views": 1279943,
+      "category": "인기",
+      "publishedAt": "2026-11-27T17:56:58.000Z",
+      "collectedAt": "2026-12-10T00:16:23.337Z",
+      "titleKo": "이 운석은 현미경으로 보면 미친 것처럼 보입니다",
+      "summaryKo": "이것은 결정화된 철 금속으로 이루어진 운석이고, 나는…",
+      "translator": "google",
+      "detailKo": "이것은 결정화된 철 금속으로 이루어진 운석인데, 이 극도로 강력한 힘으로 가까이서 어떻게 보이는지 꼭 보고 싶습니다…",
+      "thumb": "/thumbs/47cc53fdb31d.jpg"
+    },
     {
       "id": "bsky-3n4bdvfyjnk2f",
       "kind": "news",
@@ -290,7 +328,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T09:00:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/2995c6800dd0.jpg"
+      "thumb": "/thumbs/2995c6800dd0.png"
     },
     {
       "id": "fc5ef8900196",
@@ -470,7 +508,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T01:06:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/8e79800ca113.jpg"
+      "thumb": "/thumbs/8e79800ca113.png"
     },
     {
       "id": "02739ee6b7ac",
@@ -2415,41 +2453,6 @@
       "summaryKo": "",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n3fbgyndz52n.webp"
-    },
-    {
-      "id": "fd4daa71589f",
-      "kind": "video",
-      "lang": "ko",
-      "title": "[물질과 에너지] 15편. 반응 속도식 ★매우 중요★",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=bu_E4MjW95M",
-      "source": "티노화학",
-      "image": "https://i3.ytimg.com/vi/bu_E4MjW95M/hqdefault.jpg",
-      "views": 4061,
-      "category": "인기",
-      "publishedAt": "2026-11-18T13:00:05.000Z",
-      "collectedAt": "2026-12-03T23:11:12.095Z",
-      "summaryKo": "",
-      "thumb": "/thumbs/fd4daa71589f.jpg"
-    },
-    {
-      "id": "bsky-3n3satoe6ws2g",
-      "kind": "news",
-      "lang": "en",
-      "title": "\"Many chemists .",
-      "summary": "",
-      "link": "https://bsky.app/profile/cenmag.bsky.social/post/3n3satoe6ws2g",
-      "source": "Bluesky C&EN",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u4u4yeik2uube2g6ov7wr35p/bafkreidt3nrctg46eny7yg27usuhwydhgzatfuequy2hfigs6jtnomf2am",
-      "likes": "3",
-      "category": "인기",
-      "publishedAt": "2026-12-03T21:47:04.495Z",
-      "collectedAt": "2026-12-03T23:08:48.410Z",
-      "titleKo": "\"많은 화학자들.",
-      "summaryKo": "",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3satoe6ws2g.webp"
     }
   ]
 }

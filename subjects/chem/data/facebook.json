@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:15:00.962Z",
+  "updatedAt": "2026-12-10T00:20:10.433Z",
   "items": [
     {
       "id": "fb-f7d20cc887d4",
@@ -16,6 +16,23 @@
       "collectedAt": "2026-12-09T11:15:00.962Z",
       "titleKo": "주의하세요, RSC 회원 여러분!",
       "summaryKo": "한 해가 저물어가면서 갱신의 기회가 다가옵니다.",
+      "translator": "google"
+    },
+    {
+      "id": "fb-b96fdb6d6d87",
+      "kind": "news",
+      "lang": "en",
+      "title": "The first four days of Chem Advent included: The smell of chocolate",
+      "summary": "",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid02FP3kVDt29Gbgx9BjBfukDvXqL7B3pYzkY8uJGQyYLcycL3AeBP4frKEFH2kdjhGCl",
+      "source": "Facebook Compound Interest",
+      "category": "인기",
+      "publishedAt": "2026-12-09T00:19:39.777Z",
+      "thumb": "/social/fb/fb-b96fdb6d6d87.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-10T00:20:10.433Z",
+      "titleKo": "Chem Advent의 첫 4일에는 다음이 포함됩니다: 초콜릿 냄새",
+      "summaryKo": "",
       "translator": "google"
     },
     {
