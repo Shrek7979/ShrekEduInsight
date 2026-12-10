@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:00:15.096Z",
+  "updatedAt": "2026-12-10T12:00:22.215Z",
   "items": [
     {
       "id": "ig-Df2Z0Zry-dJ",
@@ -62,7 +62,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-04T15:00:00.000Z",
-      "likes": "1,686",
+      "likes": "1,727",
       "thumb": "/social/ig/DgknDnsjEc4.jpg",
       "collectedAt": "2026-12-05T23:00:20.252Z",
       "titleKo": "1868년 오늘 태어난 아놀드 좀머펠트는 다른 어떤 물리학자보다도 많은 84번의 노벨 물리학상 후보에 올랐습니다.",
@@ -130,7 +130,7 @@
       "source": "Instagram @mathvisualproofs",
       "category": "문제·증명",
       "publishedAt": "2026-11-29T15:00:00.000Z",
-      "likes": "335",
+      "likes": "336",
       "thumb": "/social/ig/DgXkb6hvP7O.jpg",
       "collectedAt": "2026-12-03T23:00:19.697Z",
       "titleKo": "직각뿔의 부피(왜 1/3인가요?) 이것은 직각뿔의 부피를 찾는 방법을 보여주는 짧은 애니메이션 시각적 증거입니다.",
@@ -254,6 +254,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-DgwEJ1JKHLX",
+      "kind": "news",
+      "lang": "en",
+      "title": "The best part of a card trick?",
+      "summary": "Learning how to pull it off yourself",
+      "link": "https://www.instagram.com/momath1/p/DgwEJ1JKHLX/",
+      "source": "Instagram @momath1",
+      "category": "인기",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "11",
+      "thumb": "/social/ig/DgwEJ1JKHLX.jpg",
+      "collectedAt": "2026-12-10T12:00:22.215Z",
+      "titleKo": "카드 마술의 가장 좋은 부분은 무엇입니까?",
+      "summaryKo": "스스로 풀어내는 방법을 배우세요",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgikEmxjdrb",
       "kind": "news",
       "lang": "en",
@@ -271,38 +288,35 @@
       "collectedAt": "2026-12-09T11:00:16.271Z"
     },
     {
-      "id": "ig-Dgfpl-uoDPd",
-      "kind": "news",
-      "lang": "en",
-      "title": "🎁 Give the gift of mathematical wonder this holiday season!",
-      "summary": "Curated and Clever: The 2026 MoMath Holiday Gift Guide…",
-      "link": "https://www.instagram.com/momath1/p/Dgfpl-uoDPd/",
-      "source": "Instagram @momath1",
-      "category": "문제·증명",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
-      "likes": "4",
-      "thumb": "/social/ig/Dgfpl-uoDPd.jpg",
-      "collectedAt": "2026-12-03T23:00:19.697Z",
-      "titleKo": "🎁 이번 휴가철에 수학의 경이로움을 선물하세요!",
-      "summaryKo": "선별되고 영리한: 2026년 MoMath 크리스마스 선물 가이드…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgLxIIVObgg",
+      "id": "ig-Dgv0SBTu1pe",
       "kind": "video",
       "lang": "ko",
-      "title": "초등수학사전 오늘의 용어, 직육면체 직사각형 여섯 개로 이루어진 입체도형 직육면체📦 정사각형 여섯 개로 이루어져 모든 면이 합동인 정육면체🎲 주변에서 쉽게 찾아볼 수 있는 상자, 책, 주사위 속에는 어떤 재미있는 수학적 비밀이 숨어 있을까요?😮…",
-      "summary": "초등수학사전과 함께 신나는 입체도형의 세계로 떠나요!🚀",
-      "link": "https://www.instagram.com/ebsmath/reel/DgLxIIVObgg/",
+      "title": "초등수학사전 오늘의 용어, 겉넓이 입체도형의 겉면 전체의 넓이를 뜻하는 겉넓이!",
+      "summary": "직육면체의 겉넓이: 여섯 면의 넓이를 모두 더한 값!📦 정육면체의 겉넓이: 모두 합동인 여섯 면…",
+      "link": "https://www.instagram.com/ebsmath/reel/Dgv0SBTu1pe/",
       "source": "Instagram @ebsmath",
       "category": "인기",
-      "publishedAt": "2026-11-24T15:00:00.000Z",
-      "likes": "0",
-      "thumb": "/social/ig/DgLxIIVObgg.jpg",
-      "collectedAt": "2026-11-26T00:00:21.949Z"
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "9",
+      "thumb": "/social/ig/Dgv0SBTu1pe.jpg",
+      "collectedAt": "2026-12-10T12:00:22.215Z"
     }
   ],
   "pool": [
+    {
+      "id": "ig-Dgv0SBTu1pe",
+      "kind": "video",
+      "lang": "ko",
+      "title": "초등수학사전 오늘의 용어, 겉넓이 입체도형의 겉면 전체의 넓이를 뜻하는 겉넓이!",
+      "summary": "직육면체의 겉넓이: 여섯 면의 넓이를 모두 더한 값!📦 정육면체의 겉넓이: 모두 합동인 여섯 면…",
+      "link": "https://www.instagram.com/ebsmath/reel/Dgv0SBTu1pe/",
+      "source": "Instagram @ebsmath",
+      "category": "인기",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "9",
+      "thumb": "/social/ig/Dgv0SBTu1pe.jpg",
+      "collectedAt": "2026-12-10T12:00:22.215Z"
+    },
     {
       "id": "ig-Dgdr4nJOrTI",
       "kind": "video",
@@ -330,20 +344,6 @@
       "likes": "0",
       "thumb": "/social/ig/DgLxIIVObgg.jpg",
       "collectedAt": "2026-11-26T00:00:21.949Z"
-    },
-    {
-      "id": "ig-Df5viUUOEsf",
-      "kind": "video",
-      "lang": "ko",
-      "title": "초등수학사전 오늘의 용어, 뿔 밑면이 다각형이거나 원인 뿔 모양의 입체도형!",
-      "summary": "각뿔과 원뿔에는 어떤 재미있는 용어와 비밀이 숨어 있을까요?😘 초등수학사전과 함께 알아봅시다!⭐",
-      "link": "https://www.instagram.com/ebsmath/reel/Df5viUUOEsf/",
-      "source": "Instagram @ebsmath",
-      "category": "인기",
-      "publishedAt": "2026-11-17T15:00:00.000Z",
-      "likes": "0",
-      "thumb": "/social/ig/Df5viUUOEsf.jpg",
-      "collectedAt": "2026-12-01T11:00:21.550Z"
     },
     {
       "id": "ig-DgtEWoToKuD",
@@ -486,7 +486,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-04T15:00:00.000Z",
-      "likes": "1,686",
+      "likes": "1,727",
       "thumb": "/social/ig/DgknDnsjEc4.jpg",
       "collectedAt": "2026-12-05T23:00:20.252Z",
       "titleKo": "1868년 오늘 태어난 아놀드 좀머펠트는 다른 어떤 물리학자보다도 많은 84번의 노벨 물리학상 후보에 올랐습니다.",
@@ -503,7 +503,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-03T15:00:00.000Z",
-      "likes": "325",
+      "likes": "327",
       "thumb": "/social/ig/DgiPz6bMZGU.jpg",
       "titleKo": "윌버포스 진자의 수직 및 비틀림 진동 주파수가 일치하도록 조정되면 이상한 현상이 나타납니다. 바로 에너지…",
       "summaryKo": "두 가지 모드 간에 주기적으로 교환되므로…",
@@ -600,7 +600,7 @@
       "source": "Instagram @mathvisualproofs",
       "category": "문제·증명",
       "publishedAt": "2026-11-29T15:00:00.000Z",
-      "likes": "335",
+      "likes": "336",
       "thumb": "/social/ig/DgXkb6hvP7O.jpg",
       "collectedAt": "2026-12-03T23:00:19.697Z",
       "titleKo": "직각뿔의 부피(왜 1/3인가요?) 이것은 직각뿔의 부피를 찾는 방법을 보여주는 짧은 애니메이션 시각적 증거입니다.",
@@ -691,6 +691,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-DgwEJ1JKHLX",
+      "kind": "news",
+      "lang": "en",
+      "title": "The best part of a card trick?",
+      "summary": "Learning how to pull it off yourself",
+      "link": "https://www.instagram.com/momath1/p/DgwEJ1JKHLX/",
+      "source": "Instagram @momath1",
+      "category": "인기",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "11",
+      "thumb": "/social/ig/DgwEJ1JKHLX.jpg",
+      "collectedAt": "2026-12-10T12:00:22.215Z",
+      "titleKo": "카드 마술의 가장 좋은 부분은 무엇입니까?",
+      "summaryKo": "스스로 풀어내는 방법을 배우세요",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgtUppsq98I",
       "kind": "news",
       "lang": "en",
@@ -737,23 +754,6 @@
       "thumb": "/social/ig/DgfrY6RKuGE.jpg",
       "titleKo": "AI시대 인간의 초능력은 무엇일까?",
       "summaryKo": "대수학은 영화와 어떤 관련이 있습니까?",
-      "translator": "google"
-    },
-    {
-      "id": "ig-Dgfpl-uoDPd",
-      "kind": "news",
-      "lang": "en",
-      "title": "🎁 Give the gift of mathematical wonder this holiday season!",
-      "summary": "Curated and Clever: The 2026 MoMath Holiday Gift Guide…",
-      "link": "https://www.instagram.com/momath1/p/Dgfpl-uoDPd/",
-      "source": "Instagram @momath1",
-      "category": "문제·증명",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
-      "likes": "4",
-      "thumb": "/social/ig/Dgfpl-uoDPd.jpg",
-      "collectedAt": "2026-12-03T23:00:19.697Z",
-      "titleKo": "🎁 이번 휴가철에 수학의 경이로움을 선물하세요!",
-      "summaryKo": "선별되고 영리한: 2026년 MoMath 크리스마스 선물 가이드…",
       "translator": "google"
     },
     {
