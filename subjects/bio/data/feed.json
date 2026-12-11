@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026-12-11T00:09:33.368Z",
+  "updatedAt": "2026-12-11T00:16:13.281Z",
   "items": [
+    {
+      "id": "4cfa8cb73932",
+      "kind": "news",
+      "lang": "ko",
+      "title": "우리그린사이언스, 헴프 발효소재 특허 출원…\"항산화·항염 기능 높여\"",
+      "summary": "우리그린사이언스 LED 기반 밀폐형 식물공장 내부",
+      "detail": "우리그린사이언스 LED 기반 밀폐형 식물공장 내부. /사진=우리그린사이언스 제공 우리그린사이언스가 미생물 발효를 활용해 헴프(대마) 꽃 추출물의 항산화·항염 활성을 높이는 기술을 개발했다. 우리이앤엘하루틴의 자회사인 우리그린사이언스는…",
+      "link": "https://www.hankyung.com/article/202612102877i",
+      "source": "한국경제",
+      "image": "http://www.bing.com/th?id=ONUT.2VtDIoRg4p3ewom2bQ5auA&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-10T10:37:00.000Z",
+      "collectedAt": "2026-12-11T00:16:13.281Z",
+      "thumb": "/thumbs/4cfa8cb73932.jpg"
+    },
+    {
+      "id": "e165fe8a2803",
+      "kind": "video",
+      "lang": "en",
+      "title": "Something Is Very Wrong Inside Neptune",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
+      "source": "Kurzgesagt",
+      "image": "https://i4.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
+      "views": 7370945,
+      "category": "인기",
+      "publishedAt": "2026-12-01T15:11:25.000Z",
+      "collectedAt": "2026-12-11T00:16:13.281Z",
+      "titleKo": "해왕성 내부에 뭔가 매우 잘못되었습니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/e165fe8a2803.jpg"
+    },
+    {
+      "id": "f257d5709536",
+      "kind": "video",
+      "lang": "en",
+      "title": "Geologists Blame Everything on Theia",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=IAVZ8p_igiU",
+      "source": "SciShow",
+      "image": "https://i2.ytimg.com/vi/IAVZ8p_igiU/hqdefault.jpg",
+      "views": 706523,
+      "category": "인기",
+      "publishedAt": "2026-11-27T18:00:08.000Z",
+      "collectedAt": "2026-12-11T00:16:13.281Z",
+      "titleKo": "지질학자들은 테이아의 모든 것을 비난합니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/f257d5709536.jpg"
+    },
+    {
+      "id": "e1fadfe54632",
+      "kind": "video",
+      "lang": "ko",
+      "title": "“탯줄은 엄마 DNA일까, 아기 DNA일까?” 직접 검사해봤습니다",
+      "summary": "엄마와 아기를 이어주던 탯줄, 과연 누구의 DNA가 나올까요?",
+      "link": "https://www.youtube.com/watch?v=X4hXxVUaKO0",
+      "source": "수상한생선 Life Science",
+      "image": "https://i1.ytimg.com/vi/X4hXxVUaKO0/hqdefault.jpg",
+      "views": 389839,
+      "category": "인기",
+      "publishedAt": "2026-11-26T08:00:06.000Z",
+      "collectedAt": "2026-12-11T00:16:13.281Z",
+      "thumb": "/thumbs/e1fadfe54632.jpg"
+    },
+    {
+      "id": "4a44bd0fa350",
+      "kind": "video",
+      "lang": "ko",
+      "title": "조현병은 왜 '귀신 들린 병'이 됐을까 | 정신과 의사가 말하는 의학의 역사",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=jWSFypZq2R8",
+      "source": "닥터프렌즈",
+      "image": "https://i3.ytimg.com/vi/jWSFypZq2R8/hqdefault.jpg",
+      "views": 1499056,
+      "category": "인기",
+      "publishedAt": "2026-11-22T08:00:26.000Z",
+      "collectedAt": "2026-12-11T00:16:13.281Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/4a44bd0fa350.jpg"
+    },
+    {
+      "id": "72fb511f2f2d",
+      "kind": "video",
+      "lang": "en",
+      "title": "Zoologist Reacts to TERRIBLE (and Terribly Viral) Animal Videos",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=pA5tqT0FhD0",
+      "source": "Clint's Reptiles",
+      "image": "https://i1.ytimg.com/vi/pA5tqT0FhD0/hqdefault.jpg",
+      "views": 1406545,
+      "category": "인기",
+      "publishedAt": "2026-11-14T13:00:28.000Z",
+      "collectedAt": "2026-12-11T00:16:13.281Z",
+      "titleKo": "동물학자는 끔찍한(그리고 끔찍한 바이러스성) 동물 비디오에 반응합니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/72fb511f2f2d.jpg"
+    },
     {
       "id": "bsky-3n4dy6kvztc2c",
       "kind": "news",
@@ -190,7 +294,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.jpg"
+      "thumb": "/thumbs/844b22fa07a6.png"
     },
     {
       "id": "fe1d4c2504e0",
@@ -208,7 +312,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.jpg"
+      "thumb": "/thumbs/fe1d4c2504e0.png"
     },
     {
       "id": "2b3f7c9f518b",
@@ -226,7 +330,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.jpg"
+      "thumb": "/thumbs/2b3f7c9f518b.png"
     },
     {
       "id": "f272e1ca6d27",
@@ -244,7 +348,7 @@
       "summaryKo": "파블로 피카소는 수십 년 동안 산업화에 전념했습니다",
       "translator": "google",
       "detailKo": "파블로 피카소는 자신의 작품을 산업화하는 데 수십 년을 보냈습니다. 결과는 우리에게 광고 소재의 어떤 부분에 대해 알려줍니다...",
-      "thumb": null
+      "thumb": "/thumbs/f272e1ca6d27.png"
     },
     {
       "id": "343788780d96",
@@ -367,7 +471,7 @@
       "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
       "summaryKo": "피터 뭄비",
       "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.webp"
+      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
     },
     {
       "id": "bsky-3n4clhvdxd22b",
@@ -449,7 +553,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T08:01:15.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3e8ee79583ad.jpg"
+      "thumb": "/thumbs/3e8ee79583ad.png"
     },
     {
       "id": "d214a860efd7",
@@ -477,7 +581,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T07:26:13.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4dfc2af72364.jpg"
+      "thumb": "/thumbs/4dfc2af72364.png"
     },
     {
       "id": "65effdee9c4d",
@@ -1056,7 +1160,7 @@
       "summaryKo": "개에 대한 고대 DNA 연구가 유럽에 남아 있습니다",
       "translator": "google",
       "detailKo": "지난 4,000년 동안 유럽에 남아 있는 개 유적에 대한 고대 DNA 연구를 통해 유전적 조상이었던 개 개체군이 밝혀지기 시작했습니다.",
-      "thumb": "/thumbs/de1ec21692f1.jpg"
+      "thumb": "/thumbs/de1ec21692f1.png"
     },
     {
       "id": "d8bf096665e3",
@@ -1074,7 +1178,7 @@
       "summaryKo": "새로 발견된 효소가 미토콘드리아 게놈을 엽니다…",
       "translator": "google",
       "detailKo": "새로 발견된 효소가 초파리 정자에서 미토콘드리아 게놈을 열어 모체 DNA가 우세할 수 있는 길을 열었습니다.",
-      "thumb": "/thumbs/d8bf096665e3.jpg"
+      "thumb": "/thumbs/d8bf096665e3.png"
     },
     {
       "id": "e60dc111c99c",
@@ -1681,7 +1785,7 @@
       "summaryKo": "클래스에 저항성을 일으킬 수 있는 유전자",
       "translator": "google",
       "detailKo": "페니실린을 포함하는 항생제 계열에 대한 내성을 유발할 수 있는 유전자는 전 세계에서 채취한 샘플의 거의 80%에서 발견되었습니다.",
-      "thumb": "/thumbs/87d6619bddfc.jpg"
+      "thumb": "/thumbs/87d6619bddfc.png"
     },
     {
       "id": "39eef744dc4f",
@@ -1699,7 +1803,7 @@
       "summaryKo": "생명공학자들은 특수 미생물을 개발하고 있습니다",
       "translator": "google",
       "detailKo": "생명공학자들은 광산에서 남은 광석에서 주요 금속을 추출하기 위한 특수 미생물을 개발하고 있습니다.",
-      "thumb": "/thumbs/39eef744dc4f.jpg"
+      "thumb": "/thumbs/39eef744dc4f.png"
     },
     {
       "id": "0f93fc36b06b",
@@ -1923,7 +2027,7 @@
       "summaryKo": "4분의 1세기에 해당하는 멸종 위험…",
       "translator": "google",
       "detailKo": "25년 동안의 멸종 위험 평가를 통해 전 세계 산호초에 대한 위협이 증가하고 있음이 밝혀졌으며 이에 대한 자극이 두 배로 증가했습니다.",
-      "thumb": "/thumbs/3bcf746e8e22.jpg"
+      "thumb": "/thumbs/3bcf746e8e22.png"
     },
     {
       "id": "251721f89080",
@@ -2223,7 +2327,7 @@
       "summaryKo": "면역 분자는 치명적인 화합물로부터 쥐를 보호합니다…",
       "translator": "google",
       "detailKo": "면역 분자는 일부 종의 코브라와 맘바가 만들어내는 치명적인 화합물로부터 쥐를 보호합니다.",
-      "thumb": "/thumbs/6780196110db.jpg"
+      "thumb": "/thumbs/6780196110db.png"
     },
     {
       "id": "739a6b2593ef",
@@ -2239,7 +2343,7 @@
       "titleKo": "Cracked — 연구자들이 달걀 껍질의 역설을 해결하다",
       "summaryKo": "튼튼하지만 깨지기 쉬운 새알이 자신의 비밀을 털어놓는다",
       "translator": "google",
-      "thumb": "/thumbs/739a6b2593ef.jpg"
+      "thumb": "/thumbs/739a6b2593ef.png"
     },
     {
       "id": "53ccb2b209da",
@@ -2257,7 +2361,7 @@
       "summaryKo": "Mohammed Khallaf는 Nature's 10의 일부입니다",
       "translator": "google",
       "detailKo": "모하메드 칼라프(Mohammed Khallaf)는 2026년 과학을 이끈 인물 목록인 네이처(Nature)의 10인 중 일부입니다.",
-      "thumb": "/thumbs/53ccb2b209da.jpg"
+      "thumb": "/thumbs/53ccb2b209da.png"
     },
     {
       "id": "58d7e016c4d7",
@@ -2305,97 +2409,6 @@
       "publishedAt": "2026-12-07T09:11:03.000Z",
       "collectedAt": "2026-12-07T11:09:08.780Z",
       "thumb": "/thumbs/df2602ba6c7e.png"
-    },
-    {
-      "id": "4945c56f6f28",
-      "kind": "news",
-      "lang": "ko",
-      "title": "충북대 동물의료/ICT융합인재양성사업단 미국 생물정보학 국제학술대회서 CATBIO 워크숍 지원.. 'AI 기반 종 간 융합연구 교류'",
-      "summary": "충북대 동물의료/ICT융합인재양성사업단이 생물정보학과 생의학 분야 국제학술대회에서 AI 기반…",
-      "detail": "충북대 동물의료/ICT융합인재양성사업단이 생물정보학과 생의학 분야 국제학술대회에서 AI 기반 융합연구 워크숍을 지원하며 해외 연구 협력의 폭을 넓혔다.사업단은 1일부터 4일까지 미국 달라스에서 열린 'IEEE BIBM…",
-      "link": "https://www.veritas-a.com/news/articleView.html?idxno=641560",
-      "source": "베리타스알파",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-07T07:44:37.000Z",
-      "collectedAt": "2026-12-07T11:09:08.780Z",
-      "thumb": "/thumbs/4945c56f6f28.jpg"
-    },
-    {
-      "id": "e00b3d152838",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[로펌이슈] 지평, 지평주조·국립생물자원관과 'K-균주' 개발 손잡아",
-      "summary": "김영은 기자 = 법무법인 지평이 전통주 양조업체 지평주조, 기후에너지환경부 소속 국립생물자원관과…",
-      "detail": "김영은 기자 = 법무법인 지평이 전통주 양조업체 지평주조, 기후에너지환경부 소속 국립생물자원관과 함께 국내 자생생물에서 찾은 양조용 균주 'K-균주' 개발에 나선다.지평은 서울 중구 본사에서 세 기관이 'K-균주' 개발·활용을 위한 업무협약 ...",
-      "link": "https://www.newspim.com/news/view/20261207000871",
-      "source": "뉴스핌",
-      "image": "http://www.bing.com/th?id=ONUT.ar3Cov3k7VdC-f_8RiI2nQ&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-07T02:45:00.000Z",
-      "collectedAt": "2026-12-07T11:09:08.780Z",
-      "thumb": "/thumbs/e00b3d152838.jpg"
-    },
-    {
-      "id": "e98e752880ab",
-      "kind": "news",
-      "lang": "ko",
-      "title": "가톨릭대, 세포·유전자 치료제 개발 전주기 잇는다…연구소 출범",
-      "summary": "차세대 치료제 개발 고속도로 구현 목표기초연구와 임상 등 융합 연구체계 구축 세포·유전자 치료제…",
-      "detail": "차세대 치료제 개발 고속도로 구현 목표기초연구와 임상 등 융합 연구체계 구축 세포·유전자 치료제 개발 과정에서 발생하는 연구 단계별 단절을 해소하고 기초연구부터 임상 적용까지 연결하는 융합 연구체계가 가톨릭대에 구축된다.가톨릭대 의과대학은 ...",
-      "link": "https://www.news1.kr/bio/welfare-medical/6377936",
-      "source": "뉴스1",
-      "image": "http://www.bing.com/th?id=ONUT.at1SxzkYw3dMU3iwdGwS5Q&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-07T01:37:00.000Z",
-      "collectedAt": "2026-12-07T11:09:08.780Z",
-      "thumb": "/thumbs/e98e752880ab.jpg"
-    },
-    {
-      "id": "9b70e90c0427",
-      "kind": "news",
-      "lang": "en",
-      "title": "Cancer vaccines: how to achieve access for all",
-      "summary": "Astonishing results for a personalized melanoma vaccine…",
-      "detail": "Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed,…",
-      "link": "https://www.nature.com/articles/d41586-026-03966-4",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "collectedAt": "2026-12-07T11:09:08.780Z",
-      "titleKo": "암 백신: 모두가 접근할 수 있는 방법",
-      "summaryKo": "맞춤형 흑색종 백신의 놀라운 결과…",
-      "translator": "google",
-      "detailKo": "맞춤형 흑색종 백신의 놀라운 결과는 암 치료의 새로운 시대를 알리는 신호일 수 있습니다. 하지만 암백신은 개발되어야 하는데...",
-      "thumb": "/thumbs/9b70e90c0427.jpg"
-    },
-    {
-      "id": "bc6d840a34dd",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국립생물자원관, 자생생물 활용해 양조 산업 활성화",
-      "summary": "국립생물자원관이 국내 자생생물 연구성과를 양조 산업에 활용하기 위해 지평주조, 법무법인 지평과…",
-      "detail": "국립생물자원관이 국내 자생생물 연구성과를 양조 산업에 활용하기 위해 지평주조, 법무법인 지평과 협력합니다.국립생물자원관은 7일 서울 중구 법무법인 지평에서 자생생물의 산업적 활용 확대를 위한 3자 업무협약을 체결한다고 밝혔습니다.이번 협약은…",
-      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123063",
-      "source": "BBS NEWS",
-      "category": "연구",
-      "publishedAt": "2026-12-06T22:51:00.000Z",
-      "collectedAt": "2026-12-07T11:09:08.780Z",
-      "thumb": "/thumbs/bc6d840a34dd.png"
-    },
-    {
-      "id": "ed8119f2535d",
-      "kind": "news",
-      "lang": "ko",
-      "title": "\"과학의 즐거움을 모든 아이에게\"…익산교육지원청, '2026 올해의 과학교사상' 수상자 배출",
-      "summary": "‘올해의 과학교사상’은 과학교육 활성화와 과학문화 확산에 헌신한 교사들의 사기를 높이고 자긍심을…",
-      "detail": "‘올해의 과학교사상’은 과학교육 활성화와 과학문화 확산에 헌신한 교사들의 사기를 높이고 자긍심을 북돋우기 위해 제정된 권위 있는 상이다. 시상식은 지1난 12월 1일 국립과천과학관에서 열렸으며, 수상자에게는 부총리 겸 과학기술정보통신부 장관상과 상금…",
-      "link": "https://www.iscmnews.com/news/articleView.html?idxno=504416",
-      "source": "iscmnews",
-      "image": "http://www.bing.com/th?id=ONUT.OvjeNPOY0hXfWmSIacIIAQ&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-06T19:19:00.000Z",
-      "collectedAt": "2026-12-07T11:09:08.780Z",
-      "thumb": "/thumbs/ed8119f2535d.png"
     }
   ]
 }

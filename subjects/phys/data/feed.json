@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:09:33.368Z",
+  "updatedAt": "2026-12-11T00:16:13.265Z",
   "items": [
     {
       "id": "bsky-3n4dwmiwgam2e",
@@ -242,7 +242,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T08:50:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.846Z",
-      "thumb": "/thumbs/1b3ec319247c.jpg"
+      "thumb": "/thumbs/1b3ec319247c.png"
     },
     {
       "id": "d214a860efd7",
@@ -302,7 +302,7 @@
       "summaryKo": "2026년이 끝나가면서 우리는 자연을 강조합니다…",
       "translator": "google",
       "detailKo": "2026년이 끝나가면서 우리는 동료 검토에서 경력 초기 연구자를 인정하기 위한 Nature Portfolio 이니셔티브를 강조합니다.",
-      "thumb": null
+      "thumb": "/thumbs/9b14265b2eec.png"
     },
     {
       "id": "626a8610fe55",
@@ -320,7 +320,7 @@
       "summaryKo": "이번 달에 우리는 최근 내용을 강조하는 리뷰를 게시합니다…",
       "translator": "google",
       "detailKo": "이번 달에 우리는 진공 변동 및 개요를 통한 양자 재료 제어의 최근 진행 상황을 강조하는 리뷰를 게시합니다.",
-      "thumb": null
+      "thumb": "/thumbs/626a8610fe55.png"
     },
     {
       "id": "d21f6d527fc8",
@@ -495,7 +495,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-09T13:13:00.000Z",
       "collectedAt": "2026-12-10T02:53:10.238Z",
-      "thumb": "/thumbs/c692c9aaf0ec.jpg"
+      "thumb": "/thumbs/c692c9aaf0ec.png"
     },
     {
       "id": "46d672c9e047",
@@ -2209,7 +2209,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-11-30T05:39:00.000Z",
       "collectedAt": "2026-12-05T11:10:06.758Z",
-      "thumb": "/thumbs/aff31140e312.jpg"
+      "thumb": "/thumbs/aff31140e312.png"
     },
     {
       "id": "7d7809160ea3",

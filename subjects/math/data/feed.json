@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-11T00:09:33.414Z",
+  "updatedAt": "2026-12-11T00:16:13.251Z",
   "items": [
+    {
+      "id": "994fe024c0a2",
+      "kind": "news",
+      "lang": "ko",
+      "title": "수학자의 질문 \"공 속에 공을 넣는 방법은 몇 가지인가?\"",
+      "summary": "\"공에서는 되는데, 다른 유계 대칭 영역에서도 되느냐\"는 질문이 무슨 뜻인지는 천천히 알아보기로 한다",
+      "detail": "\"공에서는 되는데, 다른 유계 대칭 영역에서도 되느냐\"는 질문이 무슨 뜻인지는 천천히 알아보기로 한다. 먼저 이 질문을 함께 푼 사람 이야기를 해 보자. 김성연 박사는 나이밍 목 교수의 질문을 혼자서 한동안 파고들었다. 그러다 유럽에서 열린 학회에…",
+      "link": "https://m.pressian.com/m/pages/articles/2026120116311483697",
+      "source": "프레시안",
+      "category": "학회·기관",
+      "publishedAt": "2026-12-05T01:16:00.000Z",
+      "collectedAt": "2026-12-11T00:16:13.251Z",
+      "thumb": "/thumbs/994fe024c0a2.jpg"
+    },
+    {
+      "id": "0b8936fdf13e",
+      "kind": "video",
+      "lang": "en",
+      "title": "Pleccative Numbers in this new era #mathematics #maths",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/shorts/ViE5z-I_uFU",
+      "source": "Math Scribbles",
+      "image": "https://i3.ytimg.com/vi/ViE5z-I_uFU/hqdefault.jpg",
+      "views": 497277,
+      "category": "인기",
+      "publishedAt": "2026-12-04T19:19:48.000Z",
+      "collectedAt": "2026-12-11T00:16:13.251Z",
+      "titleKo": "새로운 시대의 명쾌한 숫자 #mathematics #maths",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/0b8936fdf13e.jpg"
+    },
+    {
+      "id": "f8e1e7eb6c9c",
+      "kind": "video",
+      "lang": "en",
+      "title": "Summing Powers of 6",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/shorts/spq05OQN9yY",
+      "source": "Mathematical Visual Proofs",
+      "image": "https://i4.ytimg.com/vi/spq05OQN9yY/hqdefault.jpg",
+      "views": 52789,
+      "category": "문제·증명",
+      "publishedAt": "2026-11-26T13:00:00.000Z",
+      "collectedAt": "2026-12-11T00:16:13.251Z",
+      "titleKo": "6의 거듭제곱 합산",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/f8e1e7eb6c9c.jpg"
+    },
+    {
+      "id": "e58fb190a39f",
+      "kind": "video",
+      "lang": "en",
+      "title": "Disney found an anomaly in a ride. They made it a feature.",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=GUww8Y4Sexc",
+      "source": "Stand-up Maths",
+      "image": "https://i4.ytimg.com/vi/GUww8Y4Sexc/hqdefault.jpg",
+      "views": 640902,
+      "category": "인기",
+      "publishedAt": "2026-11-20T21:08:58.000Z",
+      "collectedAt": "2026-12-11T00:16:13.251Z",
+      "titleKo": "디즈니는 놀이기구에서 이상 현상을 발견했습니다. 그들은 그것을 특징으로 만들었습니다.",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/e58fb190a39f.jpg"
+    },
+    {
+      "id": "312abbca69f9",
+      "kind": "video",
+      "lang": "ko",
+      "title": "AI안경 모의고사 최초풀이 98점 [3분컷]",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=RvwZ28LOv88",
+      "source": "수학GOAT🐐",
+      "image": "https://i3.ytimg.com/vi/RvwZ28LOv88/hqdefault.jpg",
+      "views": 1422342,
+      "category": "인기",
+      "publishedAt": "2026-11-13T08:27:46.000Z",
+      "collectedAt": "2026-12-11T00:16:13.251Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/312abbca69f9.jpg"
+    },
+    {
+      "id": "77ca5aa5486f",
+      "kind": "video",
+      "lang": "ko",
+      "title": "세무사 수석 합격자님, 천만 원 걸고 제안드립니다.",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=4D_6ihECQEg",
+      "source": "수학하는 땅우",
+      "image": "https://i1.ytimg.com/vi/4D_6ihECQEg/hqdefault.jpg",
+      "views": 582547,
+      "category": "인기",
+      "publishedAt": "2026-11-12T13:30:30.000Z",
+      "collectedAt": "2026-12-11T00:16:13.251Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/77ca5aa5486f.jpg"
+    },
+    {
+      "id": "863de0f401a5",
+      "kind": "video",
+      "lang": "ko",
+      "title": "수능 D-6, 수학 14번 하나 챙겨가.",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=FWlra3KzSdI",
+      "source": "수학강사 이정환",
+      "image": "https://i3.ytimg.com/vi/FWlra3KzSdI/hqdefault.jpg",
+      "views": 120191,
+      "category": "인기",
+      "publishedAt": "2026-11-12T07:07:55.000Z",
+      "collectedAt": "2026-12-11T00:16:13.251Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/863de0f401a5.jpg"
+    },
     {
       "id": "a94015c38318",
       "kind": "news",
@@ -35,7 +157,7 @@
       "summaryKo": "금주의 노래: Deee-Lite - Groove Is in the Heart…",
       "translator": "google",
       "detailKo": "금주의 노래: Deee-Lite - Groove Is in the Heart Dyrol Lumbard 2026년 12월 10일 21:13 뛰어난 노래나 책을 쓰는 데 문제가 있거나…",
-      "thumb": null
+      "thumb": "/thumbs/9a3c4ff9b073.png"
     },
     {
       "id": "05bfe70fe213",
@@ -53,7 +175,7 @@
       "summaryKo": "수학자들이 PNAS에 발표한 새로운 모델링…",
       "translator": "google",
       "detailKo": "브리티시 컬럼비아 대학의 수학자들이 PNAS에 발표한 새로운 모델링은…",
-      "thumb": null
+      "thumb": "/thumbs/05bfe70fe213.png"
     },
     {
       "id": "497798d8ca9e",
@@ -68,7 +190,7 @@
       "category": "연구",
       "publishedAt": "2026-12-10T15:30:15.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
-      "thumb": "/thumbs/497798d8ca9e.jpg"
+      "thumb": "/thumbs/497798d8ca9e.png"
     },
     {
       "id": "1dc61f290acb",
@@ -86,7 +208,7 @@
       "summaryKo": "취약계층에 식량을 배분하는 일에는 다음과 같은 일이 포함됩니다",
       "translator": "google",
       "detailKo": "취약 계층에게 식량을 배포하는 것은 어려운 선택을 수반합니다. 기부금이 모든 사람의 필요를 충족하기에 충분하지 않을 때, 누가...",
-      "thumb": null
+      "thumb": "/thumbs/1dc61f290acb.png"
     },
     {
       "id": "1c3b1f1a6c9d",
@@ -156,7 +278,7 @@
       "link": "https://www.youtube.com/shorts/vYHr-stb68Q",
       "source": "Ray 수학",
       "image": "https://i3.ytimg.com/vi/vYHr-stb68Q/hqdefault.jpg",
-      "views": 86018,
+      "views": 86157,
       "category": "인기",
       "publishedAt": "2026-12-09T11:00:13.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -226,7 +348,7 @@
       "link": "https://www.youtube.com/shorts/g8PCG1ZZqKg",
       "source": "조조쌤수학 JoJo Math",
       "image": "https://i4.ytimg.com/vi/g8PCG1ZZqKg/hqdefault.jpg",
-      "views": 163826,
+      "views": 163777,
       "category": "문제·증명",
       "publishedAt": "2026-11-29T11:30:19.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -243,7 +365,7 @@
       "link": "https://www.youtube.com/watch?v=dy9RT3T8KjU",
       "source": "blackpenredpen",
       "image": "https://i1.ytimg.com/vi/dy9RT3T8KjU/hqdefault.jpg",
-      "views": 152445,
+      "views": 152451,
       "category": "문제·증명",
       "publishedAt": "2026-11-25T12:05:47.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -301,7 +423,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T02:57:01.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": null
+      "thumb": "/thumbs/01adf8da4e7e.png"
     },
     {
       "id": "8fa815d3bfe7",
@@ -359,7 +481,7 @@
       "category": "AI·에듀테크",
       "publishedAt": "2026-12-09T20:41:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/77d0ebd51d7b.jpg"
+      "thumb": "/thumbs/77d0ebd51d7b.png"
     },
     {
       "id": "67d7e47fda9b",
@@ -433,7 +555,7 @@
       "category": "입시",
       "publishedAt": "2026-12-09T18:18:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/2b3802323d99.png"
+      "thumb": "/thumbs/2b3802323d99.jpg"
     },
     {
       "id": "efba76dd460d",
@@ -537,7 +659,7 @@
       "category": "수업",
       "publishedAt": "2026-12-09T14:59:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/56a597a0ab74.jpg"
+      "thumb": "/thumbs/56a597a0ab74.png"
     },
     {
       "id": "55e670b3b3fc",
@@ -630,7 +752,7 @@
       "summaryKo": "LMS 학부 여름 학교 2027 위치…",
       "translator": "google",
       "detailKo": "LMS 학부 여름 학교 2027 위치 University of Southampton Elizabeth Fisher 2026년 12월 3일 - 15:13 시작일 2027년 7월 12일 -…",
-      "thumb": null
+      "thumb": "/thumbs/d61eae45d745.png"
     },
     {
       "id": "8fcb5cef67d5",
@@ -798,7 +920,7 @@
       "link": "https://www.youtube.com/shorts/zGa2i-LSWxw",
       "source": "Michael Penn",
       "image": "https://i3.ytimg.com/vi/zGa2i-LSWxw/hqdefault.jpg",
-      "views": 68669,
+      "views": 68787,
       "category": "문제·증명",
       "publishedAt": "2026-12-08T21:00:04.000Z",
       "collectedAt": "2026-12-10T00:10:03.663Z",
@@ -838,7 +960,7 @@
       "link": "https://www.youtube.com/watch?v=p6mVsQObBxs",
       "source": "MindYourDecisions",
       "image": "https://i1.ytimg.com/vi/p6mVsQObBxs/hqdefault.jpg",
-      "views": 228561,
+      "views": 228597,
       "category": "문제·증명",
       "publishedAt": "2026-12-02T21:31:56.000Z",
       "collectedAt": "2026-12-10T00:10:03.663Z",
@@ -1133,7 +1255,7 @@
       "link": "https://www.youtube.com/watch?v=E32_98a1M4k",
       "source": "수능 수학은 이동준",
       "image": "https://i2.ytimg.com/vi/E32_98a1M4k/hqdefault.jpg",
-      "views": 108852,
+      "views": 108844,
       "category": "인기",
       "publishedAt": "2026-11-25T14:58:00.000Z",
       "collectedAt": "2026-12-09T00:02:17.747Z",
@@ -1237,7 +1359,7 @@
       "link": "https://www.youtube.com/shorts/Jtf3Tkzy9PQ",
       "source": "MrGee Math",
       "image": "https://i3.ytimg.com/vi/Jtf3Tkzy9PQ/hqdefault.jpg",
-      "views": 1046233,
+      "views": 1046325,
       "category": "인기",
       "publishedAt": "2026-12-06T14:00:24.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -1255,7 +1377,7 @@
       "link": "https://www.youtube.com/shorts/jDa0PE8k-5o",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg",
-      "views": 274824,
+      "views": 274834,
       "category": "문제·증명",
       "publishedAt": "2026-11-30T21:30:49.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -1274,7 +1396,7 @@
       "link": "https://www.youtube.com/watch?v=pOSSpd8mb4Y",
       "source": "Stand-up Maths",
       "image": "https://i1.ytimg.com/vi/pOSSpd8mb4Y/hqdefault.jpg",
-      "views": 543124,
+      "views": 543136,
       "category": "인기",
       "publishedAt": "2026-11-25T20:48:22.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -1293,7 +1415,7 @@
       "link": "https://www.youtube.com/watch?v=zqzk43bSdDI",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/zqzk43bSdDI/hqdefault.jpg",
-      "views": 3982892,
+      "views": 3982943,
       "category": "인기",
       "publishedAt": "2026-11-22T02:02:12.000Z",
       "collectedAt": "2026-12-08T11:13:16.053Z",
@@ -1350,7 +1472,7 @@
       "summaryKo": "OpenAI가 지난 9월 자율주행을 발표했을 때…",
       "translator": "google",
       "detailKo": "OpenAI가 9월에 자율 인공 지능 에이전트가 수십 년 전의 교착 상태를 깨뜨렸다고 발표했을 때…",
-      "thumb": "/thumbs/3556a7f0d32f.png"
+      "thumb": "/thumbs/3556a7f0d32f.jpg"
     },
     {
       "id": "4c5c004b2bfa",
@@ -1442,7 +1564,7 @@
       "summaryKo": "속성(Ωπ)은 정확한 관계를 식별합니다",
       "translator": "google",
       "detailKo": "속성(Ωπ)은 운영자의 표준 스펙트럼과 상위 반프레드홀름 간의 차이 등 정확한 관계를 식별합니다.",
-      "thumb": "/thumbs/6654141a8382.png"
+      "thumb": "/thumbs/6654141a8382.jpg"
     },
     {
       "id": "ad8fa5ea0905",
@@ -1516,7 +1638,7 @@
       "category": "연구",
       "publishedAt": "2026-12-07T17:28:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/bd1f0375eb14.webp"
+      "thumb": "/thumbs/bd1f0375eb14.jpg"
     },
     {
       "id": "0104174fde59",
@@ -1606,7 +1728,7 @@
       "category": "수업",
       "publishedAt": "2026-12-04T10:20:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/81124358326e.png"
+      "thumb": "/thumbs/81124358326e.jpg"
     },
     {
       "id": "16ce66cdde64",
@@ -1651,7 +1773,7 @@
       "link": "https://www.youtube.com/watch?v=_4DPACc3wqc",
       "source": "수학하는 땅우",
       "image": "https://i4.ytimg.com/vi/_4DPACc3wqc/hqdefault.jpg",
-      "views": 4033225,
+      "views": 4033229,
       "category": "인기",
       "publishedAt": "2026-11-16T14:43:16.000Z",
       "collectedAt": "2026-12-07T23:11:39.829Z",
@@ -1844,7 +1966,7 @@
       "link": "https://www.youtube.com/watch?v=PjGlt3y-Nco",
       "source": "Numberphile",
       "image": "https://i1.ytimg.com/vi/PjGlt3y-Nco/hqdefault.jpg",
-      "views": 2071275,
+      "views": 2071337,
       "category": "인기",
       "publishedAt": "2026-11-23T17:06:53.000Z",
       "collectedAt": "2026-12-07T23:09:08.820Z",
@@ -2183,7 +2305,7 @@
       "link": "https://www.youtube.com/watch?v=P7P0f83aXIM",
       "source": "TabletClass Math",
       "image": "https://i1.ytimg.com/vi/P7P0f83aXIM/hqdefault.jpg",
-      "views": 230720,
+      "views": 230803,
       "category": "인기",
       "publishedAt": "2026-12-02T22:14:51.000Z",
       "collectedAt": "2026-12-06T23:08:42.630Z",
@@ -2289,120 +2411,6 @@
       "translator": "google",
       "detailKo": "연속 마팅게일의 기능에 대한 확률론적 테일러 확장 Rama Cont 2026년 12월 5일 23:55 작성자 CONT, R Arman, K 마지막 업데이트…",
       "thumb": "/thumbs/20ada9d45239.png"
-    },
-    {
-      "id": "4da62e540645",
-      "kind": "news",
-      "lang": "en",
-      "title": "Search for fractionally charged particles with the IceCube Neutrino Observatory",
-      "summary": "Search for fractionally charged particles with the…",
-      "detail": "Search for fractionally charged particles with the IceCube Neutrino Observatory 05 Dec 2026 22:24 Author Sandrock, A collaboration, F Last…",
-      "link": "https://www.maths.ox.ac.uk/node/86688",
-      "source": "Oxford Mathematics",
-      "category": "학회·기관",
-      "publishedAt": "2026-12-05T22:24:14.000Z",
-      "collectedAt": "2026-12-06T11:08:29.756Z",
-      "titleKo": "IceCube 중성미자 관측소로 부분 전하 입자 검색",
-      "summaryKo": "다음을 사용하여 부분적으로 하전된 입자를 검색합니다",
-      "translator": "google",
-      "detailKo": "IceCube Neutrino Observatory로 부분 전하 입자 검색 2026년 12월 5일 22:24 작성자 Sandrock, A Collaboration, F Last…",
-      "thumb": "/thumbs/4da62e540645.png"
-    },
-    {
-      "id": "22314ba3b5ad",
-      "kind": "news",
-      "lang": "ko",
-      "title": "AI, 120년 넘게 이어진 수학 난제에 종지부 찍나…오픈AI, 4차원 매끄러운 푸앵카레 추측 반증 제시",
-      "summary": "인류가 120년 넘게 탐구해 온 현대 수학의 대표적인 난제가 인공지능(AI)에 의해 해결될 가능성이…",
-      "detail": "인류가 120년 넘게 탐구해 온 현대 수학의 대표적인 난제가 인공지능(AI)에 의해 해결될 가능성이 열렸다. 인간 수학자들이 수십 년간 다양한 이론과 증명 방법을 동원하고도 해결하지 못했던 4차원 공간의 미분구조에 관한 문제가 AI의 새로운 수학적…",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43061",
-      "source": "인공지능신문",
-      "image": "http://www.bing.com/th?id=ONUT.OIYMGh_HP0GH3JOCAXOOqw&pid=News",
-      "category": "수업",
-      "publishedAt": "2026-12-05T19:56:00.000Z",
-      "collectedAt": "2026-12-06T11:08:29.756Z",
-      "thumb": "/thumbs/22314ba3b5ad.jpg"
-    },
-    {
-      "id": "a9dd6d2c6d5d",
-      "kind": "news",
-      "lang": "ko",
-      "title": "알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 연구 능력 경쟁 본격화",
-      "summary": "알리바바가 자체 AI 모델 '큐원(Qwen)'을 기반으로 개발한 과학 연구 시스템…",
-      "detail": "알리바바가 자체 AI 모델 '큐원(Qwen)'을 기반으로 개발한 과학 연구 시스템 '버뮤다스코프(BermudaScope)'를 전 세계 연구자들에게 개방했다. 최근 오픈AI와 앤트로픽이 잇달아 수학 난제 해결 성과를 공개하는 가운데, 알리바바도 20년…",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218150",
-      "source": "AI타임스",
-      "image": "http://www.bing.com/th?id=ONUT.10V78AHcslIc85uVVlW8GA&pid=News",
-      "category": "AI·에듀테크",
-      "publishedAt": "2026-12-05T19:30:00.000Z",
-      "collectedAt": "2026-12-06T11:08:29.756Z",
-      "thumb": "/thumbs/a9dd6d2c6d5d.jpg"
-    },
-    {
-      "id": "f5eb7d44e9e4",
-      "kind": "news",
-      "lang": "ko",
-      "title": "리만가설 푼 AI…옥스퍼드 석학 \"수학자 더 필요해진다\"",
-      "summary": "마커스 드 사토이 영국 옥스퍼드대 수학과 교수가 인공지능(AI)이 수학 난제를 잇따라 풀어내자…",
-      "detail": "마커스 드 사토이 영국 옥스퍼드대 수학과 교수가 인공지능(AI)이 수학 난제를 잇따라 풀어내자 수학자들이 상실을 겪은 사람처럼 애도의 단계를 지나고 있다고 진단했다. 중국이 자체 개발한 슈퍼컴퓨터 링성. (사진=바이두 화면 갈무리)마커스 교수는 6일…",
-      "link": "https://www.edaily.co.kr/News/Read?newsId=01689206645675896",
-      "source": "이데일리",
-      "image": "http://www.bing.com/th?id=ONUT.v_reIxwno8bkCmU3e5fd3w&pid=News",
-      "category": "AI·에듀테크",
-      "publishedAt": "2026-12-05T19:16:00.000Z",
-      "collectedAt": "2026-12-06T11:08:29.756Z",
-      "thumb": "/thumbs/f5eb7d44e9e4.jpg"
-    },
-    {
-      "id": "6bf085f0886c",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[수상한 수학자 이야기] 모래 위에서 도형을 연구하던 수학자",
-      "summary": "▶ 수상한 수학자 이야기 다시…",
-      "detail": "▶ 수상한 수학자 이야기 다시 보기https://mid.ebs.co.kr/course/view?courseId=100007226&left=series▶ 중학프리미엄…",
-      "link": "https://www.msn.com/ko-kr/news/other/%EC%88%98%EC%83%81%ED%95%9C-%EC%88%98%ED%95%99%EC%9E%90-%EC%9D%B4%EC%95%BC%EA%B8%B0-%EB%AA%A8%EB%9E%98-%EC%9C%84%EC%97%90%EC%84%9C-%EB%8F%84%ED%98%95%EC%9D%84-%EC%97%B0%EA%B5%AC%ED%95%98%EB%8D%98-%EC%88%98%ED%95%99%EC%9E%90/vi-AA2iWKlg",
-      "source": "EBS 다큐",
-      "category": "연구",
-      "publishedAt": "2026-12-05T15:30:27.000Z",
-      "collectedAt": "2026-12-06T11:08:29.756Z",
-      "thumb": "/thumbs/6bf085f0886c.png"
-    },
-    {
-      "id": "55dd201023ac",
-      "kind": "news",
-      "lang": "en",
-      "title": "Volume 119: Issue 12 (Dec 2026)",
-      "summary": "Journal Name: Mathematics Teacher: Learning and…",
-      "detail": "Journal Name: Mathematics Teacher: Learning and Teaching PK-12",
-      "link": "https://pubs.nctm.org/view/journals/mtlt/119/12/mtlt.119.issue-12.xml",
-      "source": "NCTM",
-      "category": "학회·기관",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "collectedAt": "2026-12-06T11:08:29.756Z",
-      "titleKo": "119권: 12호(2026년 12월)",
-      "summaryKo": "저널 이름: 수학 교사: 학습 및…",
-      "translator": "google",
-      "detailKo": "저널 이름: 수학 교사: 학습 및 교육 PK-12",
-      "thumb": "/thumbs/55dd201023ac.png"
-    },
-    {
-      "id": "c75bf619dbe3",
-      "kind": "news",
-      "lang": "en",
-      "title": "The Polynomial Hirsch Conjecture Is False and Other Big News on Linear Programming",
-      "summary": "There are major AI-driven results in all areas of…",
-      "detail": "There are major AI-driven results in all areas of mathematics, and many results are related to questions that I posed or studied over the…",
-      "link": "https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/",
-      "source": "Gil Kalai",
-      "image": "https://0.gravatar.com/avatar/0d9c6a8428c1d8ed8ee251805c622200e4efdced7045f3dcd2a487575b1f1179?s=96&d=identicon&r=PG",
-      "category": "연구",
-      "publishedAt": "2026-11-28T15:38:17.000Z",
-      "collectedAt": "2026-12-06T11:08:29.756Z",
-      "titleKo": "다항식 허쉬 추측은 거짓이며 선형 계획법에 대한 다른 큰 뉴스입니다.",
-      "summaryKo": "모든 분야에서 AI를 기반으로 한 주요 결과가 있습니다…",
-      "translator": "google",
-      "detailKo": "수학의 모든 영역에는 AI를 기반으로 한 주요 결과가 있으며, 많은 결과가 제가 그동안 제기했거나 연구한 질문과 관련되어 있습니다.",
-      "thumb": "/thumbs/c75bf619dbe3.png"
     }
   ]
 }
