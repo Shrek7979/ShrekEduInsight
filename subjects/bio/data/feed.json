@@ -1,6 +1,35 @@
 {
-  "updatedAt": "2026-12-11T12:08:33.197Z",
+  "updatedAt": "2026-12-11T12:11:29.928Z",
   "items": [
+    {
+      "id": "ee83cd9dd348",
+      "kind": "news",
+      "lang": "ko",
+      "title": "임신·수유기 먹은 지방 종류 따라 새끼 생쥐의 장내 미생물·뇌 염증 지표 달라져",
+      "summary": "어미 생쥐가 임신·수유기에 어떤 지방을 먹었는지에 따라 새끼의 장내 미생물 구성과 뇌의 염증 관련…",
+      "detail": "어미 생쥐가 임신·수유기에 어떤 지방을 먹었는지에 따라 새끼의 장내 미생물 구성과 뇌의 염증 관련 지표가 달라졌다는 연구 결과가 나왔다.새끼들이 젖을 뗀 뒤 10주 동안 같은 사료를 먹었는데도 장내 미생물과 대사산물에서 관찰된 차이 중 일부는 성체가…",
+      "link": "https://www.msn.com/ko-kr/%EA%B3%BC%ED%95%99/%EC%83%9D%EB%AC%BC%ED%95%99/%EC%9E%84%EC%8B%A0-%EC%88%98%EC%9C%A0%EA%B8%B0-%EB%A8%B9%EC%9D%80-%EC%A7%80%EB%B0%A9-%EC%A2%85%EB%A5%98-%EB%94%B0%EB%9D%BC-%EC%83%88%EB%81%BC-%EC%83%9D%EC%A5%90%EC%9D%98-%EC%9E%A5%EB%82%B4-%EB%AF%B8%EC%83%9D%EB%AC%BC-%EB%87%8C-%EC%97%BC%EC%A6%9D-%EC%A7%80%ED%91%9C-%EB%8B%AC%EB%9D%BC%EC%A0%B8/ar-AA2jk2Tb",
+      "source": "메디컬투데이",
+      "image": "http://www.bing.com/th?id=ONUT.ELaXC0vHFYVGjOyGlrD96Q&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-10T19:39:00.000Z",
+      "collectedAt": "2026-12-11T12:11:29.928Z",
+      "thumb": "/thumbs/ee83cd9dd348.jpg"
+    },
+    {
+      "id": "df2602ba6c7e",
+      "kind": "news",
+      "lang": "ko",
+      "title": "귀요미의 생생톡톡(talk) : 65개의 작은 보금자리, 산불 피해지역에서 확인된 하늘다람쥐의 번식!",
+      "summary": "안녕하세요!",
+      "detail": "안녕하세요! 국립생태원의 귀염둥이 사막여우 귀요미에요! 울창한 나무와 푸른 풀로 가득한 숲은 수많은 야생동물이 살아가는 소중한 삶의 터전이에요. 그런데 갑작스러운 산불로 숲이 사라진다면 그곳에 살던 야생동물들은 어떻게 될까요? 숲이 다시 자라기를…",
+      "link": "https://blog.naver.com/nie_korea/224507515016?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생태원",
+      "category": "인기",
+      "publishedAt": "2026-12-07T09:11:03.000Z",
+      "collectedAt": "2026-12-11T12:11:29.928Z",
+      "thumb": "/thumbs/df2602ba6c7e.png"
+    },
     {
       "id": "bsky-3n4fam3xich2d",
       "kind": "news",
@@ -184,7 +213,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.jpg"
+      "thumb": "/thumbs/2a44989547b3.png"
     },
     {
       "id": "3ea233ff8a1a",
@@ -523,7 +552,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.jpg"
+      "thumb": "/thumbs/844b22fa07a6.png"
     },
     {
       "id": "fe1d4c2504e0",
@@ -541,7 +570,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.jpg"
+      "thumb": "/thumbs/fe1d4c2504e0.png"
     },
     {
       "id": "2b3f7c9f518b",
@@ -559,7 +588,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.jpg"
+      "thumb": "/thumbs/2b3f7c9f518b.png"
     },
     {
       "id": "f272e1ca6d27",
@@ -700,7 +729,7 @@
       "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
       "summaryKo": "피터 뭄비",
       "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.webp"
+      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
     },
     {
       "id": "bsky-3n4clhvdxd22b",
@@ -782,7 +811,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T08:01:15.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3e8ee79583ad.jpg"
+      "thumb": "/thumbs/3e8ee79583ad.png"
     },
     {
       "id": "d214a860efd7",
@@ -810,7 +839,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T07:26:13.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4dfc2af72364.jpg"
+      "thumb": "/thumbs/4dfc2af72364.png"
     },
     {
       "id": "65effdee9c4d",
@@ -1389,7 +1418,7 @@
       "summaryKo": "개에 대한 고대 DNA 연구가 유럽에 남아 있습니다",
       "translator": "google",
       "detailKo": "지난 4,000년 동안 유럽에 남아 있는 개 유적에 대한 고대 DNA 연구를 통해 유전적 조상이었던 개 개체군이 밝혀지기 시작했습니다.",
-      "thumb": "/thumbs/de1ec21692f1.jpg"
+      "thumb": "/thumbs/de1ec21692f1.png"
     },
     {
       "id": "d8bf096665e3",
@@ -1407,7 +1436,7 @@
       "summaryKo": "새로 발견된 효소가 미토콘드리아 게놈을 엽니다…",
       "translator": "google",
       "detailKo": "새로 발견된 효소가 초파리 정자에서 미토콘드리아 게놈을 열어 모체 DNA가 우세할 수 있는 길을 열었습니다.",
-      "thumb": "/thumbs/d8bf096665e3.jpg"
+      "thumb": "/thumbs/d8bf096665e3.png"
     },
     {
       "id": "e60dc111c99c",
@@ -2014,7 +2043,7 @@
       "summaryKo": "클래스에 저항성을 일으킬 수 있는 유전자",
       "translator": "google",
       "detailKo": "페니실린을 포함하는 항생제 계열에 대한 내성을 유발할 수 있는 유전자는 전 세계에서 채취한 샘플의 거의 80%에서 발견되었습니다.",
-      "thumb": "/thumbs/87d6619bddfc.jpg"
+      "thumb": "/thumbs/87d6619bddfc.png"
     },
     {
       "id": "39eef744dc4f",
@@ -2032,7 +2061,7 @@
       "summaryKo": "생명공학자들은 특수 미생물을 개발하고 있습니다",
       "translator": "google",
       "detailKo": "생명공학자들은 광산에서 남은 광석에서 주요 금속을 추출하기 위한 특수 미생물을 개발하고 있습니다.",
-      "thumb": "/thumbs/39eef744dc4f.jpg"
+      "thumb": "/thumbs/39eef744dc4f.png"
     },
     {
       "id": "0f93fc36b06b",
@@ -2256,7 +2285,7 @@
       "summaryKo": "4분의 1세기에 해당하는 멸종 위험…",
       "translator": "google",
       "detailKo": "25년 동안의 멸종 위험 평가를 통해 전 세계 산호초에 대한 위협이 증가하고 있음이 밝혀졌으며 이에 대한 자극이 두 배로 증가했습니다.",
-      "thumb": "/thumbs/3bcf746e8e22.jpg"
+      "thumb": "/thumbs/3bcf746e8e22.png"
     },
     {
       "id": "251721f89080",
@@ -2359,35 +2388,6 @@
       "publishedAt": "2026-12-07T16:16:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.866Z",
       "thumb": "/thumbs/02c5d487880a.jpg"
-    },
-    {
-      "id": "df940fedea5e",
-      "kind": "news",
-      "lang": "ko",
-      "title": "대장암 수술 전 3주간 저지방·고섬유 식단…장내 미생물 활동 변화",
-      "summary": "대장암 수술을 앞둔 환자에게 3주간 지방이 적고 식이섬유가 풍부한 식사를 제공한 결과, 장내…",
-      "detail": "대장암 수술을 앞둔 환자에게 3주간 지방이 적고 식이섬유가 풍부한 식사를 제공한 결과, 장내 미생물의 콜라겐 분해 효소 생성이 줄어들 가능성이 관찰됐다.미국 시카고대 의학센터 대장항문외과 벤저민 쇼건 연구팀은 대장암 환자 15명을 대상으로 수술 전…",
-      "link": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%EC%9E%A5%EC%95%94-%EC%88%98%EC%88%A0-%EC%A0%84-3%EC%A3%BC%EA%B0%84-%EC%A0%80%EC%A7%80%EB%B0%A9-%EA%B3%A0%EC%84%AC%EC%9C%A0-%EC%8B%9D%EB%8B%A8-%EC%9E%A5%EB%82%B4-%EB%AF%B8%EC%83%9D%EB%AC%BC-%ED%99%9C%EB%8F%99-%EB%B3%80%ED%99%94/ar-AA2j3TJW",
-      "source": "알파경제",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-07T16:04:42.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/df940fedea5e.png"
-    },
-    {
-      "id": "c3788994a2e2",
-      "kind": "news",
-      "lang": "ko",
-      "title": "살아 있는 세포 속 단백질 '라디칼' 포착…질병 발생 원리 규명 실마리",
-      "summary": "국내 연구진이 살아 있는 세포에서 순간적으로 생성됐다 사라지는 단백질 라디칼을 포착하는 기술을…",
-      "detail": "국내 연구진이 살아 있는 세포에서 순간적으로 생성됐다 사라지는 단백질 라디칼을 포착하는 기술을 개발했다. 암과 염증 등 산화 스트레스 관련 질환의 발생 및 진행 원리를 규명하고 새로운 치료제 표적을 발굴하는 데 기여할 전망이다. 한국연구재단은 기정민…",
-      "link": "https://www.etnews.com/20261208000136",
-      "source": "전자신문",
-      "image": "http://www.bing.com/th?id=ONUT.32C-JNbXzMnhCW1yF_Vcug&pid=News",
-      "category": "연구",
-      "publishedAt": "2026-12-07T14:01:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/c3788994a2e2.png"
     }
   ]
 }

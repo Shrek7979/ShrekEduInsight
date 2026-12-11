@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-11T12:08:33.281Z",
+  "updatedAt": "2026-12-11T12:11:29.759Z",
   "items": [
+    {
+      "id": "c8f75aef137f",
+      "kind": "news",
+      "lang": "ko",
+      "title": "태양 질량 1000만배 블랙홀 둘, 570광년 간격…초기 우주서 가장 바짝 붙었다",
+      "summary": "박영환 기자 = 약 118억년 전 우주에서 각각 태양 질량의 1000만배 이상으로 추정되는 초대질량…",
+      "detail": "박영환 기자 = 약 118억년 전 우주에서 각각 태양 질량의 1000만배 이상으로 추정되는 초대질량 블랙홀 두 개가 불과 570광년 간격으로 존재했다는 연구 결과가 나왔다.10일(현지시간) 미국 CNN에 따르면 미 항공우주국(NASA) 찬드라 X선…",
+      "link": "https://www.newsis.com/view/NISX20261211_0003905886",
+      "source": "뉴시스",
+      "image": "http://www.bing.com/th?id=ONUT.jkukHHuAj3VXXrI1pU2vhw&pid=News",
+      "category": "우주·천문",
+      "publishedAt": "2026-12-10T18:54:00.000Z",
+      "collectedAt": "2026-12-11T12:11:29.759Z",
+      "thumb": "/thumbs/c8f75aef137f.jpg"
+    },
+    {
+      "id": "3a8a178f9b01",
+      "kind": "video",
+      "lang": "ko",
+      "title": "AI가 리만가설을 풀었다는 주장이 진짜라면 정말 무서운 이유",
+      "summary": "#리만가설 #양자역학 #밸리언트추측 #P=NP",
+      "link": "https://www.youtube.com/watch?v=jdtiNnHRMB8",
+      "source": "지식보관소",
+      "image": "https://i3.ytimg.com/vi/jdtiNnHRMB8/hqdefault.jpg",
+      "views": 628864,
+      "category": "인기",
+      "publishedAt": "2026-11-26T13:44:06.000Z",
+      "collectedAt": "2026-12-11T12:11:29.759Z",
+      "thumb": "/thumbs/3a8a178f9b01.jpg"
+    },
+    {
+      "id": "b7f811217ad3",
+      "kind": "video",
+      "lang": "en",
+      "title": "This is not a thread...",
+      "summary": "This isn't a thread, it's a stream of molten tin",
+      "link": "https://www.youtube.com/shorts/LDloLvb3yno",
+      "source": "Veritasium",
+      "image": "https://i1.ytimg.com/vi/LDloLvb3yno/hqdefault.jpg",
+      "views": 1438991,
+      "category": "인기",
+      "publishedAt": "2026-11-17T14:14:54.000Z",
+      "collectedAt": "2026-12-11T12:11:29.759Z",
+      "titleKo": "이것은 스레드가 아닙니다 ...",
+      "summaryKo": "이것은 실이 아니라 녹은 주석의 흐름입니다",
+      "translator": "google",
+      "thumb": "/thumbs/b7f811217ad3.jpg"
+    },
     {
       "id": "324bd2ea83de",
       "kind": "news",
@@ -123,7 +171,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T16:00:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.281Z",
-      "thumb": "/thumbs/8c36786c9386.png"
+      "thumb": "/thumbs/8c36786c9386.jpg"
     },
     {
       "id": "fa23526a8c27",
@@ -384,7 +432,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T08:50:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.846Z",
-      "thumb": "/thumbs/1b3ec319247c.jpg"
+      "thumb": "/thumbs/1b3ec319247c.png"
     },
     {
       "id": "d214a860efd7",
@@ -637,7 +685,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-09T13:13:00.000Z",
       "collectedAt": "2026-12-10T02:53:10.238Z",
-      "thumb": "/thumbs/c692c9aaf0ec.jpg"
+      "thumb": "/thumbs/c692c9aaf0ec.png"
     },
     {
       "id": "46d672c9e047",
@@ -2351,7 +2399,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-11-30T05:39:00.000Z",
       "collectedAt": "2026-12-05T11:10:06.758Z",
-      "thumb": "/thumbs/aff31140e312.jpg"
+      "thumb": "/thumbs/aff31140e312.png"
     },
     {
       "id": "7d7809160ea3",
@@ -2417,53 +2465,6 @@
       "publishedAt": "2026-12-04T21:26:00.000Z",
       "collectedAt": "2026-12-05T11:08:05.934Z",
       "thumb": "/thumbs/6d1e27a4315d.png"
-    },
-    {
-      "id": "83ec4ed78b98",
-      "kind": "news",
-      "lang": "ko",
-      "title": "대구시교육청, 과학교육 이끈 교사 4명 ‘전국 최다’ 수상",
-      "summary": "과학 수업에서 학생들의 질문을 연구로 연결해 온 대구 교사 4명이 올해 전국 과학교육 우수교사로…",
-      "detail": "과학 수업에서 학생들의 질문을 연구로 연결해 온 대구 교사 4명이 올해 전국 과학교육 우수교사로 선정됐다. 초등과 중등에서 각각 2명씩 이름을 올리면서 대구는 전국에서 가장 많은 수상자를 배출한 지역에 포함됐다.대구시교육청은 과학기술정보통신부가…",
-      "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/05/2026120550041.html",
-      "source": "뉴데일리 대구·경북",
-      "category": "연구",
-      "publishedAt": "2026-12-04T15:03:00.000Z",
-      "collectedAt": "2026-12-05T11:08:05.934Z",
-      "thumb": "/thumbs/83ec4ed78b98.jpg"
-    },
-    {
-      "id": "c0d3c2385df9",
-      "kind": "video",
-      "lang": "ko",
-      "title": "비트코인 폭락의 원인? NSA는 왜 “암호를 바꾸라”고 했을까? 양자내성암호, 더 이상 기다릴 수 없게 된 이유!",
-      "summary": "미국 국가안보국 NSA는 왜 '즉각적인 조치'를 요구했을까요?",
-      "link": "https://www.youtube.com/watch?v=Tw7eQmrOQlE",
-      "source": "안될과학",
-      "image": "https://i1.ytimg.com/vi/Tw7eQmrOQlE/hqdefault.jpg",
-      "views": 370944,
-      "category": "인기",
-      "publishedAt": "2026-12-03T23:32:25.000Z",
-      "collectedAt": "2026-12-05T11:08:05.934Z",
-      "thumb": "/thumbs/c0d3c2385df9.jpg"
-    },
-    {
-      "id": "714126df4ed9",
-      "kind": "news",
-      "lang": "en",
-      "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum…",
-      "summary": "Scientists have predicted distinctive optical…",
-      "detail": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden…",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-11-29T11:26:47.000Z",
-      "collectedAt": "2026-12-05T11:08:05.934Z",
-      "titleKo": "과학자들이 미래 양자의 잠금을 해제할 수 있는 빛의 숨겨진 지문을 발견했습니다.",
-      "summaryKo": "과학자들은 독특한 광학적 특성을 예측했습니다…",
-      "translator": "google",
-      "detailKo": "과학자들은 숨겨진 작은 원자 결함의 정체와 배열을 밝힐 수 있는 독특한 광학 지문을 예측했습니다.",
-      "thumb": "/thumbs/714126df4ed9.webp"
     }
   ]
 }

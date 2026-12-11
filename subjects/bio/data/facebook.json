@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:20:32.350Z",
+  "updatedAt": "2026-12-11T12:15:54.162Z",
   "items": [
     {
       "id": "fb-069da6f52678",
@@ -15,6 +15,23 @@
       "refs": [],
       "collectedAt": "2026-12-11T00:20:32.350Z",
       "titleKo": "내일, 연방 재정 지원에 대한 OMB 규칙의 언어 차단 구현을 포함하는 지속적인 결의안이 만료됩니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "fb-bb29710c3be5",
+      "kind": "news",
+      "lang": "en",
+      "title": "Explore Cell Press research covered in the newspapers, broadcasts, and more in our \"In the news\" collection",
+      "summary": "",
+      "link": "https://www.facebook.com/cellpress/posts/pfbid0XCk16hTUWCC6pSQXWaXs3tdhf1uZ7kpe6Po2JuXb1gd3eCSRFcRu7cwUsGinVBt7l",
+      "source": "Facebook Cell Press",
+      "category": "인기",
+      "publishedAt": "2026-12-10T23:14:53.198Z",
+      "thumb": "/social/fb/fb-bb29710c3be5.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-11T12:15:54.162Z",
+      "titleKo": "\"뉴스 속\" 컬렉션에서 신문, 방송 등에서 다룬 Cell Press 연구를 살펴보세요.",
       "summaryKo": "",
       "translator": "google"
     },
@@ -542,23 +559,6 @@
       "refs": [],
       "collectedAt": "2026-11-12T11:44:40.851Z",
       "titleKo": "\"기도 표면 액체의 다층 유체 역학 모델링은 HYDIN 관련 원발성 섬모 운동 이상증의 손상된 수송을 나타냅니다.\"",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-bbdf860063ce",
-      "kind": "news",
-      "lang": "en",
-      "title": "Two more days!!",
-      "summary": "",
-      "link": "https://www.facebook.com/AmoebaSisters/posts/pfbid038NSpeZLLgRvxJVptuu8woi4nyHX51wuZTdVr3AmN4RfLNsHj4Td76DgDYWTGvscMl",
-      "source": "Facebook The Amoeba Sisters",
-      "category": "인기",
-      "publishedAt": "2026-11-11T12:00:00.000Z",
-      "thumb": "/social/fb/fb-bbdf860063ce.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-18T23:14:23.326Z",
-      "titleKo": "이틀만 더!!",
       "summaryKo": "",
       "translator": "google"
     }

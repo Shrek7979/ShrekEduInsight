@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-11T00:19:28.936Z",
+  "updatedAt": "2026-12-11T12:15:13.102Z",
   "items": [
+    {
+      "id": "fb-cce785367c0b",
+      "kind": "video",
+      "lang": "en",
+      "title": "Your location could make getting an APS membership more affordable!",
+      "summary": "Curious if you qualify to save 90%?",
+      "link": "https://www.facebook.com/reel/1502258261874877/",
+      "source": "Facebook American Physical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-11T02:14:52.459Z",
+      "thumb": "/social/fb/fb-cce785367c0b.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-11T12:15:13.102Z",
+      "titleKo": "귀하의 위치에 따라 APS 멤버십을 더욱 저렴하게 얻을 수 있습니다!",
+      "summaryKo": "90%를 절약할 자격이 있는지 궁금하십니까?",
+      "translator": "google"
+    },
     {
       "id": "fb-eaa34858dc63",
       "kind": "news",
@@ -36,6 +53,23 @@
       "translator": "google"
     },
     {
+      "id": "fb-2f070429ec2c",
+      "kind": "news",
+      "lang": "en",
+      "title": "Andrew Robinson reviews David Dunmur's biography of Frederick Lindemann, exploring the science and politics behind one of the most dramatic…",
+      "summary": "periods of Europe's history",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid031qcGktCwZPm7bn31bRGTcbE21vUS2tmhv9kuwBeqNGKKCzpKFDeHnkiDrBQa3sbel",
+      "source": "Facebook Physics World",
+      "category": "인기",
+      "publishedAt": "2026-12-09T12:14:40.272Z",
+      "thumb": "/social/fb/fb-2f070429ec2c.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-11T12:15:13.102Z",
+      "titleKo": "Andrew Robinson은 David Dunmur의 Frederick Lindemann 전기를 검토하여 가장 극적인 사건 뒤에 숨은 과학과 정치를 탐구합니다.",
+      "summaryKo": "유럽 ​​역사의 시대",
+      "translator": "google"
+    },
+    {
       "id": "fb-f3cde4ce5166",
       "kind": "news",
       "lang": "en",
@@ -67,23 +101,6 @@
       "collectedAt": "2026-12-09T00:05:06.578Z",
       "titleKo": "Marvin Cohen에게 뛰어난 연구 성과로 APS 메달을 수여하게 되어 매우 기쁩니다.",
       "summaryKo": "그의 계산 방법은 물리학자들의 방식을 변화시켰습니다.",
-      "translator": "google"
-    },
-    {
-      "id": "fb-4e4bf5bf2811",
-      "kind": "news",
-      "lang": "en",
-      "title": "Andrew Robinson reviews David Dunmur's biography of Frederick Lindemann, exploring the science and politics behind one of the most dramatic…",
-      "summary": "periods of Europe's history",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid0321mH42UgNnYP45ECF4mfXjp45JCmS9Py4B3SaZd7ZfeCAzB4hmx8NvwgFwE63PSCl",
-      "source": "Facebook Physics World",
-      "category": "인기",
-      "publishedAt": "2026-12-08T17:14:56.752Z",
-      "thumb": "/social/fb/fb-4e4bf5bf2811.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-09T11:15:29.318Z",
-      "titleKo": "Andrew Robinson은 David Dunmur의 Frederick Lindemann 전기를 검토하여 가장 극적인 사건 뒤에 숨은 과학과 정치를 탐구합니다.",
-      "summaryKo": "유럽 ​​역사의 시대",
       "translator": "google"
     },
     {

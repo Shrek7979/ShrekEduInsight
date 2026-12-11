@@ -1,6 +1,73 @@
 {
-  "updatedAt": "2026-12-11T12:08:33.269Z",
+  "updatedAt": "2026-12-11T12:11:29.821Z",
   "items": [
+    {
+      "id": "44373a0f3da6",
+      "kind": "news",
+      "lang": "ko",
+      "title": "“수학 빼고 다 1등급” AI 커닝 인증 글, 허위였다…경찰 “실제 부정행위 없어”",
+      "summary": "한국기자협회 제422회 이달의기자상 경제부문 수상했습니다",
+      "detail": "한국기자협회 제422회 이달의기자상 경제부문 수상했습니다. 리영희재단과 녹색전환연구소가 공동 주최한 제1회 기후보도상도 수상했습니다. 현재는 어려운 과학 논문을 쉽게 풀어 소개하는 ...",
+      "link": "https://biz.heraldcorp.com/article/10967270",
+      "source": "헤럴드경제",
+      "image": "http://www.bing.com/th?id=ONUT.uXRO9ifmn0rXUiVTUuZ3eA&pid=News",
+      "category": "AI·에듀테크",
+      "publishedAt": "2026-12-10T22:42:00.000Z",
+      "collectedAt": "2026-12-11T12:11:29.821Z",
+      "thumb": "/thumbs/44373a0f3da6.jpg"
+    },
+    {
+      "id": "7f71d9725c9f",
+      "kind": "news",
+      "lang": "en",
+      "title": "Reindeer Oil",
+      "summary": "Mathematician Matthew Scroggs’ 2026 advent calendar…",
+      "detail": "Mathematician Matthew Scroggs’ 2026 advent calendar will reveal one clue a day toward a recipe for the magic oil that helps Santa’s…",
+      "link": "https://www.futilitycloset.com/2026/12/06/reindeer-oil/",
+      "source": "Futility Closet",
+      "category": "문제·증명",
+      "publishedAt": "2026-12-06T06:53:48.000Z",
+      "collectedAt": "2026-12-11T12:11:29.821Z",
+      "titleKo": "순록 기름",
+      "summaryKo": "수학자 매튜 스크로그스의 2026년 재림절 달력…",
+      "translator": "google",
+      "detailKo": "수학자 매튜 스크로그스(Matthew Scroggs)의 2026년 출현 달력은 산타의 도움이 되는 마법 오일 제조법에 대한 단서를 하루에 하나씩 공개합니다.",
+      "thumb": "/thumbs/7f71d9725c9f.jpg"
+    },
+    {
+      "id": "b74ba576408c",
+      "kind": "video",
+      "lang": "en",
+      "title": "A Jacket and Hat Cost $99.90… How Much Is the Hat? Think Carefully!",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=P7P0f83aXIM",
+      "source": "TabletClass Math",
+      "image": "https://i1.ytimg.com/vi/P7P0f83aXIM/hqdefault.jpg",
+      "views": 235537,
+      "category": "인기",
+      "publishedAt": "2026-12-02T22:14:51.000Z",
+      "collectedAt": "2026-12-11T12:11:29.821Z",
+      "titleKo": "재킷과 모자 가격은 $99.90… 모자는 얼마인가요? 신중하게 생각해보세요!",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/b74ba576408c.jpg"
+    },
+    {
+      "id": "bb0ece6bd3ea",
+      "kind": "video",
+      "lang": "ko",
+      "title": "2027학년도 수능 수학 전 문항 해설 (공통, 확통)",
+      "summary": "📌될 수밖에 없는 전략, 2028 수학의 역설계 커리큘럼",
+      "link": "https://www.youtube.com/watch?v=8b6cVodSGmA",
+      "source": "어피셜 수학",
+      "image": "https://i1.ytimg.com/vi/8b6cVodSGmA/hqdefault.jpg",
+      "views": 110082,
+      "category": "인기",
+      "publishedAt": "2026-11-19T13:15:01.000Z",
+      "collectedAt": "2026-12-11T12:11:29.821Z",
+      "thumb": "/thumbs/bb0ece6bd3ea.jpg"
+    },
     {
       "id": "98017df430e1",
       "kind": "news",
@@ -60,7 +127,7 @@
       "category": "연구",
       "publishedAt": "2026-12-11T03:35:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.269Z",
-      "thumb": "/thumbs/e3113fef06de.webp"
+      "thumb": "/thumbs/e3113fef06de.png"
     },
     {
       "id": "17d31ec2980e",
@@ -146,7 +213,7 @@
       "link": "https://www.youtube.com/watch?v=_kuGLIlUim4",
       "source": "Michael Penn",
       "image": "https://i4.ytimg.com/vi/_kuGLIlUim4/hqdefault.jpg",
-      "views": 92418,
+      "views": 93045,
       "category": "문제·증명",
       "publishedAt": "2026-12-10T16:00:30.000Z",
       "collectedAt": "2026-12-11T12:08:33.269Z",
@@ -226,7 +293,7 @@
       "link": "https://www.youtube.com/shorts/ViE5z-I_uFU",
       "source": "Math Scribbles",
       "image": "https://i3.ytimg.com/vi/ViE5z-I_uFU/hqdefault.jpg",
-      "views": 531277,
+      "views": 531474,
       "category": "인기",
       "publishedAt": "2026-12-04T19:19:48.000Z",
       "collectedAt": "2026-12-11T00:16:13.251Z",
@@ -245,7 +312,7 @@
       "link": "https://www.youtube.com/watch?v=GUww8Y4Sexc",
       "source": "Stand-up Maths",
       "image": "https://i4.ytimg.com/vi/GUww8Y4Sexc/hqdefault.jpg",
-      "views": 642781,
+      "views": 642772,
       "category": "인기",
       "publishedAt": "2026-11-20T21:08:58.000Z",
       "collectedAt": "2026-12-11T00:16:13.251Z",
@@ -264,7 +331,7 @@
       "link": "https://www.youtube.com/watch?v=RvwZ28LOv88",
       "source": "수학GOAT🐐",
       "image": "https://i3.ytimg.com/vi/RvwZ28LOv88/hqdefault.jpg",
-      "views": 1422725,
+      "views": 1422754,
       "category": "인기",
       "publishedAt": "2026-11-13T08:27:46.000Z",
       "collectedAt": "2026-12-11T00:16:13.251Z",
@@ -281,7 +348,7 @@
       "link": "https://www.youtube.com/watch?v=4D_6ihECQEg",
       "source": "수학하는 땅우",
       "image": "https://i1.ytimg.com/vi/4D_6ihECQEg/hqdefault.jpg",
-      "views": 582623,
+      "views": 582629,
       "category": "인기",
       "publishedAt": "2026-11-12T13:30:30.000Z",
       "collectedAt": "2026-12-11T00:16:13.251Z",
@@ -298,7 +365,7 @@
       "link": "https://www.youtube.com/watch?v=FWlra3KzSdI",
       "source": "수학강사 이정환",
       "image": "https://i3.ytimg.com/vi/FWlra3KzSdI/hqdefault.jpg",
-      "views": 120208,
+      "views": 120205,
       "category": "인기",
       "publishedAt": "2026-11-12T07:07:55.000Z",
       "collectedAt": "2026-12-11T00:16:13.251Z",
@@ -372,7 +439,7 @@
       "category": "연구",
       "publishedAt": "2026-12-10T15:30:15.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
-      "thumb": "/thumbs/497798d8ca9e.jpg"
+      "thumb": "/thumbs/497798d8ca9e.png"
     },
     {
       "id": "1dc61f290acb",
@@ -460,7 +527,7 @@
       "link": "https://www.youtube.com/shorts/vYHr-stb68Q",
       "source": "Ray 수학",
       "image": "https://i3.ytimg.com/vi/vYHr-stb68Q/hqdefault.jpg",
-      "views": 107356,
+      "views": 107499,
       "category": "인기",
       "publishedAt": "2026-12-09T11:00:13.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -530,7 +597,7 @@
       "link": "https://www.youtube.com/shorts/g8PCG1ZZqKg",
       "source": "조조쌤수학 JoJo Math",
       "image": "https://i4.ytimg.com/vi/g8PCG1ZZqKg/hqdefault.jpg",
-      "views": 165187,
+      "views": 165202,
       "category": "문제·증명",
       "publishedAt": "2026-11-29T11:30:19.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -663,7 +730,7 @@
       "category": "AI·에듀테크",
       "publishedAt": "2026-12-09T20:41:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/77d0ebd51d7b.jpg"
+      "thumb": "/thumbs/77d0ebd51d7b.png"
     },
     {
       "id": "67d7e47fda9b",
@@ -737,7 +804,7 @@
       "category": "입시",
       "publishedAt": "2026-12-09T18:18:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/2b3802323d99.png"
+      "thumb": "/thumbs/2b3802323d99.jpg"
     },
     {
       "id": "efba76dd460d",
@@ -841,7 +908,7 @@
       "category": "수업",
       "publishedAt": "2026-12-09T14:59:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/56a597a0ab74.jpg"
+      "thumb": "/thumbs/56a597a0ab74.png"
     },
     {
       "id": "55e670b3b3fc",
@@ -1142,7 +1209,7 @@
       "link": "https://www.youtube.com/watch?v=p6mVsQObBxs",
       "source": "MindYourDecisions",
       "image": "https://i1.ytimg.com/vi/p6mVsQObBxs/hqdefault.jpg",
-      "views": 231065,
+      "views": 231054,
       "category": "문제·증명",
       "publishedAt": "2026-12-02T21:31:56.000Z",
       "collectedAt": "2026-12-10T00:10:03.663Z",
@@ -1437,7 +1504,7 @@
       "link": "https://www.youtube.com/watch?v=E32_98a1M4k",
       "source": "수능 수학은 이동준",
       "image": "https://i2.ytimg.com/vi/E32_98a1M4k/hqdefault.jpg",
-      "views": 108967,
+      "views": 108957,
       "category": "인기",
       "publishedAt": "2026-11-25T14:58:00.000Z",
       "collectedAt": "2026-12-09T00:02:17.747Z",
@@ -1541,7 +1608,7 @@
       "link": "https://www.youtube.com/shorts/Jtf3Tkzy9PQ",
       "source": "MrGee Math",
       "image": "https://i3.ytimg.com/vi/Jtf3Tkzy9PQ/hqdefault.jpg",
-      "views": 1058611,
+      "views": 1058664,
       "category": "인기",
       "publishedAt": "2026-12-06T14:00:24.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -1578,7 +1645,7 @@
       "link": "https://www.youtube.com/watch?v=pOSSpd8mb4Y",
       "source": "Stand-up Maths",
       "image": "https://i1.ytimg.com/vi/pOSSpd8mb4Y/hqdefault.jpg",
-      "views": 544526,
+      "views": 544510,
       "category": "인기",
       "publishedAt": "2026-11-25T20:48:22.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -1597,7 +1664,7 @@
       "link": "https://www.youtube.com/watch?v=zqzk43bSdDI",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/zqzk43bSdDI/hqdefault.jpg",
-      "views": 3989384,
+      "views": 3989356,
       "category": "인기",
       "publishedAt": "2026-11-22T02:02:12.000Z",
       "collectedAt": "2026-12-08T11:13:16.053Z",
@@ -1654,7 +1721,7 @@
       "summaryKo": "OpenAI가 지난 9월 자율주행을 발표했을 때…",
       "translator": "google",
       "detailKo": "OpenAI가 9월에 자율 인공 지능 에이전트가 수십 년 전의 교착 상태를 깨뜨렸다고 발표했을 때…",
-      "thumb": "/thumbs/3556a7f0d32f.png"
+      "thumb": "/thumbs/3556a7f0d32f.jpg"
     },
     {
       "id": "4c5c004b2bfa",
@@ -1746,7 +1813,7 @@
       "summaryKo": "속성(Ωπ)은 정확한 관계를 식별합니다",
       "translator": "google",
       "detailKo": "속성(Ωπ)은 운영자의 표준 스펙트럼과 상위 반프레드홀름 간의 차이 등 정확한 관계를 식별합니다.",
-      "thumb": "/thumbs/6654141a8382.png"
+      "thumb": "/thumbs/6654141a8382.jpg"
     },
     {
       "id": "ad8fa5ea0905",
@@ -1820,7 +1887,7 @@
       "category": "연구",
       "publishedAt": "2026-12-07T17:28:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/bd1f0375eb14.webp"
+      "thumb": "/thumbs/bd1f0375eb14.jpg"
     },
     {
       "id": "0104174fde59",
@@ -1910,7 +1977,7 @@
       "category": "수업",
       "publishedAt": "2026-12-04T10:20:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/81124358326e.png"
+      "thumb": "/thumbs/81124358326e.jpg"
     },
     {
       "id": "16ce66cdde64",
@@ -1955,7 +2022,7 @@
       "link": "https://www.youtube.com/watch?v=_4DPACc3wqc",
       "source": "수학하는 땅우",
       "image": "https://i4.ytimg.com/vi/_4DPACc3wqc/hqdefault.jpg",
-      "views": 4035063,
+      "views": 4034677,
       "category": "인기",
       "publishedAt": "2026-11-16T14:43:16.000Z",
       "collectedAt": "2026-12-07T23:11:39.829Z",
@@ -2337,74 +2404,6 @@
       "publishedAt": "2026-12-06T14:15:00.000Z",
       "collectedAt": "2026-12-07T11:09:08.799Z",
       "thumb": "/thumbs/f5405fb92d5d.png"
-    },
-    {
-      "id": "dbc7885f9dd8",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[IT과학칼럼] 수학부터 밀레니엄 난제까지, AI의 다음 도전",
-      "summary": "필자는 2022년 11월 과학기술정보통신부가 주최한 ‘인공지능 그랜드 챌린지’에 ‘젠티캐리조’…",
-      "detail": "필자는 2022년 11월 과학기술정보통신부가 주최한 ‘인공지능 그랜드 챌린지’에 ‘젠티캐리조’ 팀으로 참가해 준우승했다. 전년도에는 1위였다. 당시 초등학교 수준의 수학 문제를 풀어 얻은 점수는 50점 남짓이었다. 불과 4년이 지났다. 2024년…",
-      "link": "https://biz.heraldcorp.com/article/10961179",
-      "source": "헤럴드경제",
-      "image": "http://www.bing.com/th?id=ONUT.CZbqZYGF5Er42Ey1HuqV6w&pid=News",
-      "category": "AI·에듀테크",
-      "publishedAt": "2026-12-06T13:28:00.000Z",
-      "collectedAt": "2026-12-07T11:09:08.799Z",
-      "thumb": "/thumbs/dbc7885f9dd8.png"
-    },
-    {
-      "id": "5602542c2b46",
-      "kind": "video",
-      "lang": "en",
-      "title": "How calculus professor answers his age",
-      "summary": "I have designed a perfect integral to answer my age if…",
-      "detail": "I have designed a perfect integral to answer my age if any of my student is interested! : )",
-      "link": "https://www.youtube.com/watch?v=Frwu_zSalsk",
-      "source": "blackpenredpen",
-      "image": "https://i3.ytimg.com/vi/Frwu_zSalsk/hqdefault.jpg",
-      "views": 159200,
-      "category": "문제·증명",
-      "publishedAt": "2026-12-03T18:56:22.000Z",
-      "collectedAt": "2026-12-07T11:09:08.799Z",
-      "titleKo": "미적분학 교수가 자신의 나이에 대답하는 방법",
-      "summaryKo": "나는 다음과 같은 경우에 내 나이에 맞는 완벽한 일체형을 디자인했습니다",
-      "translator": "google",
-      "detailKo": "내 학생 중 누구라도 관심이 있다면 내 나이에 답할 수 있도록 완벽한 통합을 설계했습니다! :)",
-      "thumb": "/thumbs/5602542c2b46.jpg"
-    },
-    {
-      "id": "94311216a52e",
-      "kind": "news",
-      "lang": "en",
-      "title": "Short Stories 1 - Games without frontiers",
-      "summary": "Short Stories 1 - Games without frontiers Dyrol Lumbard…",
-      "detail": "Short Stories 1 - Games without frontiers Dyrol Lumbard 06 Dec 2026 16:16 Tech rehab clinics are growing in number and one of their…",
-      "link": "https://www.maths.ox.ac.uk/node/86689",
-      "source": "Oxford Mathematics",
-      "category": "학회·기관",
-      "publishedAt": "2026-12-06T16:16:36.000Z",
-      "collectedAt": "2026-12-06T23:09:51.738Z",
-      "titleKo": "단편 1 - 국경 없는 게임",
-      "summaryKo": "단편 소설 1 - 국경 없는 게임 Dyrol Lumbard…",
-      "translator": "google",
-      "detailKo": "단편 소설 1 - 국경 없는 게임 Dyrol Lumbard 2026년 12월 6일 16:16 기술 재활 클리닉의 수가 늘어나고 있으며…",
-      "thumb": "/thumbs/94311216a52e.png"
-    },
-    {
-      "id": "081c0c33bd02",
-      "kind": "news",
-      "lang": "ko",
-      "title": "클레이수학연구소, Lean 검증 끝낸 AI 리만 증명에도 “게재 후 2년” 원칙 고수",
-      "summary": "클레이수학연구소 (CMI)가 앤트로픽 소속 수학자 Levent Alpöge의 리만 가설 증명 발표와…",
-      "detail": "클레이수학연구소 (CMI)가 앤트로픽 소속 수학자 Levent Alpöge의 리만 가설 증명 발표와 관련해 12월 4일 (현지시각) 성명을 냈다. 이하 날짜는 모두 현지시각 기준이다. 성명은 증명을 받아들이거나 상금을 주겠다는 선언이 아니다.…",
-      "link": "https://www.wikitree.co.kr/articles/1180853",
-      "source": "위키트리",
-      "image": "http://www.bing.com/th?id=ONUT.tG908_2N_KNDdpYnEPs-ag&pid=News",
-      "category": "AI·에듀테크",
-      "publishedAt": "2026-12-06T14:32:00.000Z",
-      "collectedAt": "2026-12-06T23:08:42.630Z",
-      "thumb": "/thumbs/081c0c33bd02.jpg"
     }
   ]
 }
