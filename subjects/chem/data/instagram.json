@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:05:38.817Z",
+  "updatedAt": "2026-12-11T00:05:43.629Z",
   "items": [
     {
       "id": "ig-DfsHkb1j4LB",
@@ -51,23 +51,6 @@
       "summaryKo": "",
       "translator": "google",
       "collectedAt": "2026-12-06T23:04:57.986Z"
-    },
-    {
-      "id": "ig-DfAI2HFxxae",
-      "kind": "video",
-      "lang": "en",
-      "title": "They have so many ways to destroy concrete.",
-      "summary": "Now I’ve got a long list of things to try now in my…",
-      "link": "https://www.instagram.com/acsreactions/reel/DfAI2HFxxae/",
-      "source": "Instagram @acsreactions",
-      "category": "인기",
-      "publishedAt": "2026-10-26T15:00:00.000Z",
-      "likes": "891",
-      "thumb": "/social/ig/DfAI2HFxxae.jpg",
-      "collectedAt": "2026-11-19T00:05:02.328Z",
-      "titleKo": "콘크리트를 파괴하는 방법은 너무나 많습니다.",
-      "summaryKo": "이제 내 컴퓨터에서 시도해 볼 수 있는 일의 긴 목록이 생겼습니다.",
-      "translator": "google"
     },
     {
       "id": "ig-DgsYu5yIylf",
@@ -138,6 +121,23 @@
       "collectedAt": "2026-11-25T00:05:34.030Z"
     },
     {
+      "id": "ig-Dgx38hojI11",
+      "kind": "news",
+      "lang": "en",
+      "title": "Four days of science, innovation, and connection.",
+      "summary": "🧪🌎 ABCChem2026 brought together researchers from…",
+      "link": "https://www.instagram.com/amerchemsociety/p/Dgx38hojI11/",
+      "source": "Instagram @amerchemsociety",
+      "category": "인기",
+      "publishedAt": "2026-12-09T15:00:00.000Z",
+      "likes": "347",
+      "thumb": "/social/ig/Dgx38hojI11.jpg",
+      "collectedAt": "2026-12-11T00:05:43.629Z",
+      "titleKo": "4일간의 과학, 혁신, 연결.",
+      "summaryKo": "🧪🌎 ABCChem2026은 다음 국가의 연구자들을 모았습니다…",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgtBnp3G7CT",
       "kind": "news",
       "lang": "en",
@@ -186,23 +186,6 @@
       "collectedAt": "2026-12-04T23:04:57.242Z",
       "titleKo": "이것이 유행하는 색상이라고 해서 여러분의 금요일 피드, 과학 스타일에 아쿠아색을 뿌려볼까 생각했습니다.",
       "summaryKo": "🩵🌊 이미지 및 비디오 크레딧: 1 - ACS Applied Materials…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-Dgc0WH2vwLd",
-      "kind": "video",
-      "lang": "en",
-      "title": "Carolyn Bertozzi, Ph.D., has won just about every award there is to win in her field.",
-      "summary": "Yet, she continues to look ahead to the progress that…",
-      "link": "https://www.instagram.com/amerchemsociety/reel/Dgc0WH2vwLd/",
-      "source": "Instagram @amerchemsociety",
-      "category": "인기",
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "likes": "135",
-      "thumb": "/social/ig/Dgc0WH2vwLd.jpg",
-      "collectedAt": "2026-12-02T23:05:24.144Z",
-      "titleKo": "Carolyn Bertozzi 박사는 자신의 분야에서 수상할 수 있는 거의 모든 상을 수상했습니다.",
-      "summaryKo": "그러나 그녀는 계속해서 앞으로의 발전을 내다보고 있습니다.",
       "translator": "google"
     },
     {
@@ -293,6 +276,55 @@
       "translator": "google"
     },
     {
+      "id": "ig-Dgx38hojI11",
+      "kind": "news",
+      "lang": "en",
+      "title": "Four days of science, innovation, and connection.",
+      "summary": "🧪🌎 ABCChem2026 brought together researchers from…",
+      "link": "https://www.instagram.com/amerchemsociety/p/Dgx38hojI11/",
+      "source": "Instagram @amerchemsociety",
+      "category": "인기",
+      "publishedAt": "2026-12-09T15:00:00.000Z",
+      "likes": "347",
+      "thumb": "/social/ig/Dgx38hojI11.jpg",
+      "collectedAt": "2026-12-11T00:05:43.629Z",
+      "titleKo": "4일간의 과학, 혁신, 연결.",
+      "summaryKo": "🧪🌎 ABCChem2026은 다음 국가의 연구자들을 모았습니다…",
+      "translator": "google"
+    },
+    {
+      "id": "ig-Dgx2sxUEZxh",
+      "kind": "news",
+      "lang": "en",
+      "title": "What do scientists look for in a grant proposal?",
+      "summary": "🔬 A clear question, an experiment that can answer it,…",
+      "link": "https://www.instagram.com/amerchemsociety/p/Dgx2sxUEZxh/",
+      "source": "Instagram @amerchemsociety",
+      "category": "인기",
+      "publishedAt": "2026-12-09T15:00:00.000Z",
+      "likes": "55",
+      "thumb": "/social/ig/Dgx2sxUEZxh.jpg",
+      "titleKo": "과학자들은 보조금 제안서에서 무엇을 찾나요?",
+      "summaryKo": "🔬 명확한 질문, 그에 답할 수 있는 실험,…",
+      "translator": "google"
+    },
+    {
+      "id": "ig-Dgxineqm-ma",
+      "kind": "news",
+      "lang": "en",
+      "title": "There’s more than one reason to meet us in New Orleans.",
+      "summary": "Discover new science, connect with the chemistry…",
+      "link": "https://www.instagram.com/amerchemsociety/p/Dgxineqm-ma/",
+      "source": "Instagram @amerchemsociety",
+      "category": "인기",
+      "publishedAt": "2026-12-09T15:00:00.000Z",
+      "likes": "113",
+      "thumb": "/social/ig/Dgxineqm-ma.jpg",
+      "titleKo": "뉴올리언스에서 우리를 만나야 할 이유는 여러 가지가 있습니다.",
+      "summaryKo": "새로운 과학을 발견하고, 화학과 연결하세요…",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgsYu5yIylf",
       "kind": "video",
       "lang": "en",
@@ -376,36 +408,19 @@
       "translator": "google"
     },
     {
-      "id": "ig-Dgc0_zPhipN",
-      "kind": "video",
+      "id": "ig-DgvoL9EJdTu",
+      "kind": "news",
       "lang": "en",
-      "title": "Was there a moment when science communication clicked for you?",
-      "summary": "We asked scientists to share when they realized…",
-      "link": "https://www.instagram.com/amerchemsociety/reel/Dgc0_zPhipN/",
-      "source": "Instagram @amerchemsociety",
+      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
+      "summary": "Only a limited quantity available so get it while you…",
+      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
+      "source": "Instagram @nile.red",
       "category": "인기",
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "likes": "11",
-      "thumb": "/social/ig/Dgc0_zPhipN.jpg",
-      "titleKo": "과학 커뮤니케이션이 당신에게 딱 맞는 순간이 있었나요?",
-      "summaryKo": "우리는 과학자들에게 언제 깨달았는지 공유해달라고 요청했습니다.",
-      "translator": "google"
-    },
-    {
-      "id": "ig-Dgc0WH2vwLd",
-      "kind": "video",
-      "lang": "en",
-      "title": "Carolyn Bertozzi, Ph.D., has won just about every award there is to win in her field.",
-      "summary": "Yet, she continues to look ahead to the progress that…",
-      "link": "https://www.instagram.com/amerchemsociety/reel/Dgc0WH2vwLd/",
-      "source": "Instagram @amerchemsociety",
-      "category": "인기",
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "likes": "135",
-      "thumb": "/social/ig/Dgc0WH2vwLd.jpg",
-      "collectedAt": "2026-12-02T23:05:24.144Z",
-      "titleKo": "Carolyn Bertozzi 박사는 자신의 분야에서 수상할 수 있는 거의 모든 상을 수상했습니다.",
-      "summaryKo": "그러나 그녀는 계속해서 앞으로의 발전을 내다보고 있습니다.",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "7,239",
+      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
+      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
+      "summaryKo": "한정수량만 준비되어 있으니 꼭 득템하세요...",
       "translator": "google"
     },
     {
@@ -556,23 +571,6 @@
       "collectedAt": "2026-11-19T00:05:02.328Z",
       "titleKo": "베이컨 지방 제거로 얻은 바이오디젤",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DfAI2HFxxae",
-      "kind": "video",
-      "lang": "en",
-      "title": "They have so many ways to destroy concrete.",
-      "summary": "Now I’ve got a long list of things to try now in my…",
-      "link": "https://www.instagram.com/acsreactions/reel/DfAI2HFxxae/",
-      "source": "Instagram @acsreactions",
-      "category": "인기",
-      "publishedAt": "2026-10-26T15:00:00.000Z",
-      "likes": "891",
-      "thumb": "/social/ig/DfAI2HFxxae.jpg",
-      "collectedAt": "2026-11-19T00:05:02.328Z",
-      "titleKo": "콘크리트를 파괴하는 방법은 너무나 많습니다.",
-      "summaryKo": "이제 내 컴퓨터에서 시도해 볼 수 있는 일의 긴 목록이 생겼습니다.",
       "translator": "google"
     }
   ]
