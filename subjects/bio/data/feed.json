@@ -1,6 +1,212 @@
 {
-  "updatedAt": "2026-12-11T12:11:29.928Z",
+  "updatedAt": "2026-12-12T00:09:04.311Z",
   "items": [
+    {
+      "id": "bsky-3n4glys67bo2w",
+      "kind": "news",
+      "lang": "en",
+      "title": "\"Legacy carpet PFAS creates a persistent and unequal landfill reservoir despite product phase-out.\" Learn more in Chem Circularity: Xinwu…",
+      "summary": "Qian, Daqian Jiang & colleagues…",
+      "link": "https://bsky.app/profile/cellpress.bsky.social/post/3n4glys67bo2w",
+      "source": "Bluesky Cell Press",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dbehouwmds4bxla5z5glados/bafkreifdshdm6s3uhhck7wvnnkmzv4mty6hscxdamcdukqte6bkrycx3dm",
+      "category": "인기",
+      "publishedAt": "2026-12-12T00:00:01.958Z",
+      "collectedAt": "2026-12-12T00:09:04.311Z",
+      "titleKo": "\"기존 카펫 PFAS는 제품의 단계적 폐지에도 불구하고 지속적이고 불평등한 매립 저수지를 만듭니다.\" 화학 순환성: Xinwu에서 자세히 알아보세요…",
+      "summaryKo": "Qian, Daqian Jiang 및 동료…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4glys67bo2w.webp"
+    },
+    {
+      "id": "bsky-3n4ggxw4sxj23",
+      "kind": "news",
+      "lang": "en",
+      "title": "Are urban trees stressed?",
+      "summary": "Not necessarily, scientists say",
+      "link": "https://bsky.app/profile/cellpress.bsky.social/post/3n4ggxw4sxj23",
+      "source": "Bluesky Cell Press",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dbehouwmds4bxla5z5glados/bafkreigsccucyayeirl7ubnud7dxmmrmav5gpp2p443bdjpomz64y3mive",
+      "category": "인기",
+      "publishedAt": "2026-12-11T22:30:03.819Z",
+      "collectedAt": "2026-12-12T00:09:04.311Z",
+      "titleKo": "도시 나무가 스트레스를 받나요?",
+      "summaryKo": "반드시 그런 것은 아니라고 과학자들은 말합니다",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4ggxw4sxj23.webp"
+    },
+    {
+      "id": "bsky-3n4g7ynuxhy2j",
+      "kind": "news",
+      "lang": "en",
+      "title": "Time to try your hand at our latest puzzle 👀",
+      "summary": "Math puzzle: Return of the Shape-Birders",
+      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n4g7ynuxhy2j",
+      "source": "Bluesky Science News",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreicwvedf4xqu7kpefl7364uvzhwpguu5xl3zsj5hfj4moxmxgyqsmy",
+      "likes": "2",
+      "category": "인기",
+      "publishedAt": "2026-12-11T20:25:12.109Z",
+      "collectedAt": "2026-12-12T00:09:04.311Z",
+      "titleKo": "최신 퍼즐을 직접 시험해 볼 시간입니다 🙌",
+      "summaryKo": "수학 퍼즐: 셰이프버더의 귀환",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4g7ynuxhy2j.webp"
+    },
+    {
+      "id": "bsky-3n4ful2eob32e",
+      "kind": "news",
+      "lang": "en",
+      "title": "What does your sister’s hug smell like?",
+      "summary": "A new AI system recreated this and other abstract…",
+      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n4ful2eob32e",
+      "source": "Bluesky Science News",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreidj4z7dp7adalefvv4hh5ff3tif37xa7irr2nwebuajrwuac7joii",
+      "likes": "2",
+      "category": "인기",
+      "publishedAt": "2026-12-11T17:00:44.238Z",
+      "collectedAt": "2026-12-12T00:09:04.311Z",
+      "titleKo": "언니의 포옹 냄새는 어떤가요?",
+      "summaryKo": "새로운 AI 시스템이 이 추상화와 기타 추상화를 재현했습니다…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4ful2eob32e.webp"
+    },
+    {
+      "id": "bsky-3n4fr6ip6fd2p",
+      "kind": "news",
+      "lang": "en",
+      "title": "Scientists design way to \"light up\" harmful pesticide residues hidden in food and drinking water.",
+      "summary": "Learn more in iScience: Mengdie Cai, Qijun Li &…",
+      "link": "https://bsky.app/profile/cellpress.bsky.social/post/3n4fr6ip6fd2p",
+      "source": "Bluesky Cell Press",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dbehouwmds4bxla5z5glados/bafkreie47nwxny4de4fit3nm7nwworxkm637phqfgjptjbufobnrfl464m",
+      "likes": "1",
+      "category": "인기",
+      "publishedAt": "2026-12-11T16:00:02.304Z",
+      "collectedAt": "2026-12-12T00:09:04.311Z",
+      "titleKo": "과학자들은 음식과 식수에 숨겨진 유해한 농약 잔류물을 \"밝게\" 하는 방법을 설계합니다.",
+      "summaryKo": "iScience에서 더 자세히 알아보세요: Mengdie Cai, Qijun Li &…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4fr6ip6fd2p.webp"
+    },
+    {
+      "id": "e9c4c926e4ec",
+      "kind": "news",
+      "lang": "en",
+      "title": "This gene makes roller pigeons do backflips",
+      "summary": "Multiple breeds of roller pigeons do spontaneous…",
+      "detail": "Multiple breeds of roller pigeons do spontaneous backflips, even in the air. The cause may be a broken gene.",
+      "link": "https://www.sciencenews.org/article/glrx2-gene-roller-pigeons-backflips",
+      "source": "Science News",
+      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120826_TS_roller-pigeons_main-still.jpg?w=800",
+      "category": "해외",
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "collectedAt": "2026-12-12T00:09:04.311Z",
+      "titleKo": "이 유전자는 롤러 비둘기가 공중제비를 하게 만듭니다",
+      "summaryKo": "여러 품종의 롤러 비둘기가 자발적으로 행동합니다…",
+      "translator": "google",
+      "detailKo": "여러 종류의 롤러비둘기는 공중에서도 자발적으로 공중제비를 합니다. 원인은 손상된 유전자일 수 있습니다.",
+      "thumb": "/thumbs/e9c4c926e4ec.jpg"
+    },
+    {
+      "id": "bsky-3n4fpmfkysv2r",
+      "kind": "news",
+      "lang": "en",
+      "title": "The five Fs of preprinting 💡 We’re giving you the rundown on what preprints are, how they benefit you and your research community, plus…",
+      "summary": "bonus tools to help you keep up with the preprint…",
+      "link": "https://bsky.app/profile/elife.bsky.social/post/3n4fpmfkysv2r",
+      "source": "Bluesky eLife",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreid4ygbda6ghq5f2gpl335qtpxzu3p5fw3whz3yaupxe7m2mf76tpm",
+      "likes": "3",
+      "category": "인기",
+      "publishedAt": "2026-12-11T15:32:01.097Z",
+      "collectedAt": "2026-12-12T00:09:04.311Z",
+      "titleKo": "사전 인쇄의 5가지 F 💡 사전 인쇄가 무엇인지, 귀하와 귀하의 연구 커뮤니티에 어떤 이점이 있는지에 대한 개요를 제공합니다.",
+      "summaryKo": "사전 인쇄 작업을 따라잡는 데 도움이 되는 보너스 도구…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4fpmfkysv2r.webp"
+    },
+    {
+      "id": "f2aa8cb4ba55",
+      "kind": "news",
+      "lang": "ko",
+      "title": "궁금한 담수생물, 언제든 물어보세요…24시간 AI ‘담이봇’ 등장",
+      "summary": "기후에너지환경부 산하 국립낙동강생물자원관(관장 용석원)은 12월 11일부터 담수생물 정보와 자원관…",
+      "detail": "기후에너지환경부 산하 국립낙동강생물자원관(관장 용석원)은 12월 11일부터 담수생물 정보와 자원관 이용 정보를 24시간 안내하는 인공지능(AI) 대화형 챗봇 ‘담이봇’ 서비스를 운영한다. 기존 누리집과 이메일, 전화 중심의 정보 안내 서비스를 보완해…",
+      "link": "https://mnlnews.net/article/DYy7FPS_",
+      "source": "mnlnews.net",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-11T08:23:00.000Z",
+      "collectedAt": "2026-12-12T00:09:04.311Z",
+      "thumb": "/thumbs/f2aa8cb4ba55.png"
+    },
+    {
+      "id": "e4fb13f60b16",
+      "kind": "news",
+      "lang": "ko",
+      "title": "명지대 화학·생명과학대학, 여름 연구연계 공모전 시상식 개최… 학부생 19개 팀 연구 성과 발표",
+      "summary": "학부생 멘티 39명과 대학원생 멘토 16명 등 55명 참여… 최우수상에 최신식 교수…",
+      "detail": "학부생 멘티 39명과 대학원생 멘토 16명 등 55명 참여… 최우수상에 최신식 교수 나노생물재료연구실 팀 명지대학교(총장 임연수) 화학·생명과학대학은 지난 11월 26일 자연캠퍼스 창조예술관 5층 로비에서 ‘2026학년도 여름 연구연계 공모전’ 발표…",
+      "link": "https://www.spotlightuniv.com/%EB%AA%85%EC%A7%80%EB%8C%80-%ED%99%94%ED%95%99%C2%B7%EC%83%9D%EB%AA%85%EA%B3%BC%ED%95%99%EB%8C%80%ED%95%99-%EC%97%AC%EB%A6%84-%EC%97%B0%EA%B5%AC%EC%97%B0%EA%B3%84-%EA%B3%B5%EB%AA%A8%EC%A0%84/",
+      "source": "spotlightuniv.com",
+      "category": "연구",
+      "publishedAt": "2026-12-11T07:04:00.000Z",
+      "collectedAt": "2026-12-12T00:09:04.311Z",
+      "thumb": "/thumbs/e4fb13f60b16.jpg"
+    },
+    {
+      "id": "1092c8ff6092",
+      "kind": "news",
+      "lang": "en",
+      "title": "How humpback whales beat the heat in tropical waters",
+      "summary": "Large flippers and tails help the blubber-laden animals…",
+      "detail": "Large flippers and tails help the blubber-laden animals to keep their cool.",
+      "link": "https://www.nature.com/articles/d41586-026-03995-z",
+      "source": "Nature",
+      "category": "해외",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "collectedAt": "2026-12-12T00:09:04.311Z",
+      "titleKo": "혹등고래가 열대 바다에서 더위를 이기는 방법",
+      "summaryKo": "큰 오리발과 꼬리는 지방이 많은 동물을 돕습니다…",
+      "translator": "google",
+      "detailKo": "큰 오리발과 꼬리는 지방이 많은 동물이 시원함을 유지하는 데 도움이 됩니다.",
+      "thumb": "/thumbs/1092c8ff6092.jpg"
+    },
+    {
+      "id": "881b6a37f78f",
+      "kind": "news",
+      "lang": "en",
+      "title": "Tracking microplastics in wild ecosystems",
+      "summary": "Understanding how microplastics accumulate in wildlife…",
+      "detail": "Understanding how microplastics accumulate in wildlife is crucial for evaluating how such contaminants affect ecosystems and global…",
+      "link": "https://www.nature.com/articles/d41586-026-03691-y",
+      "source": "Nature",
+      "category": "해외",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "collectedAt": "2026-12-12T00:09:04.311Z",
+      "titleKo": "야생 생태계의 미세플라스틱 추적",
+      "summaryKo": "미세플라스틱이 야생동물에 어떻게 축적되는지 이해…",
+      "translator": "google",
+      "detailKo": "야생동물에 미세플라스틱이 어떻게 축적되는지 이해하는 것은 그러한 오염물질이 생태계와 지구에 어떤 영향을 미치는지 평가하는 데 중요합니다.",
+      "thumb": "/thumbs/881b6a37f78f.jpg"
+    },
+    {
+      "id": "b04f0eed3eb8",
+      "kind": "video",
+      "lang": "ko",
+      "title": "아프리카왕달팽이가 아프리카를 벗어나면 벌어지는 일!",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=_vBhyptG77I",
+      "source": "과학드림",
+      "image": "https://i4.ytimg.com/vi/_vBhyptG77I/hqdefault.jpg",
+      "views": 330369,
+      "category": "인기",
+      "publishedAt": "2026-12-04T09:00:12.000Z",
+      "collectedAt": "2026-12-12T00:09:04.311Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/b04f0eed3eb8.jpg"
+    },
     {
       "id": "ee83cd9dd348",
       "kind": "news",
@@ -213,7 +419,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.png"
+      "thumb": "/thumbs/2a44989547b3.jpg"
     },
     {
       "id": "3ea233ff8a1a",
@@ -552,7 +758,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.png"
+      "thumb": "/thumbs/844b22fa07a6.jpg"
     },
     {
       "id": "fe1d4c2504e0",
@@ -570,7 +776,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.png"
+      "thumb": "/thumbs/fe1d4c2504e0.jpg"
     },
     {
       "id": "2b3f7c9f518b",
@@ -588,7 +794,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.png"
+      "thumb": "/thumbs/2b3f7c9f518b.jpg"
     },
     {
       "id": "f272e1ca6d27",
@@ -729,7 +935,7 @@
       "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
       "summaryKo": "피터 뭄비",
       "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
+      "thumb": "/thumbs/bsky-3n4clml46v22b.webp"
     },
     {
       "id": "bsky-3n4clhvdxd22b",
@@ -811,7 +1017,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T08:01:15.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3e8ee79583ad.png"
+      "thumb": "/thumbs/3e8ee79583ad.jpg"
     },
     {
       "id": "d214a860efd7",
@@ -839,7 +1045,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T07:26:13.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4dfc2af72364.png"
+      "thumb": "/thumbs/4dfc2af72364.jpg"
     },
     {
       "id": "65effdee9c4d",
@@ -1418,7 +1624,7 @@
       "summaryKo": "개에 대한 고대 DNA 연구가 유럽에 남아 있습니다",
       "translator": "google",
       "detailKo": "지난 4,000년 동안 유럽에 남아 있는 개 유적에 대한 고대 DNA 연구를 통해 유전적 조상이었던 개 개체군이 밝혀지기 시작했습니다.",
-      "thumb": "/thumbs/de1ec21692f1.png"
+      "thumb": "/thumbs/de1ec21692f1.jpg"
     },
     {
       "id": "d8bf096665e3",
@@ -1436,7 +1642,7 @@
       "summaryKo": "새로 발견된 효소가 미토콘드리아 게놈을 엽니다…",
       "translator": "google",
       "detailKo": "새로 발견된 효소가 초파리 정자에서 미토콘드리아 게놈을 열어 모체 DNA가 우세할 수 있는 길을 열었습니다.",
-      "thumb": "/thumbs/d8bf096665e3.png"
+      "thumb": "/thumbs/d8bf096665e3.jpg"
     },
     {
       "id": "e60dc111c99c",
@@ -2043,7 +2249,7 @@
       "summaryKo": "클래스에 저항성을 일으킬 수 있는 유전자",
       "translator": "google",
       "detailKo": "페니실린을 포함하는 항생제 계열에 대한 내성을 유발할 수 있는 유전자는 전 세계에서 채취한 샘플의 거의 80%에서 발견되었습니다.",
-      "thumb": "/thumbs/87d6619bddfc.png"
+      "thumb": "/thumbs/87d6619bddfc.jpg"
     },
     {
       "id": "39eef744dc4f",
@@ -2061,7 +2267,7 @@
       "summaryKo": "생명공학자들은 특수 미생물을 개발하고 있습니다",
       "translator": "google",
       "detailKo": "생명공학자들은 광산에서 남은 광석에서 주요 금속을 추출하기 위한 특수 미생물을 개발하고 있습니다.",
-      "thumb": "/thumbs/39eef744dc4f.png"
+      "thumb": "/thumbs/39eef744dc4f.jpg"
     },
     {
       "id": "0f93fc36b06b",
@@ -2211,183 +2417,6 @@
       "publishedAt": "2026-12-08T07:20:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.866Z",
       "thumb": "/thumbs/9a87317c4d53.png"
-    },
-    {
-      "id": "deefeb615910",
-      "kind": "news",
-      "lang": "ko",
-      "title": "따뜻해진 북극의 역설···식물 종자는 얼어 죽는다",
-      "summary": "북극 식물 종자가 추위를 어디까지 견딜 수 있는지 거의 알려지지 않은 가운데, 그 한계가 확인됐다",
-      "detail": "북극 식물 종자가 추위를 어디까지 견딜 수 있는지 거의 알려지지 않은 가운데, 그 한계가 확인됐다. 따뜻해진 기온으로 눈 대신 겨울비가 내리는 경우가 많아지면서 6종의 식물이 동결 피해에 취약할 수 있다는 사실이 밝혀졌다.극지연구소(소장 신형철)는…",
-      "link": "http://www.hellodd.com/news/articleView.html?idxno=114163",
-      "source": "헬로디디",
-      "category": "교육",
-      "publishedAt": "2026-12-08T07:10:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/deefeb615910.jpg"
-    },
-    {
-      "id": "c4dfbcaa9d90",
-      "kind": "news",
-      "lang": "ko",
-      "title": "충북대 생물학과 유채린 박사후연구원 대한암연구재단 암연구 박사학위논문상 수상.. 희귀암 종양 미세환경 규명",
-      "summary": "충북대 생물학과 면역유전체학 연구실의 유채린 박사후연구원(지도교수 강규호)이 대한암연구재단의…",
-      "detail": "충북대 생물학과 면역유전체학 연구실의 유채린 박사후연구원(지도교수 강규호)이 대한암연구재단의 '제6회 암연구 박사학위논문상'을 받았다.시상은 5일 서울대 의과대학 암연구소 이건희홀에서 열린 '서울국제위암포럼 2026'에서 진행됐다. 유 연구원은…",
-      "link": "https://www.veritas-a.com/news/articleView.html?idxno=641776",
-      "source": "베리타스알파",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-08T06:01:25.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/c4dfbcaa9d90.jpg"
-    },
-    {
-      "id": "7be8340fbedf",
-      "kind": "news",
-      "lang": "ko",
-      "title": "경북대생 아이디어로 상주 낙동강생물자원관 활성화 나선다",
-      "summary": "경북대학교 학생들이 전공 수업을 통해 발굴한 아이디어가 경북 상주 국립낙동강생물자원관의 평일…",
-      "detail": "경북대학교 학생들이 전공 수업을 통해 발굴한 아이디어가 경북 상주 국립낙동강생물자원관의 평일 이용률을 높이고 지역 관광산업을 활성화하는 데 활용된다. 경북대 관광학과는 국립낙동강생물자원관과 진행한 지역 마이스(MICE) 활성화 협력 프로젝트를…",
-      "link": "https://www.kbmaeil.com/article/20261208500281",
-      "source": "경북매일",
-      "image": "http://www.bing.com/th?id=ONUT.dTwHWE6eimZHK_cHVAnDvA&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-08T03:09:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/7be8340fbedf.jpg"
-    },
-    {
-      "id": "3def16843e7d",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[메디톡] 안면거상에 대한 오해와 진실, 리프팅 거상수술로 노화를 멈출 수 있을까",
-      "summary": "나이가 들면서 얼굴의 탄력이 떨어지고 주름과 처짐이 나타나는 것은 자연스러운 생리적 변화다",
-      "detail": "나이가 들면서 얼굴의 탄력이 떨어지고 주름과 처짐이 나타나는 것은 자연스러운 생리적 변화다. 이러한 변화에 대한 관심이 높아지면서 안면거상과 관련된 다양한 정보가 공유되고 있지만, 수술의 원리나 개선 범위에 대해서는 잘못 알려진 부분도 적지…",
-      "link": "https://www.kyosu.net/news/articleView.html?idxno=213404",
-      "source": "교수신문",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-08T01:39:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/3def16843e7d.png"
-    },
-    {
-      "id": "3bcf746e8e22",
-      "kind": "news",
-      "lang": "en",
-      "title": "Accelerating extinction risk for reef-building corals",
-      "summary": "One-quarter of a century’s worth of extinction-risk…",
-      "detail": "One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus to…",
-      "link": "https://www.nature.com/articles/d41586-026-03618-7",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "titleKo": "산호초를 만드는 산호의 멸종 위험 가속화",
-      "summaryKo": "4분의 1세기에 해당하는 멸종 위험…",
-      "translator": "google",
-      "detailKo": "25년 동안의 멸종 위험 평가를 통해 전 세계 산호초에 대한 위협이 증가하고 있음이 밝혀졌으며 이에 대한 자극이 두 배로 증가했습니다.",
-      "thumb": "/thumbs/3bcf746e8e22.png"
-    },
-    {
-      "id": "251721f89080",
-      "kind": "news",
-      "lang": "ko",
-      "title": "골격근에서 인슐린 만들도록 제1형 당뇨병 유전자 치료법 연구",
-      "summary": "골격근에 유전물질을 전달해 인슐린을 만들도록 하는 제1형 당뇨병 치료법이 미국에서 연구되고…",
-      "detail": "골격근에 유전물질을 전달해 인슐린을 만들도록 하는 제1형 당뇨병 치료법이 미국에서 연구되고 있다.미국 사우스플로리다대 의공학과 안나 불리셰바 연구팀은 피부에 대는 장치로 전기장을 만들어 골격근 세포에 유전물질을 전달하는 기술을 개발하고 있다고 최근…",
-      "link": "https://www.msn.com/ko-kr/%EA%B3%BC%ED%95%99/%EC%83%9D%EB%AC%BC%ED%95%99/%EA%B3%A8%EA%B2%A9%EA%B7%BC%EC%97%90%EC%84%9C-%EC%9D%B8%EC%8A%90%EB%A6%B0-%EB%A7%8C%EB%93%A4%EB%8F%84%EB%A1%9D-%EC%A0%9C1%ED%98%95-%EB%8B%B9%EB%87%A8%EB%B3%91-%EC%9C%A0%EC%A0%84%EC%9E%90-%EC%B9%98%EB%A3%8C%EB%B2%95-%EC%97%B0%EA%B5%AC/ar-AA2j5sIW",
-      "source": "메디컬투데이",
-      "image": "http://www.bing.com/th?id=ONUT.sR7KyzRKbj4bsknbVQ-x3Q&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-07T23:51:28.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/251721f89080.jpg"
-    },
-    {
-      "id": "91fa64970e48",
-      "kind": "news",
-      "lang": "ko",
-      "title": "유전성 난청 ‘원인 치료’ 시대 열리나…국내 연구진, 환자 세포에 ‘건강한 미토콘드리아’ 이식 성공",
-      "summary": "국내 산·학·병 공동연구팀이 미토콘드리아 유전자 변이로 난청을 앓는 환자 유래 세포에 건강한…",
-      "detail": "국내 산·학·병 공동연구팀이 미토콘드리아 유전자 변이로 난청을 앓는 환자 유래 세포에 건강한 미토콘드리아 제제 PN-101을 반복 이식해 세포 에너지 생산 기능을 회복시키고 정상 미토콘드리아 DNA 비율을 약 2배 높였다. 연구 결과는 국제학술지…",
-      "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/08/20261208500265",
-      "source": "서울신문",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-07T19:05:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/91fa64970e48.webp"
-    },
-    {
-      "id": "1f19b2651208",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국가생명윤리위, 배아·유전자 등 5개 전문위원회 본격 가동",
-      "summary": "제7기 국가생명윤리심의위원회가 배아·유전자 연구 등 생명윤리 현안에 대응하기 위해 5개 전문위원회를…",
-      "detail": "제7기 국가생명윤리심의위원회가 배아·유전자 연구 등 생명윤리 현안에 대응하기 위해 5개 전문위원회를 본격 가동한다. 보건복지부는 8일 서울 용산구에서 제7기 국가생명윤리심의위원회 전문위원회 위원 간담회를 개최했다고 밝혔다. 국가생명윤리심의위원회는…",
-      "link": "https://www.yna.co.kr/view/AKR20261208154900530",
-      "source": "연합뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.mhzIkgt08rabKmslnznHiA&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-07T19:01:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/1f19b2651208.jpg"
-    },
-    {
-      "id": "1ac9cda05838",
-      "kind": "news",
-      "lang": "ko",
-      "title": "유전자 분석·세포치료제주 동반 상승…쓰리빌리언·알지노믹스에 올라탈까",
-      "summary": "유전자 치료제 분석 관련주가 8일 강세를 보이고 있다",
-      "detail": "유전자 치료제 분석 관련주가 8일 강세를 보이고 있다. 유전체 분석과 분자진단 기술의 활용 확대, 정밀의료 시장 성장 기대감이 이어지는 가운데 유전자·세포 치료제 개발 기업과 진단 관련 기업으로 매수세가 확산하는 모습이다. 일부 종목은 단기 수급이…",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512098",
-      "source": "핀포인트뉴스",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-07T16:37:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/1ac9cda05838.png"
-    },
-    {
-      "id": "2901b8212ffb",
-      "kind": "news",
-      "lang": "ko",
-      "title": "분당서울대병원 최병윤 교수팀, 유전성 난청 세포 미토콘드리아 이식 규명",
-      "summary": "환자 유래 세포에 건강한 미토콘드리아를 반복 이식해 세포의 에너지 생산 능력을 회복하고 정상 DNA…",
-      "detail": "환자 유래 세포에 건강한 미토콘드리아를 반복 이식해 세포의 에너지 생산 능력을 회복하고 정상 DNA 비율을 두 배가량 끌어올린 것으로, 보청기나 인공와우 등 기존 청각 보조기기의 한계를 넘어 난청 원인을 직접 겨냥하는 차세대 치료법의 가능성을 열었다.",
-      "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338826",
-      "source": "인천일보",
-      "image": "http://www.bing.com/th?id=ONUT.8SdaVIE7qNUoIx_rMAYJhA&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-07T16:29:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/2901b8212ffb.jpg"
-    },
-    {
-      "id": "72be09023575",
-      "kind": "news",
-      "lang": "ko",
-      "title": "야생삵 조류인플루엔자 분석결과에 한숨 돌린 당국…“인체 감염 위험 낮아”",
-      "summary": "국립야생동물질병관리원은 지난 10월 충남 서산 간월호 인근에서 발견된 야생 삵의 조류인플루엔자…",
-      "detail": "국립야생동물질병관리원은 지난 10월 충남 서산 간월호 인근에서 발견된 야생 삵의 조류인플루엔자 바이러스가 H5N1형으로 확인됐다고 밝혔다. 이 바이러스는 동유럽에서 유행한 바이러스와 유사했고, 포유류 간 감염이나 인체 감염과 관련된 변이는 발견되지…",
-      "link": "https://www.seoul.co.kr/news/society/2026/12/08/20261208500187",
-      "source": "서울신문",
-      "image": "http://www.bing.com/th?id=ONUT.b32X0aDou8_OFpWCl1rHIw&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-07T16:25:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/72be09023575.webp"
-    },
-    {
-      "id": "02c5d487880a",
-      "kind": "news",
-      "lang": "ko",
-      "title": "LG생활건강·한양대 연구팀, 유산균 엑소좀의 피부 세포 회복 기전 나노 단위로 규명",
-      "summary": "자외선에 노출된 피부 세포가 손상되는 미세 과정과 유산균 유래 엑소좀이 이를 복구하는 작동 원리가…",
-      "detail": "자외선에 노출된 피부 세포가 손상되는 미세 과정과 유산균 유래 엑소좀이 이를 복구하는 작동 원리가 나노미터 단위의 초고해상도 영상 기술로 규명됐다. LG생활건강 연구진은 한양대학교 화학과 김두리 교수 연구팀과 공동으로 수행한 광노화 피부 세포 회복…",
-      "link": "https://www.ttlnews.com/news/articleView.html?idxno=3170347",
-      "source": "티티엘뉴스",
-      "category": "연구",
-      "publishedAt": "2026-12-07T16:16:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/02c5d487880a.jpg"
     }
   ]
 }

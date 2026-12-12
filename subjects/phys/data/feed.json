@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-11T12:11:29.759Z",
+  "updatedAt": "2026-12-12T00:09:04.340Z",
   "items": [
+    {
+      "id": "bsky-3n4fs5zo6mc2b",
+      "kind": "news",
+      "lang": "en",
+      "title": "Since the start of December, AI models have resolved multiple major problems in different areas of math — with no signs of stopping.",
+      "summary": "In the vast world of mathematics, it now feels like…",
+      "link": "https://bsky.app/profile/quantamagazine.org/post/3n4fs5zo6mc2b",
+      "source": "Bluesky Quanta Magazine",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vfktz6qe6vy7serr3wqutpzt/bafkreifpqshguzs6uwqmfxrjbnxcccig5n7r5b5f4uomkbnkj4ydstgucm",
+      "likes": "11",
+      "category": "인기",
+      "publishedAt": "2026-12-11T16:17:40.541Z",
+      "collectedAt": "2026-12-12T00:09:04.340Z",
+      "titleKo": "12월 초부터 AI 모델은 다양한 수학 분야의 여러 주요 문제를 멈추지 않고 해결했습니다.",
+      "summaryKo": "광활한 수학의 세계에서 지금은 다음과 같은 느낌이 듭니다",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4fs5zo6mc2b.webp"
+    },
+    {
+      "id": "df2bc3a45ed1",
+      "kind": "news",
+      "lang": "en",
+      "title": "Researchers uncover the mechanics of barley head loss",
+      "summary": "Barley is susceptible to “necking” in which the plant…",
+      "detail": "Barley is susceptible to “necking” in which the plant head snaps off along the top of the stem The post Researchers uncover the mechanics…",
+      "link": "https://physicsworld.com/a/researchers-uncover-the-mechanics-of-barley-head-loss/",
+      "source": "Physics World",
+      "category": "해외",
+      "publishedAt": "2026-12-11T16:00:11.000Z",
+      "collectedAt": "2026-12-12T00:09:04.340Z",
+      "titleKo": "연구원들은 보리 머리 손실의 메커니즘을 밝혀냈습니다.",
+      "summaryKo": "보리는 식물이 \"네킹\"되는 현상에 취약합니다",
+      "translator": "google",
+      "detailKo": "보리는 식물 머리가 줄기 상단을 따라 부러지는 \"넥킹\"에 취약합니다. 포스트 연구원들이 메커니즘을 밝혀냈습니다…",
+      "thumb": "/thumbs/df2bc3a45ed1.jpg"
+    },
+    {
+      "id": "4e0646cecda6",
+      "kind": "news",
+      "lang": "en",
+      "title": "Seeing the invisible with a new approach to real-time hyperspectral imaging",
+      "summary": "System integrates an imaging sensor with a data…",
+      "detail": "System integrates an imaging sensor with a data processor The post Seeing the invisible with a new approach to real-time hyperspectral…",
+      "link": "https://physicsworld.com/a/seeing-the-invisible-with-a-new-approach-to-real-time-hyperspectral-imaging/",
+      "source": "Physics World",
+      "category": "해외",
+      "publishedAt": "2026-12-11T14:47:24.000Z",
+      "collectedAt": "2026-12-12T00:09:04.340Z",
+      "titleKo": "실시간 초분광 이미징에 대한 새로운 접근 방식으로 보이지 않는 것을 봅니다.",
+      "summaryKo": "시스템은 이미징 센서를 데이터와 통합합니다…",
+      "translator": "google",
+      "detailKo": "시스템은 이미징 센서와 데이터 프로세서를 통합합니다. 게시물 실시간 초분광에 대한 새로운 접근 방식으로 보이지 않는 것을 본다…",
+      "thumb": "/thumbs/4e0646cecda6.jpg"
+    },
+    {
+      "id": "bsky-3n4fkpk6ymb2o",
+      "kind": "news",
+      "lang": "en",
+      "title": "Cold fusion was debunked in the 1980s.",
+      "summary": "But an early version of it — muon-catalyzed fusion — is…",
+      "link": "https://bsky.app/profile/quantamagazine.org/post/3n4fkpk6ymb2o",
+      "source": "Bluesky Quanta Magazine",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vfktz6qe6vy7serr3wqutpzt/bafkreicldmgrowmqpdb76di4wtz7ang6fdxydnawisdqo3yr34f5bmixti",
+      "likes": "9",
+      "category": "인기",
+      "publishedAt": "2026-12-11T14:04:17.816Z",
+      "collectedAt": "2026-12-12T00:09:04.340Z",
+      "titleKo": "상온 핵융합은 1980년대에 거짓임이 폭로되었습니다.",
+      "summaryKo": "하지만 초기 버전인 뮤온 촉매 융합은…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4fkpk6ymb2o.webp"
+    },
     {
       "id": "c8f75aef137f",
       "kind": "news",
@@ -171,7 +243,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T16:00:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.281Z",
-      "thumb": "/thumbs/8c36786c9386.jpg"
+      "thumb": "/thumbs/8c36786c9386.png"
     },
     {
       "id": "fa23526a8c27",
@@ -432,7 +504,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T08:50:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.846Z",
-      "thumb": "/thumbs/1b3ec319247c.png"
+      "thumb": "/thumbs/1b3ec319247c.jpg"
     },
     {
       "id": "d214a860efd7",
@@ -685,7 +757,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-09T13:13:00.000Z",
       "collectedAt": "2026-12-10T02:53:10.238Z",
-      "thumb": "/thumbs/c692c9aaf0ec.png"
+      "thumb": "/thumbs/c692c9aaf0ec.jpg"
     },
     {
       "id": "46d672c9e047",
@@ -2399,72 +2471,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-11-30T05:39:00.000Z",
       "collectedAt": "2026-12-05T11:10:06.758Z",
-      "thumb": "/thumbs/aff31140e312.png"
-    },
-    {
-      "id": "7d7809160ea3",
-      "kind": "video",
-      "lang": "en",
-      "title": "Dangerous Fake Video #experiment #electrical #funny",
-      "summary": "Don't believe and try things you see on the internet,…",
-      "detail": "Don't believe and try things you see on the internet, especially the dangerous ones!",
-      "link": "https://www.youtube.com/shorts/vKcCaICNYlk",
-      "source": "ElectroBOOM",
-      "image": "https://i3.ytimg.com/vi/vKcCaICNYlk/hqdefault.jpg",
-      "views": 1320858,
-      "category": "인기",
-      "publishedAt": "2026-11-06T16:01:57.000Z",
-      "collectedAt": "2026-12-05T11:10:06.758Z",
-      "titleKo": "위험한 가짜 동영상 #실험 #전기 #재미있음",
-      "summaryKo": "인터넷에서 보는거 믿지 마시고 시도해 보세요",
-      "translator": "google",
-      "detailKo": "인터넷에서 보는 것, 특히 위험한 것들은 믿지 말고 시도해보세요!",
-      "thumb": "/thumbs/7d7809160ea3.jpg"
-    },
-    {
-      "id": "fe6c1c121d33",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[울산소식]한국바스프, 메아리학교서 과학교육 키즈랩 등",
-      "summary": "박수지 기자 = 한국바스프는 울산 메아리학교에서 청각·지체장애 학생 약 50명을 대상으로 글로벌…",
-      "detail": "박수지 기자 = 한국바스프는 울산 메아리학교에서 청각·지체장애 학생 약 50명을 대상으로 글로벌 과학교육 프로그램 '바스프 키즈랩(BASF Kids’ Lab)'을 개최했다고 5일 밝혔다.학생들은 눈으로 보고 손으로 직접 체험하는 네 가지 화학실험과…",
-      "link": "https://www.newsis.com/view/NISX20261205_0003896947",
-      "source": "뉴시스",
-      "image": "http://www.bing.com/th?id=ONUT.bFUfSRoljwd1jC1VkNNglA&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-05T02:24:00.000Z",
-      "collectedAt": "2026-12-05T11:08:05.934Z",
-      "thumb": "/thumbs/fe6c1c121d33.jpg"
-    },
-    {
-      "id": "747712ab48d3",
-      "kind": "news",
-      "lang": "ko",
-      "title": "\"1억℃의 비밀을 풀다\" 꿈의 에너지가 현실로! 지구 구할 K-핵융합 기술 근황 [Science PD Pick] / YTN 사이언스",
-      "summary": "태양처럼 무한한 에너지를 만들어내는 인공 태양!",
-      "detail": "태양처럼 무한한 에너지를 만들어내는 인공 태양! 인류의 미래를 바꿀 꿈의 에너지, 핵융합 발전을 향한 대한민국의 도전이 시작됐다!태양이 빛과 열을 내뿜는 원리는 바로 핵융합 반응. 수소처럼 가벼운 원자핵들이 융합하면서 막대한 에너지를 만들어내는…",
-      "link": "https://www.msn.com/ko-kr/news/other/1%EC%96%B5-%EC%9D%98-%EB%B9%84%EB%B0%80%EC%9D%84-%ED%92%80%EB%8B%A4-%EA%BF%88%EC%9D%98-%EC%97%90%EB%84%88%EC%A7%80%EA%B0%80-%ED%98%84%EC%8B%A4%EB%A1%9C-%EC%A7%80%EA%B5%AC-%EA%B5%AC%ED%95%A0-k-%ED%95%B5%EC%9C%B5%ED%95%A9-%EA%B8%B0%EC%88%A0-%EA%B7%BC%ED%99%A9-science-pd-pick-ytn-%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4/vi-AA2iV7ji",
-      "source": "YTN 사이언스",
-      "image": "http://www.bing.com/th?id=ONUT.OOnXEyOueIgDk-VwjLHseQ&pid=News",
-      "category": "양자·첨단",
-      "publishedAt": "2026-12-05T02:00:22.000Z",
-      "collectedAt": "2026-12-05T11:08:05.934Z",
-      "thumb": "/thumbs/747712ab48d3.png"
-    },
-    {
-      "id": "6d1e27a4315d",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[2028 대입] 중앙대, 통합과학 2등급이 1등급으로? 대학마다 확 달라진 수능 계산법",
-      "summary": "성적표에 찍힌 통합과학 2등급이 원서를 넣는 순간 1등급으로 바뀐다",
-      "detail": "성적표에 찍힌 통합과학 2등급이 원서를 넣는 순간 1등급으로 바뀐다. 절대평가 과목인 한국사가 수능최저 등급합의 핵심 카드로 들어가고, 아예 통합사회와 통합과학 두 과목만으로 논술 최저 문턱을 넘는 대학도 등장했다. 2028학년도 대입 시행계획을…",
-      "link": "https://www.kyobit.com/news/articleView.html?idxno=8522",
-      "source": "kyobit",
-      "image": "http://www.bing.com/th?id=ONUT.2l4BmaYq4bxeh2nogaC2Lw&pid=News",
-      "category": "입시",
-      "publishedAt": "2026-12-04T21:26:00.000Z",
-      "collectedAt": "2026-12-05T11:08:05.934Z",
-      "thumb": "/thumbs/6d1e27a4315d.png"
+      "thumb": "/thumbs/aff31140e312.jpg"
     }
   ]
 }

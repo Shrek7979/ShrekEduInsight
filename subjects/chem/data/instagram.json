@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:04:59.187Z",
+  "updatedAt": "2026-12-12T00:05:29.902Z",
   "items": [
     {
       "id": "ig-DfsHkb1j4LB",
@@ -155,6 +155,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-Dg0im8lG8HV",
+      "kind": "news",
+      "lang": "en",
+      "title": "🧪 The results are in: 2026 was an incredible year!",
+      "summary": "From molecules to milestones and moles in between, this…",
+      "link": "https://www.instagram.com/amerchemsociety/p/Dg0im8lG8HV/",
+      "source": "Instagram @amerchemsociety",
+      "category": "인기",
+      "publishedAt": "2026-12-10T15:00:00.000Z",
+      "likes": "296",
+      "thumb": "/social/ig/Dg0im8lG8HV.jpg",
+      "collectedAt": "2026-12-12T00:05:29.902Z",
+      "titleKo": "🧪 결과는 다음과 같습니다. 2026년은 정말 놀라운 한 해였습니다!",
+      "summaryKo": "분자부터 이정표 및 그 사이의 두더지까지…",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgS1hImCkfm",
       "kind": "news",
       "lang": "en",
@@ -169,23 +186,6 @@
       "collectedAt": "2026-11-29T01:07:23.919Z",
       "titleKo": "곧 🙌",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DginzGcAOJE",
-      "kind": "news",
-      "lang": "en",
-      "title": "We heard this is the trendy color, so we thought we’d splash some aqua across your Friday feed, science style.",
-      "summary": "🩵🌊 Image and video credits: 1 - ACS Applied Materials…",
-      "link": "https://www.instagram.com/amerchemsociety/p/DginzGcAOJE/",
-      "source": "Instagram @amerchemsociety",
-      "category": "인기",
-      "publishedAt": "2026-12-03T15:00:00.000Z",
-      "likes": "138",
-      "thumb": "/social/ig/DginzGcAOJE.jpg",
-      "collectedAt": "2026-12-04T23:04:57.242Z",
-      "titleKo": "이것이 유행하는 색상이라고 해서 여러분의 금요일 피드, 과학 스타일에 아쿠아색을 뿌려볼까 생각했습니다.",
-      "summaryKo": "🩵🌊 이미지 및 비디오 크레딧: 1 - ACS Applied Materials…",
       "translator": "google"
     },
     {
@@ -273,6 +273,23 @@
       "collectedAt": "2026-11-01T18:56:12.300Z",
       "titleKo": "전국 고양이의 날입니다!",
       "summaryKo": "이 그래픽에는 고양이에 대해 알아야 할 모든 것이 포함되어 있습니다…",
+      "translator": "google"
+    },
+    {
+      "id": "ig-Dg0im8lG8HV",
+      "kind": "news",
+      "lang": "en",
+      "title": "🧪 The results are in: 2026 was an incredible year!",
+      "summary": "From molecules to milestones and moles in between, this…",
+      "link": "https://www.instagram.com/amerchemsociety/p/Dg0im8lG8HV/",
+      "source": "Instagram @amerchemsociety",
+      "category": "인기",
+      "publishedAt": "2026-12-10T15:00:00.000Z",
+      "likes": "296",
+      "thumb": "/social/ig/Dg0im8lG8HV.jpg",
+      "collectedAt": "2026-12-12T00:05:29.902Z",
+      "titleKo": "🧪 결과는 다음과 같습니다. 2026년은 정말 놀라운 한 해였습니다!",
+      "summaryKo": "분자부터 이정표 및 그 사이의 두더지까지…",
       "translator": "google"
     },
     {
@@ -392,19 +409,35 @@
       "translator": "google"
     },
     {
-      "id": "ig-Dgc8yPvmlRE",
+      "id": "ig-Dg0Nzunq735",
+      "kind": "video",
+      "lang": "en",
+      "title": "This laser cuts through tungsten",
+      "summary": "",
+      "link": "https://www.instagram.com/nile.red/reel/Dg0Nzunq735/",
+      "source": "Instagram @nile.red",
+      "category": "인기",
+      "publishedAt": "2026-12-10T15:00:00.000Z",
+      "likes": "4,843",
+      "thumb": "/social/ig/Dg0Nzunq735.jpg",
+      "titleKo": "이 레이저는 텅스텐을 절단합니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DgvoL9EJdTu",
       "kind": "news",
       "lang": "en",
-      "title": "📢 Undergraduate students: Did you know ACS has scholarship opportunities?",
-      "summary": "Whether you’re starting your undergraduate journey or…",
-      "link": "https://www.instagram.com/amerchemsociety/p/Dgc8yPvmlRE/",
-      "source": "Instagram @amerchemsociety",
+      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
+      "summary": "Only a limited quantity available so get it while you…",
+      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
+      "source": "Instagram @nile.red",
       "category": "인기",
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "likes": "62",
-      "thumb": "/social/ig/Dgc8yPvmlRE.jpg",
-      "titleKo": "📢 학부생: ACS에 장학금 기회가 있다는 것을 알고 계셨나요?",
-      "summaryKo": "학부 과정을 시작하든...",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "7,953",
+      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
+      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
+      "summaryKo": "한정수량만 준비되어 있으니 꼭 득템하세요...",
       "translator": "google"
     },
     {
