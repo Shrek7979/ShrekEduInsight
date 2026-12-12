@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:09:04.313Z",
+  "updatedAt": "2026-12-12T00:10:47.648Z",
   "items": [
     {
       "id": "5f8587252c76",
@@ -12,12 +12,32 @@
       "source": "C&EN",
       "category": "해외",
       "publishedAt": "2026-12-11T23:00:02.000Z",
-      "collectedAt": "2026-12-12T00:09:04.313Z",
+      "collectedAt": "2026-12-12T00:10:47.648Z",
       "titleKo": "'생화학' 차기 편집장 임명",
       "summaryKo": "스콰이어 J",
       "translator": "google",
       "detailKo": "펜실베니아 대학의 스콰이어 J. 부커(Squire J. Booker) 교수가 1월 1일부터 저널을 이끌게 됩니다.",
       "thumb": "/thumbs/5f8587252c76.webp"
+    },
+    {
+      "id": "63a1f6347b00",
+      "kind": "video",
+      "lang": "en",
+      "title": "Super powerful laser gun vs grass",
+      "summary": "Allen Pan has tasked us to see how well our ridiculous…",
+      "detail": "Allen Pan has tasked us to see how well our ridiculous and super powerful laser gun can cut grass.",
+      "link": "https://www.youtube.com/shorts/ni7l4DzbFcQ",
+      "source": "NileBlue",
+      "image": "https://i3.ytimg.com/vi/ni7l4DzbFcQ/hqdefault.jpg",
+      "views": 1111087,
+      "category": "인기",
+      "publishedAt": "2026-11-05T17:22:17.000Z",
+      "collectedAt": "2026-12-12T00:10:47.648Z",
+      "titleKo": "초강력 레이저 총 대 잔디",
+      "summaryKo": "Allen Pan은 우리의 말도 안되는 일이 얼마나 잘되는지 확인하도록 임무를 부여했습니다",
+      "translator": "google",
+      "detailKo": "Allen Pan은 우리의 우스꽝스럽고 강력한 레이저 총이 잔디를 얼마나 잘 자를 수 있는지 알아보는 임무를 맡았습니다.",
+      "thumb": "/thumbs/63a1f6347b00.jpg"
     },
     {
       "id": "bsky-3n4gei7l6cs27",
@@ -1519,7 +1539,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T09:00:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/2995c6800dd0.jpg"
+      "thumb": "/thumbs/2995c6800dd0.png"
     },
     {
       "id": "fc5ef8900196",
@@ -1699,7 +1719,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T01:06:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/8e79800ca113.jpg"
+      "thumb": "/thumbs/8e79800ca113.png"
     },
     {
       "id": "02739ee6b7ac",
@@ -2404,24 +2424,6 @@
       "translator": "google",
       "detailKo": "Angewandte Chemie 국제판, 65권, 50호, 2026년 12월 7일.",
       "thumb": "/thumbs/fbb1ff9c033b.png"
-    },
-    {
-      "id": "e791c30246d2",
-      "kind": "news",
-      "lang": "en",
-      "title": "Chem at 10: Omar M. Yaghi",
-      "summary": "In an interview with Chem, Prof",
-      "detail": "In an interview with Chem, Prof. Omar Yaghi, the Xinghua Distinguished Chair Professor at Tsinghua University, talks about his passion for…",
-      "link": "https://www.cell.com/chem/fulltext/S2451-9294(26)00403-1?rss=yes",
-      "source": "Chem (Cell Press)",
-      "category": "연구",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.859Z",
-      "titleKo": "Chem at 10: Omar M. Yaghi",
-      "summaryKo": "Chem 교수와의 인터뷰에서",
-      "translator": "google",
-      "detailKo": "Chem과의 인터뷰에서 Tsinghua University의 Xinghua 석좌교수인 Omar Yaghi 교수는…",
-      "thumb": "/thumbs/e791c30246d2.png"
     }
   ]
 }

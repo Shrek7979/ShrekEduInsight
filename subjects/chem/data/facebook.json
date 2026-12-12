@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-11T12:14:56.578Z",
+  "updatedAt": "2026-12-12T00:13:16.455Z",
   "items": [
+    {
+      "id": "fb-9e07e6b1ae2d",
+      "kind": "video",
+      "lang": "en",
+      "title": "“I started as an Associate Member initially, then progressed to Member and then gained my Chartered Chemist.” Hear why becoming an RSC…",
+      "summary": "member was the right choice for",
+      "link": "https://www.facebook.com/reel/2260198624848344/",
+      "source": "Facebook Royal Society of Chemistry",
+      "category": "인기",
+      "publishedAt": "2026-12-11T16:13:06.532Z",
+      "thumb": "/social/fb/fb-9e07e6b1ae2d.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-12T00:13:16.455Z",
+      "titleKo": "“처음에는 준회원으로 시작했다가 회원으로 올라간 다음 공인 화학자를 취득했습니다.” RSC가 되는 이유를 들어보세요…",
+      "summaryKo": "회원님의 선택은 옳았습니다",
+      "translator": "google"
+    },
     {
       "id": "fb-7febaa74372c",
       "kind": "news",

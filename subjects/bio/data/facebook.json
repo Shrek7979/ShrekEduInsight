@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:15:54.162Z",
+  "updatedAt": "2026-12-12T00:14:26.403Z",
   "items": [
     {
       "id": "fb-069da6f52678",
@@ -19,6 +19,23 @@
       "translator": "google"
     },
     {
+      "id": "fb-2faa05a17f0f",
+      "kind": "news",
+      "lang": "en",
+      "title": "New in e Neuro: Understanding Mandarin Chinese involves making simultaneous predictions across sub-syllabic, character, and word—but not…",
+      "summary": "phonemic—levels of speech",
+      "link": "https://www.facebook.com/societyforneuroscience/posts/pfbid02JfcxMMAwq5q8hYaPjsaxAQCu6iAYL6U9Sue1vRZHJaKcjs3nLWz2vNyx8Axwmc1cl",
+      "source": "Facebook Society for Neuroscience",
+      "category": "인기",
+      "publishedAt": "2026-12-11T00:14:05.788Z",
+      "thumb": "/social/fb/fb-2faa05a17f0f.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-12T00:14:26.403Z",
+      "titleKo": "e Neuro의 새로운 기능: 중국어를 이해하려면 하위 음절, 문자 및 단어에 대한 동시 예측이 필요하지만…",
+      "summaryKo": "음소—말의 수준",
+      "translator": "google"
+    },
+    {
       "id": "fb-bb29710c3be5",
       "kind": "news",
       "lang": "en",
@@ -33,23 +50,6 @@
       "collectedAt": "2026-12-11T12:15:54.162Z",
       "titleKo": "\"뉴스 속\" 컬렉션에서 신문, 방송 등에서 다룬 Cell Press 연구를 살펴보세요.",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-22c8243eb0e4",
-      "kind": "news",
-      "lang": "en",
-      "title": "New in e Neuro: Understanding Mandarin Chinese involves making simultaneous predictions across sub-syllabic, character, and word—but not…",
-      "summary": "phonemic—levels of speech",
-      "link": "https://www.facebook.com/societyforneuroscience/posts/pfbid0EpBFAgF7ycLfkBGyzWtnavMHRbiMf5fm7FndaUP2PxSzaPxwZysX6BF9div1Cjnvl",
-      "source": "Facebook Society for Neuroscience",
-      "category": "인기",
-      "publishedAt": "2026-12-10T22:20:12.024Z",
-      "thumb": "/social/fb/fb-22c8243eb0e4.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-11T00:20:32.350Z",
-      "titleKo": "e Neuro의 새로운 기능: 중국어를 이해하려면 하위 음절, 문자 및 단어에 대한 동시 예측이 필요하지만…",
-      "summaryKo": "음소—말의 수준",
       "translator": "google"
     },
     {
@@ -543,23 +543,6 @@
       "collectedAt": "2026-11-19T01:08:22.195Z",
       "titleKo": "죽음은 몸 전체를 한꺼번에 끄는 단일 스위치가 아닙니다.",
       "summaryKo": "심장이 뛰는 것을 멈추고 뇌가 움직이면…",
-      "translator": "google"
-    },
-    {
-      "id": "fb-989770ec481d",
-      "kind": "news",
-      "lang": "en",
-      "title": "\"Multilayer hydrodynamic modeling of the airway surface liquid reveals impaired transport in HYDIN-related primary ciliary dyskinesia.\"",
-      "summary": "",
-      "link": "https://www.facebook.com/cellpress/posts/pfbid02Pp5M1yhQxTG8e56jH6M9Pg899BiTiAiPJXsxaeu2eZLhHc5VPEbgednRqA7WCX3pl",
-      "source": "Facebook Cell Press",
-      "category": "인기",
-      "publishedAt": "2026-11-11T23:43:59.151Z",
-      "thumb": "/social/fb/fb-989770ec481d.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-12T11:44:40.851Z",
-      "titleKo": "\"기도 표면 액체의 다층 유체 역학 모델링은 HYDIN 관련 원발성 섬모 운동 이상증의 손상된 수송을 나타냅니다.\"",
-      "summaryKo": "",
       "translator": "google"
     }
   ]

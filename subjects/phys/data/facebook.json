@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-11T12:15:13.102Z",
+  "updatedAt": "2026-12-12T00:13:10.148Z",
   "items": [
+    {
+      "id": "fb-40a4cc0fbc1e",
+      "kind": "video",
+      "lang": "en",
+      "title": "In the wake of partons",
+      "summary": "",
+      "link": "https://www.facebook.com/reel/1777122993376288/",
+      "source": "Facebook CERN",
+      "category": "인기",
+      "publishedAt": "2026-12-11T14:12:59.666Z",
+      "thumb": "/social/fb/fb-40a4cc0fbc1e.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-12T00:13:10.148Z",
+      "titleKo": "파톤의 여파로",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-cce785367c0b",
       "kind": "video",
@@ -597,54 +614,20 @@
       "translator": "google"
     },
     {
-      "id": "fb-8e7e66c4db25",
+      "id": "fb-b8bf26c35ff9",
       "kind": "news",
       "lang": "en",
       "title": "We Used To Think Light Came From Our Eyes!?",
       "summary": "New Video!",
-      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid02j2aLRQcmAKiTEfRGPaj4GfbDFJRh4eJrEqtAxxJZQ4o6jZfDiqvcq97HgMFFkNwkl",
+      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid02j7iN4zQUi4Qy4qU2a3R1Jtb5mr8umuHvmQrhz1LJfADMKTgpZPijECU3hjuJZSnQl",
       "source": "Facebook minutephysics",
       "category": "인기",
       "publishedAt": "2026-11-12T12:00:00.000Z",
-      "thumb": "/social/fb/fb-8e7e66c4db25.jpg",
+      "thumb": "/social/fb/fb-b8bf26c35ff9.jpg",
       "refs": [],
-      "collectedAt": "2026-12-01T11:18:05.876Z",
+      "collectedAt": "2026-12-12T00:13:10.148Z",
       "titleKo": "우리는 빛이 우리 눈에서 나온다고 생각했었습니다!?",
       "summaryKo": "새로운 비디오!",
-      "translator": "google"
-    },
-    {
-      "id": "fb-d961b7672ec4",
-      "kind": "news",
-      "lang": "en",
-      "title": "Heat dissipation, electromagnetic coupling and power integrity are critical considerations in advanced semiconductor design.",
-      "summary": "Discover how Synopsys is bringing toget",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid0BY2VAa5uaUNaftvh8tmFs1AybnwriXJmMinKXYA2qdNE6iJQeYpSCLVZnzYguV9El",
-      "source": "Facebook Physics World",
-      "category": "인기",
-      "publishedAt": "2026-11-11T16:43:39.606Z",
-      "thumb": "/social/fb/fb-d961b7672ec4.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-12T11:44:23.860Z",
-      "titleKo": "열 방출, 전자기 결합 및 전력 무결성은 고급 반도체 설계에서 중요한 고려 사항입니다.",
-      "summaryKo": "Synopsys가 어떻게 이를 실현하고 있는지 알아보세요",
-      "translator": "google"
-    },
-    {
-      "id": "fb-56e0993fa477",
-      "kind": "news",
-      "lang": "en",
-      "title": "Art and science come together",
-      "summary": "",
-      "link": "https://www.facebook.com/cern/posts/pfbid037XxDmTUVvwjTwL9qt1W1YdX2VArNbCJLjuQos1s2dD2DnXzrhgWskGxTiH18iwgHl",
-      "source": "Facebook CERN",
-      "category": "인기",
-      "publishedAt": "2026-11-11T13:33:43.033Z",
-      "thumb": "/social/fb/fb-56e0993fa477.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-11T15:34:05.045Z",
-      "titleKo": "예술과 과학이 만나다",
-      "summaryKo": "",
       "translator": "google"
     }
   ]

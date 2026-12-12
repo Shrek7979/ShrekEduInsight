@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-12T00:09:04.311Z",
+  "updatedAt": "2026-12-12T00:10:47.761Z",
   "items": [
+    {
+      "id": "deefeb615910",
+      "kind": "news",
+      "lang": "ko",
+      "title": "따뜻해진 북극의 역설···식물 종자는 얼어 죽는다",
+      "summary": "북극 식물 종자가 추위를 어디까지 견딜 수 있는지 거의 알려지지 않은 가운데, 그 한계가 확인됐다",
+      "detail": "북극 식물 종자가 추위를 어디까지 견딜 수 있는지 거의 알려지지 않은 가운데, 그 한계가 확인됐다. 따뜻해진 기온으로 눈 대신 겨울비가 내리는 경우가 많아지면서 6종의 식물이 동결 피해에 취약할 수 있다는 사실이 밝혀졌다.극지연구소(소장 신형철)는…",
+      "link": "http://www.hellodd.com/news/articleView.html?idxno=114163",
+      "source": "헬로디디",
+      "category": "교육",
+      "publishedAt": "2026-12-08T07:10:00.000Z",
+      "collectedAt": "2026-12-12T00:10:47.761Z",
+      "thumb": "/thumbs/deefeb615910.jpg"
+    },
     {
       "id": "bsky-3n4glys67bo2w",
       "kind": "news",
@@ -170,7 +184,7 @@
       "summaryKo": "큰 오리발과 꼬리는 지방이 많은 동물을 돕습니다…",
       "translator": "google",
       "detailKo": "큰 오리발과 꼬리는 지방이 많은 동물이 시원함을 유지하는 데 도움이 됩니다.",
-      "thumb": "/thumbs/1092c8ff6092.jpg"
+      "thumb": "/thumbs/1092c8ff6092.png"
     },
     {
       "id": "881b6a37f78f",
@@ -188,7 +202,7 @@
       "summaryKo": "미세플라스틱이 야생동물에 어떻게 축적되는지 이해…",
       "translator": "google",
       "detailKo": "야생동물에 미세플라스틱이 어떻게 축적되는지 이해하는 것은 그러한 오염물질이 생태계와 지구에 어떤 영향을 미치는지 평가하는 데 중요합니다.",
-      "thumb": "/thumbs/881b6a37f78f.jpg"
+      "thumb": "/thumbs/881b6a37f78f.png"
     },
     {
       "id": "b04f0eed3eb8",
@@ -419,7 +433,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.jpg"
+      "thumb": "/thumbs/2a44989547b3.png"
     },
     {
       "id": "3ea233ff8a1a",
@@ -758,7 +772,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.jpg"
+      "thumb": "/thumbs/844b22fa07a6.png"
     },
     {
       "id": "fe1d4c2504e0",
@@ -776,7 +790,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.jpg"
+      "thumb": "/thumbs/fe1d4c2504e0.png"
     },
     {
       "id": "2b3f7c9f518b",
@@ -794,7 +808,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.jpg"
+      "thumb": "/thumbs/2b3f7c9f518b.png"
     },
     {
       "id": "f272e1ca6d27",
@@ -935,7 +949,7 @@
       "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
       "summaryKo": "피터 뭄비",
       "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.webp"
+      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
     },
     {
       "id": "bsky-3n4clhvdxd22b",
@@ -1017,7 +1031,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T08:01:15.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3e8ee79583ad.jpg"
+      "thumb": "/thumbs/3e8ee79583ad.png"
     },
     {
       "id": "d214a860efd7",
@@ -1045,7 +1059,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T07:26:13.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4dfc2af72364.jpg"
+      "thumb": "/thumbs/4dfc2af72364.png"
     },
     {
       "id": "65effdee9c4d",
@@ -1624,7 +1638,7 @@
       "summaryKo": "개에 대한 고대 DNA 연구가 유럽에 남아 있습니다",
       "translator": "google",
       "detailKo": "지난 4,000년 동안 유럽에 남아 있는 개 유적에 대한 고대 DNA 연구를 통해 유전적 조상이었던 개 개체군이 밝혀지기 시작했습니다.",
-      "thumb": "/thumbs/de1ec21692f1.jpg"
+      "thumb": "/thumbs/de1ec21692f1.png"
     },
     {
       "id": "d8bf096665e3",
@@ -1642,7 +1656,7 @@
       "summaryKo": "새로 발견된 효소가 미토콘드리아 게놈을 엽니다…",
       "translator": "google",
       "detailKo": "새로 발견된 효소가 초파리 정자에서 미토콘드리아 게놈을 열어 모체 DNA가 우세할 수 있는 길을 열었습니다.",
-      "thumb": "/thumbs/d8bf096665e3.jpg"
+      "thumb": "/thumbs/d8bf096665e3.png"
     },
     {
       "id": "e60dc111c99c",
@@ -2249,7 +2263,7 @@
       "summaryKo": "클래스에 저항성을 일으킬 수 있는 유전자",
       "translator": "google",
       "detailKo": "페니실린을 포함하는 항생제 계열에 대한 내성을 유발할 수 있는 유전자는 전 세계에서 채취한 샘플의 거의 80%에서 발견되었습니다.",
-      "thumb": "/thumbs/87d6619bddfc.jpg"
+      "thumb": "/thumbs/87d6619bddfc.png"
     },
     {
       "id": "39eef744dc4f",
@@ -2267,7 +2281,7 @@
       "summaryKo": "생명공학자들은 특수 미생물을 개발하고 있습니다",
       "translator": "google",
       "detailKo": "생명공학자들은 광산에서 남은 광석에서 주요 금속을 추출하기 위한 특수 미생물을 개발하고 있습니다.",
-      "thumb": "/thumbs/39eef744dc4f.jpg"
+      "thumb": "/thumbs/39eef744dc4f.png"
     },
     {
       "id": "0f93fc36b06b",
@@ -2403,20 +2417,6 @@
       "publishedAt": "2026-12-08T08:54:54.000Z",
       "collectedAt": "2026-12-08T11:09:29.866Z",
       "thumb": "/thumbs/2dfa416afeea.png"
-    },
-    {
-      "id": "9a87317c4d53",
-      "kind": "news",
-      "lang": "ko",
-      "title": "신장 손상과 파킨슨병 연관 가능성···한의학연, 동물실험서 확인",
-      "summary": "국내 연구팀이 신장(콩팥) 손상과 파킨슨병의 연관 가능성을 제시했다",
-      "detail": "국내 연구팀이 신장(콩팥) 손상과 파킨슨병의 연관 가능성을 제시했다. 그동안 뇌를 중심으로 이뤄졌던 파킨슨병 연구에서 신장 등 다른 장기의 변화도 함께 살펴볼 필요가 있다는 연구 결과다.한국한의학연구원(원장 고성규)은 박건혁·임혜선 한약자원연구센터…",
-      "link": "http://www.hellodd.com/news/articleView.html?idxno=114157",
-      "source": "헬로디디",
-      "category": "연구",
-      "publishedAt": "2026-12-08T07:20:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/9a87317c4d53.png"
     }
   ]
 }

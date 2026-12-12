@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-05T11:14:16.300Z",
+  "updatedAt": "2026-12-12T00:15:09.538Z",
   "items": [
     {
-      "id": "fb-b9960b3b9014",
+      "id": "fb-b36e1cb3c25c",
       "kind": "news",
       "lang": "en",
-      "title": "35% off Mathematica + AI Access Pro—the AI assistant that turns conversation into Wolfram Language code.",
-      "summary": "Valid until December 6",
-      "link": "https://www.facebook.com/wolframresearch/posts/pfbid02Td8UsZL3NFzSFBwyjnHFEnEGhFcLJtZSJr9Bg9TGRp2m7xsr1SoQWbN4FYSUoNTtl",
-      "source": "Facebook Wolfram Research",
+      "title": "Watermarking AI-generated images is fairly easy.",
+      "summary": "Watermarking text is more complicated",
+      "link": "https://www.facebook.com/OxfordMathematics/posts/pfbid0PHQTtkKbTi7uFCHvRA5dryZ8khBLewxXvuzV3g8kLNQs6GBSMLxvfQxmNN2Nr7nPl",
+      "source": "Facebook Oxford Mathematics",
       "category": "인기",
-      "publishedAt": "2026-12-04T21:13:55.079Z",
-      "thumb": "/social/fb/fb-b9960b3b9014.jpg",
+      "publishedAt": "2026-12-11T00:14:04.390Z",
+      "thumb": "/social/fb/fb-b36e1cb3c25c.jpg",
       "refs": [],
-      "collectedAt": "2026-12-05T11:14:16.300Z",
-      "titleKo": "Mathematica + AI Access Pro 35% 할인—대화를 Wolfram 언어 코드로 변환하는 AI 보조자.",
-      "summaryKo": "12월 6일까지 유효",
+      "collectedAt": "2026-12-12T00:15:09.538Z",
+      "titleKo": "AI로 생성된 이미지에 워터마킹을 하는 것은 상당히 쉽습니다.",
+      "summaryKo": "워터마킹 텍스트가 더 복잡해졌습니다.",
       "translator": "google"
     },
     {
