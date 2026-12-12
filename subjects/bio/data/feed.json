@@ -1,6 +1,181 @@
 {
-  "updatedAt": "2026-12-12T00:10:47.761Z",
+  "updatedAt": "2026-12-12T12:07:51.921Z",
   "items": [
+    {
+      "id": "bsky-3n4hpagkd6t25",
+      "kind": "news",
+      "lang": "en",
+      "title": "Research suggests caspases reinforce antiviral response by cleaving Drp1, which otherwise limits mitochondria-mediated type I interferon…",
+      "summary": "signaling",
+      "link": "https://bsky.app/profile/elife.bsky.social/post/3n4hpagkd6t25",
+      "source": "Bluesky eLife",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreibubuwbt77hhcnyfofm3igugk6avphi7n7mozz47az52awn4qjmqa",
+      "likes": "2",
+      "category": "인기",
+      "publishedAt": "2026-12-12T10:30:39.376Z",
+      "collectedAt": "2026-12-12T12:07:51.921Z",
+      "titleKo": "연구에 따르면 카스파제는 Drp1을 절단하여 항바이러스 반응을 강화하며, 그렇지 않으면 미토콘드리아 매개 I형 인터페론을 제한합니다.",
+      "summaryKo": "신호",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4hpagkd6t25.webp"
+    },
+    {
+      "id": "bsky-3n4hll3zwza25",
+      "kind": "news",
+      "lang": "en",
+      "title": "The mechanisms driving the origin and stability of endosymbiosis remain unclear.",
+      "summary": "This comparative study reveals that algal adaptation to…",
+      "link": "https://bsky.app/profile/plosbiology.org/post/3n4hll3zwza25",
+      "source": "Bluesky PLOS Biology",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5522ztebtekoor5efelihqhb/bafkreigmkkkmn7dmzgbwyl4n3ykporv6ejxpvknyy4cry3qbcs25vz6xo4",
+      "likes": "2",
+      "category": "인기",
+      "publishedAt": "2026-12-12T09:25:02.332Z",
+      "collectedAt": "2026-12-12T12:07:51.921Z",
+      "titleKo": "내부 공생의 기원과 안정성을 촉진하는 메커니즘은 아직 불분명합니다.",
+      "summaryKo": "이 비교 연구는 조류가 다음에 적응하는 것을 보여줍니다…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4hll3zwza25.webp"
+    },
+    {
+      "id": "bsky-3n4hkzo6yk725",
+      "kind": "news",
+      "lang": "en",
+      "title": "Demyelinating neuropathies can lead to axonal dysfunction.",
+      "summary": "Using a new Schwann cell-specific ablation model, this…",
+      "link": "https://bsky.app/profile/plosbiology.org/post/3n4hkzo6yk725",
+      "source": "Bluesky PLOS Biology",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5522ztebtekoor5efelihqhb/bafkreigoykh764w2ky5atd5isoskqrhsogn5mhz4vk24g22227kyeee7du",
+      "likes": "1",
+      "category": "인기",
+      "publishedAt": "2026-12-12T09:15:17.388Z",
+      "collectedAt": "2026-12-12T12:07:51.921Z",
+      "titleKo": "탈수초성 신경병증은 축삭 기능 장애를 유발할 수 있습니다.",
+      "summaryKo": "새로운 Schwann 세포별 절제 모델을 사용하여 이…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4hkzo6yk725.webp"
+    },
+    {
+      "id": "75d7150e848f",
+      "kind": "news",
+      "lang": "ko",
+      "title": "[전남광주 교육단신] 숭의과학기술고·전남조리과학고, '국가기술자격 취득' 최우수상",
+      "summary": "'2026 책 출판 축제' 장면",
+      "detail": "'2026 책 출판 축제' 장면. (전남광주시교육청 제공, 재판매 및 DB 금지)/뉴스1 책쓰기 동아리 학생들이 자신이 출간한 책을 들고 기념촬영을 하고 있다. (전남광주시교육청 제공, 재판매 및 DB 금지)/뉴스1 정광고 학생들이 '학교로 찾아가는…",
+      "link": "https://www.fnnews.com/news/202612121011226109",
+      "source": "파이낸셜뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.P9vI3VQ3aGCbb77XJjZe4A&pid=News",
+      "category": "대회·행사",
+      "publishedAt": "2026-12-12T02:11:00.000Z",
+      "collectedAt": "2026-12-12T12:07:51.921Z",
+      "thumb": "/thumbs/75d7150e848f.jpg"
+    },
+    {
+      "id": "bsky-3n4gmtvduu32b",
+      "kind": "news",
+      "lang": "en",
+      "title": "A broken molecular gear in cells’ engines might make pigeons do backward somersaults.",
+      "summary": "This gene makes roller pigeons do backflips",
+      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n4gmtvduu32b",
+      "source": "Bluesky Science News",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreiaf5kul4m2utlil2xudbrjw4wwkilziqqlfnoobi2bqvt4aysfbjq",
+      "likes": "2",
+      "category": "인기",
+      "publishedAt": "2026-12-12T00:15:10.504Z",
+      "collectedAt": "2026-12-12T12:07:51.921Z",
+      "titleKo": "세포 엔진의 분자 기어가 파손되면 비둘기가 뒤로 공중제비를 할 수도 있습니다.",
+      "summaryKo": "이 유전자는 롤러 비둘기가 공중제비를 하게 만듭니다",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4gmtvduu32b.webp"
+    },
+    {
+      "id": "ac7e13d96b1c",
+      "kind": "news",
+      "lang": "ko",
+      "title": "장내 미생물·식이섬유와 관련된 대사물질 히푸르산, 제2형 당뇨병 위험과 연관",
+      "summary": "A",
+      "detail": "A. 연구 브리핑히푸르산(hippuric acid)은 식단과 장내 미생물의 영향을 받는 대사물질이다. 이번 연구는 혈중 히푸르산과 관련된 장내 미생물 종을 확인하고, 식이섬유 섭취·장내 미생물·히푸르산의 관계와 제2형 당뇨병, 심혈관질환, 체중…",
+      "link": "https://www.msn.com/ko-kr/%EA%B3%BC%ED%95%99/%EC%83%9D%ED%99%94%ED%95%99/%EC%9E%A5%EB%82%B4-%EB%AF%B8%EC%83%9D%EB%AC%BC-%EC%8B%9D%EC%9D%B4%EC%84%AC%EC%9C%A0%EC%99%80-%EA%B4%80%EB%A0%A8%EB%90%9C-%EB%8C%80%EC%82%AC%EB%AC%BC%EC%A7%88-%ED%9E%88%ED%91%B8%EB%A5%B4%EC%82%B0-%EC%A0%9C2%ED%98%95-%EB%8B%B9%EB%87%A8%EB%B3%91-%EC%9C%84%ED%97%98%EA%B3%BC-%EC%97%B0%EA%B4%80/ar-AA2jo9Gg",
+      "source": "HiDoc",
+      "image": "http://www.bing.com/th?id=ONUT.CTSFlzPBDc7-fKvI_oWiHQ&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-11T19:05:00.000Z",
+      "collectedAt": "2026-12-12T12:07:51.921Z",
+      "thumb": "/thumbs/ac7e13d96b1c.jpg"
+    },
+    {
+      "id": "04bd7e07ff26",
+      "kind": "news",
+      "lang": "ko",
+      "title": "“현대-기아는 멸종위기종 전락할 판”... 11월 국내 SUV 판매순위 TOP 10",
+      "summary": "10월 기아 스포티지와 쏘렌토에 밀려 3위에 머물렀던 테슬라 모델 Y가 한 달 만에 국내 SUV…",
+      "detail": "10월 기아 스포티지와 쏘렌토에 밀려 3위에 머물렀던 테슬라 모델 Y가 한 달 만에 국내 SUV 시장 정상을 되찾았다. 국산 진영에서는 신형 출고가 본격화된 현대 투싼이 단숨에 8천 대를 돌파하며 기아 SUV 3총사를 모두 제치는 이변을 연출했다.",
+      "link": "https://www.autotribune.co.kr/news/articleView.html?idxno=48106",
+      "source": "오토트리뷴",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-11T18:20:00.000Z",
+      "collectedAt": "2026-12-12T12:07:51.921Z",
+      "thumb": "/thumbs/04bd7e07ff26.jpg"
+    },
+    {
+      "id": "51a47b13c1ec",
+      "kind": "news",
+      "lang": "ko",
+      "title": "특정 장내 미생물, 고령층 수면의 질과 연관…새로운 수면장애 치료 가능성 제시",
+      "summary": "장내에 존재하는 특정 세균이 고령층의 수면의 질과 밀접한 연관성을 보인다는 연구 결과가 나왔다.장내…",
+      "detail": "장내에 존재하는 특정 세균이 고령층의 수면의 질과 밀접한 연관성을 보인다는 연구 결과가 나왔다.장내 미생물의 구성 및 다양성과 고령층의 수면 특성 사이의 연관성을 분석한 연구 결과가 국제학술지 ‘슬립(SLEEP)’에 발표됐다.수면장애는 노화가…",
+      "link": "https://www.msn.com/ko-kr/health/%EC%9D%BC%EB%B0%98/%ED%8A%B9%EC%A0%95-%EC%9E%A5%EB%82%B4-%EB%AF%B8%EC%83%9D%EB%AC%BC-%EA%B3%A0%EB%A0%B9%EC%B8%B5-%EC%88%98%EB%A9%B4%EC%9D%98-%EC%A7%88%EA%B3%BC-%EC%97%B0%EA%B4%80-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%88%98%EB%A9%B4%EC%9E%A5%EC%95%A0-%EC%B9%98%EB%A3%8C-%EA%B0%80%EB%8A%A5%EC%84%B1-%EC%A0%9C%EC%8B%9C/ar-AA2jnSTH",
+      "source": "메디컬투데이",
+      "image": "http://www.bing.com/th?id=ONUT.Hh7j43BAzQlejTFxvr-ikQ&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-11T18:06:44.000Z",
+      "collectedAt": "2026-12-12T12:07:51.921Z",
+      "thumb": "/thumbs/51a47b13c1ec.jpg"
+    },
+    {
+      "id": "a0ea2308468a",
+      "kind": "news",
+      "lang": "ko",
+      "title": "서울대, \"신종 인수공통감염질환, 사람이 감염되기 전에 예측\"",
+      "summary": "서울대 의과대학 정영태 교수팀은 대구경북과학기술원 백명인 교수팀, 동국대학교 이민호 교수팀과…",
+      "detail": "서울대 의과대학 정영태 교수팀은 대구경북과학기술원 백명인 교수팀, 동국대학교 이민호 교수팀과 공동으로 “Assessment of zoonotic virus-host and tissue susceptibility using comparative…",
+      "link": "https://www.globalnewsagency.kr/news/articleView.html?idxno=510637",
+      "source": "글로벌뉴스통신GNA",
+      "image": "http://www.bing.com/th?id=ONUT.5wTJ93gMmJ2hhRWRFe79lg&pid=News",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-11T17:47:00.000Z",
+      "collectedAt": "2026-12-12T12:07:51.921Z",
+      "thumb": "/thumbs/a0ea2308468a.png"
+    },
+    {
+      "id": "3d596ffc47f9",
+      "kind": "news",
+      "lang": "ko",
+      "title": "반려동물 ‘항생제 오남용’에서 생긴 내성균… 결국 보호자 건강도 위협",
+      "summary": "반려동물과 사람은 서로 간 균을 주고받기도 한다",
+      "detail": "반려동물과 사람은 서로 간 균을 주고받기도 한다. 이에 반려동물의 항생제 오남용이 궁극적으로는 사람에게도 해로울 수 있다. 반려동물에게서 항생제 내성이 생긴 균이 사람에게도 감염을 일으킬 가능성이 있기 때문이다. 그린벳과 GC녹십자의료재단 합동…",
+      "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101928.html",
+      "source": "헬스조선",
+      "image": "http://www.bing.com/th?id=ONUT.zLNB8Ix3bI5FPfJ5RaUIyw&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "collectedAt": "2026-12-12T12:07:51.921Z",
+      "thumb": "/thumbs/3d596ffc47f9.jpg"
+    },
+    {
+      "id": "9a87317c4d53",
+      "kind": "news",
+      "lang": "ko",
+      "title": "신장 손상과 파킨슨병 연관 가능성···한의학연, 동물실험서 확인",
+      "summary": "국내 연구팀이 신장(콩팥) 손상과 파킨슨병의 연관 가능성을 제시했다",
+      "detail": "국내 연구팀이 신장(콩팥) 손상과 파킨슨병의 연관 가능성을 제시했다. 그동안 뇌를 중심으로 이뤄졌던 파킨슨병 연구에서 신장 등 다른 장기의 변화도 함께 살펴볼 필요가 있다는 연구 결과다.한국한의학연구원(원장 고성규)은 박건혁·임혜선 한약자원연구센터…",
+      "link": "http://www.hellodd.com/news/articleView.html?idxno=114157",
+      "source": "헬로디디",
+      "category": "연구",
+      "publishedAt": "2026-12-08T07:20:00.000Z",
+      "collectedAt": "2026-12-12T12:07:51.921Z",
+      "thumb": "/thumbs/9a87317c4d53.png"
+    },
     {
       "id": "deefeb615910",
       "kind": "news",
@@ -184,7 +359,7 @@
       "summaryKo": "큰 오리발과 꼬리는 지방이 많은 동물을 돕습니다…",
       "translator": "google",
       "detailKo": "큰 오리발과 꼬리는 지방이 많은 동물이 시원함을 유지하는 데 도움이 됩니다.",
-      "thumb": "/thumbs/1092c8ff6092.png"
+      "thumb": "/thumbs/1092c8ff6092.jpg"
     },
     {
       "id": "881b6a37f78f",
@@ -202,7 +377,7 @@
       "summaryKo": "미세플라스틱이 야생동물에 어떻게 축적되는지 이해…",
       "translator": "google",
       "detailKo": "야생동물에 미세플라스틱이 어떻게 축적되는지 이해하는 것은 그러한 오염물질이 생태계와 지구에 어떤 영향을 미치는지 평가하는 데 중요합니다.",
-      "thumb": "/thumbs/881b6a37f78f.png"
+      "thumb": "/thumbs/881b6a37f78f.jpg"
     },
     {
       "id": "b04f0eed3eb8",
@@ -433,7 +608,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.png"
+      "thumb": "/thumbs/2a44989547b3.jpg"
     },
     {
       "id": "3ea233ff8a1a",
@@ -772,7 +947,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.png"
+      "thumb": "/thumbs/844b22fa07a6.jpg"
     },
     {
       "id": "fe1d4c2504e0",
@@ -790,7 +965,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.png"
+      "thumb": "/thumbs/fe1d4c2504e0.jpg"
     },
     {
       "id": "2b3f7c9f518b",
@@ -808,7 +983,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.png"
+      "thumb": "/thumbs/2b3f7c9f518b.jpg"
     },
     {
       "id": "f272e1ca6d27",
@@ -949,7 +1124,7 @@
       "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
       "summaryKo": "피터 뭄비",
       "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
+      "thumb": "/thumbs/bsky-3n4clml46v22b.webp"
     },
     {
       "id": "bsky-3n4clhvdxd22b",
@@ -1031,7 +1206,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T08:01:15.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3e8ee79583ad.png"
+      "thumb": "/thumbs/3e8ee79583ad.jpg"
     },
     {
       "id": "d214a860efd7",
@@ -1059,7 +1234,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T07:26:13.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4dfc2af72364.png"
+      "thumb": "/thumbs/4dfc2af72364.jpg"
     },
     {
       "id": "65effdee9c4d",
@@ -1638,7 +1813,7 @@
       "summaryKo": "개에 대한 고대 DNA 연구가 유럽에 남아 있습니다",
       "translator": "google",
       "detailKo": "지난 4,000년 동안 유럽에 남아 있는 개 유적에 대한 고대 DNA 연구를 통해 유전적 조상이었던 개 개체군이 밝혀지기 시작했습니다.",
-      "thumb": "/thumbs/de1ec21692f1.png"
+      "thumb": "/thumbs/de1ec21692f1.jpg"
     },
     {
       "id": "d8bf096665e3",
@@ -1656,7 +1831,7 @@
       "summaryKo": "새로 발견된 효소가 미토콘드리아 게놈을 엽니다…",
       "translator": "google",
       "detailKo": "새로 발견된 효소가 초파리 정자에서 미토콘드리아 게놈을 열어 모체 DNA가 우세할 수 있는 길을 열었습니다.",
-      "thumb": "/thumbs/d8bf096665e3.png"
+      "thumb": "/thumbs/d8bf096665e3.jpg"
     },
     {
       "id": "e60dc111c99c",
@@ -2228,195 +2403,6 @@
       "publishedAt": "2026-12-08T03:07:00.000Z",
       "collectedAt": "2026-12-09T00:00:16.103Z",
       "thumb": "/thumbs/cd16081c9b13.jpg"
-    },
-    {
-      "id": "73dab9a67b36",
-      "kind": "news",
-      "lang": "en",
-      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
-      "summary": "Scientists have discovered that tiny modifications to…",
-      "detail": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-08T00:25:16.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "titleKo": "네 가지 작은 분자 변화가 살아있는 세포를 재배선하는 새로운 방법을 밝힙니다",
-      "summaryKo": "과학자들은…",
-      "translator": "google",
-      "detailKo": "과학자들은 효소에 대한 작은 변형이 그 효소의 손상 없이 세포 신호를 극적으로 재구성할 수 있다는 것을 발견했습니다.",
-      "thumb": "/thumbs/73dab9a67b36.webp"
-    },
-    {
-      "id": "87d6619bddfc",
-      "kind": "news",
-      "lang": "en",
-      "title": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
-      "summary": "Genes that can cause resistance to the class of…",
-      "detail": "Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global…",
-      "link": "https://www.nature.com/articles/d41586-026-03923-1",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "titleKo": "해산물 양식장으로 인해 하천의 약물 내성 미생물이 급증합니다.",
-      "summaryKo": "클래스에 저항성을 일으킬 수 있는 유전자",
-      "translator": "google",
-      "detailKo": "페니실린을 포함하는 항생제 계열에 대한 내성을 유발할 수 있는 유전자는 전 세계에서 채취한 샘플의 거의 80%에서 발견되었습니다.",
-      "thumb": "/thumbs/87d6619bddfc.png"
-    },
-    {
-      "id": "39eef744dc4f",
-      "kind": "news",
-      "lang": "en",
-      "title": "The world is facing a critical shortage of metals — these rock-eating microbes could help",
-      "summary": "Bioengineers are developing specialized microbes to…",
-      "detail": "Bioengineers are developing specialized microbes to extract key metals from ore leftover from mining.",
-      "link": "https://www.nature.com/articles/d41586-026-03961-9",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "titleKo": "세계는 심각한 금속 부족에 직면해 있습니다. 이 암석을 먹는 미생물이 도움이 될 수 있습니다.",
-      "summaryKo": "생명공학자들은 특수 미생물을 개발하고 있습니다",
-      "translator": "google",
-      "detailKo": "생명공학자들은 광산에서 남은 광석에서 주요 금속을 추출하기 위한 특수 미생물을 개발하고 있습니다.",
-      "thumb": "/thumbs/39eef744dc4f.png"
-    },
-    {
-      "id": "0f93fc36b06b",
-      "kind": "video",
-      "lang": "en",
-      "title": "Could You Have Two Hearts?",
-      "summary": "Could you have two hearts?",
-      "detail": "Could you have two hearts? If so, what kind of changes would your body need, and what would be the benefits?",
-      "link": "https://www.youtube.com/shorts/_ak28Nr7JAU",
-      "source": "Kurzgesagt",
-      "image": "https://i4.ytimg.com/vi/_ak28Nr7JAU/hqdefault.jpg",
-      "views": 793721,
-      "category": "인기",
-      "publishedAt": "2026-12-07T15:00:03.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "titleKo": "두 개의 마음을 가질 수 있나요?",
-      "summaryKo": "심장이 두 개 있을 수 있나요?",
-      "translator": "google",
-      "detailKo": "심장이 두 개 있을 수 있나요? 그렇다면 신체에는 어떤 변화가 필요하며, 어떤 이점이 있습니까?",
-      "thumb": "/thumbs/0f93fc36b06b.jpg"
-    },
-    {
-      "id": "17c164047a80",
-      "kind": "video",
-      "lang": "ko",
-      "title": "정신과 의사도 잊지 못한 감정 기복이 심한 환자",
-      "summary": "닥터프렌즈 영상 보시고 기분 좋은 하루 되세요 😁",
-      "link": "https://www.youtube.com/shorts/p2ijtfuFzZw",
-      "source": "닥터프렌즈",
-      "image": "https://i1.ytimg.com/vi/p2ijtfuFzZw/hqdefault.jpg",
-      "views": 321659,
-      "category": "인기",
-      "publishedAt": "2026-11-21T12:00:02.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "thumb": "/thumbs/17c164047a80.jpg"
-    },
-    {
-      "id": "113065b23f13",
-      "kind": "news",
-      "lang": "ko",
-      "title": "기보, 연말 사회공헌주간 운영…과학교육·전통시장 소비 지원",
-      "summary": "장애인 가정 100세대 김장김치 지원·청년예술가 저작권료 지급 기술보증기금(기보)이 연말을 맞아…",
-      "detail": "장애인 가정 100세대 김장김치 지원·청년예술가 저작권료 지급 기술보증기금(기보)이 연말을 맞아 지역 유관기관과 함께 과학교육 기부와 전통시장 소비 촉진, 청년예술가 후원 등 사회공헌활동을 진행한다. 기보는 7일부터 11일까지를 ‘기보…",
-      "link": "https://www.msn.com/ko-kr/news/other/%EA%B8%B0%EB%B3%B4-%EC%97%B0%EB%A7%90-%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%EC%A3%BC%EA%B0%84-%EC%9A%B4%EC%98%81-%EA%B3%BC%ED%95%99%EA%B5%90%EC%9C%A1-%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5-%EC%86%8C%EB%B9%84-%EC%A7%80%EC%9B%90/ar-AA2j4bbH",
-      "source": "이투데이",
-      "image": "http://www.bing.com/th?id=ONUT.rmz_j4P-QElTFqgh6O-5Ew&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-07T15:47:24.000Z",
-      "collectedAt": "2026-12-08T11:13:16.081Z",
-      "thumb": "/thumbs/113065b23f13.jpg"
-    },
-    {
-      "id": "bsky-3n45p3uumtq27",
-      "kind": "news",
-      "lang": "en",
-      "title": "Save the date!",
-      "summary": "Cell Press Symposia: AI for predictive biology…",
-      "link": "https://bsky.app/profile/cellpress.bsky.social/post/3n45p3uumtq27",
-      "source": "Bluesky Cell Press",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dbehouwmds4bxla5z5glados/bafkreic5zo35menoxdgn4y57dox6rau5aee3jr43u7rtaqrflv3scfz76y",
-      "category": "인기",
-      "publishedAt": "2026-12-08T11:01:29.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "titleKo": "날짜를 저장하세요!",
-      "summaryKo": "세포 언론 심포지엄: 예측 생물학을 위한 AI…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n45p3uumtq27.webp"
-    },
-    {
-      "id": "bsky-3n45ng2fhkw2r",
-      "kind": "news",
-      "lang": "en",
-      "title": "This fundamental work identifies pyrophosphatases that maintain Lipid-linked oligosaccharides homeostasis in evolutionarily divergent…",
-      "summary": "species",
-      "link": "https://bsky.app/profile/elife.bsky.social/post/3n45ng2fhkw2r",
-      "source": "Bluesky eLife",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreig3fhddylvr74fahvwkv4z3tli73i3scpu7ro67ewdhpfohzpekzq",
-      "likes": "2",
-      "category": "인기",
-      "publishedAt": "2026-12-08T10:31:22.354Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "titleKo": "이 근본적인 연구는 진화적으로 다양한 방식으로 지질 연결 올리고당 항상성을 유지하는 피로포스파타제를 식별합니다.",
-      "summaryKo": "종",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n45ng2fhkw2r.webp"
-    },
-    {
-      "id": "bsky-3n45j5q67sw2d",
-      "kind": "news",
-      "lang": "en",
-      "title": "Itaconate is an immunomodulatory metabolite implicated in the regulation of neuroinflammation.",
-      "summary": "This study shows that the itaconate-producing enzyme…",
-      "link": "https://bsky.app/profile/plosbiology.org/post/3n45j5q67sw2d",
-      "source": "Bluesky PLOS Biology",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5522ztebtekoor5efelihqhb/bafkreibs6cmphiyu2dynby2gj5dly65ziigro5mvyedy4kyazyjmhmymkm",
-      "likes": "1",
-      "category": "인기",
-      "publishedAt": "2026-12-08T09:15:08.780Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "titleKo": "이타코네이트는 신경염증 조절에 관여하는 면역조절 대사산물입니다.",
-      "summaryKo": "이 연구는 이타코네이트 생산 효소가…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n45j5q67sw2d.webp"
-    },
-    {
-      "id": "bsky-3n45iuod6yt2z",
-      "kind": "news",
-      "lang": "en",
-      "title": "Mosquito-borne viruses cause millions of infections annually.",
-      "summary": "This study presents single‑cell atlases for the midgut…",
-      "link": "https://bsky.app/profile/plosbiology.org/post/3n45iuod6yt2z",
-      "source": "Bluesky PLOS Biology",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5522ztebtekoor5efelihqhb/bafkreigshzrh222ip5dwpy7dzzxg6o4u4fvq55h6a5avavd53frno3pkpy",
-      "likes": "1",
-      "category": "인기",
-      "publishedAt": "2026-12-08T09:10:04.869Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "titleKo": "모기 매개 바이러스는 매년 수백만 건의 감염을 유발합니다.",
-      "summaryKo": "이 연구는 중장에 대한 단일 세포 아틀라스를 제시합니다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n45iuod6yt2z.webp"
-    },
-    {
-      "id": "2dfa416afeea",
-      "kind": "news",
-      "lang": "ko",
-      "title": "건국대 조쌍구 교수팀, 상처 치유 효과 높인 줄기세포 제작 기술 개발",
-      "summary": "건국대 조쌍구 교수 연구팀이 스템엑소원과 함께 미세중력 환경을 모사한 3차원 배양 기술을 활용해…",
-      "detail": "건국대 조쌍구 교수 연구팀이 스템엑소원과 함께 미세중력 환경을 모사한 3차원 배양 기술을 활용해 증식력과 상처 치유 효과를 높인 줄기세포 제작 기술을 개발했다고 밝혔다. 이번 연구 결과는 지난 11월 23일 국제학술지 'Molecular…",
-      "link": "https://www.kyosu.net/news/articleView.html?idxno=213441",
-      "source": "교수신문",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-08T08:54:54.000Z",
-      "collectedAt": "2026-12-08T11:09:29.866Z",
-      "thumb": "/thumbs/2dfa416afeea.png"
     }
   ]
 }

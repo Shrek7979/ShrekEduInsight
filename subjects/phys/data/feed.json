@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-12T00:10:47.628Z",
+  "updatedAt": "2026-12-12T12:07:51.920Z",
   "items": [
+    {
+      "id": "75d7150e848f",
+      "kind": "news",
+      "lang": "ko",
+      "title": "[전남광주 교육단신] 숭의과학기술고·전남조리과학고, '국가기술자격 취득' 최우수상",
+      "summary": "'2026 책 출판 축제' 장면",
+      "detail": "'2026 책 출판 축제' 장면. (전남광주시교육청 제공, 재판매 및 DB 금지)/뉴스1 책쓰기 동아리 학생들이 자신이 출간한 책을 들고 기념촬영을 하고 있다. (전남광주시교육청 제공, 재판매 및 DB 금지)/뉴스1 정광고 학생들이 '학교로 찾아가는…",
+      "link": "https://www.fnnews.com/news/202612121011226109",
+      "source": "파이낸셜뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.P9vI3VQ3aGCbb77XJjZe4A&pid=News",
+      "category": "대회·행사",
+      "publishedAt": "2026-12-12T02:11:00.000Z",
+      "collectedAt": "2026-12-12T12:07:51.920Z",
+      "thumb": "/thumbs/75d7150e848f.jpg"
+    },
+    {
+      "id": "069ec8ec3f37",
+      "kind": "news",
+      "lang": "en",
+      "title": "Conserved Quantities Enable the Quantum Mpemba Effect in Weakly Open Systems",
+      "summary": "Author(s): Iris Ulčakar, Rustem Sharipov, Gianluca…",
+      "detail": "Author(s): Iris Ulčakar, Rustem Sharipov, Gianluca Lagnese, and Zala LenarčičObservation of the quantum Mpemba effect has spurred much…",
+      "link": "http://link.aps.org/doi/10.1103/xrfl-drcm",
+      "source": "Physical Review Letters",
+      "category": "연구",
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "collectedAt": "2026-12-12T12:07:51.920Z",
+      "titleKo": "보존된 양은 약한 개방형 시스템에서 Quantum Mpemba 효과를 활성화합니다.",
+      "summaryKo": "저자: Iris Ulčakar, Rustem Sharipov, Gianluca…",
+      "translator": "google",
+      "detailKo": "저자: Iris Ulčakar, Rustem Sharipov, Gianluca Lagnese 및 Zala Lenarčič양자 Mpemba 효과의 관찰은 많은 박차를 가했습니다…",
+      "thumb": "/thumbs/069ec8ec3f37.png"
+    },
+    {
+      "id": "a452c4415478",
+      "kind": "news",
+      "lang": "en",
+      "title": "From Integrability to Chaos in Tensionless ${\\mathrm{AdS}}_{3}$ String Theory",
+      "summary": "Author(s): Matthias R",
+      "detail": "Author(s): Matthias R. Gaberdiel, Beat Nairz, and Cheng PengWe study quantum-gravitational corrections to the planar integrable structure…",
+      "link": "http://link.aps.org/doi/10.1103/8dsh-5n9z",
+      "source": "Physical Review Letters",
+      "category": "연구",
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "collectedAt": "2026-12-12T12:07:51.920Z",
+      "titleKo": "긴장 없는 ${\\mathrm{AdS}}_{3}$ 문자열 이론의 통합성에서 혼돈까지",
+      "summaryKo": "작성자: Matthias R",
+      "translator": "google",
+      "detailKo": "저자: Matthias R. Gaberdiel, Beat Nairz, Cheng Peng우리는 평면 적분 구조에 대한 양자 중력 보정을 연구합니다…",
+      "thumb": "/thumbs/a452c4415478.png"
+    },
     {
       "id": "bsky-3n4fs5zo6mc2b",
       "kind": "news",
@@ -243,7 +294,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T16:00:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.281Z",
-      "thumb": "/thumbs/8c36786c9386.jpg"
+      "thumb": "/thumbs/8c36786c9386.png"
     },
     {
       "id": "fa23526a8c27",
@@ -504,7 +555,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T08:50:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.846Z",
-      "thumb": "/thumbs/1b3ec319247c.png"
+      "thumb": "/thumbs/1b3ec319247c.jpg"
     },
     {
       "id": "d214a860efd7",
@@ -757,7 +808,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-09T13:13:00.000Z",
       "collectedAt": "2026-12-10T02:53:10.238Z",
-      "thumb": "/thumbs/c692c9aaf0ec.png"
+      "thumb": "/thumbs/c692c9aaf0ec.jpg"
     },
     {
       "id": "46d672c9e047",
@@ -2428,50 +2479,6 @@
       "publishedAt": "2026-12-05T08:08:00.000Z",
       "collectedAt": "2026-12-05T23:09:26.426Z",
       "thumb": "/thumbs/8ccb764efada.jpg"
-    },
-    {
-      "id": "19be43e866c8",
-      "kind": "news",
-      "lang": "ko",
-      "title": "지아이엑스 인터넷, 투자사 퀀텀엑스랩스 양자암호 성과 공개",
-      "summary": "Google 검색에서 매일경제 기사를 더 자주 볼 수 있습니다",
-      "detail": "Google 검색에서 매일경제 기사를 더 자주 볼 수 있습니다. 투자사 퀀텀엑스랩스, 양자 암호화 보안 임계치 수학적 규명 IBM 헤론 r2 실험·IonQ 잡음 모델 테스트로 이론 뒷받침 지분 13% 보유하나 재무 수치 미공개, 실적 연결은 불확실…",
-      "link": "https://www.mk.co.kr/news/stock/12225755",
-      "source": "매일경제",
-      "image": "http://www.bing.com/th?id=ONUT.xnEZ_y1a825gkQWOyT1xQg&pid=News",
-      "category": "양자·첨단",
-      "publishedAt": "2026-12-03T22:03:00.000Z",
-      "collectedAt": "2026-12-05T23:09:26.426Z",
-      "thumb": "/thumbs/19be43e866c8.jpg"
-    },
-    {
-      "id": "68e3e55bde3c",
-      "kind": "news",
-      "lang": "ko",
-      "title": "전남대 물리교육과-지구과학교육과 연구진 슈퍼커패시터 소자의 자가방전 원인 규명",
-      "summary": "전남대 물리교육과 강영호 교수와 지구과학교육과 오수연 교수 연구진이 차세대 에너지 저장장치로…",
-      "detail": "전남대 물리교육과 강영호 교수와 지구과학교육과 오수연 교수 연구진이 차세대 에너지 저장장치로 주목받는 그래핀 기반 슈퍼커패시터의 자가방전 원인을 규명하고 제조 과정에서 불순물 유입을 차단해 누설전류를 91% 줄이는 기술적 성과를 거뒀다.그래핀 기반…",
-      "link": "https://www.veritas-a.com/news/articleView.html?idxno=640823",
-      "source": "베리타스알파",
-      "category": "연구",
-      "publishedAt": "2026-12-03T01:54:00.000Z",
-      "collectedAt": "2026-12-05T23:09:26.426Z",
-      "thumb": "/thumbs/68e3e55bde3c.png"
-    },
-    {
-      "id": "aff31140e312",
-      "kind": "news",
-      "lang": "ko",
-      "title": "SFA·삼화콘덴서 강세…핵융합에너지주 다시 움직이는 이유 보니",
-      "summary": "핵융합에너지 테마가 30일 상승세를 보이고 있다.핵융합에너지는 태양이 빛과 열을 내는 원리인 핵융합…",
-      "detail": "핵융합에너지 테마가 30일 상승세를 보이고 있다.핵융합에너지는 태양이 빛과 열을 내는 원리인 핵융합 반응을 지상에서 구현해 전력을 생산하는 차세대 에너지 기술이다. 연료 확보와 탄소 배출 측면에서 잠재력이 큰 미래 에너지원으로 평가받으며, 한국형…",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509554",
-      "source": "핀포인트뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.PONtXdMwwUAqS4qrD4K_-Q&pid=News",
-      "category": "양자·첨단",
-      "publishedAt": "2026-11-30T05:39:00.000Z",
-      "collectedAt": "2026-12-05T11:10:06.758Z",
-      "thumb": "/thumbs/aff31140e312.png"
     }
   ]
 }
