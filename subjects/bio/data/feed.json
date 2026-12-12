@@ -1,6 +1,92 @@
 {
-  "updatedAt": "2026-12-12T12:07:51.921Z",
+  "updatedAt": "2026-12-12T12:09:29.783Z",
   "items": [
+    {
+      "id": "389baf3b8c8e",
+      "kind": "news",
+      "lang": "ko",
+      "title": "유전자검사부터 AI 챗봇까지…비만치료제가 연 신시장 [내일의 닥터]",
+      "summary": "‘내일의 닥터’는 의료산업의 혁신 흐름을 읽습니다",
+      "detail": "‘내일의 닥터’는 의료산업의 혁신 흐름을 읽습니다. AI·로봇·데이터가 바꾸는 병원 생태계, 그리고 그 변화를 이끄는 기술·정책·시장 트렌드를 심층 분석합니다.비만치료제 시장의 성장에 발맞춰 국내 의료기기 업체들이 새로운 사업 기회를 모색하고 있다.…",
+      "link": "https://www.dailian.co.kr/news/view/1726254/%EC%9C%A0%EC%A0%84%EC%9E%90%EA%B2%80%EC%82%AC-AI-%EC%B1%97%EB%B4%87%EA%B9%8C%EC%A7%80%EB%B9%84%EB%A7%8C%EC%B9%98%EB%A3%8C%EC%A0%9C-%EC%97%B0-2026",
+      "source": "데일리안",
+      "image": "http://www.bing.com/th?id=ONUT.EaJD2xzsFge9rTPXJ9xGxA&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-11T06:26:00.000Z",
+      "collectedAt": "2026-12-12T12:09:29.783Z",
+      "thumb": "/thumbs/389baf3b8c8e.png"
+    },
+    {
+      "id": "a5e2321540c7",
+      "kind": "news",
+      "lang": "en",
+      "title": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth",
+      "summary": "Brain cancers rewire their metabolism to fuel growth…",
+      "detail": "Brain cancers rewire their metabolism to fuel growth and are supported by neuronal activity. In this issue of Cell, Abdullah et al. show…",
+      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01336-X?rss=yes",
+      "source": "Cell",
+      "category": "연구",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "collectedAt": "2026-12-12T12:09:29.783Z",
+      "titleKo": "신경교종 대사는 종양 성장을 촉진하기 위해 뉴런-종양 통신을 재구성합니다",
+      "summaryKo": "뇌암은 성장을 촉진하기 위해 신진대사를 재조정합니다…",
+      "translator": "google",
+      "detailKo": "뇌암은 성장을 촉진하기 위해 신진대사를 재구성하고 신경 활동에 의해 지원됩니다. 이번 호 Cell에서는 Abdullah et al. 보여주다…",
+      "thumb": "/thumbs/a5e2321540c7.png"
+    },
+    {
+      "id": "73dab9a67b36",
+      "kind": "news",
+      "lang": "en",
+      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
+      "summary": "Scientists have discovered that tiny modifications to…",
+      "detail": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-08T00:25:16.000Z",
+      "collectedAt": "2026-12-12T12:09:29.783Z",
+      "titleKo": "네 가지 작은 분자 변화가 살아있는 세포를 재배선하는 새로운 방법을 밝힙니다",
+      "summaryKo": "과학자들은…",
+      "translator": "google",
+      "detailKo": "과학자들은 효소에 대한 작은 변형이 그 효소의 손상 없이 세포 신호를 극적으로 재구성할 수 있다는 것을 발견했습니다.",
+      "thumb": "/thumbs/73dab9a67b36.webp"
+    },
+    {
+      "id": "0f93fc36b06b",
+      "kind": "video",
+      "lang": "en",
+      "title": "Could You Have Two Hearts?",
+      "summary": "Could you have two hearts?",
+      "detail": "Could you have two hearts? If so, what kind of changes would your body need, and what would be the benefits?",
+      "link": "https://www.youtube.com/shorts/_ak28Nr7JAU",
+      "source": "Kurzgesagt",
+      "image": "https://i4.ytimg.com/vi/_ak28Nr7JAU/hqdefault.jpg",
+      "views": 1152737,
+      "category": "인기",
+      "publishedAt": "2026-12-07T15:00:03.000Z",
+      "collectedAt": "2026-12-12T12:09:29.783Z",
+      "titleKo": "두 개의 마음을 가질 수 있나요?",
+      "summaryKo": "심장이 두 개 있을 수 있나요?",
+      "translator": "google",
+      "detailKo": "심장이 두 개 있을 수 있나요? 그렇다면 신체에는 어떤 변화가 필요하며, 어떤 이점이 있습니까?",
+      "thumb": "/thumbs/0f93fc36b06b.jpg"
+    },
+    {
+      "id": "17c164047a80",
+      "kind": "video",
+      "lang": "ko",
+      "title": "정신과 의사도 잊지 못한 감정 기복이 심한 환자",
+      "summary": "닥터프렌즈 영상 보시고 기분 좋은 하루 되세요 😁",
+      "link": "https://www.youtube.com/shorts/p2ijtfuFzZw",
+      "source": "닥터프렌즈",
+      "image": "https://i1.ytimg.com/vi/p2ijtfuFzZw/hqdefault.jpg",
+      "views": 333431,
+      "category": "인기",
+      "publishedAt": "2026-11-21T12:00:02.000Z",
+      "collectedAt": "2026-12-12T12:09:29.783Z",
+      "thumb": "/thumbs/17c164047a80.jpg"
+    },
     {
       "id": "bsky-3n4hpagkd6t25",
       "kind": "news",
@@ -359,7 +445,7 @@
       "summaryKo": "큰 오리발과 꼬리는 지방이 많은 동물을 돕습니다…",
       "translator": "google",
       "detailKo": "큰 오리발과 꼬리는 지방이 많은 동물이 시원함을 유지하는 데 도움이 됩니다.",
-      "thumb": "/thumbs/1092c8ff6092.jpg"
+      "thumb": "/thumbs/1092c8ff6092.png"
     },
     {
       "id": "881b6a37f78f",
@@ -377,7 +463,7 @@
       "summaryKo": "미세플라스틱이 야생동물에 어떻게 축적되는지 이해…",
       "translator": "google",
       "detailKo": "야생동물에 미세플라스틱이 어떻게 축적되는지 이해하는 것은 그러한 오염물질이 생태계와 지구에 어떤 영향을 미치는지 평가하는 데 중요합니다.",
-      "thumb": "/thumbs/881b6a37f78f.jpg"
+      "thumb": "/thumbs/881b6a37f78f.png"
     },
     {
       "id": "b04f0eed3eb8",
@@ -608,7 +694,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.jpg"
+      "thumb": "/thumbs/2a44989547b3.png"
     },
     {
       "id": "3ea233ff8a1a",
@@ -947,7 +1033,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.jpg"
+      "thumb": "/thumbs/844b22fa07a6.png"
     },
     {
       "id": "fe1d4c2504e0",
@@ -965,7 +1051,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.jpg"
+      "thumb": "/thumbs/fe1d4c2504e0.png"
     },
     {
       "id": "2b3f7c9f518b",
@@ -983,7 +1069,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.jpg"
+      "thumb": "/thumbs/2b3f7c9f518b.png"
     },
     {
       "id": "f272e1ca6d27",
@@ -1124,7 +1210,7 @@
       "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
       "summaryKo": "피터 뭄비",
       "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.webp"
+      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
     },
     {
       "id": "bsky-3n4clhvdxd22b",
@@ -1206,7 +1292,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T08:01:15.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3e8ee79583ad.jpg"
+      "thumb": "/thumbs/3e8ee79583ad.png"
     },
     {
       "id": "d214a860efd7",
@@ -1234,7 +1320,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T07:26:13.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4dfc2af72364.jpg"
+      "thumb": "/thumbs/4dfc2af72364.png"
     },
     {
       "id": "65effdee9c4d",
@@ -1813,7 +1899,7 @@
       "summaryKo": "개에 대한 고대 DNA 연구가 유럽에 남아 있습니다",
       "translator": "google",
       "detailKo": "지난 4,000년 동안 유럽에 남아 있는 개 유적에 대한 고대 DNA 연구를 통해 유전적 조상이었던 개 개체군이 밝혀지기 시작했습니다.",
-      "thumb": "/thumbs/de1ec21692f1.jpg"
+      "thumb": "/thumbs/de1ec21692f1.png"
     },
     {
       "id": "d8bf096665e3",
@@ -1831,7 +1917,7 @@
       "summaryKo": "새로 발견된 효소가 미토콘드리아 게놈을 엽니다…",
       "translator": "google",
       "detailKo": "새로 발견된 효소가 초파리 정자에서 미토콘드리아 게놈을 열어 모체 DNA가 우세할 수 있는 길을 열었습니다.",
-      "thumb": "/thumbs/d8bf096665e3.jpg"
+      "thumb": "/thumbs/d8bf096665e3.png"
     },
     {
       "id": "e60dc111c99c",
@@ -2323,86 +2409,6 @@
       "publishedAt": "2026-12-08T15:30:00.000Z",
       "collectedAt": "2026-12-09T00:00:16.103Z",
       "thumb": "/thumbs/91ba5beda8d1.jpg"
-    },
-    {
-      "id": "11ab51db542e",
-      "kind": "news",
-      "lang": "en",
-      "title": "You’re never home alone thanks to these common critters",
-      "summary": "Spiders and insects top the list of most common animals…",
-      "detail": "Spiders and insects top the list of most common animals that live indoors, based on submissions to an iNaturalist project called Never Home…",
-      "link": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database",
-      "source": "Science News",
-      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120226_EG_common-bugs_main.jpg?w=798",
-      "category": "해외",
-      "publishedAt": "2026-12-08T15:30:00.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "titleKo": "이 흔한 동물들 덕분에 집에 혼자 있을 일은 없습니다",
-      "summaryKo": "거미와 곤충은 가장 흔한 동물 목록의 1위를 차지합니다",
-      "translator": "google",
-      "detailKo": "Never Home이라는 iNaturalist 프로젝트에 제출된 내용에 따르면 거미와 곤충은 실내에 사는 가장 흔한 동물 목록의 1위를 차지했습니다.",
-      "thumb": "/thumbs/11ab51db542e.jpg"
-    },
-    {
-      "id": "bsky-3n463m5p2gy25",
-      "kind": "news",
-      "lang": "en",
-      "title": "At eLife 2026 was another year of publishing cutting-edge research.",
-      "summary": "To wrap up the year we asked our Senior Editors to…",
-      "link": "https://bsky.app/profile/elife.bsky.social/post/3n463m5p2gy25",
-      "source": "Bluesky eLife",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreic3c2whircrttktqtefbuoa44zsrqxfvowuzl3w2tmkzrrmbcpfnu",
-      "likes": "2",
-      "category": "인기",
-      "publishedAt": "2026-12-08T14:45:20.275Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "titleKo": "eLife 2026은 최첨단 연구를 발표한 또 다른 해였습니다.",
-      "summaryKo": "한 해를 마무리하기 위해 우리는 선임 편집자들에게 다음과 같이 요청했습니다",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n463m5p2gy25.webp"
-    },
-    {
-      "id": "d3ab186d7fd9",
-      "kind": "news",
-      "lang": "ko",
-      "title": "‘노벨상 배출’ 세계 단백질 AI 대회서 서울대 스승과 제자 나란히 세계 1위",
-      "summary": "노벨화학상 수상자를 배출한 세계 최고 권위의 단백질 구조 예측 평가대회에서 한국 연구진이 신약…",
-      "detail": "노벨화학상 수상자를 배출한 세계 최고 권위의 단백질 구조 예측 평가대회에서 한국 연구진이 신약 개발의 핵심 난제로 꼽히는 두 분야의 세계 정상을 동시에 석권했다. 특히 나란히 1위에 오른 두 주역이 서울대학교 연구실에서 동고동락한 ‘사제(師弟)’…",
-      "link": "https://biz.heraldcorp.com/article/10963317",
-      "source": "헤럴드경제",
-      "image": "http://www.bing.com/th?id=ONUT.4EzFwEoZ33wEfkyX4iwEKw&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-08T10:24:00.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "thumb": "/thumbs/d3ab186d7fd9.jpg"
-    },
-    {
-      "id": "74684e0f0491",
-      "kind": "news",
-      "lang": "ko",
-      "title": "알츠하이머병 막을 mRNA 치료제… 코에 한 방울 넣었더니 기억력 '회춘'",
-      "summary": "호주 시드니대 그레그 닐리 교수 연구팀이 개발한 이 약물은 뇌 신경세포의 생존과 성장, 기억 기능을…",
-      "detail": "호주 시드니대 그레그 닐리 교수 연구팀이 개발한 이 약물은 뇌 신경세포의 생존과 성장, 기억 기능을 돕는 단백질인 ‘뇌유래 신경영양인자 (BDNF)’를 생성하도록 설계됐다. 뇌에 직접 약물을 주입하지 않고도 기억과 학습을 담당하는 신경세포를 보호하는…",
-      "link": "https://weekly.chosun.com/news/articleView.html?idxno=60432",
-      "source": "주간조선",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-08T06:00:00.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "thumb": "/thumbs/74684e0f0491.gif"
-    },
-    {
-      "id": "cd16081c9b13",
-      "kind": "news",
-      "lang": "ko",
-      "title": "미국, 염습지참새 등 8종 멸종위기종 등재 여부 정밀 검토",
-      "summary": "미국 어류·야생동물청이 염습지참새 등 8종을 연방 멸종위기종 목록에 올릴 필요가 있는지 정밀 검토에…",
-      "detail": "미국 어류·야생동물청이 염습지참새 등 8종을 연방 멸종위기종 목록에 올릴 필요가 있는지 정밀 검토에 들어갔다. 8일(현지시간) 연방관보에 공개한 청원 심사 결과로, 이번 단계에서는 정밀 검토 대상을 정했으며 등재 여부는 후속 심사에서 판단한다.…",
-      "link": "https://www.vegannews.co.kr/news/article.html?no=418883",
-      "source": "vegannews",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-08T03:07:00.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "thumb": "/thumbs/cd16081c9b13.jpg"
     }
   ]
 }
