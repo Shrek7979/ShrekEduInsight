@@ -1,6 +1,203 @@
 {
-  "updatedAt": "2026-12-13T00:09:20.976Z",
+  "updatedAt": "2026-12-13T12:07:21.377Z",
   "items": [
+    {
+      "id": "bsky-3n4k64re2cs2a",
+      "kind": "news",
+      "lang": "en",
+      "title": "There isn't just one way to share important advances in science and medicine.",
+      "summary": "Check out the article types you could publish with…",
+      "link": "https://bsky.app/profile/elife.bsky.social/post/3n4k64re2cs2a",
+      "source": "Bluesky eLife",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreib3qf5inw4ks2eumpb3mb4li52opuukvgqhsg7avwio7yobwx3khi",
+      "category": "인기",
+      "publishedAt": "2026-12-13T10:02:22.091Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "titleKo": "과학과 의학의 중요한 발전을 공유하는 방법은 한 가지만 있는 것이 아닙니다.",
+      "summaryKo": "게시할 수 있는 기사 유형을 확인하세요…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4k64re2cs2a.webp"
+    },
+    {
+      "id": "7b2596bd40f8",
+      "kind": "news",
+      "lang": "ko",
+      "title": "'헬리코박터균'이 위암 면역항암제 치료에 영향...KAIST, 미생물 통한 치료 예측 단서 찾아",
+      "summary": "암 조직에 헬리코박터균이 있는 경우, 면역항암제 효과가 낮아질 수 있음을 우리 연구진이 확인했다",
+      "detail": "암 조직에 헬리코박터균이 있는 경우, 면역항암제 효과가 낮아질 수 있음을 우리 연구진이 확인했다. 한국과학기술원(KAIST·총장 배충식)은 이선재 공학생물학대학원 교수팀이 서윤석 분당서울대병원 외과 교수팀과 위암 조직 속 미생물을 분석하고,…",
+      "link": "https://www.etnews.com/20261211000062",
+      "source": "전자신문",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-13T04:00:00.000Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "thumb": "/thumbs/7b2596bd40f8.jpg"
+    },
+    {
+      "id": "364e232ca406",
+      "kind": "news",
+      "lang": "ko",
+      "title": "같은 위암인데 면역항암제 효과 다른 이유…헬리코박터균이 단서?",
+      "summary": "국내 연구진이 암 조직 속에 남아 있는 헬리코박터균이 면역항암제의 효과를 떨어뜨릴 수 있다는 단서를…",
+      "detail": "국내 연구진이 암 조직 속에 남아 있는 헬리코박터균이 면역항암제의 효과를 떨어뜨릴 수 있다는 단서를 찾아냈다. 한국과학기술원(KAIST)은 공학생물학대학원 이선재 교수·분당서울대병원 서윤석 교수 연구팀이 위암 조직 속 미생물을 분석해 헬리코박터균이…",
+      "link": "https://www.fnnews.com/news/202612131200594902",
+      "source": "파이낸셜뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.JT_2i-5D3nQjQl5glrDERw&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-13T04:00:00.000Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "thumb": "/thumbs/364e232ca406.jpg"
+    },
+    {
+      "id": "ba4febfdf4ea",
+      "kind": "news",
+      "lang": "en",
+      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+      "summary": "Scientists have unlocked the complete biological recipe…",
+      "detail": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-13T02:00:44.000Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "titleKo": "과학자들이 생명을 구하는 항암제에 대한 자연의 비밀 레시피를 해독했습니다.",
+      "summaryKo": "과학자들은 완전한 생물학적 제조법을 풀었습니다…",
+      "translator": "google",
+      "detailKo": "과학자들은 강력한 항암제를 생산하기 위한 완전한 생물학적 제조법을 밝혀냈고 담배 식물을 성공적으로 조작했습니다.",
+      "thumb": "/thumbs/ba4febfdf4ea.webp"
+    },
+    {
+      "id": "3f61222fecb1",
+      "kind": "news",
+      "lang": "ko",
+      "title": "KAIST 미생물 DNA와 AI로 위암 환자별 치료 효과 예측 가능성",
+      "summary": "같은 면역항암제를 투여한 생쥐의 종양 부피가 헬리코박터균 감염군에서는 치료 전보다 6.2배,…",
+      "detail": "같은 면역항암제를 투여한 생쥐의 종양 부피가 헬리코박터균 감염군에서는 치료 전보다 6.2배, 비감염군에서는 2.3배로 커졌다. 암 조직 속 미생물이 위암 환자마다 다르게 나타나는 면역항암제 치료 효과를 예측하는 새로운 단서가 될 수 있다는 연구…",
+      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2456193",
+      "source": "충청일보",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-13T00:15:00.000Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "thumb": "/thumbs/3f61222fecb1.jpg"
+    },
+    {
+      "id": "2d20615b5b7a",
+      "kind": "news",
+      "lang": "ko",
+      "title": "빔 테라퓨틱스 겸상적혈구병 유전자 치료제, 임상 1/2상서 증상 개선 확인",
+      "summary": "미국 생명공학기업 빔 테라퓨틱스(Beam Therapeutics)가 개발 중인 유전자 편집 기반…",
+      "detail": "미국 생명공학기업 빔 테라퓨틱스(Beam Therapeutics)가 개발 중인 유전자 편집 기반 세포치료제가 겸상적혈구병 환자의 주요 증상을 개선하는 것으로 나타났다.로이터통신은 12일 빔 테라퓨틱스가 미국혈액학회(ASH) 연례학술대회에서…",
+      "link": "https://www.msn.com/ko-kr/news/other/%EB%B9%94-%ED%85%8C%EB%9D%BC%ED%93%A8%ED%8B%B1%EC%8A%A4-%EA%B2%B8%EC%83%81%EC%A0%81%ED%98%88%EA%B5%AC%EB%B3%91-%EC%9C%A0%EC%A0%84%EC%9E%90-%EC%B9%98%EB%A3%8C%EC%A0%9C-%EC%9E%84%EC%83%81-12%EC%83%81%EC%84%9C-%EC%A6%9D%EC%83%81-%EA%B0%9C%EC%84%A0-%ED%99%95%EC%9D%B8/ar-AA2jrFMM",
+      "source": "알파경제",
+      "image": "http://www.bing.com/th?id=ONUT.-lBz4Hum6a5_I4NkMyES_Q&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-12T21:39:44.000Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "thumb": "/thumbs/2d20615b5b7a.jpg"
+    },
+    {
+      "id": "e735e9146e41",
+      "kind": "news",
+      "lang": "ko",
+      "title": "불평등 ‘AI 격차’… 과학고 출신 81% “성과 낼 수 있다”",
+      "summary": "과학고·외고 출신이 일반고·특성화고 출신보다 AI 활용에 더 자신감을 보였다",
+      "detail": "과학고·외고 출신이 일반고·특성화고 출신보다 AI 활용에 더 자신감을 보였다. 과학고 출신의 81.0%가 AI로 업무 성과를 높일 수 있다고 답했고, 마이스터고는 38.5%였다. 대졸 이상과 고졸 이하의 AI 활용 경험률도 차이가 컸다.",
+      "link": "https://www.twig24.com/news/2026/12/14/20261214012003",
+      "source": "twig24",
+      "image": "http://www.bing.com/th?id=ONUT.lKkfd6ZuiCEaVGKrRQ11cg&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-12T20:10:00.000Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "thumb": "/thumbs/e735e9146e41.png"
+    },
+    {
+      "id": "085552f4e54a",
+      "kind": "news",
+      "lang": "ko",
+      "title": "[경북대] 이차전지 연구유닛 신설…국립낙동강생물자원관 특화 행사 공간 활성화",
+      "summary": "13일 대학가에 따르면 경북대학교가 차세대 이차전지 원천기술 확보와 지역 산업 기술 지원을 위한…",
+      "detail": "13일 대학가에 따르면 경북대학교가 차세대 이차전지 원천기술 확보와 지역 산업 기술 지원을 위한 연구유닛을 신설하고 산학협력 연구 기반을 확대한다. 경북대 관광학과는 국립낙동강생물자원관과 협력해 담수생물 연구개발에 특화된 행사 공간 활성화 모델을…",
+      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2408496",
+      "source": "webeconomy",
+      "image": "http://www.bing.com/th?id=ONUT.I8UBceLGmoivIbaPrqLAOA&pid=News",
+      "category": "연구",
+      "publishedAt": "2026-12-12T18:40:00.000Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "thumb": "/thumbs/085552f4e54a.jpg"
+    },
+    {
+      "id": "523776b827cc",
+      "kind": "news",
+      "lang": "ko",
+      "title": "위암 면역항암제 저항성 요인 규명…암 조직 헬리코박터균이 방해",
+      "summary": "진행성·전이성 위암 치료에 쓰이는 면역항암제의 효과를 떨어뜨리는 위험 요인으로 암 조직에 남아 있는…",
+      "detail": "진행성·전이성 위암 치료에 쓰이는 면역항암제의 효과를 떨어뜨리는 위험 요인으로 암 조직에 남아 있는 헬리코박터 파일로리(헬리코박터균)가 지목됐다. 위암의 주요 발병 원인으로 알려진 헬리코박터균이 암 발생 이후에도 종양 내부에 잔존하며 면역세포의 공격…",
+      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005122",
+      "source": "아시아투데이",
+      "image": "http://www.bing.com/th?id=ONUT.47VtAzLX2T-G07gKljPnng&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-12T18:26:00.000Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "thumb": "/thumbs/523776b827cc.jpg"
+    },
+    {
+      "id": "11dc4fa15eab",
+      "kind": "news",
+      "lang": "ko",
+      "title": "“고등학생까지 색출하나”…한동훈, 대구과학고 시국선언 조사 중단 촉구",
+      "summary": "한동훈 무소속 의원이 조희대 대법원장 탄핵소추안 국회 통과에 반대하는 시국선언에 나선 학생과…",
+      "detail": "한동훈 무소속 의원이 조희대 대법원장 탄핵소추안 국회 통과에 반대하는 시국선언에 나선 학생과 시민들을 옹호하며 더불어민주당을 강하게 비판했다. 특히 대구과학고등학교 학생회 공식 사회관계망서비스(SNS)에 올라온 시국선언문의 게시 경위를 조사하는…",
+      "link": "https://www.mk.co.kr/news/society/12232916",
+      "source": "매일경제",
+      "image": "http://www.bing.com/th?id=ONUT.iYGdjSmLaSWCAGQW516aPQ&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-12T18:14:00.000Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "thumb": "/thumbs/11dc4fa15eab.png"
+    },
+    {
+      "id": "6eeb38c8fd6c",
+      "kind": "news",
+      "lang": "ko",
+      "title": "분당서울대병원·KAIST, 헬리코박터균의 면역항암제 치료 저항성 유발 가능성 확인",
+      "summary": "위암 일으키는 헬리코박터균, 면역항암제 효과도 낮춘다!위암 환자 137명 조직 분석·동물실험…암…",
+      "detail": "위암 일으키는 헬리코박터균, 면역항암제 효과도 낮춘다!위암 환자 137명 조직 분석·동물실험…암 조직 내 균 잔존 확인헬리코박터균 감염 생쥐, 면역항암제 투여 후 종양 증가 폭 더 커암세포 공격하는 CD8 양성 T세포 기능 저해 가능성 규명 ...",
+      "link": "https://www.thesegye.com/news/view/1065595080642673",
+      "source": "세계타임즈",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-12T17:38:00.000Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "thumb": "/thumbs/6eeb38c8fd6c.jpg"
+    },
+    {
+      "id": "6bac0ed12519",
+      "kind": "news",
+      "lang": "ko",
+      "title": "태백 발원 삼척 오십천에 멸종위기종·고유어종 대거 서식",
+      "summary": "태백시 삼수령에서 발원한 삼척시 오십천에 멸종 위기 야생생물과 고유어종이 서식하고 있는 것으로…",
+      "detail": "태백시 삼수령에서 발원한 삼척시 오십천에 멸종 위기 야생생물과 고유어종이 서식하고 있는 것으로 확인됐다. 강원특별자치도 보건환경연구원은 삼척 오십천에 멸종위기 야생생물과 우리나라 고유어종을 비롯한 다양한 어류가 서식하고 있으며, 조사 대상 모든…",
+      "link": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%ED%83%9C%EB%B0%B1-%EB%B0%9C%EC%9B%90-%EC%82%BC%EC%B2%99-%EC%98%A4%EC%8B%AD%EC%B2%9C%EC%97%90-%EB%A9%B8%EC%A2%85%EC%9C%84%EA%B8%B0%EC%A2%85-%EA%B3%A0%EC%9C%A0%EC%96%B4%EC%A2%85-%EB%8C%80%EA%B1%B0-%EC%84%9C%EC%8B%9D/ar-AA2jqXKM",
+      "source": "헤럴드경제",
+      "image": "http://www.bing.com/th?id=ONUT.cqdt_m6yjFx-sr1Hi9FtcQ&pid=News",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-12T17:22:37.000Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "thumb": "/thumbs/6bac0ed12519.jpg"
+    },
+    {
+      "id": "0a8e009798b7",
+      "kind": "news",
+      "lang": "ko",
+      "title": "[서울 사는 멸종위기종] 자갈밭에 돌멩이 닮은 알 낳는 흰목물떼새",
+      "summary": "서울 중랑천에는 자갈 사이에 돌멩이 닮은 알을 낳는 멸종위기종이 살고 있다",
+      "detail": "서울 중랑천에는 자갈 사이에 돌멩이 닮은 알을 낳는 멸종위기종이 살고 있다. 몸길이 20㎝ 남짓의 작은 새 흰목물떼새다. 알의 크기와 무늬가 주변 자갈과 비슷해 자세히 들여다보지 않으면 둥지가 있는지조차 알아차리기 어렵다. 천적으로부터 알을 지키는…",
+      "link": "https://www.newspenguin.com/news/articleView.html?idxno=22569",
+      "source": "뉴스펭귄",
+      "image": "http://www.bing.com/th?id=ONUT.kY2XyWSf8uQXrOvoEAkLYA&pid=News",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-12T14:34:00.000Z",
+      "collectedAt": "2026-12-13T12:07:21.377Z",
+      "thumb": "/thumbs/0a8e009798b7.jpg"
+    },
     {
       "id": "d563cae753cb",
       "kind": "news",
@@ -66,7 +263,7 @@
       "publishedAt": "2026-12-12T23:30:12.832Z",
       "collectedAt": "2026-12-13T00:08:03.279Z",
       "titleKo": "아, 아니, 빈센트 반 고흐의 '별이 빛나는 밤'은 상상 속의 작품인가요, 아니면 실제 프랑스 밤하늘을 바탕으로 한 작품인가요?",
-      "summaryKo": "반 고흐의 '별이 빛나는 밤'은 환상의 비행이었던 걸까.",
+      "summaryKo": "반 고흐의 '별이 빛나는 밤'은 환상의 비행이었던 걸까",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n4j2sfxh2m2j.webp"
     },
@@ -618,7 +815,7 @@
       "summaryKo": "큰 오리발과 꼬리는 지방이 많은 동물을 돕습니다…",
       "translator": "google",
       "detailKo": "큰 오리발과 꼬리는 지방이 많은 동물이 시원함을 유지하는 데 도움이 됩니다.",
-      "thumb": "/thumbs/1092c8ff6092.png"
+      "thumb": "/thumbs/1092c8ff6092.jpg"
     },
     {
       "id": "881b6a37f78f",
@@ -636,7 +833,7 @@
       "summaryKo": "미세플라스틱이 야생동물에 어떻게 축적되는지 이해…",
       "translator": "google",
       "detailKo": "야생동물에 미세플라스틱이 어떻게 축적되는지 이해하는 것은 그러한 오염물질이 생태계와 지구에 어떤 영향을 미치는지 평가하는 데 중요합니다.",
-      "thumb": "/thumbs/881b6a37f78f.png"
+      "thumb": "/thumbs/881b6a37f78f.jpg"
     },
     {
       "id": "b04f0eed3eb8",
@@ -867,7 +1064,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.png"
+      "thumb": "/thumbs/2a44989547b3.jpg"
     },
     {
       "id": "3ea233ff8a1a",
@@ -1206,7 +1403,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.png"
+      "thumb": "/thumbs/844b22fa07a6.jpg"
     },
     {
       "id": "fe1d4c2504e0",
@@ -1224,7 +1421,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.png"
+      "thumb": "/thumbs/fe1d4c2504e0.jpg"
     },
     {
       "id": "2b3f7c9f518b",
@@ -1242,7 +1439,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.png"
+      "thumb": "/thumbs/2b3f7c9f518b.jpg"
     },
     {
       "id": "f272e1ca6d27",
@@ -1383,7 +1580,7 @@
       "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
       "summaryKo": "피터 뭄비",
       "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
+      "thumb": "/thumbs/bsky-3n4clml46v22b.webp"
     },
     {
       "id": "bsky-3n4clhvdxd22b",
@@ -1465,7 +1662,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T08:01:15.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3e8ee79583ad.png"
+      "thumb": "/thumbs/3e8ee79583ad.jpg"
     },
     {
       "id": "d214a860efd7",
@@ -1493,7 +1690,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T07:26:13.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4dfc2af72364.png"
+      "thumb": "/thumbs/4dfc2af72364.jpg"
     },
     {
       "id": "65effdee9c4d",
@@ -2072,7 +2269,7 @@
       "summaryKo": "개에 대한 고대 DNA 연구가 유럽에 남아 있습니다",
       "translator": "google",
       "detailKo": "지난 4,000년 동안 유럽에 남아 있는 개 유적에 대한 고대 DNA 연구를 통해 유전적 조상이었던 개 개체군이 밝혀지기 시작했습니다.",
-      "thumb": "/thumbs/de1ec21692f1.png"
+      "thumb": "/thumbs/de1ec21692f1.jpg"
     },
     {
       "id": "d8bf096665e3",
@@ -2090,7 +2287,7 @@
       "summaryKo": "새로 발견된 효소가 미토콘드리아 게놈을 엽니다…",
       "translator": "google",
       "detailKo": "새로 발견된 효소가 초파리 정자에서 미토콘드리아 게놈을 열어 모체 DNA가 우세할 수 있는 길을 열었습니다.",
-      "thumb": "/thumbs/d8bf096665e3.png"
+      "thumb": "/thumbs/d8bf096665e3.jpg"
     },
     {
       "id": "e60dc111c99c",
@@ -2237,196 +2434,6 @@
       "summaryKo": "그 경험이 실제로 어떤 것인지 알고 싶으십니까?",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n47zmm5p6v2b.webp"
-    },
-    {
-      "id": "94e67bdc31db",
-      "kind": "news",
-      "lang": "ko",
-      "title": "이화여대 홍승우 교수팀, 생체 효소 모방 철 촉매로 암세포 사멸 원리 규명",
-      "summary": "이화여대 화학·나노과학과 홍승우 교수 연구팀이 생체 효소를 모방한 철 촉매가 암세포 사멸을 유도하는…",
-      "detail": "이화여대 화학·나노과학과 홍승우 교수 연구팀이 생체 효소를 모방한 철 촉매가 암세포 사멸을 유도하는 원리를 규명했다고 밝혔다. 연구팀은 6종 금속을 비교해 철의 촉매 활성과 위암 전이 억제 효과를 확인했다고 전했다. 연구팀은 비헴 철 효소의 활성…",
-      "link": "https://www.kyosu.net/news/articleView.html?idxno=213521",
-      "source": "교수신문",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-09T09:01:26.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/94e67bdc31db.jpg"
-    },
-    {
-      "id": "9026122d5985",
-      "kind": "news",
-      "lang": "ko",
-      "title": "천천히 달콤하게 고구마, 달달핑",
-      "summary": "따뜻한 햇볕을 받으며 무럭무럭!",
-      "detail": "따뜻한 햇볕을 받으며 무럭무럭! 땅속에 달콤함을 차곡차곡 모으는 나는야, 달달핑 고구마! 달달핑 성격 느긋하지만 끈기 있는 달콤한 친구! 따뜻한 햇볕을 받으며 여유롭게 자라는 걸 좋아해. 땅 위로 덩굴줄기를 길게 뻗으며 조금씩 자라나는 느긋한…",
-      "link": "https://blog.naver.com/nibr_bio/224510104399?fromRss=true&trackingCode=rss",
-      "source": "네이버 블로그 국립생물자원관",
-      "category": "인기",
-      "publishedAt": "2026-12-09T08:19:38.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/9026122d5985.png"
-    },
-    {
-      "id": "83684450c70c",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[건강 365] 퇴행성관절염은 무조건 노화 탓? 3040도 안심 못 하는 진짜 발병 이유는?",
-      "summary": "흔히 퇴행성관절염을 세월의 흔적처럼 나이가 들면 누구나 겪는 숙명으로 여기곤 한다",
-      "detail": "흔히 퇴행성관절염을 세월의 흔적처럼 나이가 들면 누구나 겪는 숙명으로 여기곤 한다. 하지만 정형외과를 방문하는 환자들의 양상은 사뭇 다르다. 70대에도 계단을 가뿐히 오르내리는 사람이 있는 반면, 30~40대 젊은 나이에 이미 연골이 심하게 닳아…",
-      "link": "https://www.kyosu.net/news/articleView.html?idxno=213482",
-      "source": "교수신문",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-09T04:33:25.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/83684450c70c.png"
-    },
-    {
-      "id": "88c2613c6d5b",
-      "kind": "news",
-      "lang": "ko",
-      "title": "자연과학교육원, 가족과 함께하는 ‘과학관의 크리스마스’",
-      "summary": "【청주일보】 유미숙 기자 = 충북도교육청 직속기관 자연과학교육원(원장 김희기)은 11일과 12일…",
-      "detail": "【청주일보】 유미숙 기자 = 충북도교육청 직속기관 자연과학교육원(원장 김희기)은 11일과 12일 이틀간 자연과학교육원 시청각실과 충북과학체험관 일원에서 를 운영한다고 밝혔다.크리스마스를 앞두고 가족이 함께 과학을 즐길 수 있도록 우주과학 특별강연과…",
-      "link": "https://www.cj-ilbo.com/news/articleView.html?idxno=1188858",
-      "source": "청주일보",
-      "category": "교육",
-      "publishedAt": "2026-12-09T03:00:00.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/88c2613c6d5b.jpg"
-    },
-    {
-      "id": "5e826ba5c2c1",
-      "kind": "news",
-      "lang": "ko",
-      "title": "금호타이어, 트리플래닛과 함께 멸종위기 식물로 초등생 환경교육... 토성초 19학급 지원",
-      "summary": "금호타이어가 초등학생 475명에게 멸종위기 식물을 한 그루씩 제공하고 직접 가꾸는 환경교육을 지원했다",
-      "detail": "금호타이어가 초등학생 475명에게 멸종위기 식물을 한 그루씩 제공하고 직접 가꾸는 환경교육을 지원했다. 학생들은 재활용 소재로 만든 화분을 꾸미고 식물을 옮겨 심으며 활동에 참여했다. 금호타이어는 트리플래닛과 함께 서울 송파구 서울토성초등학교에 여섯…",
-      "link": "https://www.meconomynews.com/news/articleView.html?idxno=204676",
-      "source": "시장경제",
-      "image": "http://www.bing.com/th?id=ONUT.YK2PvaGsDJJgKw8EJVpMwg&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-09T02:55:00.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/5e826ba5c2c1.jpg"
-    },
-    {
-      "id": "5b2ce96f84c6",
-      "kind": "news",
-      "lang": "ko",
-      "title": "갤럭스 석차옥 대표 연구팀, 국제 단백질 구조 예측 대회서 1위",
-      "summary": "갤럭스 석차옥 대표 연구팀 (서울대 화학부 교수)이 국제 단백질 구조 예측 평가대회에서 저분자…",
-      "detail": "갤럭스 석차옥 대표 연구팀 (서울대 화학부 교수)이 국제 단백질 구조 예측 평가대회에서 저분자 리간드 예측 부문 1위를 차지했다. 생명과학부 백민경 교수팀은 고난도 면역복합체 예측에서 1위에 올랐다.",
-      "link": "https://www.etoday.co.kr/news/view/2658689",
-      "source": "이투데이",
-      "image": "http://www.bing.com/th?id=ONUT.x-8d0TZWkmXvx1UBTzc3hA&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-09T02:40:00.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/5b2ce96f84c6.jpg"
-    },
-    {
-      "id": "82a4c8042da8",
-      "kind": "news",
-      "lang": "ko",
-      "title": "금호타이어, 초등생 475명에 멸종위기 식물 선물",
-      "summary": "금호타이어가 트리플래닛과 함께 서울 송파구 서울토성초등학교에 ‘교실숲’을 조성했다고 9일 밝혔다",
-      "detail": "금호타이어가 트리플래닛과 함께 서울 송파구 서울토성초등학교에 ‘교실숲’을 조성했다고 9일 밝혔다. 2021년부터 서울 지역 초등학교에서 이어 온 활동으로, 올해가 여섯 번째다. 아이들이 식물을 직접 기르며 생태 감수성을 키우고 환경보전의 ...",
-      "link": "https://sports.donga.com/economy/article/all/20261209/135167271/1",
-      "source": "스포츠동아",
-      "image": "http://www.bing.com/th?id=ONUT.reCsxvKYW8jaMQJcze7-Ow&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-09T02:09:00.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/82a4c8042da8.jpg"
-    },
-    {
-      "id": "096d23f3297a",
-      "kind": "news",
-      "lang": "ko",
-      "title": "영주 대영고, 전국청소년과학탐구대회 대상",
-      "summary": "경북 영주 대영고등학교 과학동아리 '정좌지척'이 제44회 전국청소년과학탐구대회 청소년과학탐구반…",
-      "detail": "경북 영주 대영고등학교 과학동아리 '정좌지척'이 제44회 전국청소년과학탐구대회 청소년과학탐구반 (YSC) 발표 부문에서 대상을 받았다. 윤정필 지도교사도 지도교사상을 수상했다. 대영고는 과학기술정보통신부가 주최하고 한국과학창의재단이 주관한 이번…",
-      "link": "https://www.imaeil.com/page/view/2026120909254584882",
-      "source": "매일신문",
-      "image": "http://www.bing.com/th?id=ONUT.1Oi5n7_Zn2Yt8O-lnO93qQ&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-09T01:56:00.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/096d23f3297a.jpg"
-    },
-    {
-      "id": "eafc4b4a2e29",
-      "kind": "news",
-      "lang": "ko",
-      "title": "설레는 연말! 선물과 함께 찾아온 포장 쓰레기?",
-      "summary": "안녕하세요!",
-      "detail": "안녕하세요! 국립생태원의 마스코트, 생태 지킴이 귀요미입니다 어느덧 한 해를 마무리하는 12월이 되었어요! “벌써 연말이라고?” “뭐 했다고 시간이 이렇게 흘렀지?” 한 해가 저물어 간다는 사실에 놀라기도 하지만, 거리 곳곳을 밝히는 크리스마스…",
-      "link": "https://blog.naver.com/nie_korea/224509512853?fromRss=true&trackingCode=rss",
-      "source": "네이버 블로그 국립생태원",
-      "category": "인기",
-      "publishedAt": "2026-12-09T01:30:00.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/eafc4b4a2e29.png"
-    },
-    {
-      "id": "ec9ba59c5f76",
-      "kind": "news",
-      "lang": "ko",
-      "title": "낙동강생물자원관, 동계 생물특화 교원직무연수 운영",
-      "summary": "국립낙동강생물자원관은 전국 초·중등 교원의 생물다양성·환경교육 역량을 키우기 위해 내년 1월…",
-      "detail": "국립낙동강생물자원관은 전국 초·중등 교원의 생물다양성·환경교육 역량을 키우기 위해 내년 1월 27일부터 29일까지 사흘간 합숙형 ‘동계 생물특화 교원직무연수’를 운영한다고 9일 밝혔다. 이번 연수는 교원이 생물다양성·환경 분야의 전문 지식과 교수법을…",
-      "link": "https://www.msn.com/ko-kr/news/other/%EB%82%99%EB%8F%99%EA%B0%95%EC%83%9D%EB%AC%BC%EC%9E%90%EC%9B%90%EA%B4%80-%EB%8F%99%EA%B3%84-%EC%83%9D%EB%AC%BC%ED%8A%B9%ED%99%94-%EA%B5%90%EC%9B%90%EC%A7%81%EB%AC%B4%EC%97%B0%EC%88%98-%EC%9A%B4%EC%98%81/ar-AA2jc1hH",
-      "source": "주간한국",
-      "image": "http://www.bing.com/th?id=ONUT.O04led-hKJrZqRQ7kQJHKA&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-09T01:28:38.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/ec9ba59c5f76.jpg"
-    },
-    {
-      "id": "f8d0e6a2d8ec",
-      "kind": "news",
-      "lang": "ko",
-      "title": "금호타이어, 초등학생 생태교육 지원…멸종위기종 보전 앞장",
-      "summary": "금호타이어가 멸종위기 식물 보전과 체험형 환경교육을 통해 생물다양성 보전 활동을…",
-      "detail": "금호타이어가 멸종위기 식물 보전과 체험형 환경교육을 통해 생물다양성 보전 활동을 이어간다.금호타이어는 트리플래닛과 함께 서울 송파구 서울토성초등학교에 멸종위기종과 공기정화식물 494그루를 지원해 여섯 번째 '교실숲'을 조성했다고 9일…",
-      "link": "https://www.newscape.co.kr/news/articleView.html?idxno=126421",
-      "source": "뉴스케이프",
-      "image": "http://www.bing.com/th?id=ONUT.GtnlsJnawYAGdlDQikiFoQ&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-08T21:50:00.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/f8d0e6a2d8ec.jpg"
-    },
-    {
-      "id": "f7eba63732e1",
-      "kind": "news",
-      "lang": "ko",
-      "title": "“중금속 부작용 없이 암세포만 콕 집어 태운다”… 이화여대, 물속서 작동하는 ‘철 효소 모방’ 항암 촉매 규명",
-      "summary": "기존 화학항암제는 암세포뿐만 아니라 정상세포까지 무차별적으로 공격해 심각한 부작용을 유발하고 백금…",
-      "detail": "기존 화학항암제는 암세포뿐만 아니라 정상세포까지 무차별적으로 공격해 심각한 부작용을 유발하고 백금 등 중금속이나 나노소재 기반 치료제는 체내에 쌓여 독성을 남기는 한계를 안고 있다.",
-      "link": "https://www.dailysmart.co.kr/news/articleView.html?idxno=133896",
-      "source": "스마트경제",
-      "image": "http://www.bing.com/th?id=ONUT.nYOcniPJxM4D4ZtWsJ5Nvw&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-08T21:16:00.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/f7eba63732e1.png"
-    },
-    {
-      "id": "c8845828f4eb",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[서울 사는 멸종위기종] 전 세계 3천마리도 안 남은 새, 겨울 중랑천에?",
-      "summary": "올해 1월 국립생물자원관이 실시한 겨울철 조류 동시센서스에서 전국적으로 확인된 호사비오리는…",
-      "detail": "올해 1월 국립생물자원관이 실시한 겨울철 조류 동시센서스에서 전국적으로 확인된 호사비오리는 61마리였다. 국내에서도 좀처럼 만나기 어려운 이 새가 아파트와 도로로 둘러싸인 서울 중랑천에는 여러 해에 걸쳐 찾아오고 있다.",
-      "link": "https://www.newspenguin.com/news/articleView.html?idxno=22549",
-      "source": "뉴스펭귄",
-      "image": "http://www.bing.com/th?id=ONUT.Rkxt7F8SAgZGiWuTSe1eWQ&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-08T19:31:00.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/c8845828f4eb.jpg"
     }
   ]
 }
