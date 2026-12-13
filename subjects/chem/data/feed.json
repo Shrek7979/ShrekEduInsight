@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-12T12:09:29.933Z",
+  "updatedAt": "2026-12-13T00:08:03.279Z",
   "items": [
+    {
+      "id": "bsky-3n4insna3cc2n",
+      "kind": "news",
+      "lang": "en",
+      "title": "Test your knowledge of our stories on a new NASA telescope, real-time reaction monitoring, a cross-coupling dupe, and more: chemsky 🧪",
+      "summary": "C&EN weekly chemistry news quiz, Dec",
+      "link": "https://bsky.app/profile/cenmag.bsky.social/post/3n4insna3cc2n",
+      "source": "Bluesky C&EN",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u4u4yeik2uube2g6ov7wr35p/bafkreide7ozmwwyg4rap4urpflx3yussihmxdal3mzfsfchnxgalid4itm",
+      "likes": "1",
+      "category": "인기",
+      "publishedAt": "2026-12-12T19:37:42.645Z",
+      "collectedAt": "2026-12-13T00:08:03.279Z",
+      "titleKo": "새로운 NASA 망원경, 실시간 반응 모니터링, 교차 결합 속임수 등을 통해 우리 이야기에 대한 지식을 테스트해 보세요: chemsky 🧪",
+      "summaryKo": "C&EN 주간 화학 뉴스 퀴즈, 12월",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4insna3cc2n.webp"
+    },
+    {
+      "id": "e28295c17c74",
+      "kind": "news",
+      "lang": "en",
+      "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+      "summary": "Researchers have discovered a way to slow the movement…",
+      "detail": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-12T13:22:11.000Z",
+      "collectedAt": "2026-12-13T00:08:03.279Z",
+      "titleKo": "새로운 플라스틱은 원자 혼돈을 이용해 강도를 희생하지 않고 열을 차단합니다.",
+      "summaryKo": "연구원들은 움직임을 늦추는 방법을 발견했습니다…",
+      "translator": "google",
+      "detailKo": "연구원들은 원자 수준에서 진동을 방해하여 플라스틱을 통한 열의 이동을 늦추는 방법을 발견했습니다.",
+      "thumb": "/thumbs/e28295c17c74.webp"
+    },
     {
       "id": "5f8587252c76",
       "kind": "news",
@@ -12,12 +48,46 @@
       "source": "C&EN",
       "category": "해외",
       "publishedAt": "2026-12-11T23:00:02.000Z",
-      "collectedAt": "2026-12-12T12:09:29.933Z",
+      "collectedAt": "2026-12-13T00:08:03.279Z",
       "titleKo": "'생화학' 차기 편집장 임명",
       "summaryKo": "스콰이어 J",
       "translator": "google",
       "detailKo": "펜실베니아 대학의 스콰이어 J. 부커(Squire J. Booker) 교수가 1월 1일부터 저널을 이끌게 됩니다.",
       "thumb": "/thumbs/5f8587252c76.webp"
+    },
+    {
+      "id": "e6c31ebfef37",
+      "kind": "news",
+      "lang": "ko",
+      "title": "한국환경공단, 공공기관 혁신사례 경진대회 특별상 수상…화학안전 관리시스템 통합 성과 인정",
+      "summary": "기후에너지환경부 산하 한국환경공단은 10일 한국행정학회가 주관한 '2026 공공기관 혁신사례…",
+      "detail": "기후에너지환경부 산하 한국환경공단은 10일 한국행정학회가 주관한 '2026 공공기관 혁신사례 경진대회'에서 '경계를 넘어 협력하는 공공혁신' 분야 ‘특별상’을 받았다고 밝혔다.공단은 3개 검사기관의 유해화학물질 취급시설 관리 시스템을 통합해 사업장의…",
+      "link": "https://www.queen.co.kr/news/articleView.html?idxno=467725",
+      "source": "Queen",
+      "category": "대회·행사",
+      "publishedAt": "2026-12-10T03:20:00.000Z",
+      "collectedAt": "2026-12-13T00:08:03.279Z",
+      "thumb": "/thumbs/e6c31ebfef37.png"
+    },
+    {
+      "id": "a1cf7e7faabc",
+      "kind": "video",
+      "lang": "en",
+      "title": "Nobel Prize in Chemistry 2026 - Periodic Table of Videos",
+      "summary": "The 2026 Nobel Prize in Chemistry is awarded to Henri…",
+      "detail": "The 2026 Nobel Prize in Chemistry is awarded to Henri Kagan and Kenso Soai for the discovery of non-linear effects and autocatalysis in…",
+      "link": "https://www.youtube.com/watch?v=3zmkq2uSFi4",
+      "source": "Periodic Videos",
+      "image": "https://i4.ytimg.com/vi/3zmkq2uSFi4/hqdefault.jpg",
+      "views": 90633,
+      "category": "인기",
+      "publishedAt": "2026-11-15T13:30:21.000Z",
+      "collectedAt": "2026-12-13T00:08:03.279Z",
+      "titleKo": "2026년 노벨 화학상 – 동영상 주기율표",
+      "summaryKo": "2026년 노벨 화학상 수상자 앙리…",
+      "translator": "google",
+      "detailKo": "2026년 노벨 화학상은 비선형 효과와 자가 촉매 작용을 발견한 공로로 헨리 카간(Henri Kagan)과 켄소 소아이(Kenso Soai)에게 수여됩니다.",
+      "thumb": "/thumbs/a1cf7e7faabc.jpg"
     },
     {
       "id": "75d7150e848f",
@@ -1636,7 +1706,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T09:00:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/2995c6800dd0.png"
+      "thumb": "/thumbs/2995c6800dd0.jpg"
     },
     {
       "id": "fc5ef8900196",
@@ -1816,7 +1886,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T01:06:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/8e79800ca113.png"
+      "thumb": "/thumbs/8e79800ca113.jpg"
     },
     {
       "id": "02739ee6b7ac",
@@ -2369,68 +2439,6 @@
       "publishedAt": "2026-12-08T01:36:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.859Z",
       "thumb": "/thumbs/e8869e9509c8.jpg"
-    },
-    {
-      "id": "949e53473ca4",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[AI for Good | 화학·신소재공학] 보이지 않는 위험을 차단하는 친환경 원료",
-      "summary": "1",
-      "detail": "1. 화학 분야의 AX와 안전 중심 패러다임의 필요성화학은 새로운 물질을 만들고 그 성질을 조절하며 인류의 삶을 개선하는 데 크게 기여해 왔다. 가볍고 다양한 형태로 가공할 수 있는 플라스틱은 칫솔, 옷과 같은 생활용품부터 의료, 자동차, 우주항공…",
-      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131417",
-      "source": "투데이신문",
-      "image": "http://www.bing.com/th?id=ONUT.8vrRsPIYcP2F6br01kh3iQ&pid=News",
-      "category": "소재·에너지",
-      "publishedAt": "2026-12-08T00:56:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.859Z",
-      "thumb": "/thumbs/949e53473ca4.jpg"
-    },
-    {
-      "id": "915517813581",
-      "kind": "news",
-      "lang": "ko",
-      "title": "DGIST, 물에서도 무너지지 않는 고효율 재사용 고체 촉매 설계 원리 규명",
-      "summary": "대구경북과학기술원(DGIST)은 정낙천 화학물리학과 교수 연구팀이 물에 약한 다공성 물질인…",
-      "detail": "대구경북과학기술원(DGIST)은 정낙천 화학물리학과 교수 연구팀이 물에 약한 다공성 물질인 '금속유기구조체(MOF)'를 물이 참여하는 화학 반응에서도 반복 사용할 수 있는 고체 촉매로 만드는 데 성공했다고 8일 밝혔다. 연구팀은 구조체 내부의 일부…",
-      "link": "https://www.etnews.com/20261208000020",
-      "source": "전자신문",
-      "category": "소재·에너지",
-      "publishedAt": "2026-12-08T00:41:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.859Z",
-      "thumb": "/thumbs/915517813581.jpg"
-    },
-    {
-      "id": "5d8e7b139fb1",
-      "kind": "news",
-      "lang": "ko",
-      "title": "한강청, 화학안전 성과 공유·특별교육…50곳 맞춤 상담",
-      "summary": "인천·시흥·안산 사업장 관계자 300여 명 참석 (하남=뉴스1) 김평석 기자 = 한강유역환경청이…",
-      "detail": "인천·시흥·안산 사업장 관계자 300여 명 참석 (하남=뉴스1) 김평석 기자 = 한강유역환경청이 8일 인천 연수구 송도컨벤시아에서 '화학안전공동체 안전활동 성과공유 및 특별 안전교육'을 했다. 이날 행사에는 인천·시흥·안산 지역 유해화학물질 취급…",
-      "link": "https://www.msn.com/ko-kr/news/other/%ED%95%9C%EA%B0%95%EC%B2%AD-%ED%99%94%ED%95%99%EC%95%88%EC%A0%84-%EC%84%B1%EA%B3%BC-%EA%B3%B5%EC%9C%A0-%ED%8A%B9%EB%B3%84%EA%B5%90%EC%9C%A1-50%EA%B3%B3-%EB%A7%9E%EC%B6%A4-%EC%83%81%EB%8B%B4/ar-AA2j5HHQ",
-      "source": "뉴스1",
-      "image": "http://www.bing.com/th?id=ONUT.j4BA8qaKk7gIpaKl3kp32A&pid=News",
-      "category": "환경·안전",
-      "publishedAt": "2026-12-08T00:26:21.000Z",
-      "collectedAt": "2026-12-08T11:09:29.859Z",
-      "thumb": "/thumbs/5d8e7b139fb1.jpg"
-    },
-    {
-      "id": "c7f6a14943e4",
-      "kind": "news",
-      "lang": "en",
-      "title": "Two-carbon homologation of alkenyl boronic esters preserving the…",
-      "summary": "Organoborane homologation typically relies on…",
-      "detail": "Organoborane homologation typically relies on Matteson-type reactions for carbon insertion into C–B bonds. Now it has been shown that…",
-      "link": "https://www.nature.com/articles/s41557-026-02318-z",
-      "source": "Nature Chemistry",
-      "category": "연구",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.859Z",
-      "titleKo": "알케닐 보론산 에스테르의 2개 탄소 승인으로 보존…",
-      "summaryKo": "유기보란 승인은 일반적으로 다음 사항에 의존합니다",
-      "translator": "google",
-      "detailKo": "유기보란 승인은 일반적으로 CB 결합에 탄소를 삽입하기 위한 Matteson 유형 반응에 의존합니다. 이제 그것이 밝혀졌습니다…",
-      "thumb": "/thumbs/c7f6a14943e4.png"
     }
   ]
 }
