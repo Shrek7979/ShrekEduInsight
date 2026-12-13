@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-13T00:08:03.323Z",
+  "updatedAt": "2026-12-13T00:09:20.973Z",
   "items": [
+    {
+      "id": "2435421568e4",
+      "kind": "video",
+      "lang": "en",
+      "title": "My new partners",
+      "summary": "One of the challenges for mathematicians working with…",
+      "detail": "One of the challenges for mathematicians working with AI is how to make it work in partnership with them rather than just using it as a…",
+      "link": "https://www.youtube.com/shorts/2rFYBoIkpmE",
+      "source": "Oxford Mathematics",
+      "image": "https://i3.ytimg.com/vi/2rFYBoIkpmE/hqdefault.jpg",
+      "views": 113696,
+      "category": "인기",
+      "publishedAt": "2026-11-25T16:05:11.000Z",
+      "collectedAt": "2026-12-13T00:09:20.973Z",
+      "titleKo": "나의 새로운 파트너",
+      "summaryKo": "작업하는 수학자들의 과제 중 하나는…",
+      "translator": "google",
+      "detailKo": "AI를 사용하는 수학자들이 직면한 과제 중 하나는 AI를 단지 도구로만 사용하는 것이 아니라 AI와 협력하여 작동하도록 만드는 방법입니다.",
+      "thumb": "/thumbs/2435421568e4.jpg"
+    },
     {
       "id": "3576d9749962",
       "kind": "news",
@@ -98,7 +118,7 @@
       "link": "https://www.youtube.com/watch?v=ByR4bijbtWg",
       "source": "Dr. Trefor Bazett",
       "image": "https://i3.ytimg.com/vi/ByR4bijbtWg/hqdefault.jpg",
-      "views": 762621,
+      "views": 762629,
       "category": "인기",
       "publishedAt": "2026-11-24T16:30:40.000Z",
       "collectedAt": "2026-12-13T00:08:03.323Z",
@@ -433,7 +453,7 @@
       "category": "연구",
       "publishedAt": "2026-12-11T03:35:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.269Z",
-      "thumb": "/thumbs/e3113fef06de.webp"
+      "thumb": "/thumbs/e3113fef06de.png"
     },
     {
       "id": "17d31ec2980e",
@@ -599,7 +619,7 @@
       "link": "https://www.youtube.com/shorts/ViE5z-I_uFU",
       "source": "Math Scribbles",
       "image": "https://i3.ytimg.com/vi/ViE5z-I_uFU/hqdefault.jpg",
-      "views": 581786,
+      "views": 581839,
       "category": "인기",
       "publishedAt": "2026-12-04T19:19:48.000Z",
       "collectedAt": "2026-12-11T00:16:13.251Z",
@@ -618,7 +638,7 @@
       "link": "https://www.youtube.com/watch?v=RvwZ28LOv88",
       "source": "수학GOAT🐐",
       "image": "https://i3.ytimg.com/vi/RvwZ28LOv88/hqdefault.jpg",
-      "views": 1423626,
+      "views": 1423627,
       "category": "인기",
       "publishedAt": "2026-11-13T08:27:46.000Z",
       "collectedAt": "2026-12-11T00:16:13.251Z",
@@ -692,7 +712,7 @@
       "category": "연구",
       "publishedAt": "2026-12-10T15:30:15.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
-      "thumb": "/thumbs/497798d8ca9e.jpg"
+      "thumb": "/thumbs/497798d8ca9e.png"
     },
     {
       "id": "1dc61f290acb",
@@ -850,7 +870,7 @@
       "link": "https://www.youtube.com/shorts/g8PCG1ZZqKg",
       "source": "조조쌤수학 JoJo Math",
       "image": "https://i4.ytimg.com/vi/g8PCG1ZZqKg/hqdefault.jpg",
-      "views": 172759,
+      "views": 172755,
       "category": "문제·증명",
       "publishedAt": "2026-11-29T11:30:19.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -867,7 +887,7 @@
       "link": "https://www.youtube.com/watch?v=dy9RT3T8KjU",
       "source": "blackpenredpen",
       "image": "https://i1.ytimg.com/vi/dy9RT3T8KjU/hqdefault.jpg",
-      "views": 154911,
+      "views": 154915,
       "category": "문제·증명",
       "publishedAt": "2026-11-25T12:05:47.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -887,7 +907,7 @@
       "link": "https://www.youtube.com/watch?v=EKY6ZPaxPVA",
       "source": "MindYourDecisions",
       "image": "https://i2.ytimg.com/vi/EKY6ZPaxPVA/hqdefault.jpg",
-      "views": 115529,
+      "views": 115528,
       "category": "문제·증명",
       "publishedAt": "2026-11-23T20:56:58.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -983,7 +1003,7 @@
       "category": "AI·에듀테크",
       "publishedAt": "2026-12-09T20:41:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/77d0ebd51d7b.jpg"
+      "thumb": "/thumbs/77d0ebd51d7b.png"
     },
     {
       "id": "67d7e47fda9b",
@@ -1057,7 +1077,7 @@
       "category": "입시",
       "publishedAt": "2026-12-09T18:18:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/2b3802323d99.png"
+      "thumb": "/thumbs/2b3802323d99.jpg"
     },
     {
       "id": "efba76dd460d",
@@ -1161,7 +1181,7 @@
       "category": "수업",
       "publishedAt": "2026-12-09T14:59:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/56a597a0ab74.jpg"
+      "thumb": "/thumbs/56a597a0ab74.png"
     },
     {
       "id": "55e670b3b3fc",
@@ -1443,7 +1463,7 @@
       "link": "https://www.youtube.com/watch?v=p6mVsQObBxs",
       "source": "MindYourDecisions",
       "image": "https://i1.ytimg.com/vi/p6mVsQObBxs/hqdefault.jpg",
-      "views": 236292,
+      "views": 236293,
       "category": "문제·증명",
       "publishedAt": "2026-12-02T21:31:56.000Z",
       "collectedAt": "2026-12-10T00:10:03.663Z",
@@ -1738,7 +1758,7 @@
       "link": "https://www.youtube.com/watch?v=E32_98a1M4k",
       "source": "수능 수학은 이동준",
       "image": "https://i2.ytimg.com/vi/E32_98a1M4k/hqdefault.jpg",
-      "views": 109591,
+      "views": 109596,
       "category": "인기",
       "publishedAt": "2026-11-25T14:58:00.000Z",
       "collectedAt": "2026-12-09T00:02:17.747Z",
@@ -1842,7 +1862,7 @@
       "link": "https://www.youtube.com/shorts/Jtf3Tkzy9PQ",
       "source": "MrGee Math",
       "image": "https://i3.ytimg.com/vi/Jtf3Tkzy9PQ/hqdefault.jpg",
-      "views": 1112753,
+      "views": 1112804,
       "category": "인기",
       "publishedAt": "2026-12-06T14:00:24.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -1860,7 +1880,7 @@
       "link": "https://www.youtube.com/shorts/jDa0PE8k-5o",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg",
-      "views": 280728,
+      "views": 280698,
       "category": "문제·증명",
       "publishedAt": "2026-11-30T21:30:49.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -1898,7 +1918,7 @@
       "link": "https://www.youtube.com/watch?v=zqzk43bSdDI",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/zqzk43bSdDI/hqdefault.jpg",
-      "views": 4007931,
+      "views": 4007867,
       "category": "인기",
       "publishedAt": "2026-11-22T02:02:12.000Z",
       "collectedAt": "2026-12-08T11:13:16.053Z",
@@ -1955,7 +1975,7 @@
       "summaryKo": "OpenAI가 지난 9월 자율주행을 발표했을 때…",
       "translator": "google",
       "detailKo": "OpenAI가 9월에 자율 인공 지능 에이전트가 수십 년 전의 교착 상태를 깨뜨렸다고 발표했을 때…",
-      "thumb": "/thumbs/3556a7f0d32f.png"
+      "thumb": "/thumbs/3556a7f0d32f.jpg"
     },
     {
       "id": "4c5c004b2bfa",
@@ -2047,7 +2067,7 @@
       "summaryKo": "속성(Ωπ)은 정확한 관계를 식별합니다",
       "translator": "google",
       "detailKo": "속성(Ωπ)은 운영자의 표준 스펙트럼과 상위 반프레드홀름 간의 차이 등 정확한 관계를 식별합니다.",
-      "thumb": "/thumbs/6654141a8382.png"
+      "thumb": "/thumbs/6654141a8382.jpg"
     },
     {
       "id": "ad8fa5ea0905",
@@ -2121,7 +2141,7 @@
       "category": "연구",
       "publishedAt": "2026-12-07T17:28:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/bd1f0375eb14.webp"
+      "thumb": "/thumbs/bd1f0375eb14.jpg"
     },
     {
       "id": "0104174fde59",
@@ -2211,7 +2231,7 @@
       "category": "수업",
       "publishedAt": "2026-12-04T10:20:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/81124358326e.png"
+      "thumb": "/thumbs/81124358326e.jpg"
     },
     {
       "id": "16ce66cdde64",
@@ -2256,7 +2276,7 @@
       "link": "https://www.youtube.com/watch?v=_4DPACc3wqc",
       "source": "수학하는 땅우",
       "image": "https://i4.ytimg.com/vi/_4DPACc3wqc/hqdefault.jpg",
-      "views": 4041154,
+      "views": 4041155,
       "category": "인기",
       "publishedAt": "2026-11-16T14:43:16.000Z",
       "collectedAt": "2026-12-07T23:11:39.829Z",
@@ -2404,20 +2424,6 @@
       "publishedAt": "2026-12-07T08:10:00.000Z",
       "collectedAt": "2026-12-07T23:09:08.820Z",
       "thumb": "/thumbs/7a9b6f20a9e1.png"
-    },
-    {
-      "id": "fb730fba5d9b",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[포토] 송도고 '제12회 인천 수학과학 대제전' 참가해 탐구활동 실시",
-      "summary": "송도고는 10월23일부터 24일까지 인천아시아드주경기장에서 열린 '제12회 인천 수학/과학…",
-      "detail": "송도고는 10월23일부터 24일까지 인천아시아드주경기장에서 열린 '제12회 인천 수학/과학 대제전'에 참가해 학생이 주도하는 수학/과학 체험과 탐구 활동을 펼쳤다. 이번 대제전은 수학과 과학의 원리를 일상에서 직접 경험하고, 탐구와 실험으로 창의적…",
-      "link": "https://www.veritas-a.com/news/articleView.html?idxno=641333",
-      "source": "베리타스알파",
-      "category": "수업",
-      "publishedAt": "2026-12-07T01:04:00.000Z",
-      "collectedAt": "2026-12-07T23:09:08.820Z",
-      "thumb": "/thumbs/fb730fba5d9b.jpg"
     }
   ]
 }

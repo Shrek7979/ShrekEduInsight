@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-13T00:08:03.279Z",
+  "updatedAt": "2026-12-13T00:09:20.976Z",
   "items": [
+    {
+      "id": "d563cae753cb",
+      "kind": "news",
+      "lang": "en",
+      "title": "Carrier snails are picky decorators",
+      "summary": "Captured carrier snails and samples of their…",
+      "detail": "Captured carrier snails and samples of their surroundings reveal the critters have preferences for the objects to affix permanently to…",
+      "link": "https://www.sciencenews.org/article/carrier-snails-picky-decorators-shells",
+      "source": "Science News",
+      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120826_EG_snails_main.jpg?w=800",
+      "category": "해외",
+      "publishedAt": "2026-12-09T00:01:00.000Z",
+      "collectedAt": "2026-12-13T00:09:20.976Z",
+      "titleKo": "캐리어 달팽이는 까다로운 장식자입니다",
+      "summaryKo": "포획된 운반달팽이와 그 샘플…",
+      "translator": "google",
+      "detailKo": "포획한 운반 달팽이와 주변 환경 샘플을 통해 동물들은 물체를 영구적으로 부착하는 것을 선호하는 것으로 나타났습니다.",
+      "thumb": "/thumbs/d563cae753cb.jpg"
+    },
+    {
+      "id": "d0d749aac669",
+      "kind": "video",
+      "lang": "ko",
+      "title": "아구통 교수 vs 천연 위고비 원조, 비만치료 끝장 토론",
+      "summary": "닥터프렌즈 영상 보시고 기분 좋은 하루 되세요 😁",
+      "link": "https://www.youtube.com/watch?v=z43_ftfugHA",
+      "source": "닥터프렌즈",
+      "image": "https://i3.ytimg.com/vi/z43_ftfugHA/hqdefault.jpg",
+      "views": 989586,
+      "category": "인기",
+      "publishedAt": "2026-12-08T12:20:38.000Z",
+      "collectedAt": "2026-12-13T00:09:20.976Z",
+      "thumb": "/thumbs/d0d749aac669.jpg"
+    },
     {
       "id": "bsky-3n4j4hoxmji2g",
       "kind": "news",
@@ -32,7 +66,7 @@
       "publishedAt": "2026-12-12T23:30:12.832Z",
       "collectedAt": "2026-12-13T00:08:03.279Z",
       "titleKo": "아, 아니, 빈센트 반 고흐의 '별이 빛나는 밤'은 상상 속의 작품인가요, 아니면 실제 프랑스 밤하늘을 바탕으로 한 작품인가요?",
-      "summaryKo": "반 고흐의 '별이 빛나는 밤'은 환상의 비행이었던 걸까..",
+      "summaryKo": "반 고흐의 '별이 빛나는 밤'은 환상의 비행이었던 걸까.",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n4j2sfxh2m2j.webp"
     },
@@ -584,7 +618,7 @@
       "summaryKo": "큰 오리발과 꼬리는 지방이 많은 동물을 돕습니다…",
       "translator": "google",
       "detailKo": "큰 오리발과 꼬리는 지방이 많은 동물이 시원함을 유지하는 데 도움이 됩니다.",
-      "thumb": "/thumbs/1092c8ff6092.jpg"
+      "thumb": "/thumbs/1092c8ff6092.png"
     },
     {
       "id": "881b6a37f78f",
@@ -602,7 +636,7 @@
       "summaryKo": "미세플라스틱이 야생동물에 어떻게 축적되는지 이해…",
       "translator": "google",
       "detailKo": "야생동물에 미세플라스틱이 어떻게 축적되는지 이해하는 것은 그러한 오염물질이 생태계와 지구에 어떤 영향을 미치는지 평가하는 데 중요합니다.",
-      "thumb": "/thumbs/881b6a37f78f.jpg"
+      "thumb": "/thumbs/881b6a37f78f.png"
     },
     {
       "id": "b04f0eed3eb8",
@@ -833,7 +867,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.jpg"
+      "thumb": "/thumbs/2a44989547b3.png"
     },
     {
       "id": "3ea233ff8a1a",
@@ -1172,7 +1206,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.jpg"
+      "thumb": "/thumbs/844b22fa07a6.png"
     },
     {
       "id": "fe1d4c2504e0",
@@ -1190,7 +1224,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.jpg"
+      "thumb": "/thumbs/fe1d4c2504e0.png"
     },
     {
       "id": "2b3f7c9f518b",
@@ -1208,7 +1242,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.jpg"
+      "thumb": "/thumbs/2b3f7c9f518b.png"
     },
     {
       "id": "f272e1ca6d27",
@@ -1349,7 +1383,7 @@
       "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
       "summaryKo": "피터 뭄비",
       "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.webp"
+      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
     },
     {
       "id": "bsky-3n4clhvdxd22b",
@@ -1431,7 +1465,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T08:01:15.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3e8ee79583ad.jpg"
+      "thumb": "/thumbs/3e8ee79583ad.png"
     },
     {
       "id": "d214a860efd7",
@@ -1459,7 +1493,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T07:26:13.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4dfc2af72364.jpg"
+      "thumb": "/thumbs/4dfc2af72364.png"
     },
     {
       "id": "65effdee9c4d",
@@ -2038,7 +2072,7 @@
       "summaryKo": "개에 대한 고대 DNA 연구가 유럽에 남아 있습니다",
       "translator": "google",
       "detailKo": "지난 4,000년 동안 유럽에 남아 있는 개 유적에 대한 고대 DNA 연구를 통해 유전적 조상이었던 개 개체군이 밝혀지기 시작했습니다.",
-      "thumb": "/thumbs/de1ec21692f1.jpg"
+      "thumb": "/thumbs/de1ec21692f1.png"
     },
     {
       "id": "d8bf096665e3",
@@ -2056,7 +2090,7 @@
       "summaryKo": "새로 발견된 효소가 미토콘드리아 게놈을 엽니다…",
       "translator": "google",
       "detailKo": "새로 발견된 효소가 초파리 정자에서 미토콘드리아 게놈을 열어 모체 DNA가 우세할 수 있는 길을 열었습니다.",
-      "thumb": "/thumbs/d8bf096665e3.jpg"
+      "thumb": "/thumbs/d8bf096665e3.png"
     },
     {
       "id": "e60dc111c99c",
@@ -2393,34 +2427,6 @@
       "publishedAt": "2026-12-08T19:31:00.000Z",
       "collectedAt": "2026-12-09T11:11:13.067Z",
       "thumb": "/thumbs/c8845828f4eb.jpg"
-    },
-    {
-      "id": "17320472d23f",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국립낙동강생물자원관, 담수식물 ‘대가래’ 미백 소재 가능성 확인",
-      "summary": "국내 하천과 호수에 분포하는 자생 담수식물이 화장품 산업의 천연소재로 활용될 가능성이 제시됐다",
-      "detail": "국내 하천과 호수에 분포하는 자생 담수식물이 화장품 산업의 천연소재로 활용될 가능성이 제시됐다. 대가래 추출물을 활용한 세포실험에서 피부 색소 형성에 관여하는 멜라닌의 생성 억제 효과가 확인됐다.",
-      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093208",
-      "source": "신아일보",
-      "category": "교육",
-      "publishedAt": "2026-12-08T17:57:00.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/17320472d23f.png"
-    },
-    {
-      "id": "5eb93f382c88",
-      "kind": "news",
-      "lang": "ko",
-      "title": "AZ와 세 차례 기술계약 일본 JCR, 18억 달러 빅딜 이끈 뇌 전달 기술 유전자치료제로 확장",
-      "summary": "JCR 아시다 유헤이 선임연구원은 9일 그랜드 하얏트 인천에서 열린 ‘월드 CNS 서밋 코리아…",
-      "detail": "JCR 아시다 유헤이 선임연구원은 9일 그랜드 하얏트 인천에서 열린 ‘월드 CNS 서밋 코리아 2026’에서 발표하고 있다.©약업신문=권혁진 기자'월드 CNS 서밋 코리아 2026' 현장.©약업신문=권혁진 기자“치료 ...",
-      "link": "https://www.yakup.com/news/?mode=view&cat=12&cat2=121&cat3=0&nid=336385",
-      "source": "약업닷컴",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "thumb": "/thumbs/5eb93f382c88.jpg"
     }
   ]
 }

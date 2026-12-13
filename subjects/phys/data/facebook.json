@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-12T00:13:10.148Z",
+  "updatedAt": "2026-12-13T00:11:40.653Z",
   "items": [
+    {
+      "id": "fb-d25cfcf6c6b4",
+      "kind": "news",
+      "lang": "en",
+      "title": "A new imaging system captures hyperspectral images and processes them in real time.",
+      "summary": "",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid0hwnasPVvXpBs4viMMKBdotTtetHr5nV7GqbNbEDFBhv12rTSR8UdnYJC26Gnkjf7l",
+      "source": "Facebook Physics World",
+      "category": "인기",
+      "publishedAt": "2026-12-12T00:11:05.851Z",
+      "thumb": "/social/fb/fb-d25cfcf6c6b4.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-13T00:11:40.653Z",
+      "titleKo": "새로운 이미징 시스템은 초분광 이미지를 캡처하여 실시간으로 처리합니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-40a4cc0fbc1e",
       "kind": "video",
@@ -257,18 +274,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-8c7ced8a901c",
+      "id": "fb-2c11e3422df8",
       "kind": "news",
       "lang": "en",
       "title": "New Video!",
       "summary": "Guitar Harmonics are WEIRD",
-      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid0cEmSfz986AHhRo76cmsyMNhLHwHuQ2JqyGeSC6egi7Di5Cy5uSqWzJZeVCGFqnT3l",
+      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid0cW4UciCaTKAu2VJAhmtRAJ8eqDfHQqU496p9NvpZTnPHukprv3pwDQiomFKMpNfVl",
       "source": "Facebook minutephysics",
       "category": "인기",
-      "publishedAt": "2026-12-01T23:15:03.257Z",
-      "thumb": "/social/fb/fb-8c7ced8a901c.jpg",
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "thumb": "/social/fb/fb-2c11e3422df8.jpg",
       "refs": [],
-      "collectedAt": "2026-12-04T23:15:03.293Z",
+      "collectedAt": "2026-12-13T00:11:40.653Z",
       "titleKo": "새로운 비디오!",
       "summaryKo": "기타 하모닉스는 이상합니다",
       "translator": "google"
@@ -594,40 +611,6 @@
       "collectedAt": "2026-11-14T08:59:00.343Z",
       "titleKo": "SND@LHC, 중성미자 개척을 준비하다",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-aa970dcd1df0",
-      "kind": "news",
-      "lang": "en",
-      "title": "The quantum technologies of tomorrow need to be engineered today.",
-      "summary": "",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid0gabMoC9jMmvWiShRETEAqYwxA67WLq9BgAR73D8R4LtNkSQpERCF3VuDUQmrTxZnl",
-      "source": "Facebook Physics World",
-      "category": "인기",
-      "publishedAt": "2026-11-12T15:40:26.865Z",
-      "thumb": "/social/fb/fb-aa970dcd1df0.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-13T00:41:07.362Z",
-      "titleKo": "내일의 양자 기술은 오늘 엔지니어링되어야 합니다.",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-b8bf26c35ff9",
-      "kind": "news",
-      "lang": "en",
-      "title": "We Used To Think Light Came From Our Eyes!?",
-      "summary": "New Video!",
-      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid02j7iN4zQUi4Qy4qU2a3R1Jtb5mr8umuHvmQrhz1LJfADMKTgpZPijECU3hjuJZSnQl",
-      "source": "Facebook minutephysics",
-      "category": "인기",
-      "publishedAt": "2026-11-12T12:00:00.000Z",
-      "thumb": "/social/fb/fb-b8bf26c35ff9.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-12T00:13:10.148Z",
-      "titleKo": "우리는 빛이 우리 눈에서 나온다고 생각했었습니다!?",
-      "summaryKo": "새로운 비디오!",
       "translator": "google"
     }
   ]

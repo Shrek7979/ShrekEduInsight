@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-13T00:08:03.279Z",
+  "updatedAt": "2026-12-13T00:09:20.876Z",
   "items": [
+    {
+      "id": "5f8587252c76",
+      "kind": "news",
+      "lang": "en",
+      "title": "‘Biochemistry’ names next editor in chief",
+      "summary": "Squire J",
+      "detail": "Squire J. Booker, professor at the University of Pennsylvania, will lead the journal starting Jan. 1",
+      "link": "https://cen.acs.org/acs-news/biochemistry-names-next-editor-in-chief/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "source": "C&EN",
+      "category": "해외",
+      "publishedAt": "2026-12-11T23:00:02.000Z",
+      "collectedAt": "2026-12-13T00:09:20.876Z",
+      "titleKo": "'생화학' 차기 편집장 임명",
+      "summaryKo": "스콰이어 J",
+      "translator": "google",
+      "detailKo": "펜실베니아 대학의 스콰이어 J. 부커(Squire J. Booker) 교수가 1월 1일부터 저널을 이끌게 됩니다.",
+      "thumb": "/thumbs/5f8587252c76.webp"
+    },
     {
       "id": "bsky-3n4insna3cc2n",
       "kind": "news",
@@ -36,24 +54,6 @@
       "translator": "google",
       "detailKo": "연구원들은 원자 수준에서 진동을 방해하여 플라스틱을 통한 열의 이동을 늦추는 방법을 발견했습니다.",
       "thumb": "/thumbs/e28295c17c74.webp"
-    },
-    {
-      "id": "5f8587252c76",
-      "kind": "news",
-      "lang": "en",
-      "title": "‘Biochemistry’ names next editor in chief",
-      "summary": "Squire J",
-      "detail": "Squire J. Booker, professor at the University of Pennsylvania, will lead the journal starting Jan. 1",
-      "link": "https://cen.acs.org/acs-news/biochemistry-names-next-editor-in-chief/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "source": "C&EN",
-      "category": "해외",
-      "publishedAt": "2026-12-11T23:00:02.000Z",
-      "collectedAt": "2026-12-13T00:08:03.279Z",
-      "titleKo": "'생화학' 차기 편집장 임명",
-      "summaryKo": "스콰이어 J",
-      "translator": "google",
-      "detailKo": "펜실베니아 대학의 스콰이어 J. 부커(Squire J. Booker) 교수가 1월 1일부터 저널을 이끌게 됩니다.",
-      "thumb": "/thumbs/5f8587252c76.webp"
     },
     {
       "id": "e6c31ebfef37",
@@ -1706,7 +1706,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T09:00:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/2995c6800dd0.jpg"
+      "thumb": "/thumbs/2995c6800dd0.png"
     },
     {
       "id": "fc5ef8900196",
@@ -1886,7 +1886,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T01:06:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/8e79800ca113.jpg"
+      "thumb": "/thumbs/8e79800ca113.png"
     },
     {
       "id": "02739ee6b7ac",
