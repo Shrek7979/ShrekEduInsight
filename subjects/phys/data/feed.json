@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-13T12:07:21.377Z",
+  "updatedAt": "2026-12-13T12:09:11.553Z",
   "items": [
+    {
+      "id": "34f7c3f8c816",
+      "kind": "video",
+      "lang": "en",
+      "title": "New Weather Balloons Are MINDBLOWING - Smarter Every Day 318",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=J5xUnREwFhw",
+      "source": "SmarterEveryDay",
+      "image": "https://i3.ytimg.com/vi/J5xUnREwFhw/hqdefault.jpg",
+      "views": 1395315,
+      "category": "인기",
+      "publishedAt": "2026-11-23T15:00:07.000Z",
+      "collectedAt": "2026-12-13T12:09:11.553Z",
+      "titleKo": "새로운 날씨 풍선이 정말 놀랍습니다 - 매일 더 똑똑해집니다 318",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/34f7c3f8c816.jpg"
+    },
     {
       "id": "3febdb44d4c2",
       "kind": "news",
@@ -542,7 +561,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T16:00:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.281Z",
-      "thumb": "/thumbs/8c36786c9386.png"
+      "thumb": "/thumbs/8c36786c9386.jpg"
     },
     {
       "id": "fa23526a8c27",
@@ -803,7 +822,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T08:50:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.846Z",
-      "thumb": "/thumbs/1b3ec319247c.jpg"
+      "thumb": "/thumbs/1b3ec319247c.png"
     },
     {
       "id": "d214a860efd7",
@@ -1056,7 +1075,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-09T13:13:00.000Z",
       "collectedAt": "2026-12-10T02:53:10.238Z",
-      "thumb": "/thumbs/c692c9aaf0ec.jpg"
+      "thumb": "/thumbs/c692c9aaf0ec.png"
     },
     {
       "id": "46d672c9e047",
@@ -2442,24 +2461,6 @@
       "publishedAt": "2026-12-06T12:10:00.000Z",
       "collectedAt": "2026-12-06T23:09:51.847Z",
       "thumb": "/thumbs/1c5f574439f5.jpg"
-    },
-    {
-      "id": "bsky-3n3zqyywkgy2q",
-      "kind": "news",
-      "lang": "en",
-      "title": "A new finding debunks what had the potential to be a universal benchmark of fairness.",
-      "summary": "The result comes as “kind of a shock” to many…",
-      "link": "https://bsky.app/profile/quantamagazine.org/post/3n3zqyywkgy2q",
-      "source": "Bluesky Quanta Magazine",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:vfktz6qe6vy7serr3wqutpzt/bafkreihbvd5oaqqyfs4g73fmylijec3fba4qkzko64atgzjdpdea3qslha",
-      "likes": "8",
-      "category": "인기",
-      "publishedAt": "2026-12-06T21:25:01.372Z",
-      "collectedAt": "2026-12-06T23:08:42.594Z",
-      "titleKo": "새로운 발견은 공정성에 대한 보편적인 벤치마크가 될 수 있는 잠재력이 무엇인지를 폭로했습니다.",
-      "summaryKo": "그 결과는 많은 사람들에게 “일종의 충격”으로 다가옵니다",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3zqyywkgy2q.webp"
     }
   ]
 }

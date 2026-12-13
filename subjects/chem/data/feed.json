@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-13T12:07:21.378Z",
+  "updatedAt": "2026-12-13T12:09:11.632Z",
   "items": [
+    {
+      "id": "5f8587252c76",
+      "kind": "news",
+      "lang": "en",
+      "title": "‘Biochemistry’ names next editor in chief",
+      "summary": "Squire J",
+      "detail": "Squire J. Booker, professor at the University of Pennsylvania, will lead the journal starting Jan. 1",
+      "link": "https://cen.acs.org/acs-news/biochemistry-names-next-editor-in-chief/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "source": "C&EN",
+      "category": "해외",
+      "publishedAt": "2026-12-11T23:00:02.000Z",
+      "collectedAt": "2026-12-13T12:09:11.632Z",
+      "titleKo": "'생화학' 차기 편집장 임명",
+      "summaryKo": "스콰이어 J",
+      "translator": "google",
+      "detailKo": "펜실베니아 대학의 스콰이어 J. 부커(Squire J. Booker) 교수가 1월 1일부터 저널을 이끌게 됩니다.",
+      "thumb": "/thumbs/5f8587252c76.webp"
+    },
+    {
+      "id": "487218d720fa",
+      "kind": "news",
+      "lang": "en",
+      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+      "summary": "Scientists have developed an innovative technology that…",
+      "detail": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-08T03:20:21.000Z",
+      "collectedAt": "2026-12-13T12:09:11.632Z",
+      "titleKo": "과학자들이 거의 파괴할 수 없는 “영원한 화학 물질”을 파괴하는 방법을 발견했습니다.",
+      "summaryKo": "과학자들은 혁신적인 기술을 개발했습니다…",
+      "translator": "google",
+      "detailKo": "과학자들은 수소와 팔라듐 나노입자를 사용하여 악명 높은 끈질긴 물질을 분해하는 혁신적인 기술을 개발했습니다.",
+      "thumb": "/thumbs/487218d720fa.webp"
+    },
+    {
+      "id": "bsky-3n3mqpaufcs2u",
+      "kind": "video",
+      "lang": "en",
+      "title": "It’s December, which means it’s Chem Advent time!",
+      "summary": "🎄 This year I’ve made it into a fully functional…",
+      "link": "https://bsky.app/profile/compoundchem.com/post/3n3mqpaufcs2u",
+      "source": "Bluesky Compound Interest",
+      "image": "https://video.bsky.app/watch/did%3Aplc%3Aelgkp22tjscka4ij6kqibtvt/bafkreihbrubtcjvqfurplhkyvlizlg5eeitb6pvra7p6j6nsjblrpl6k3y/thumbnail.jpg",
+      "likes": "36",
+      "category": "인기",
+      "publishedAt": "2026-12-01T17:14:57.567Z",
+      "collectedAt": "2026-12-13T12:09:11.632Z",
+      "titleKo": "12월, 즉 화학강림절이 다가왔습니다!",
+      "summaryKo": "🎄 올해는 완전한 기능을 갖춘…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n3mqpaufcs2u.jpg"
+    },
+    {
+      "id": "31b52af96eef",
+      "kind": "news",
+      "lang": "en",
+      "title": "Fighting flu: From virus to vaccine – in C&EN",
+      "summary": "Flu season is imminent in the northern hemisphere",
+      "detail": "Flu season is imminent in the northern hemisphere. Vaccines can help ward off illness, but you might have wondered why we need…",
+      "link": "https://www.compoundchem.com/2026/11/25/flu-vaccines/?utm_source=rss&utm_medium=rss&utm_campaign=flu-vaccines",
+      "source": "Compound Interest",
+      "category": "해외",
+      "publishedAt": "2026-11-25T21:44:28.000Z",
+      "collectedAt": "2026-12-13T12:09:11.632Z",
+      "titleKo": "독감 퇴치: 바이러스에서 백신까지 – C&EN",
+      "summaryKo": "북반구에 독감 시즌이 임박했습니다",
+      "translator": "google",
+      "detailKo": "북반구에 독감 시즌이 임박했습니다. 백신은 질병을 예방하는 데 도움이 될 수 있지만 왜 백신이 필요한지 궁금하실 것입니다…",
+      "thumb": "/thumbs/31b52af96eef.png"
+    },
     {
       "id": "5de67423aeb9",
       "kind": "news",
@@ -178,24 +250,6 @@
       "publishedAt": "2026-12-12T14:55:00.000Z",
       "collectedAt": "2026-12-13T12:07:21.378Z",
       "thumb": "/thumbs/4b0ccbf508aa.png"
-    },
-    {
-      "id": "5f8587252c76",
-      "kind": "news",
-      "lang": "en",
-      "title": "‘Biochemistry’ names next editor in chief",
-      "summary": "Squire J",
-      "detail": "Squire J. Booker, professor at the University of Pennsylvania, will lead the journal starting Jan. 1",
-      "link": "https://cen.acs.org/acs-news/biochemistry-names-next-editor-in-chief/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "source": "C&EN",
-      "category": "해외",
-      "publishedAt": "2026-12-11T23:00:02.000Z",
-      "collectedAt": "2026-12-13T12:07:21.378Z",
-      "titleKo": "'생화학' 차기 편집장 임명",
-      "summaryKo": "스콰이어 J",
-      "translator": "google",
-      "detailKo": "펜실베니아 대학의 스콰이어 J. 부커(Squire J. Booker) 교수가 1월 1일부터 저널을 이끌게 됩니다.",
-      "thumb": "/thumbs/5f8587252c76.webp"
     },
     {
       "id": "bsky-3n4insna3cc2n",
@@ -1884,7 +1938,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T09:00:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/2995c6800dd0.jpg"
+      "thumb": "/thumbs/2995c6800dd0.png"
     },
     {
       "id": "fc5ef8900196",
@@ -2064,7 +2118,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T01:06:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/8e79800ca113.jpg"
+      "thumb": "/thumbs/8e79800ca113.png"
     },
     {
       "id": "02739ee6b7ac",
@@ -2380,50 +2434,6 @@
       "publishedAt": "2026-12-08T10:53:00.000Z",
       "collectedAt": "2026-12-09T00:00:16.103Z",
       "thumb": "/thumbs/647ceb165586.jpg"
-    },
-    {
-      "id": "224e68ef34e3",
-      "kind": "news",
-      "lang": "ko",
-      "title": "AI·로봇이 24시간 신약·신소재 후보 찾는다…UNIST, 바이오·화학 자율실험실 개소",
-      "summary": "인공지능(AI)과 로봇이 연구자를 대신해 24시간 연속 실험을 수행하며 신약과 신소재 후보물질…",
-      "detail": "인공지능(AI)과 로봇이 연구자를 대신해 24시간 연속 실험을 수행하며 신약과 신소재 후보물질 탐색을 지원하는 자율실험 인프라가 구축됐다.울산과학기술원(UNIST, 총장 박종래)은 9일 제4공학관에서 바이오·화학 분야 ‘오토노머스…",
-      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43101",
-      "source": "인공지능신문",
-      "image": "http://www.bing.com/th?id=ONUT.UUX9tgZzflAfhaOHZFdnbQ&pid=News",
-      "category": "소재·에너지",
-      "publishedAt": "2026-12-08T10:33:00.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "thumb": "/thumbs/224e68ef34e3.jpg"
-    },
-    {
-      "id": "25cbc1c31221",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[탐방] 전북대 생물환경화학과, 농업·환경 연구로 진로를 찾다",
-      "summary": "전북대학교 농업생명과학대학 생물환경화학과는 농화학을 기반으로 농업환경과 생명과학, 식물보호 분야까지…",
-      "detail": "전북대학교 농업생명과학대학 생물환경화학과는 농화학을 기반으로 농업환경과 생명과학, 식물보호 분야까지 연구 영역을 확장하며 농업의 안전과 환경, 생물자원의 활용을 다루는 전문인력을 양성하고 있다.",
-      "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409516",
-      "source": "한국농어민신문",
-      "image": "http://www.bing.com/th?id=ONUT.tJSUXMOwiVfpDaBsoVHe1g&pid=News",
-      "category": "연구",
-      "publishedAt": "2026-12-08T10:31:00.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "thumb": "/thumbs/25cbc1c31221.jpg"
-    },
-    {
-      "id": "14b56f98352c",
-      "kind": "news",
-      "lang": "ko",
-      "title": "한강환경청, 특별교육으로 화학물질안전 대응법 공유",
-      "summary": "한강유역환경청(청장 이승환)은 8일 인천 연수구 송도컨벤시아에서 ‘화학안전공동체 안전활동 성과공유…",
-      "detail": "한강유역환경청(청장 이승환)은 8일 인천 연수구 송도컨벤시아에서 ‘화학안전공동체 안전활동 성과공유 및 특별 안전교육’을 실시했다.화학안전공동체는 2015년부터 유해화학물질 취급사업장 555개 사(38개 반)가 화학사고 방재체계 구축, 훈련, 사업장…",
-      "link": "https://www.todayenergy.kr/news/articleView.html?idxno=306675",
-      "source": "투데이에너지",
-      "category": "환경·안전",
-      "publishedAt": "2026-12-08T10:07:00.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "thumb": "/thumbs/14b56f98352c.jpg"
     }
   ]
 }

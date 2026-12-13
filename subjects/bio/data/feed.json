@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-12-13T12:07:21.377Z",
+  "updatedAt": "2026-12-13T12:09:11.616Z",
   "items": [
+    {
+      "id": "67e8e2b11532",
+      "kind": "news",
+      "lang": "ko",
+      "title": "공주의료원, 급성감염병 대비·대응 유공 충남도지사 표창 수상",
+      "summary": "공주의료원은 '2026년 감염병 예방대응관리 역량강화 워크숍'에서 급성감염병 대비·대응 유공기관으로…",
+      "detail": "공주의료원은 '2026년 감염병 예방대응관리 역량강화 워크숍'에서 급성감염병 대비·대응 유공기관으로 선정돼 충청남도지사 표창을 수상했다.이번 표창은 공주의료원이 지역거점 공공의료기관으로서 선제적인 감염병 예방관리와 체계적인 위기대응 시스템을 구축하고…",
+      "link": "https://www.msn.com/ko-kr/news/other/%EA%B3%B5%EC%A3%BC%EC%9D%98%EB%A3%8C%EC%9B%90-%EA%B8%89%EC%84%B1%EA%B0%90%EC%97%BC%EB%B3%91-%EB%8C%80%EB%B9%84-%EB%8C%80%EC%9D%91-%EC%9C%A0%EA%B3%B5-%EC%B6%A9%EB%82%A8%EB%8F%84%EC%A7%80%EC%82%AC-%ED%91%9C%EC%B0%BD-%EC%88%98%EC%83%81/ar-AA2jqzJQ",
+      "source": "대전일보",
+      "image": "http://www.bing.com/th?id=ONUT.QXSUAeGXxPVJb3tmqLgDhg&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-12T18:45:00.000Z",
+      "collectedAt": "2026-12-13T12:09:11.616Z",
+      "thumb": "/thumbs/67e8e2b11532.jpg"
+    },
+    {
+      "id": "609dcf4e8049",
+      "kind": "news",
+      "lang": "ko",
+      "title": "위암 조직에 남은 헬리코박터균, 면역항암제 치료 효과 떨어뜨린다",
+      "summary": "분당서울대병원과 KAIST 연구팀은 위암 환자 137명의 조직을 분석해 암 조직에 남은…",
+      "detail": "분당서울대병원과 KAIST 연구팀은 위암 환자 137명의 조직을 분석해 암 조직에 남은 헬리코박터균이 면역세포 기능을 변화시키고 면역항암제 반응을 떨어뜨릴 수 있다고 밝혔다. 동물실험에서도 감염군의 종양 부피가 더 크게 늘었다.",
+      "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/13/20261213500081",
+      "source": "서울신문",
+      "image": "http://www.bing.com/th?id=ONUT.XcI7D1hef8AYsY3o66L-Hw&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-12T18:30:00.000Z",
+      "collectedAt": "2026-12-13T12:09:11.616Z",
+      "thumb": "/thumbs/609dcf4e8049.webp"
+    },
+    {
+      "id": "9026122d5985",
+      "kind": "news",
+      "lang": "ko",
+      "title": "천천히 달콤하게 고구마, 달달핑",
+      "summary": "따뜻한 햇볕을 받으며 무럭무럭!",
+      "detail": "따뜻한 햇볕을 받으며 무럭무럭! 땅속에 달콤함을 차곡차곡 모으는 나는야, 달달핑 고구마! 달달핑 성격 느긋하지만 끈기 있는 달콤한 친구! 따뜻한 햇볕을 받으며 여유롭게 자라는 걸 좋아해. 땅 위로 덩굴줄기를 길게 뻗으며 조금씩 자라나는 느긋한…",
+      "link": "https://blog.naver.com/nibr_bio/224510104399?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생물자원관",
+      "category": "인기",
+      "publishedAt": "2026-12-09T08:19:38.000Z",
+      "collectedAt": "2026-12-13T12:09:11.616Z",
+      "thumb": "/thumbs/9026122d5985.png"
+    },
+    {
+      "id": "eafc4b4a2e29",
+      "kind": "news",
+      "lang": "ko",
+      "title": "설레는 연말! 선물과 함께 찾아온 포장 쓰레기?",
+      "summary": "안녕하세요!",
+      "detail": "안녕하세요! 국립생태원의 마스코트, 생태 지킴이 귀요미입니다 어느덧 한 해를 마무리하는 12월이 되었어요! “벌써 연말이라고?” “뭐 했다고 시간이 이렇게 흘렀지?” 한 해가 저물어 간다는 사실에 놀라기도 하지만, 거리 곳곳을 밝히는 크리스마스…",
+      "link": "https://blog.naver.com/nie_korea/224509512853?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생태원",
+      "category": "인기",
+      "publishedAt": "2026-12-09T01:30:00.000Z",
+      "collectedAt": "2026-12-13T12:09:11.616Z",
+      "thumb": "/thumbs/eafc4b4a2e29.png"
+    },
     {
       "id": "bsky-3n4k64re2cs2a",
       "kind": "news",
@@ -815,7 +873,7 @@
       "summaryKo": "큰 오리발과 꼬리는 지방이 많은 동물을 돕습니다…",
       "translator": "google",
       "detailKo": "큰 오리발과 꼬리는 지방이 많은 동물이 시원함을 유지하는 데 도움이 됩니다.",
-      "thumb": "/thumbs/1092c8ff6092.jpg"
+      "thumb": "/thumbs/1092c8ff6092.png"
     },
     {
       "id": "881b6a37f78f",
@@ -833,7 +891,7 @@
       "summaryKo": "미세플라스틱이 야생동물에 어떻게 축적되는지 이해…",
       "translator": "google",
       "detailKo": "야생동물에 미세플라스틱이 어떻게 축적되는지 이해하는 것은 그러한 오염물질이 생태계와 지구에 어떤 영향을 미치는지 평가하는 데 중요합니다.",
-      "thumb": "/thumbs/881b6a37f78f.jpg"
+      "thumb": "/thumbs/881b6a37f78f.png"
     },
     {
       "id": "b04f0eed3eb8",
@@ -1064,7 +1122,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.jpg"
+      "thumb": "/thumbs/2a44989547b3.png"
     },
     {
       "id": "3ea233ff8a1a",
@@ -1403,7 +1461,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.jpg"
+      "thumb": "/thumbs/844b22fa07a6.png"
     },
     {
       "id": "fe1d4c2504e0",
@@ -1421,7 +1479,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.jpg"
+      "thumb": "/thumbs/fe1d4c2504e0.png"
     },
     {
       "id": "2b3f7c9f518b",
@@ -1439,7 +1497,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.jpg"
+      "thumb": "/thumbs/2b3f7c9f518b.png"
     },
     {
       "id": "f272e1ca6d27",
@@ -1580,7 +1638,7 @@
       "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
       "summaryKo": "피터 뭄비",
       "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.webp"
+      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
     },
     {
       "id": "bsky-3n4clhvdxd22b",
@@ -1662,7 +1720,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T08:01:15.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3e8ee79583ad.jpg"
+      "thumb": "/thumbs/3e8ee79583ad.png"
     },
     {
       "id": "d214a860efd7",
@@ -1690,7 +1748,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T07:26:13.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4dfc2af72364.jpg"
+      "thumb": "/thumbs/4dfc2af72364.png"
     },
     {
       "id": "65effdee9c4d",
@@ -2269,7 +2327,7 @@
       "summaryKo": "개에 대한 고대 DNA 연구가 유럽에 남아 있습니다",
       "translator": "google",
       "detailKo": "지난 4,000년 동안 유럽에 남아 있는 개 유적에 대한 고대 DNA 연구를 통해 유전적 조상이었던 개 개체군이 밝혀지기 시작했습니다.",
-      "thumb": "/thumbs/de1ec21692f1.jpg"
+      "thumb": "/thumbs/de1ec21692f1.png"
     },
     {
       "id": "d8bf096665e3",
@@ -2287,7 +2345,7 @@
       "summaryKo": "새로 발견된 효소가 미토콘드리아 게놈을 엽니다…",
       "translator": "google",
       "detailKo": "새로 발견된 효소가 초파리 정자에서 미토콘드리아 게놈을 열어 모체 DNA가 우세할 수 있는 길을 열었습니다.",
-      "thumb": "/thumbs/d8bf096665e3.jpg"
+      "thumb": "/thumbs/d8bf096665e3.png"
     },
     {
       "id": "e60dc111c99c",
@@ -2360,80 +2418,6 @@
       "translator": "google",
       "detailKo": "AI Slop이 kurzgesagt를 파괴할 예정인가요? 연구, 사실 확인, 인간의 노력, 창의성, 사랑과 시간을 지속적으로 투자합니다…",
       "thumb": "/thumbs/e6b19ee69b9a.jpg"
-    },
-    {
-      "id": "02ed7f85d4b9",
-      "kind": "video",
-      "lang": "en",
-      "title": "Why Green Mammals Don’t Exist",
-      "summary": "All over the animal kingdom, animals have evolved to…",
-      "detail": "All over the animal kingdom, animals have evolved to blend into the green places where they live. But there’s one pretty obvious exception:…",
-      "link": "https://www.youtube.com/watch?v=rXba_rlNCjo",
-      "source": "MinuteEarth",
-      "image": "https://i3.ytimg.com/vi/rXba_rlNCjo/hqdefault.jpg",
-      "views": 1406735,
-      "category": "인기",
-      "publishedAt": "2026-11-30T19:14:05.000Z",
-      "collectedAt": "2026-12-10T00:10:03.538Z",
-      "titleKo": "녹색 포유류가 존재하지 않는 이유",
-      "summaryKo": "동물의 왕국 전체에서 동물은 다음과 같이 진화했습니다",
-      "translator": "google",
-      "detailKo": "동물계 전체에서 동물은 자신이 사는 녹지와 조화를 이루도록 진화했습니다. 하지만 아주 명백한 예외가 하나 있습니다.",
-      "thumb": "/thumbs/02ed7f85d4b9.jpg"
-    },
-    {
-      "id": "af1c3976707f",
-      "kind": "news",
-      "lang": "en",
-      "title": "A pincer attack to take down cancer",
-      "summary": "In this issue of Cell, Qiang et al",
-      "detail": "In this issue of Cell, Qiang et al. explore a new combination therapy that attacks pancreatic cancer from two angles. The therapy uses a…",
-      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01323-1?rss=yes",
-      "source": "Cell",
-      "category": "연구",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "collectedAt": "2026-12-10T00:10:03.538Z",
-      "titleKo": "암을 쓰러뜨리기 위한 협공",
-      "summaryKo": "이번 호 Cell에서는 Qiang et al",
-      "translator": "google",
-      "detailKo": "이번 호 Cell에서는 Qiang et al. 두 가지 각도에서 췌장암을 공격하는 새로운 병용요법을 탐구합니다. 이 치료법은 다음을 사용합니다…",
-      "thumb": "/thumbs/af1c3976707f.png"
-    },
-    {
-      "id": "00810156f66d",
-      "kind": "news",
-      "lang": "en",
-      "title": "Revisiting the chemical alphabet of nucleic acids",
-      "summary": "Nearly two decades after the discovery of natural…",
-      "detail": "Nearly two decades after the discovery of natural phosphorothioates in bacterial DNA, Maman et al. now demonstrate their existence in…",
-      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01335-8?rss=yes",
-      "source": "Cell",
-      "category": "연구",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "collectedAt": "2026-12-10T00:10:03.538Z",
-      "titleKo": "핵산의 화학적 알파벳 재검토",
-      "summaryKo": "자연 현상이 발견된 지 거의 20년이 지났습니다",
-      "translator": "google",
-      "detailKo": "박테리아 DNA에서 천연 포스포로티오에이트가 발견된 지 거의 20년이 지난 후 Maman et al. 이제 그들의 존재를 보여주세요…",
-      "thumb": "/thumbs/00810156f66d.png"
-    },
-    {
-      "id": "bsky-3n47zmm5p6v2b",
-      "kind": "news",
-      "lang": "en",
-      "title": "By publishing with eLife, you can support reform in research communication, review and assessment.",
-      "summary": "Want to know what the experience is really like?",
-      "link": "https://bsky.app/profile/elife.bsky.social/post/3n47zmm5p6v2b",
-      "source": "Bluesky eLife",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreibbf5sycgl3dzp65ysehjbpcb6eochbpf7h2ylqcl3smeikh226zy",
-      "likes": "3",
-      "category": "인기",
-      "publishedAt": "2026-12-09T09:15:06.787Z",
-      "collectedAt": "2026-12-09T11:11:13.067Z",
-      "titleKo": "eLife를 통해 출판하면 연구 커뮤니케이션, 검토 및 평가의 개혁을 지원할 수 있습니다.",
-      "summaryKo": "그 경험이 실제로 어떤 것인지 알고 싶으십니까?",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n47zmm5p6v2b.webp"
     }
   ]
 }

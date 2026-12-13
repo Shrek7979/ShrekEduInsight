@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-13T12:07:21.390Z",
+  "updatedAt": "2026-12-13T12:09:11.629Z",
   "items": [
+    {
+      "id": "ce7f985ff941",
+      "kind": "video",
+      "lang": "ko",
+      "title": "리트만점자에 관한 이야기",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=_4DPACc3wqc",
+      "source": "수학하는 땅우",
+      "image": "https://i4.ytimg.com/vi/_4DPACc3wqc/hqdefault.jpg",
+      "views": 4042638,
+      "category": "인기",
+      "publishedAt": "2026-11-16T14:43:16.000Z",
+      "collectedAt": "2026-12-13T12:09:11.629Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/ce7f985ff941.jpg"
+    },
+    {
+      "id": "6555c0f44571",
+      "kind": "news",
+      "lang": "en",
+      "title": "What is a Foliation?",
+      "summary": "This was not just art: It showed a beautiful, infinite,…",
+      "detail": "This was not just art: It showed a beautiful, infinite, winding pattern inspired by real foliations... What is a Foliation? Hui Zhao The…",
+      "link": "https://mathvoices.ams.org/featurecolumn/2026/11/01/what-is-a-foliation/",
+      "source": "AMS Feature Column",
+      "category": "해외",
+      "publishedAt": "2026-11-01T12:00:26.000Z",
+      "collectedAt": "2026-12-13T12:09:11.629Z",
+      "titleKo": "폴리에이션이란 무엇입니까?",
+      "summaryKo": "이것은 단지 예술이 아니었습니다",
+      "translator": "google",
+      "detailKo": "이것은 단순한 예술이 아닙니다. 실제 잎사귀에서 영감을 받아 아름답고 무한하며 구불구불한 패턴을 보여주었습니다. 잎사귀란 무엇입니까? 후이자오 더…",
+      "thumb": "/thumbs/6555c0f44571.png"
+    },
     {
       "id": "5d3240247820",
       "kind": "news",
@@ -73,7 +108,7 @@
       "category": "수업",
       "publishedAt": "2026-12-12T20:28:00.000Z",
       "collectedAt": "2026-12-13T12:07:21.390Z",
-      "thumb": "/thumbs/cd14ee100f0d.png"
+      "thumb": null
     },
     {
       "id": "f6fbfa1ae56a",
@@ -216,7 +251,7 @@
       "link": "https://www.youtube.com/shorts/2rFYBoIkpmE",
       "source": "Oxford Mathematics",
       "image": "https://i3.ytimg.com/vi/2rFYBoIkpmE/hqdefault.jpg",
-      "views": 113934,
+      "views": 113935,
       "category": "인기",
       "publishedAt": "2026-11-25T16:05:11.000Z",
       "collectedAt": "2026-12-13T00:09:20.973Z",
@@ -284,7 +319,7 @@
       "link": "https://www.youtube.com/watch?v=OURyWqHb5M4",
       "source": "Numberphile",
       "image": "https://i4.ytimg.com/vi/OURyWqHb5M4/hqdefault.jpg",
-      "views": 2339349,
+      "views": 2338141,
       "category": "인기",
       "publishedAt": "2026-12-08T13:36:28.000Z",
       "collectedAt": "2026-12-13T00:08:03.323Z",
@@ -503,7 +538,7 @@
       "link": "https://www.youtube.com/watch?v=K_uiDuNNWQc",
       "source": "Andy Math",
       "image": "https://i4.ytimg.com/vi/K_uiDuNNWQc/hqdefault.jpg",
-      "views": 84318,
+      "views": 84314,
       "category": "문제·증명",
       "publishedAt": "2026-11-19T22:43:35.000Z",
       "collectedAt": "2026-12-12T00:09:04.333Z",
@@ -573,7 +608,7 @@
       "link": "https://www.youtube.com/watch?v=8b6cVodSGmA",
       "source": "어피셜 수학",
       "image": "https://i1.ytimg.com/vi/8b6cVodSGmA/hqdefault.jpg",
-      "views": 111705,
+      "views": 111576,
       "category": "인기",
       "publishedAt": "2026-11-19T13:15:01.000Z",
       "collectedAt": "2026-12-11T12:11:29.821Z",
@@ -638,7 +673,7 @@
       "category": "연구",
       "publishedAt": "2026-12-11T03:35:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.269Z",
-      "thumb": "/thumbs/e3113fef06de.webp"
+      "thumb": "/thumbs/e3113fef06de.png"
     },
     {
       "id": "17d31ec2980e",
@@ -724,7 +759,7 @@
       "link": "https://www.youtube.com/watch?v=_kuGLIlUim4",
       "source": "Michael Penn",
       "image": "https://i4.ytimg.com/vi/_kuGLIlUim4/hqdefault.jpg",
-      "views": 250789,
+      "views": 250570,
       "category": "문제·증명",
       "publishedAt": "2026-12-10T16:00:30.000Z",
       "collectedAt": "2026-12-11T12:08:33.269Z",
@@ -880,7 +915,7 @@
       "category": "연구",
       "publishedAt": "2026-12-10T15:30:15.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
-      "thumb": "/thumbs/497798d8ca9e.jpg"
+      "thumb": "/thumbs/497798d8ca9e.png"
     },
     {
       "id": "1dc61f290acb",
@@ -968,7 +1003,7 @@
       "link": "https://www.youtube.com/shorts/vYHr-stb68Q",
       "source": "Ray 수학",
       "image": "https://i3.ytimg.com/vi/vYHr-stb68Q/hqdefault.jpg",
-      "views": 145161,
+      "views": 145184,
       "category": "인기",
       "publishedAt": "2026-12-09T11:00:13.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -1171,7 +1206,7 @@
       "category": "AI·에듀테크",
       "publishedAt": "2026-12-09T20:41:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/77d0ebd51d7b.jpg"
+      "thumb": "/thumbs/77d0ebd51d7b.png"
     },
     {
       "id": "67d7e47fda9b",
@@ -1245,7 +1280,7 @@
       "category": "입시",
       "publishedAt": "2026-12-09T18:18:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/2b3802323d99.png"
+      "thumb": "/thumbs/2b3802323d99.jpg"
     },
     {
       "id": "efba76dd460d",
@@ -1349,7 +1384,7 @@
       "category": "수업",
       "publishedAt": "2026-12-09T14:59:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/56a597a0ab74.jpg"
+      "thumb": "/thumbs/56a597a0ab74.png"
     },
     {
       "id": "55e670b3b3fc",
@@ -1591,7 +1626,7 @@
       "link": "https://www.youtube.com/shorts/zGa2i-LSWxw",
       "source": "Michael Penn",
       "image": "https://i3.ytimg.com/vi/zGa2i-LSWxw/hqdefault.jpg",
-      "views": 85725,
+      "views": 85718,
       "category": "문제·증명",
       "publishedAt": "2026-12-08T21:00:04.000Z",
       "collectedAt": "2026-12-10T00:10:03.663Z",
@@ -1926,7 +1961,7 @@
       "link": "https://www.youtube.com/watch?v=E32_98a1M4k",
       "source": "수능 수학은 이동준",
       "image": "https://i2.ytimg.com/vi/E32_98a1M4k/hqdefault.jpg",
-      "views": 109713,
+      "views": 109715,
       "category": "인기",
       "publishedAt": "2026-11-25T14:58:00.000Z",
       "collectedAt": "2026-12-09T00:02:17.747Z",
@@ -2030,7 +2065,7 @@
       "link": "https://www.youtube.com/shorts/Jtf3Tkzy9PQ",
       "source": "MrGee Math",
       "image": "https://i3.ytimg.com/vi/Jtf3Tkzy9PQ/hqdefault.jpg",
-      "views": 1122627,
+      "views": 1122687,
       "category": "인기",
       "publishedAt": "2026-12-06T14:00:24.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -2048,7 +2083,7 @@
       "link": "https://www.youtube.com/shorts/jDa0PE8k-5o",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg",
-      "views": 282437,
+      "views": 282449,
       "category": "문제·증명",
       "publishedAt": "2026-11-30T21:30:49.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -2067,7 +2102,7 @@
       "link": "https://www.youtube.com/watch?v=pOSSpd8mb4Y",
       "source": "Stand-up Maths",
       "image": "https://i1.ytimg.com/vi/pOSSpd8mb4Y/hqdefault.jpg",
-      "views": 549926,
+      "views": 549911,
       "category": "인기",
       "publishedAt": "2026-11-25T20:48:22.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -2124,7 +2159,7 @@
       "summaryKo": "OpenAI가 지난 9월 자율주행을 발표했을 때…",
       "translator": "google",
       "detailKo": "OpenAI가 9월에 자율 인공 지능 에이전트가 수십 년 전의 교착 상태를 깨뜨렸다고 발표했을 때…",
-      "thumb": "/thumbs/3556a7f0d32f.png"
+      "thumb": "/thumbs/3556a7f0d32f.jpg"
     },
     {
       "id": "4c5c004b2bfa",
@@ -2216,7 +2251,7 @@
       "summaryKo": "속성(Ωπ)은 정확한 관계를 식별합니다",
       "translator": "google",
       "detailKo": "속성(Ωπ)은 운영자의 표준 스펙트럼과 상위 반프레드홀름 간의 차이 등 정확한 관계를 식별합니다.",
-      "thumb": "/thumbs/6654141a8382.png"
+      "thumb": "/thumbs/6654141a8382.jpg"
     },
     {
       "id": "ad8fa5ea0905",
@@ -2290,7 +2325,7 @@
       "category": "연구",
       "publishedAt": "2026-12-07T17:28:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/bd1f0375eb14.webp"
+      "thumb": "/thumbs/bd1f0375eb14.jpg"
     },
     {
       "id": "0104174fde59",
@@ -2380,40 +2415,7 @@
       "category": "수업",
       "publishedAt": "2026-12-04T10:20:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/81124358326e.png"
-    },
-    {
-      "id": "16ce66cdde64",
-      "kind": "news",
-      "lang": "en",
-      "title": "Chain of Pyramids",
-      "summary": "The Greek mathematician Cyparissos Stephanos found a…",
-      "detail": "The Greek mathematician Cyparissos Stephanos found a novel approach using ideas about infinity... Chain of Pyramids Ursula Whitcher…",
-      "link": "https://mathvoices.ams.org/featurecolumn/2026/12/01/chain-of-pyramids/",
-      "source": "AMS Feature Column",
-      "category": "해외",
-      "publishedAt": "2026-12-01T06:00:47.000Z",
-      "collectedAt": "2026-12-08T11:09:29.957Z",
-      "titleKo": "피라미드의 사슬",
-      "summaryKo": "그리스 수학자 키파리소스 스테파노스는 다음과 같은 사실을 발견했습니다",
-      "translator": "google",
-      "detailKo": "그리스 수학자 Cyparissos Stephanos는 무한에 대한 아이디어를 사용하여 새로운 접근 방식을 발견했습니다... 피라미드 사슬 Ursula Whitcher...",
-      "thumb": "/thumbs/16ce66cdde64.png"
-    },
-    {
-      "id": "eb047648f54d",
-      "kind": "news",
-      "lang": "ko",
-      "title": "이스라엘 아랍계 교육책임자, 신백현중학교 방문 … 영어·수학·체육 수업 참관",
-      "summary": "지난 달 30일 이스라엘 교육 관계자 27명으로 구성된 방문단이 신백현중학교(교장 조윤금)를 찾아…",
-      "detail": "지난 달 30일 이스라엘 교육 관계자 27명으로 구성된 방문단이 신백현중학교(교장 조윤금)를 찾아 학교의 일상 수업을 참관했다. 방문단은 이스라엘 아랍계 지방자치단체 교육책임자 25명과 통역 1명, 인솔자 1명으로 꾸려졌다. 이번 방문은…",
-      "link": "https://www.bundangnews.co.kr/59424",
-      "source": "분당신문",
-      "image": "http://www.bing.com/th?id=ONUT.tnUsrbYpKXmDAMkc_g21vg&pid=News",
-      "category": "수업",
-      "publishedAt": "2026-12-03T16:00:00.000Z",
-      "collectedAt": "2026-12-07T23:11:39.829Z",
-      "thumb": "/thumbs/eb047648f54d.jpg"
+      "thumb": "/thumbs/81124358326e.jpg"
     }
   ]
 }
