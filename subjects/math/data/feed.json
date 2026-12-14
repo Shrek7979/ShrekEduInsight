@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-14T12:07:13.141Z",
+  "updatedAt": "2026-12-14T12:09:08.167Z",
   "items": [
+    {
+      "id": "ad8fa5ea0905",
+      "kind": "news",
+      "lang": "ko",
+      "title": "마음 돌보는 수학, 박사 교사와 협업… ‘연구 생태계’ 넓힌다 ['교실혁신' 연구하는 교사들]",
+      "summary": "교권 추락과 기초학력 저하, 다문화·인공지능(AI) 시대의 도래 등 공교육이 직면한 복합 위기…",
+      "detail": "교권 추락과 기초학력 저하, 다문화·인공지능(AI) 시대의 도래 등 공교육이 직면한 복합 위기 속에서 '연구하면서 가르치는 교사'들이 서울의 교실을 근본부터 바꾸고 있다. 입시 불안에 짓눌린 고등학교 3학년과 '수포자(수학 포기자)'가 싹트던…",
+      "link": "https://www.fnnews.com/news/202612081817570240",
+      "source": "파이낸셜뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.1WjTNrhdzFEHV7gzMMfeaQ&pid=News",
+      "category": "수업",
+      "publishedAt": "2026-12-08T10:18:00.000Z",
+      "collectedAt": "2026-12-14T12:09:08.167Z",
+      "thumb": "/thumbs/ad8fa5ea0905.jpg"
+    },
+    {
+      "id": "eeed0aa32742",
+      "kind": "news",
+      "lang": "ko",
+      "title": "미래엔, '수비수학 ACE' 온∙오프라인 스터디 참여 교사 모집",
+      "summary": "컨슈머타임스=김동역 기자 | 미래엔이 오는 29일까지 초등 수학 단계별 학습 브랜드 '수비수학…",
+      "detail": "컨슈머타임스=김동역 기자 | 미래엔이 오는 29일까지 초등 수학 단계별 학습 브랜드 '수비수학 ACE(에이스)'를 활용한 온∙오프라인 스터디에 참여할 초등 수학 선생님을 모집한다.'수학 공부 비법'을 뜻하는 미래엔의 초등 수학 브랜드 '수비수학'의…",
+      "link": "https://www.cstimes.com/news/articleView.html?idxno=731038",
+      "source": "컨슈머타임스",
+      "image": "http://www.bing.com/th?id=ONUT.XdewqtgRVgtRgFN4tNe-nw&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-08T08:20:00.000Z",
+      "collectedAt": "2026-12-14T12:09:08.167Z",
+      "thumb": "/thumbs/eeed0aa32742.png"
+    },
+    {
+      "id": "c66603671e61",
+      "kind": "news",
+      "lang": "ko",
+      "title": "미래엔, 초등 심화수학 '수비수학 ACE' 교사 스터디 가동… 개발진 직접 현장 찾아간다",
+      "summary": "미래엔이 초등 심화 수학 교재의 현장 활용도를 높이기 위해 교재 개발진을 직접 수도권 지역의 수학…",
+      "detail": "미래엔이 초등 심화 수학 교재의 현장 활용도를 높이기 위해 교재 개발진을 직접 수도권 지역의 수학 강사들에게 파견하는 온·오프라인 교사 연구 모임을 운영한다. 미래엔은 오는 29일까지 초등 수학 심화서 '수비수학 ACE'를 활용한 스터디에 참여할…",
+      "link": "https://www.fnnews.com/news/202612080953168750",
+      "source": "파이낸셜뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.WeWALs1LqpCQ44Q-p9niGA&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-08T01:53:00.000Z",
+      "collectedAt": "2026-12-14T12:09:08.167Z",
+      "thumb": "/thumbs/c66603671e61.jpg"
+    },
     {
       "id": "281222dfb6da",
       "kind": "news",
@@ -633,7 +678,7 @@
       "link": "https://www.youtube.com/watch?v=OURyWqHb5M4",
       "source": "Numberphile",
       "image": "https://i4.ytimg.com/vi/OURyWqHb5M4/hqdefault.jpg",
-      "views": 2665039,
+      "views": 2665639,
       "category": "인기",
       "publishedAt": "2026-12-08T13:36:28.000Z",
       "collectedAt": "2026-12-13T00:08:03.323Z",
@@ -652,7 +697,7 @@
       "link": "https://www.youtube.com/watch?v=ByR4bijbtWg",
       "source": "Dr. Trefor Bazett",
       "image": "https://i3.ytimg.com/vi/ByR4bijbtWg/hqdefault.jpg",
-      "views": 765738,
+      "views": 765739,
       "category": "인기",
       "publishedAt": "2026-11-24T16:30:40.000Z",
       "collectedAt": "2026-12-13T00:08:03.323Z",
@@ -832,7 +877,7 @@
       "link": "https://www.youtube.com/watch?v=Frwu_zSalsk",
       "source": "blackpenredpen",
       "image": "https://i3.ytimg.com/vi/Frwu_zSalsk/hqdefault.jpg",
-      "views": 164420,
+      "views": 164438,
       "category": "문제·증명",
       "publishedAt": "2026-12-03T18:56:22.000Z",
       "collectedAt": "2026-12-12T00:09:04.333Z",
@@ -852,7 +897,7 @@
       "link": "https://www.youtube.com/watch?v=K_uiDuNNWQc",
       "source": "Andy Math",
       "image": "https://i4.ytimg.com/vi/K_uiDuNNWQc/hqdefault.jpg",
-      "views": 84413,
+      "views": 84410,
       "category": "문제·증명",
       "publishedAt": "2026-11-19T22:43:35.000Z",
       "collectedAt": "2026-12-12T00:09:04.333Z",
@@ -904,7 +949,7 @@
       "link": "https://www.youtube.com/watch?v=P7P0f83aXIM",
       "source": "TabletClass Math",
       "image": "https://i1.ytimg.com/vi/P7P0f83aXIM/hqdefault.jpg",
-      "views": 262559,
+      "views": 262498,
       "category": "인기",
       "publishedAt": "2026-12-02T22:14:51.000Z",
       "collectedAt": "2026-12-11T12:11:29.821Z",
@@ -987,7 +1032,7 @@
       "category": "연구",
       "publishedAt": "2026-12-11T03:35:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.269Z",
-      "thumb": "/thumbs/e3113fef06de.webp"
+      "thumb": "/thumbs/e3113fef06de.png"
     },
     {
       "id": "17d31ec2980e",
@@ -1229,7 +1274,7 @@
       "category": "연구",
       "publishedAt": "2026-12-10T15:30:15.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
-      "thumb": "/thumbs/497798d8ca9e.jpg"
+      "thumb": "/thumbs/497798d8ca9e.png"
     },
     {
       "id": "1dc61f290acb",
@@ -1387,7 +1432,7 @@
       "link": "https://www.youtube.com/watch?v=dy9RT3T8KjU",
       "source": "blackpenredpen",
       "image": "https://i1.ytimg.com/vi/dy9RT3T8KjU/hqdefault.jpg",
-      "views": 156812,
+      "views": 156822,
       "category": "문제·증명",
       "publishedAt": "2026-11-25T12:05:47.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -1503,7 +1548,7 @@
       "category": "AI·에듀테크",
       "publishedAt": "2026-12-09T20:41:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/77d0ebd51d7b.jpg"
+      "thumb": "/thumbs/77d0ebd51d7b.png"
     },
     {
       "id": "67d7e47fda9b",
@@ -1577,7 +1622,7 @@
       "category": "입시",
       "publishedAt": "2026-12-09T18:18:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/2b3802323d99.png"
+      "thumb": "/thumbs/2b3802323d99.jpg"
     },
     {
       "id": "efba76dd460d",
@@ -1681,7 +1726,7 @@
       "category": "수업",
       "publishedAt": "2026-12-09T14:59:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/56a597a0ab74.jpg"
+      "thumb": "/thumbs/56a597a0ab74.png"
     },
     {
       "id": "55e670b3b3fc",
@@ -1963,7 +2008,7 @@
       "link": "https://www.youtube.com/watch?v=p6mVsQObBxs",
       "source": "MindYourDecisions",
       "image": "https://i1.ytimg.com/vi/p6mVsQObBxs/hqdefault.jpg",
-      "views": 241701,
+      "views": 241667,
       "category": "문제·증명",
       "publishedAt": "2026-12-02T21:31:56.000Z",
       "collectedAt": "2026-12-10T00:10:03.663Z",
@@ -2370,61 +2415,6 @@
       "summaryKo": "",
       "translator": "google",
       "thumb": "/thumbs/9fd3c68eca63.jpg"
-    },
-    {
-      "id": "eba27f2fb81c",
-      "kind": "video",
-      "lang": "en",
-      "title": "The three fruits puzzle",
-      "summary": "Artwork by Claire Vermillion, animations by Aaron…",
-      "link": "https://www.youtube.com/shorts/jDa0PE8k-5o",
-      "source": "3Blue1Brown",
-      "image": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg",
-      "views": 284849,
-      "category": "문제·증명",
-      "publishedAt": "2026-11-30T21:30:49.000Z",
-      "collectedAt": "2026-12-09T00:00:16.127Z",
-      "titleKo": "세 가지 과일 퍼즐",
-      "summaryKo": "Claire Vermillion의 아트워크, Aaron의 애니메이션…",
-      "translator": "google",
-      "thumb": "/thumbs/eba27f2fb81c.jpg"
-    },
-    {
-      "id": "0f16dfc06db6",
-      "kind": "video",
-      "lang": "en",
-      "title": "Taking turns isn't fair. We fixed it.",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=pOSSpd8mb4Y",
-      "source": "Stand-up Maths",
-      "image": "https://i1.ytimg.com/vi/pOSSpd8mb4Y/hqdefault.jpg",
-      "views": 553234,
-      "category": "인기",
-      "publishedAt": "2026-11-25T20:48:22.000Z",
-      "collectedAt": "2026-12-09T00:00:16.127Z",
-      "titleKo": "교대로 하는 것은 공평하지 않습니다. 우리는 그것을 고쳤습니다.",
-      "summaryKo": "",
-      "translator": "google",
-      "thumb": "/thumbs/0f16dfc06db6.jpg"
-    },
-    {
-      "id": "84fd8ddf3e7e",
-      "kind": "news",
-      "lang": "en",
-      "title": "Postdoctoral Research Associate in Geometric Group Theory",
-      "summary": "Postdoctoral Research Associate in Geometric Group…",
-      "detail": "Postdoctoral Research Associate in Geometric Group Theory Vacancy reference 189852 Rebecca Ace 08 Dec 2026 10:30 Grade 7.00 Salary range…",
-      "link": "https://www.maths.ox.ac.uk/node/86700",
-      "source": "Oxford Mathematics",
-      "category": "학회·기관",
-      "publishedAt": "2026-12-08T10:30:59.000Z",
-      "collectedAt": "2026-12-08T11:09:29.957Z",
-      "titleKo": "기하군론 박사후연구원",
-      "summaryKo": "기하학그룹 박사후연구원…",
-      "translator": "google",
-      "detailKo": "기하군론 박사후 연구원 공석 참조 189852 Rebecca Ace 2026년 12월 8일 10:30 7.00 급여 범위…",
-      "thumb": "/thumbs/84fd8ddf3e7e.png"
     }
   ]
 }

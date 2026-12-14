@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-14T12:07:13.113Z",
+  "updatedAt": "2026-12-14T12:09:08.144Z",
   "items": [
+    {
+      "id": "5f8587252c76",
+      "kind": "news",
+      "lang": "en",
+      "title": "‘Biochemistry’ names next editor in chief",
+      "summary": "Squire J",
+      "detail": "Squire J. Booker, professor at the University of Pennsylvania, will lead the journal starting Jan. 1",
+      "link": "https://cen.acs.org/acs-news/biochemistry-names-next-editor-in-chief/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+      "source": "C&EN",
+      "category": "해외",
+      "publishedAt": "2026-12-11T23:00:02.000Z",
+      "collectedAt": "2026-12-14T12:09:08.144Z",
+      "titleKo": "'생화학' 차기 편집장 임명",
+      "summaryKo": "스콰이어J",
+      "translator": "google",
+      "detailKo": "펜실베니아 대학의 스콰이어 J. 부커(Squire J. Booker) 교수가 1월 1일부터 저널을 이끌게 됩니다.",
+      "thumb": "/thumbs/5f8587252c76.webp"
+    },
+    {
+      "id": "bsky-3n46tu2ilq424",
+      "kind": "news",
+      "lang": "en",
+      "title": "The first four days of Chem Advent included: 🔹 The smell of chocolate 🔹 Colourful indicators from poinsettia 🔹 The compounds that make…",
+      "summary": "Brussels sprouts bitter 🔹 Poisonous mistletoe Follow…",
+      "link": "https://bsky.app/profile/compoundchem.com/post/3n46tu2ilq424",
+      "source": "Bluesky Compound Interest",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:elgkp22tjscka4ij6kqibtvt/bafkreienuctrla72b3xqbqhrba6jv7febon5qcpijgvytqjz6v2bhygroy",
+      "likes": "39",
+      "category": "인기",
+      "publishedAt": "2026-12-08T21:59:14.894Z",
+      "collectedAt": "2026-12-14T12:09:08.144Z",
+      "titleKo": "Chem Advent의 첫 4일에는 다음이 포함됩니다: 🔹 초콜릿 냄새 🔹 포인세티아의 다채로운 지표 🔹…",
+      "summaryKo": "브뤼셀 콩나물 쓴맛 🔹 독이 있는 겨우살이 따라…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n46tu2ilq424.webp"
+    },
+    {
+      "id": "bsky-3n46h4xchbm23",
+      "kind": "news",
+      "lang": "en",
+      "title": "Can chemistry happen with less solvent and less waste?",
+      "summary": "Mechanochemistry is helping researchers rethink…",
+      "link": "https://bsky.app/profile/acs.org/post/3n46h4xchbm23",
+      "source": "Bluesky American Chemical Society",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3etshrnlom5cvnvb7udqp3zo/bafkreichv2u52divqy45zm3gekuu3zoevcx4mowqndyxkc62d6pfunpgza",
+      "likes": "10",
+      "category": "인기",
+      "publishedAt": "2026-12-08T18:11:33.966Z",
+      "collectedAt": "2026-12-14T12:09:08.144Z",
+      "titleKo": "더 적은 양의 용매와 더 적은 폐기물로 화학이 일어날 수 있습니까?",
+      "summaryKo": "기계화학은 연구자들이 다시 생각하도록 돕습니다…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n46h4xchbm23.webp"
+    },
     {
       "id": "bsky-3n4mrp7cynk24",
       "kind": "news",
@@ -68,7 +122,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.113Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "0e9091ed88fa",
@@ -173,24 +227,6 @@
       "publishedAt": "2026-12-13T18:36:44.000Z",
       "collectedAt": "2026-12-14T12:07:13.113Z",
       "thumb": "/thumbs/e24776083b1c.jpg"
-    },
-    {
-      "id": "5f8587252c76",
-      "kind": "news",
-      "lang": "en",
-      "title": "‘Biochemistry’ names next editor in chief",
-      "summary": "Squire J",
-      "detail": "Squire J. Booker, professor at the University of Pennsylvania, will lead the journal starting Jan. 1",
-      "link": "https://cen.acs.org/acs-news/biochemistry-names-next-editor-in-chief/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "source": "C&EN",
-      "category": "해외",
-      "publishedAt": "2026-12-11T23:00:02.000Z",
-      "collectedAt": "2026-12-14T12:07:13.113Z",
-      "titleKo": "'생화학' 차기 편집장 임명",
-      "summaryKo": "스콰이어 J",
-      "translator": "google",
-      "detailKo": "펜실베니아 대학의 스콰이어 J. 부커(Squire J. Booker) 교수가 1월 1일부터 저널을 이끌게 됩니다.",
-      "thumb": "/thumbs/5f8587252c76.webp"
     },
     {
       "id": "bsky-3n4l76z5qb22a",
@@ -2173,7 +2209,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T09:00:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/2995c6800dd0.jpg"
+      "thumb": "/thumbs/2995c6800dd0.png"
     },
     {
       "id": "fc5ef8900196",
@@ -2353,7 +2389,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T01:06:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/8e79800ca113.jpg"
+      "thumb": "/thumbs/8e79800ca113.png"
     },
     {
       "id": "02739ee6b7ac",
@@ -2384,39 +2420,6 @@
       "publishedAt": "2026-12-09T01:00:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
       "thumb": "/thumbs/dd7001fada7b.png"
-    },
-    {
-      "id": "2bbe5b6ede77",
-      "kind": "video",
-      "lang": "en",
-      "title": "Making caffeine-free Red Bull (so I can finally drink it at night)",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=Ktyhmi9Eu4g",
-      "source": "NileBlue",
-      "image": "https://i4.ytimg.com/vi/Ktyhmi9Eu4g/hqdefault.jpg",
-      "views": 1235613,
-      "category": "인기",
-      "publishedAt": "2026-12-08T22:48:15.000Z",
-      "collectedAt": "2026-12-09T11:11:12.681Z",
-      "titleKo": "카페인 없는 레드불 만들기 (드디어 밤에도 마실 수 있게)",
-      "summaryKo": "",
-      "translator": "google",
-      "thumb": "/thumbs/2bbe5b6ede77.jpg"
-    },
-    {
-      "id": "aa91d849bf90",
-      "kind": "news",
-      "lang": "ko",
-      "title": "SBS 영재발굴단 더 사이언티스트 화학 영재 김태윤과 엑소쌤의 영재 관상 공개",
-      "summary": "SBS '영재발굴단 더 사이언티스트' 2회 방송에서 화학 분야에 남다른 호기심과 탐구 열정을 지닌…",
-      "detail": "SBS '영재발굴단 더 사이언티스트' 2회 방송에서 화학 분야에 남다른 호기심과 탐구 열정을 지닌 영재 김태윤의 특별한 일상과 지식 세계가 공개된다. 매주 수요일 밤 10시 10분에 방송되는 이 프로그램은 과학에 대한 특별한 호기심과 남다른 재능을…",
-      "link": "https://www.ksw-news.com/news/articleView.html?idxno=3074340",
-      "source": "한국사회복지저널",
-      "category": "교육",
-      "publishedAt": "2026-12-08T21:31:00.000Z",
-      "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/aa91d849bf90.jpg"
     }
   ]
 }

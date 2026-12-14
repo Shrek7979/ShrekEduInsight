@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-12-14T12:07:13.105Z",
+  "updatedAt": "2026-12-14T12:09:08.375Z",
   "items": [
+    {
+      "id": "9e724c4e6d06",
+      "kind": "news",
+      "lang": "ko",
+      "title": "기후에너지환경부 산하 국립호남권생물자원관... 섬,연안 \"야생생물 기능성 소재은행 \"문열어, 항산화 등 효능별로 맞춤 분양",
+      "summary": "기사의 본문 내용은 이 글자크기로 변경됩니다",
+      "detail": "기사의 본문 내용은 이 글자크기로 변경됩니다. 야생생물 소재를 수요자가 원하는 효능에 따라 간편하게 분양받을 수 있는 섬·연안 야생생물 기능성 소재은행을 구축한다. 기후에너지환경부 산하 국립호남권생물자원관(관장 박진영)이 섬과 바닷가(연안)에…",
+      "link": "https://www.jybtv.kr/news/articleView.html?idxno=212589",
+      "source": "jybtv.kr",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-13T18:30:00.000Z",
+      "collectedAt": "2026-12-14T12:09:08.375Z",
+      "thumb": "/thumbs/9e724c4e6d06.png"
+    },
+    {
+      "id": "15153645de77",
+      "kind": "news",
+      "lang": "ko",
+      "title": "경기교육청, 과학고 입학전형 대전환 추진",
+      "summary": "경기교육청, 과학고 입학전형 대전환 추진 공청회서 공정 입시 주제 강연 이어 정책 방향 안내…",
+      "detail": "경기교육청, 과학고 입학전형 대전환 추진 공청회서 공정 입시 주제 강연 이어 정책 방향 안내 (의정부=연합뉴스) 김도윤 기자 = 안민석 경기도교육감은 14일 \"인공지능(AI) 시대를 이끌어 갈 과학 인재를 키우고자 기존의 방식과는 차별화된 과학고…",
+      "link": "https://www.fnnews.com/news/202612141628507817",
+      "source": "파이낸셜뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.eAP6ogMs80oxyLYzmM6VUQ&pid=News",
+      "category": "입시",
+      "publishedAt": "2026-12-13T18:28:00.000Z",
+      "collectedAt": "2026-12-14T12:09:08.375Z",
+      "thumb": "/thumbs/15153645de77.jpg"
+    },
+    {
+      "id": "f6c39ed6c776",
+      "kind": "news",
+      "lang": "en",
+      "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
+      "summary": "Meat-eating dinosaurs may have used their razor-sharp…",
+      "detail": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-09T11:45:25.000Z",
+      "collectedAt": "2026-12-14T12:09:08.375Z",
+      "titleKo": "육식공룡은 우리가 생각했던 것과는 매우 다른 방식으로 먹었을 수도 있다",
+      "summaryKo": "육식 공룡은 면도날처럼 날카로운 칼날을 사용했을 수도 있습니다",
+      "translator": "google",
+      "detailKo": "육식공룡은 면도칼처럼 날카로운 이빨을 단검보다는 스테이크 칼처럼 사용했을 수도 있습니다. 실험 결과에 따르면…",
+      "thumb": "/thumbs/f6c39ed6c776.webp"
+    },
+    {
+      "id": "9ff3fdcb0705",
+      "kind": "news",
+      "lang": "en",
+      "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
+      "summary": "A mysterious snake specimen collected in 1965 has…",
+      "detail": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake. A university student’s keen…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-09T11:23:12.000Z",
+      "collectedAt": "2026-12-14T12:09:08.375Z",
+      "titleKo": "1965년에 채집된 신비한 뱀이 전혀 새로운 종으로 밝혀졌습니다.",
+      "summaryKo": "1965년에 수집된 신비한 뱀 표본은…",
+      "translator": "google",
+      "detailKo": "1965년에 수집된 신비한 뱀 표본이 완전히 새로운 종의 가터스 뱀으로 밝혀졌습니다. 대학생의 열심…",
+      "thumb": "/thumbs/9ff3fdcb0705.webp"
+    },
+    {
+      "id": "74961c2def99",
+      "kind": "news",
+      "lang": "ko",
+      "title": "2026년 국립생물자원관 SNS 만족도 조사 이벤트 당첨자 발표 안내",
+      "summary": "2026 국립생물자원관 SNS 채널 만족도조사 EVENT 당첨자 발표 2026 국립생물자원관 SNS…",
+      "detail": "2026 국립생물자원관 SNS 채널 만족도조사 EVENT 당첨자 발표 2026 국립생물자원관 SNS 채널 만족도조사 EVENT에 참여해 주신 모든 분들께 진심으로 감사드립니다 당첨자 안내 ※당첨자 명단은 참여해주신 [이름+연락처]이며 구글폼에…",
+      "link": "https://blog.naver.com/nibr_bio/224504213147?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생물자원관",
+      "category": "인기",
+      "publishedAt": "2026-12-04T08:28:53.000Z",
+      "collectedAt": "2026-12-14T12:09:08.375Z",
+      "thumb": "/thumbs/74961c2def99.png"
+    },
+    {
+      "id": "52a6acc930b7",
+      "kind": "news",
+      "lang": "en",
+      "title": "Does Behavior Emerge From Beyond the Physical World?",
+      "summary": "The ‘Platonic space hypothesis,’ a provocative theory…",
+      "detail": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms…",
+      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "source": "Quanta Magazine",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp",
+      "category": "해외",
+      "publishedAt": "2026-11-30T15:14:15.000Z",
+      "collectedAt": "2026-12-14T12:09:08.375Z",
+      "titleKo": "행동은 물리적 세계 너머에서 나타나는가?",
+      "summaryKo": "도발적인 이론 '플라톤 공간 가설'…",
+      "translator": "google",
+      "detailKo": "도발적인 생물학자의 도발적인 이론인 '플라톤 공간 가설'은 새로운 생명체의 창발적 행동을 설명하는 것을 목표로 합니다.",
+      "thumb": "/thumbs/52a6acc930b7.webp"
+    },
+    {
+      "id": "2a27d11fad5a",
+      "kind": "video",
+      "lang": "ko",
+      "title": "간이수영장에 물을 넣고 방치한지 어느덧 6개월! 들어가서 뜰채질을 해봤는데...",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=G_1Q9EC4gzs",
+      "source": "TV생물도감",
+      "image": "https://i4.ytimg.com/vi/G_1Q9EC4gzs/hqdefault.jpg",
+      "views": 1110882,
+      "category": "인기",
+      "publishedAt": "2026-11-21T02:00:19.000Z",
+      "collectedAt": "2026-12-14T12:09:08.375Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/2a27d11fad5a.jpg"
+    },
     {
       "id": "bsky-3n4mmt45ahr2o",
       "kind": "video",
@@ -136,7 +251,7 @@
       "summaryKo": "학계와 활동가들은 오랫동안 논쟁을 벌여 왔습니다",
       "translator": "google",
       "detailKo": "학계와 활동가들은 외래 식물과 동물이 서식지를 파괴하는 것을 방지할 수 있는지 여부와 방법을 오랫동안 논의해 왔습니다. 새로운 책…",
-      "thumb": "/thumbs/f070e060e561.jpg"
+      "thumb": "/thumbs/f070e060e561.png"
     },
     {
       "id": "fd3fa53a6302",
@@ -154,7 +269,7 @@
       "summaryKo": "노벨상 수상 화학자의 업적은 다음과 같습니다",
       "translator": "google",
       "detailKo": "노벨상 수상 화학자의 업적은 놀랍습니다. 그런데 왜 그녀는 많은 사람들이 꼽을 수 있는 유일한 여성 과학자일까요?",
-      "thumb": "/thumbs/fd3fa53a6302.jpg"
+      "thumb": "/thumbs/fd3fa53a6302.png"
     },
     {
       "id": "32006eb9d111",
@@ -1351,7 +1466,7 @@
       "summaryKo": "큰 오리발과 꼬리는 지방이 많은 동물을 돕습니다…",
       "translator": "google",
       "detailKo": "큰 오리발과 꼬리는 지방이 많은 동물이 시원함을 유지하는 데 도움이 됩니다.",
-      "thumb": "/thumbs/1092c8ff6092.jpg"
+      "thumb": "/thumbs/1092c8ff6092.png"
     },
     {
       "id": "881b6a37f78f",
@@ -1369,7 +1484,7 @@
       "summaryKo": "미세플라스틱이 야생동물에 어떻게 축적되는지 이해…",
       "translator": "google",
       "detailKo": "야생동물에 미세플라스틱이 어떻게 축적되는지 이해하는 것은 그러한 오염물질이 생태계와 지구에 어떤 영향을 미치는지 평가하는 데 중요합니다.",
-      "thumb": "/thumbs/881b6a37f78f.jpg"
+      "thumb": "/thumbs/881b6a37f78f.png"
     },
     {
       "id": "b04f0eed3eb8",
@@ -1600,7 +1715,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.jpg"
+      "thumb": "/thumbs/2a44989547b3.png"
     },
     {
       "id": "3ea233ff8a1a",
@@ -1939,7 +2054,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.jpg"
+      "thumb": "/thumbs/844b22fa07a6.png"
     },
     {
       "id": "fe1d4c2504e0",
@@ -1957,7 +2072,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.jpg"
+      "thumb": "/thumbs/fe1d4c2504e0.png"
     },
     {
       "id": "2b3f7c9f518b",
@@ -1975,7 +2090,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.jpg"
+      "thumb": "/thumbs/2b3f7c9f518b.png"
     },
     {
       "id": "f272e1ca6d27",
@@ -2116,7 +2231,7 @@
       "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
       "summaryKo": "피터 뭄비",
       "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.webp"
+      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
     },
     {
       "id": "bsky-3n4clhvdxd22b",
@@ -2198,7 +2313,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T08:01:15.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3e8ee79583ad.jpg"
+      "thumb": "/thumbs/3e8ee79583ad.png"
     },
     {
       "id": "d214a860efd7",
@@ -2226,7 +2341,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T07:26:13.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4dfc2af72364.jpg"
+      "thumb": "/thumbs/4dfc2af72364.png"
     },
     {
       "id": "65effdee9c4d",
@@ -2299,108 +2414,6 @@
       "publishedAt": "2026-12-09T20:27:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
       "thumb": "/thumbs/4afb0d1fdeab.png"
-    },
-    {
-      "id": "175a1fa673da",
-      "kind": "news",
-      "lang": "ko",
-      "title": "금정산서 멸종위기종 6종 첫 확인…'숨은 습지' 11곳도 발견",
-      "summary": "지난 3월 국립공원으로 지정된 부산 금정산에서 2천6백여 종의 생물이 확인됐습니다.하늘다람쥐와…",
-      "detail": "지난 3월 국립공원으로 지정된 부산 금정산에서 2천6백여 종의 생물이 확인됐습니다.하늘다람쥐와 담비, 참매 등 멸종위기종 6종이 새로 발견됐고, 그동안 알려지지 않았던 습지 11곳도 확인됐는데요.'부산의 허파' 금정산이 생태계의 보고로 재조명되고…",
-      "link": "https://www.hcnnews.co.kr/news/articleView.html?idxno=60357",
-      "source": "hcnnews.co.kr",
-      "image": "http://www.bing.com/th?id=ONUT.QcGUYz2XS-I5EV6C8ewgcQ&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-09T19:22:00.000Z",
-      "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/175a1fa673da.jpg"
-    },
-    {
-      "id": "95e92ce96150",
-      "kind": "news",
-      "lang": "ko",
-      "title": "울산남구보건소, 생물테러 대규모 훈련 평가 전국 1위",
-      "summary": "안정섭 기자 = 울산 남구보건소는 질병관리청이 주관한 '2025년 생물테러 대규모 훈련 평가'에서…",
-      "detail": "안정섭 기자 = 울산 남구보건소는 질병관리청이 주관한 '2025년 생물테러 대규모 훈련 평가'에서 전국 최우수 기관으로 선정돼 기관 표창을 수상했다고 10일 밝혔다.남구보건소는 이번 평가에서 총점 100점을 얻어 전국 1위에 오르며 체계적인 훈련…",
-      "link": "https://www.newsis.com/view/NISX20261210_0003903829",
-      "source": "뉴시스",
-      "category": "교육",
-      "publishedAt": "2026-12-09T16:43:00.000Z",
-      "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/95e92ce96150.jpg"
-    },
-    {
-      "id": "00275f6e00e8",
-      "kind": "news",
-      "lang": "ko",
-      "title": "아카마이, \"2027년 AI 비용 부담과 신종 위협이 아태지역 기업 인프라·보안 전략 바꾼다\"",
-      "summary": "아카마이 테크놀로지스 (아카마이코리아 대표 이경준)가 아시아태평양 (APAC) 지역 대상…",
-      "detail": "아카마이 테크놀로지스 (아카마이코리아 대표 이경준)가 아시아태평양 (APAC) 지역 대상 ‘2027년 클라우드 및 보안 전망’을 발표하고, 기업의 AI 운영과 클라우드 투자, 비즈니스 보호 방식을 좌우할 일곱 가지 변화를 제시했다.",
-      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210137",
-      "source": "데일리시큐",
-      "image": "http://www.bing.com/th?id=ONUT.5NK_e9SX-yEpuYSxmwSK5Q&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-09T16:21:00.000Z",
-      "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/00275f6e00e8.jpg"
-    },
-    {
-      "id": "1a5ad10d825e",
-      "kind": "news",
-      "lang": "ko",
-      "title": "신안 비금초 김혜민 교사, 제72회 전국과학전람회 최고상 '대통령상' 수상",
-      "summary": "신안 비금초 김혜민 교사, 제72회 전국과학전람회 최고상 \\'대통령상\\' 수상 / 깊이가 다른 교육…",
-      "detail": "신안 비금초 김혜민 교사, 제72회 전국과학전람회 최고상 \\'대통령상\\' 수상 / 깊이가 다른 교육 전문지 교육연합신문 입니다. 교육신문, 학생, 학부모, 교사, 학교, 학원, 교육청, 교육감, 교육정책, 문화, 칼럼, 입시, 유학 정보 등 교육…",
-      "link": "http://www.eduyonhap.com/news/view.php?no=106224",
-      "source": "교육연합신문",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-09T15:50:00.000Z",
-      "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/1a5ad10d825e.png"
-    },
-    {
-      "id": "4e8d96248ff5",
-      "kind": "news",
-      "lang": "ko",
-      "title": "광동제약 도입 유전자치료제 상업화 진척…美 원개발사 '판권 재매입' 변수",
-      "summary": "광동제약이 국내 판권을 확보한 망막질환 유전자치료제 'OCU400'의 해외 환자 공급 길이 열렸다",
-      "detail": "광동제약이 국내 판권을 확보한 망막질환 유전자치료제 'OCU400'의 해외 환자 공급 길이 열렸다. 미국 원개발사 오큐젠은 내년 미국 신약허가 신청도 추진한다. 다만 오큐젠이 광동제약의 국내 판권을 다시 매입할 수 있는 계약 조건을 보유하고 있어…",
-      "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70861",
-      "source": "medicopharma",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-09T01:10:00.000Z",
-      "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4e8d96248ff5.jpg"
-    },
-    {
-      "id": "94aa5db174c6",
-      "kind": "news",
-      "lang": "ko",
-      "title": "코오롱, 코오롱티슈진에 추가 베팅… 골관절염 세포유전자 치료 후속 개발·상업화 지원",
-      "summary": "코오롱그룹 지주회사인 ㈜코오롱이 코오롱티슈진에 1000억원을 추가 투자하며 골관절염 세포유전자치료제…",
-      "detail": "코오롱그룹 지주회사인 ㈜코오롱이 코오롱티슈진에 1000억원을 추가 투자하며 골관절염 세포유전자치료제 ‘TG-C’의 후속 개발과 상업화 지원에 나선다. 동시에 보유 중인 코오롱티슈진 주식을 활용한 교환사채(EB) 발행으로 투자 ...",
-      "link": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%BD%94%EC%98%A4%EB%A1%B1-%EC%BD%94%EC%98%A4%EB%A1%B1%ED%8B%B0%EC%8A%88%EC%A7%84%EC%97%90-%EC%B6%94%EA%B0%80-%EB%B2%A0%ED%8C%85-%EA%B3%A8%EA%B4%80%EC%A0%88%EC%97%BC-%EC%84%B8%ED%8F%AC%EC%9C%A0%EC%A0%84%EC%9E%90-%EC%B9%98%EB%A3%8C-%ED%9B%84%EC%86%8D-%EA%B0%9C%EB%B0%9C-%EC%83%81%EC%97%85%ED%99%94-%EC%A7%80%EC%9B%90/ar-AA2jbw35",
-      "source": "메가경제",
-      "image": "http://www.bing.com/th?id=ONUT.FokcAOfHW-rrudioTYabsQ&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-09T00:56:53.000Z",
-      "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/94aa5db174c6.jpg"
-    },
-    {
-      "id": "3985fbb348a7",
-      "kind": "video",
-      "lang": "ko",
-      "title": "\"진짜 됩니다 ㄷㄷ\" 아들, 딸까지 나온다는 고대 임신테스트 실험을 직접 해보았습니다",
-      "summary": "약 3500년 전, 고대 이집트에서는 밀과 보리를 이용해 임신 여부를 확인했다고 합니다",
-      "link": "https://www.youtube.com/watch?v=zmton8K_J8c",
-      "source": "수상한생선 Life Science",
-      "image": "https://i3.ytimg.com/vi/zmton8K_J8c/hqdefault.jpg",
-      "views": 465582,
-      "category": "인기",
-      "publishedAt": "2026-12-02T08:00:15.000Z",
-      "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3985fbb348a7.jpg"
     }
   ]
 }

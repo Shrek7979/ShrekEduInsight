@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-14T12:07:13.110Z",
+  "updatedAt": "2026-12-14T12:09:08.238Z",
   "items": [
+    {
+      "id": "b958de81d40b",
+      "kind": "video",
+      "lang": "en",
+      "title": "Indian Tutors are on a Different Level? (LATITY-019)",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=-V_CUW6mZTQ",
+      "source": "ElectroBOOM",
+      "image": "https://i2.ytimg.com/vi/-V_CUW6mZTQ/hqdefault.jpg",
+      "views": 1999127,
+      "category": "인기",
+      "publishedAt": "2026-12-05T16:00:18.000Z",
+      "collectedAt": "2026-12-14T12:09:08.238Z",
+      "titleKo": "인도 교사는 다른 수준에 있습니까? (라티티-019)",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/b958de81d40b.jpg"
+    },
+    {
+      "id": "b2dd0249ea68",
+      "kind": "video",
+      "lang": "en",
+      "title": "Are Rogue Waves Real?",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=WbM7GP7QoEM",
+      "source": "Veritasium",
+      "image": "https://i4.ytimg.com/vi/WbM7GP7QoEM/hqdefault.jpg",
+      "views": 14172756,
+      "category": "인기",
+      "publishedAt": "2026-11-25T14:00:52.000Z",
+      "collectedAt": "2026-12-14T12:09:08.238Z",
+      "titleKo": "Rogue Waves는 진짜인가요?",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/b2dd0249ea68.jpg"
+    },
     {
       "id": "22ec37941a87",
       "kind": "news",
@@ -32,7 +70,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "3d867d7f454b",
@@ -839,7 +877,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T16:00:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.281Z",
-      "thumb": "/thumbs/8c36786c9386.png"
+      "thumb": "/thumbs/8c36786c9386.jpg"
     },
     {
       "id": "fa23526a8c27",
@@ -1100,7 +1138,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T08:50:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.846Z",
-      "thumb": "/thumbs/1b3ec319247c.jpg"
+      "thumb": "/thumbs/1b3ec319247c.png"
     },
     {
       "id": "d214a860efd7",
@@ -1353,7 +1391,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-09T13:13:00.000Z",
       "collectedAt": "2026-12-10T02:53:10.238Z",
-      "thumb": "/thumbs/c692c9aaf0ec.jpg"
+      "thumb": "/thumbs/c692c9aaf0ec.png"
     },
     {
       "id": "46d672c9e047",
@@ -2404,42 +2442,6 @@
       "summaryKo": "@phdcomics.com이 제작하고 제작한 새 애니메이션…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n44agnhcna2z.png"
-    },
-    {
-      "id": "bsky-3n43suuvhvq2u",
-      "kind": "news",
-      "lang": "en",
-      "title": "Over the weekend, OpenAI claimed to have overturned the smooth Poincaré conjecture, a century-plus-old question in topology that deals with…",
-      "summary": "the “equivalence” of 4D spheres",
-      "link": "https://bsky.app/profile/quantamagazine.org/post/3n43suuvhvq2u",
-      "source": "Bluesky Quanta Magazine",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vfktz6qe6vy7serr3wqutpzt/bafkreibwvd4gtbwu4uzxprepzejr3qoue3ay4tcs46ozpsw6w4slwv43km",
-      "likes": "13",
-      "category": "인기",
-      "publishedAt": "2026-12-07T17:03:49.003Z",
-      "collectedAt": "2026-12-07T23:09:08.726Z",
-      "titleKo": "주말 동안 OpenAI는 토폴로지에서 100년 이상 된 문제인 매끄러운 푸앵카레 추측을 뒤집었다고 주장했습니다.",
-      "summaryKo": "4D 구체의 \"동등성\"",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n43suuvhvq2u.webp"
-    },
-    {
-      "id": "bsky-3n43nsrnjhc2t",
-      "kind": "news",
-      "lang": "en",
-      "title": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe.",
-      "summary": "Avoiding that conclusion can offer a useful theoretical…",
-      "link": "https://bsky.app/profile/quantamagazine.org/post/3n43nsrnjhc2t",
-      "source": "Bluesky Quanta Magazine",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vfktz6qe6vy7serr3wqutpzt/bafkreibfuxemsxxkcuvesrb6kcvr6sdpljkhirxtf6blbt7wwyvc5kyzyi",
-      "likes": "16",
-      "category": "인기",
-      "publishedAt": "2026-12-07T15:33:10.680Z",
-      "collectedAt": "2026-12-07T23:09:08.726Z",
-      "titleKo": "통계 역학은 우리가 우주의 끝에서 육체가 없는 두뇌가 될 수 있음을 암시합니다.",
-      "summaryKo": "그러한 결론을 피하는 것은 유용한 이론을 제공할 수 있습니다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n43nsrnjhc2t.webp"
     }
   ]
 }
