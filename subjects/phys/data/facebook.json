@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-13T00:11:40.653Z",
+  "updatedAt": "2026-12-14T00:13:44.930Z",
   "items": [
     {
-      "id": "fb-d25cfcf6c6b4",
+      "id": "fb-6138f345e4cf",
       "kind": "news",
       "lang": "en",
       "title": "A new imaging system captures hyperspectral images and processes them in real time.",
       "summary": "",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid0hwnasPVvXpBs4viMMKBdotTtetHr5nV7GqbNbEDFBhv12rTSR8UdnYJC26Gnkjf7l",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid02mKGmVQrYZWk8M7gwPWissiD8uEfUyabhtoF3RcsQVvVkH4Z1uJdbiskJCMQPyzMyl",
       "source": "Facebook Physics World",
       "category": "인기",
-      "publishedAt": "2026-12-12T00:11:05.851Z",
-      "thumb": "/social/fb/fb-d25cfcf6c6b4.jpg",
+      "publishedAt": "2026-12-12T00:13:11.629Z",
+      "thumb": "/social/fb/fb-6138f345e4cf.jpg",
       "refs": [],
-      "collectedAt": "2026-12-13T00:11:40.653Z",
+      "collectedAt": "2026-12-14T00:13:44.930Z",
       "titleKo": "새로운 이미징 시스템은 초분광 이미지를 캡처하여 실시간으로 처리합니다.",
       "summaryKo": "",
       "translator": "google"
@@ -577,40 +577,6 @@
       "collectedAt": "2026-11-16T06:20:31.244Z",
       "titleKo": "양자 컴퓨팅은 단순한 하드웨어 이야기가 아닙니다.",
       "summaryKo": "소프트웨어는 유용하고 신뢰할 수 있는 답변이 시작되는 곳입니다.",
-      "translator": "google"
-    },
-    {
-      "id": "fb-3f98a983d007",
-      "kind": "video",
-      "lang": "en",
-      "title": "Everyone has a different reason for joining our physics community.",
-      "summary": "Career growth?",
-      "link": "https://www.facebook.com/reel/1952408129068022/",
-      "source": "Facebook American Physical Society",
-      "category": "인기",
-      "publishedAt": "2026-11-13T19:58:28.473Z",
-      "thumb": "/social/fb/fb-3f98a983d007.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-14T08:59:00.343Z",
-      "titleKo": "우리 물리학 커뮤니티에 참여하는 이유는 모두 다릅니다.",
-      "summaryKo": "경력 성장?",
-      "translator": "google"
-    },
-    {
-      "id": "fb-cf1f3ee366fb",
-      "kind": "video",
-      "lang": "en",
-      "title": "SND@LHC prepares to push the neutrino frontier",
-      "summary": "",
-      "link": "https://www.facebook.com/reel/1887785472220684/",
-      "source": "Facebook CERN",
-      "category": "인기",
-      "publishedAt": "2026-11-13T09:58:39.924Z",
-      "thumb": "/social/fb/fb-cf1f3ee366fb.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-14T08:59:00.343Z",
-      "titleKo": "SND@LHC, 중성미자 개척을 준비하다",
-      "summaryKo": "",
       "translator": "google"
     }
   ]

@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-14T00:08:00.958Z",
+  "updatedAt": "2026-12-14T00:10:53.884Z",
   "items": [
+    {
+      "id": "b69a24d8508e",
+      "kind": "news",
+      "lang": "ko",
+      "title": "국세청, 수학강사 정승제와 청년 대상 ‘세금수업’ 개설",
+      "summary": "국세청은 영상 공개와 함께 청년들의 새로운 출발을 응원하는 댓글 이벤트도 진행한다",
+      "detail": "국세청은 영상 공개와 함께 청년들의 새로운 출발을 응원하는 댓글 이벤트도 진행한다. 또한 더 많은 학생이 콘텐츠를 접할 수 있도록 12월 11일부터 13일까지 열리는 ‘2027학년도 정시대학입학정보박람회’에서 영상을 상영하고 학교에서도 교육자료로…",
+      "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000802",
+      "source": "일간 NTN",
+      "image": "http://www.bing.com/th?id=ONUT.4FNpFxxiUo10bjvyb_3gxA&pid=News",
+      "category": "수업",
+      "publishedAt": "2026-12-08T05:44:00.000Z",
+      "collectedAt": "2026-12-14T00:10:53.884Z",
+      "thumb": "/thumbs/b69a24d8508e.jpg"
+    },
     {
       "id": "5d73f59c21e9",
       "kind": "news",
@@ -95,11 +110,11 @@
       "category": "학회·기관",
       "publishedAt": "2026-12-12T17:44:18.000Z",
       "collectedAt": "2026-12-14T00:08:00.958Z",
-      "titleKo": "컴팩트 부울 군을 위한 비너-피트 집합",
-      "summaryKo": "콤팩트 부울 그룹을 위한 위너-피트 집합 톰 샌더스…",
-      "translator": "mymemory",
+      "titleKo": "소형 부울 그룹을 위한 Wiener-Pitt 세트",
+      "summaryKo": "소형 부울 그룹을 위한 Wiener-Pitt 세트 Tom Sanders…",
+      "translator": "google",
       "detailKo": "컴팩트 부울 그룹을 위한 Wiener-Pitt 세트 Tom Sanders 2026년 12월 12일 17:44 작성자 Ohrysko, P Sanders, T Wojciechowski, M 마지막 업데이트…",
-      "thumb": null
+      "thumb": "/thumbs/62c03f41f16e.png"
     },
     {
       "id": "638b64ae10b9",
@@ -110,13 +125,13 @@
       "link": "https://www.youtube.com/shorts/u0D_tVrKh14",
       "source": "Olympiad Wallah",
       "image": "https://i2.ytimg.com/vi/u0D_tVrKh14/hqdefault.jpg",
-      "views": 122704,
+      "views": 122710,
       "category": "인기",
       "publishedAt": "2026-12-11T07:18:51.000Z",
       "collectedAt": "2026-12-14T00:08:00.958Z",
-      "titleKo": "인도의 은메달 영웅이 돌아왔습니다! 🇮🇳 | 산치트 파텔 #IJSO2026",
-      "summaryKo": "인도에게 자랑스러운 순간입니다!",
-      "translator": "mymemory",
+      "titleKo": "인도의 은메달 영웅이 돌아왔습니다! 🇮🇳 | 산칫 파텔 #IJSO2026",
+      "summaryKo": "인도에 대한 자부심의 순간!",
+      "translator": "google",
       "thumb": "/thumbs/638b64ae10b9.jpg"
     },
     {
@@ -131,9 +146,9 @@
       "category": "해외",
       "publishedAt": "2026-12-01T06:00:47.000Z",
       "collectedAt": "2026-12-14T00:08:00.958Z",
-      "titleKo": "피라미드 체인",
-      "summaryKo": "그리스의 수학자 키파리소스 스테파노스는..",
-      "translator": "mymemory",
+      "titleKo": "피라미드의 사슬",
+      "summaryKo": "그리스 수학자 키파리소스 스테파노스는 다음과 같은 사실을 발견했습니다",
+      "translator": "google",
       "detailKo": "그리스 수학자 Cyparissos Stephanos는 무한에 대한 아이디어를 사용하여 새로운 접근 방식을 발견했습니다... 피라미드 사슬 Ursula Whitcher...",
       "thumb": "/thumbs/16ce66cdde64.png"
     },
@@ -332,7 +347,7 @@
       "link": "https://www.youtube.com/shorts/FRxrnyYaNuc",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/FRxrnyYaNuc/hqdefault.jpg",
-      "views": 314422,
+      "views": 314333,
       "category": "인기",
       "publishedAt": "2026-12-11T14:39:45.000Z",
       "collectedAt": "2026-12-13T12:07:21.390Z",
@@ -370,7 +385,7 @@
       "link": "https://www.youtube.com/watch?v=3XYWWVHVm6o",
       "source": "수학GOAT🐐",
       "image": "https://i4.ytimg.com/vi/3XYWWVHVm6o/hqdefault.jpg",
-      "views": 1269286,
+      "views": 1269287,
       "category": "인기",
       "publishedAt": "2026-11-15T08:08:29.000Z",
       "collectedAt": "2026-12-13T12:07:21.390Z",
@@ -435,7 +450,7 @@
       "link": "https://www.youtube.com/watch?v=OURyWqHb5M4",
       "source": "Numberphile",
       "image": "https://i4.ytimg.com/vi/OURyWqHb5M4/hqdefault.jpg",
-      "views": 2490302,
+      "views": 2489341,
       "category": "인기",
       "publishedAt": "2026-12-08T13:36:28.000Z",
       "collectedAt": "2026-12-13T00:08:03.323Z",
@@ -454,7 +469,7 @@
       "link": "https://www.youtube.com/watch?v=ByR4bijbtWg",
       "source": "Dr. Trefor Bazett",
       "image": "https://i3.ytimg.com/vi/ByR4bijbtWg/hqdefault.jpg",
-      "views": 764920,
+      "views": 764921,
       "category": "인기",
       "publishedAt": "2026-11-24T16:30:40.000Z",
       "collectedAt": "2026-12-13T00:08:03.323Z",
@@ -473,7 +488,7 @@
       "link": "https://www.youtube.com/watch?v=PKVBn7PgqrI",
       "source": "수학하는 땅우",
       "image": "https://i1.ytimg.com/vi/PKVBn7PgqrI/hqdefault.jpg",
-      "views": 349115,
+      "views": 349117,
       "category": "인기",
       "publishedAt": "2026-11-17T09:34:55.000Z",
       "collectedAt": "2026-12-13T00:08:03.323Z",
@@ -654,7 +669,7 @@
       "link": "https://www.youtube.com/watch?v=K_uiDuNNWQc",
       "source": "Andy Math",
       "image": "https://i4.ytimg.com/vi/K_uiDuNNWQc/hqdefault.jpg",
-      "views": 84375,
+      "views": 84366,
       "category": "문제·증명",
       "publishedAt": "2026-11-19T22:43:35.000Z",
       "collectedAt": "2026-12-12T00:09:04.333Z",
@@ -706,7 +721,7 @@
       "link": "https://www.youtube.com/watch?v=P7P0f83aXIM",
       "source": "TabletClass Math",
       "image": "https://i1.ytimg.com/vi/P7P0f83aXIM/hqdefault.jpg",
-      "views": 257203,
+      "views": 257212,
       "category": "인기",
       "publishedAt": "2026-12-02T22:14:51.000Z",
       "collectedAt": "2026-12-11T12:11:29.821Z",
@@ -789,7 +804,7 @@
       "category": "연구",
       "publishedAt": "2026-12-11T03:35:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.269Z",
-      "thumb": "/thumbs/e3113fef06de.webp"
+      "thumb": "/thumbs/e3113fef06de.png"
     },
     {
       "id": "17d31ec2980e",
@@ -875,7 +890,7 @@
       "link": "https://www.youtube.com/watch?v=_kuGLIlUim4",
       "source": "Michael Penn",
       "image": "https://i4.ytimg.com/vi/_kuGLIlUim4/hqdefault.jpg",
-      "views": 270019,
+      "views": 269853,
       "category": "문제·증명",
       "publishedAt": "2026-12-10T16:00:30.000Z",
       "collectedAt": "2026-12-11T12:08:33.269Z",
@@ -955,7 +970,7 @@
       "link": "https://www.youtube.com/shorts/ViE5z-I_uFU",
       "source": "Math Scribbles",
       "image": "https://i3.ytimg.com/vi/ViE5z-I_uFU/hqdefault.jpg",
-      "views": 598917,
+      "views": 598929,
       "category": "인기",
       "publishedAt": "2026-12-04T19:19:48.000Z",
       "collectedAt": "2026-12-11T00:16:13.251Z",
@@ -1031,7 +1046,7 @@
       "category": "연구",
       "publishedAt": "2026-12-10T15:30:15.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
-      "thumb": "/thumbs/497798d8ca9e.jpg"
+      "thumb": "/thumbs/497798d8ca9e.png"
     },
     {
       "id": "1dc61f290acb",
@@ -1119,7 +1134,7 @@
       "link": "https://www.youtube.com/shorts/vYHr-stb68Q",
       "source": "Ray 수학",
       "image": "https://i3.ytimg.com/vi/vYHr-stb68Q/hqdefault.jpg",
-      "views": 150334,
+      "views": 150367,
       "category": "인기",
       "publishedAt": "2026-12-09T11:00:13.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -1189,7 +1204,7 @@
       "link": "https://www.youtube.com/shorts/g8PCG1ZZqKg",
       "source": "조조쌤수학 JoJo Math",
       "image": "https://i4.ytimg.com/vi/g8PCG1ZZqKg/hqdefault.jpg",
-      "views": 175642,
+      "views": 175643,
       "category": "문제·증명",
       "publishedAt": "2026-11-29T11:30:19.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -1246,7 +1261,7 @@
       "link": "https://www.youtube.com/watch?v=_YFGnQJxDKQ",
       "source": "달콤수학Dalcom",
       "image": "https://i4.ytimg.com/vi/_YFGnQJxDKQ/hqdefault.jpg",
-      "views": 95336,
+      "views": 95333,
       "category": "인기",
       "publishedAt": "2026-11-20T11:40:36.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -1322,7 +1337,7 @@
       "category": "AI·에듀테크",
       "publishedAt": "2026-12-09T20:41:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/77d0ebd51d7b.jpg"
+      "thumb": "/thumbs/77d0ebd51d7b.png"
     },
     {
       "id": "67d7e47fda9b",
@@ -1396,7 +1411,7 @@
       "category": "입시",
       "publishedAt": "2026-12-09T18:18:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/2b3802323d99.png"
+      "thumb": "/thumbs/2b3802323d99.jpg"
     },
     {
       "id": "efba76dd460d",
@@ -1500,7 +1515,7 @@
       "category": "수업",
       "publishedAt": "2026-12-09T14:59:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/56a597a0ab74.jpg"
+      "thumb": "/thumbs/56a597a0ab74.png"
     },
     {
       "id": "55e670b3b3fc",
@@ -1762,7 +1777,7 @@
       "link": "https://www.youtube.com/watch?v=225xAY1GU8w",
       "source": "The Math Sorcerer",
       "image": "https://i3.ytimg.com/vi/225xAY1GU8w/hqdefault.jpg",
-      "views": 284694,
+      "views": 284700,
       "category": "인기",
       "publishedAt": "2026-12-02T22:13:55.000Z",
       "collectedAt": "2026-12-10T00:10:03.663Z",
@@ -1782,7 +1797,7 @@
       "link": "https://www.youtube.com/watch?v=p6mVsQObBxs",
       "source": "MindYourDecisions",
       "image": "https://i1.ytimg.com/vi/p6mVsQObBxs/hqdefault.jpg",
-      "views": 239886,
+      "views": 239892,
       "category": "문제·증명",
       "publishedAt": "2026-12-02T21:31:56.000Z",
       "collectedAt": "2026-12-10T00:10:03.663Z",
@@ -2059,7 +2074,7 @@
       "link": "https://www.youtube.com/watch?v=weZzvVO6vWg",
       "source": "Andy Math",
       "image": "https://i4.ytimg.com/vi/weZzvVO6vWg/hqdefault.jpg",
-      "views": 85790,
+      "views": 85803,
       "category": "문제·증명",
       "publishedAt": "2026-11-26T17:15:58.000Z",
       "collectedAt": "2026-12-09T11:11:12.740Z",
@@ -2077,7 +2092,7 @@
       "link": "https://www.youtube.com/watch?v=E32_98a1M4k",
       "source": "수능 수학은 이동준",
       "image": "https://i2.ytimg.com/vi/E32_98a1M4k/hqdefault.jpg",
-      "views": 109824,
+      "views": 109823,
       "category": "인기",
       "publishedAt": "2026-11-25T14:58:00.000Z",
       "collectedAt": "2026-12-09T00:02:17.747Z",
@@ -2181,7 +2196,7 @@
       "link": "https://www.youtube.com/shorts/Jtf3Tkzy9PQ",
       "source": "MrGee Math",
       "image": "https://i3.ytimg.com/vi/Jtf3Tkzy9PQ/hqdefault.jpg",
-      "views": 1134889,
+      "views": 1134899,
       "category": "인기",
       "publishedAt": "2026-12-06T14:00:24.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -2199,7 +2214,7 @@
       "link": "https://www.youtube.com/shorts/jDa0PE8k-5o",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg",
-      "views": 283912,
+      "views": 283906,
       "category": "문제·증명",
       "publishedAt": "2026-11-30T21:30:49.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -2218,7 +2233,7 @@
       "link": "https://www.youtube.com/watch?v=pOSSpd8mb4Y",
       "source": "Stand-up Maths",
       "image": "https://i1.ytimg.com/vi/pOSSpd8mb4Y/hqdefault.jpg",
-      "views": 551757,
+      "views": 551745,
       "category": "인기",
       "publishedAt": "2026-11-25T20:48:22.000Z",
       "collectedAt": "2026-12-09T00:00:16.127Z",
@@ -2275,7 +2290,7 @@
       "summaryKo": "OpenAI가 지난 9월 자율주행을 발표했을 때…",
       "translator": "google",
       "detailKo": "OpenAI가 9월에 자율 인공 지능 에이전트가 수십 년 전의 교착 상태를 깨뜨렸다고 발표했을 때…",
-      "thumb": "/thumbs/3556a7f0d32f.png"
+      "thumb": "/thumbs/3556a7f0d32f.jpg"
     },
     {
       "id": "4c5c004b2bfa",
@@ -2367,7 +2382,7 @@
       "summaryKo": "속성(Ωπ)은 정확한 관계를 식별합니다",
       "translator": "google",
       "detailKo": "속성(Ωπ)은 운영자의 표준 스펙트럼과 상위 반프레드홀름 간의 차이 등 정확한 관계를 식별합니다.",
-      "thumb": "/thumbs/6654141a8382.png"
+      "thumb": "/thumbs/6654141a8382.jpg"
     },
     {
       "id": "ad8fa5ea0905",
@@ -2413,20 +2428,6 @@
       "publishedAt": "2026-12-07T18:21:00.000Z",
       "collectedAt": "2026-12-08T11:09:29.957Z",
       "thumb": "/thumbs/eeed0aa32742.png"
-    },
-    {
-      "id": "50c92f227c21",
-      "kind": "news",
-      "lang": "ko",
-      "title": "부산수학문화관, AI와 수학이 만나는 신규 전시체험물 운영",
-      "summary": "부산시교육청 창의융합교육원 분원인 부산수학문화관이 지난달부터 인공지능(AI)과 디지털 기술에 내재된…",
-      "detail": "부산시교육청 창의융합교육원 분원인 부산수학문화관이 지난달부터 인공지능(AI)과 디지털 기술에 내재된 수학 원리를 직접 경험할 수 있는 새로운 전시 체험물 2종을 설치해 운영을 시작했다.이번에 마련된 체험물은 AI 기반의 '데이터 먹고 자라는 AI'와…",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775641",
-      "source": "국제뉴스",
-      "category": "AI·에듀테크",
-      "publishedAt": "2026-12-07T18:05:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.957Z",
-      "thumb": "/thumbs/50c92f227c21.png"
     }
   ]
 }

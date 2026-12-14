@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-13T00:11:46.830Z",
+  "updatedAt": "2026-12-14T00:13:54.797Z",
   "items": [
+    {
+      "id": "fb-d49b84725c21",
+      "kind": "news",
+      "lang": "en",
+      "title": "The lab results are in!",
+      "summary": "",
+      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid0gcFPPCZEujNUUBhxUBWihHXUAXypJ4cReRRcw2tmvkavzfV18bVTh5u3Uf81cdAel",
+      "source": "Facebook American Chemical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-12T00:13:11.670Z",
+      "thumb": "/social/fb/fb-d49b84725c21.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-14T00:13:54.797Z",
+      "titleKo": "실험실 결과가 나왔습니다!",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-9e07e6b1ae2d",
       "kind": "video",
@@ -36,23 +53,6 @@
       "translator": "google"
     },
     {
-      "id": "fb-8915ae1f529c",
-      "kind": "news",
-      "lang": "en",
-      "title": "The first four days of Chem Advent included: The smell of chocolate",
-      "summary": "",
-      "link": "https://www.facebook.com/compoundchem/posts/pfbid02FgrGkjBV9czSWWarnHF2Nz5K19Fi8X94XJYdNk16QPhNgbxn6irHBVPWnngRXJLZl",
-      "source": "Facebook Compound Interest",
-      "category": "인기",
-      "publishedAt": "2026-12-09T12:14:25.388Z",
-      "thumb": "/social/fb/fb-8915ae1f529c.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-11T12:14:56.578Z",
-      "titleKo": "Chem Advent의 첫 4일에는 다음이 포함됩니다: 초콜릿 냄새",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
       "id": "fb-f7d20cc887d4",
       "kind": "news",
       "lang": "en",
@@ -67,6 +67,23 @@
       "collectedAt": "2026-12-09T11:15:00.962Z",
       "titleKo": "주의하세요, RSC 회원 여러분!",
       "summaryKo": "한 해가 저물어가면서 갱신의 기회가 다가옵니다.",
+      "translator": "google"
+    },
+    {
+      "id": "fb-7dad040f6f76",
+      "kind": "news",
+      "lang": "en",
+      "title": "The first four days of Chem Advent included: The smell of chocolate",
+      "summary": "",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid02FWhGTaukL6ZEC3bojXBbACHpePzuctvbddEfbRj7gK45LgJMdDUp9w9WHZJscRDTl",
+      "source": "Facebook Compound Interest",
+      "category": "인기",
+      "publishedAt": "2026-12-09T00:13:22.534Z",
+      "thumb": "/social/fb/fb-7dad040f6f76.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-14T00:13:54.797Z",
+      "titleKo": "Chem Advent의 첫 4일에는 다음이 포함됩니다: 초콜릿 냄새",
+      "summaryKo": "",
       "translator": "google"
     },
     {

@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-12T00:15:09.538Z",
+  "updatedAt": "2026-12-14T00:15:33.285Z",
   "items": [
+    {
+      "id": "fb-79aa87b266d1",
+      "kind": "news",
+      "lang": "en",
+      "title": "A gift from Wolfram: one free month of AI Access Pro.",
+      "summary": "More sophisticated models, more complex interactions…",
+      "link": "https://www.facebook.com/wolframresearch/posts/pfbid031Fs7DCYz3oCCgbUy9u9nb449aTTjT64SdUAHbbocTuebSxG9LSwiHRSjYvZMfK4Ll",
+      "source": "Facebook Wolfram Research",
+      "category": "인기",
+      "publishedAt": "2026-12-12T00:15:11.991Z",
+      "thumb": "/social/fb/fb-79aa87b266d1.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-14T00:15:33.285Z",
+      "titleKo": "Wolfram의 선물: AI Access Pro 1개월 무료 이용.",
+      "summaryKo": "더욱 정교한 모델, 더욱 복잡한 상호작용…",
+      "translator": "google"
+    },
     {
       "id": "fb-b36e1cb3c25c",
       "kind": "news",

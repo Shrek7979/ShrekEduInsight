@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-14T00:08:00.930Z",
+  "updatedAt": "2026-12-14T00:10:53.847Z",
   "items": [
+    {
+      "id": "e6b19ee69b9a",
+      "kind": "video",
+      "lang": "en",
+      "title": "This AI Company Has No Shame",
+      "summary": "Is AI Slop going to destroy kurzgesagt?",
+      "detail": "Is AI Slop going to destroy kurzgesagt? Research, factchecking, human effort, creativity, love and time we continuously put into these…",
+      "link": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+      "source": "Kurzgesagt",
+      "image": "https://i4.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
+      "views": 10027728,
+      "category": "인기",
+      "publishedAt": "2026-12-03T15:00:01.000Z",
+      "collectedAt": "2026-12-14T00:10:53.847Z",
+      "titleKo": "이 AI 회사는 부끄러움이 없습니다",
+      "summaryKo": "AI Slop이 kurzgesagt를 파괴할 예정인가요?",
+      "translator": "google",
+      "detailKo": "AI Slop이 kurzgesagt를 파괴할 예정인가요? 연구, 사실 확인, 인간의 노력, 창의성, 사랑과 시간을 지속적으로 투자합니다…",
+      "thumb": "/thumbs/e6b19ee69b9a.jpg"
+    },
     {
       "id": "bsky-3n4lkghqqqq2z",
       "kind": "news",
@@ -1000,7 +1020,7 @@
       "summaryKo": "큰 오리발과 꼬리는 지방이 많은 동물을 돕습니다…",
       "translator": "google",
       "detailKo": "큰 오리발과 꼬리는 지방이 많은 동물이 시원함을 유지하는 데 도움이 됩니다.",
-      "thumb": "/thumbs/1092c8ff6092.jpg"
+      "thumb": "/thumbs/1092c8ff6092.png"
     },
     {
       "id": "881b6a37f78f",
@@ -1018,7 +1038,7 @@
       "summaryKo": "미세플라스틱이 야생동물에 어떻게 축적되는지 이해…",
       "translator": "google",
       "detailKo": "야생동물에 미세플라스틱이 어떻게 축적되는지 이해하는 것은 그러한 오염물질이 생태계와 지구에 어떤 영향을 미치는지 평가하는 데 중요합니다.",
-      "thumb": "/thumbs/881b6a37f78f.jpg"
+      "thumb": "/thumbs/881b6a37f78f.png"
     },
     {
       "id": "b04f0eed3eb8",
@@ -1249,7 +1269,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.jpg"
+      "thumb": "/thumbs/2a44989547b3.png"
     },
     {
       "id": "3ea233ff8a1a",
@@ -1588,7 +1608,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.jpg"
+      "thumb": "/thumbs/844b22fa07a6.png"
     },
     {
       "id": "fe1d4c2504e0",
@@ -1606,7 +1626,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.jpg"
+      "thumb": "/thumbs/fe1d4c2504e0.png"
     },
     {
       "id": "2b3f7c9f518b",
@@ -1624,7 +1644,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.jpg"
+      "thumb": "/thumbs/2b3f7c9f518b.png"
     },
     {
       "id": "f272e1ca6d27",
@@ -1765,7 +1785,7 @@
       "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
       "summaryKo": "피터 뭄비",
       "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.webp"
+      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
     },
     {
       "id": "bsky-3n4clhvdxd22b",
@@ -1847,7 +1867,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T08:01:15.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3e8ee79583ad.jpg"
+      "thumb": "/thumbs/3e8ee79583ad.png"
     },
     {
       "id": "d214a860efd7",
@@ -1875,7 +1895,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T07:26:13.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4dfc2af72364.jpg"
+      "thumb": "/thumbs/4dfc2af72364.png"
     },
     {
       "id": "65effdee9c4d",
@@ -2408,21 +2428,6 @@
       "publishedAt": "2026-12-09T07:37:00.000Z",
       "collectedAt": "2026-12-10T00:10:03.538Z",
       "thumb": "/thumbs/29a4f1c9553e.jpg"
-    },
-    {
-      "id": "73e2f132ab84",
-      "kind": "news",
-      "lang": "ko",
-      "title": "몸속 장기 잇는 보이지 않는 신호망, 호르몬의 작동 원리",
-      "summary": "호르몬은 내분비기관이나 특정 세포에서 만들어져 혈액을 타고 이동하며 성장·대사·생식·혈당·수분 균형…",
-      "detail": "호르몬은 내분비기관이나 특정 세포에서 만들어져 혈액을 타고 이동하며 성장·대사·생식·혈당·수분 균형 등 다양한 생리 기능을 조절한다. 신경계가 빠르고 정밀한 신호를 전달한다면 내분비계는 비교적 느리지만 넓고 오래가는 화학 신호로 여러 기관의 움직임을…",
-      "link": "https://news.jkn.co.kr/post/1154405",
-      "source": "재경일보",
-      "image": "http://www.bing.com/th?id=ONUT.gCVPpTTFJmU6bodCKbd7nw&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-09T07:31:00.000Z",
-      "collectedAt": "2026-12-10T00:10:03.538Z",
-      "thumb": "/thumbs/73e2f132ab84.jpg"
     }
   ]
 }
