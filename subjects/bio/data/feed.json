@@ -1,6 +1,133 @@
 {
-  "updatedAt": "2026-12-13T12:09:11.616Z",
+  "updatedAt": "2026-12-14T00:08:00.930Z",
   "items": [
+    {
+      "id": "bsky-3n4lkghqqqq2z",
+      "kind": "news",
+      "lang": "en",
+      "title": "Add reading this story to the Avengers: Doomsday preparation list.",
+      "summary": "Learn about the science of the superpower inhibitor…",
+      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n4lkghqqqq2z",
+      "source": "Bluesky Science News",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreieetq7bdhkf6cep3aqigtgpqoftpkyea5yj6nta5beo5vzxfzlq4m",
+      "likes": "1",
+      "category": "인기",
+      "publishedAt": "2026-12-13T23:15:11.448Z",
+      "collectedAt": "2026-12-14T00:08:00.930Z",
+      "titleKo": "이 이야기 읽기를 어벤져스: 최후 심판의 날 준비 목록에 추가하세요.",
+      "summaryKo": "초강력 억제제의 과학에 대해 알아보세요…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4lkghqqqq2z.webp"
+    },
+    {
+      "id": "bsky-3n4l5u6vv4n2a",
+      "kind": "news",
+      "lang": "en",
+      "title": "Sugar = big brain activity.",
+      "summary": "A craving for sweets may have helped set the stage for…",
+      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n4l5u6vv4n2a",
+      "source": "Bluesky Science News",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreiev55uzfbzhq5ed5horzxjprygbghwgrwm4crgyfyprsdubzyv7oe",
+      "likes": "4",
+      "category": "인기",
+      "publishedAt": "2026-12-13T19:30:13.361Z",
+      "collectedAt": "2026-12-14T00:08:00.930Z",
+      "titleKo": "설탕 = 큰 두뇌 활동.",
+      "summaryKo": "과자에 대한 갈망이…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4l5u6vv4n2a.webp"
+    },
+    {
+      "id": "bsky-3n4knwksp7j2z",
+      "kind": "news",
+      "lang": "en",
+      "title": "Get your head in the game, or in this story about the physics behind the familiar basketball squeak on the courts.",
+      "summary": "Here’s why sneakers squeak on the basketball court",
+      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n4knwksp7j2z",
+      "source": "Bluesky Science News",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreic2vgg5r7uuu4poaqnwtat26rmir6amk36q3rn6cfjcqszuhctvdq",
+      "likes": "2",
+      "category": "인기",
+      "publishedAt": "2026-12-13T14:45:12.844Z",
+      "collectedAt": "2026-12-14T00:08:00.930Z",
+      "titleKo": "게임에 집중하거나 코트에서 익숙한 농구 소리 뒤에 숨은 물리학에 대한 이야기를 들어보세요.",
+      "summaryKo": "농구장에서 운동화가 삐걱거리는 이유",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4knwksp7j2z.webp"
+    },
+    {
+      "id": "bsky-3n4kmay37li2e",
+      "kind": "news",
+      "lang": "en",
+      "title": "This important study investigates how the size of an LLM may influence its ability to model the human neural response to language recorded…",
+      "summary": "by ECoG",
+      "link": "https://bsky.app/profile/elife.bsky.social/post/3n4kmay37li2e",
+      "source": "Bluesky eLife",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreihbhi7l6e7tsi3lyvpx2uvesnphjm7urtojai2klkbx5xjthnglm4",
+      "likes": "6",
+      "category": "인기",
+      "publishedAt": "2026-12-13T14:15:15.745Z",
+      "collectedAt": "2026-12-14T00:08:00.930Z",
+      "titleKo": "이 중요한 연구는 LLM의 크기가 기록된 언어에 대한 인간의 신경 반응을 모델링하는 능력에 어떻게 영향을 미칠 수 있는지 조사합니다.",
+      "summaryKo": "작성자: ECoG",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4kmay37li2e.webp"
+    },
+    {
+      "id": "f0f21d7c1f1a",
+      "kind": "news",
+      "lang": "ko",
+      "title": "조희대 탄핵소추 후폭풍…한동훈 의원, 대구과학고 시국선언 조사 비판",
+      "summary": "한동훈 무소속 의원이 조희대 대법원장 탄핵소추안 가결을 두고 연일 비판의 목소리를 내고 있다",
+      "detail": "한동훈 무소속 의원이 조희대 대법원장 탄핵소추안 가결을 두고 연일 비판의 목소리를 내고 있다. 탄핵 추진의 정당성뿐만 아니라 사법부 독립과 헌법재판의 공정성 문제를 제기하는 데 이어 대구·경북에서 벌어진 학생 시국선언과 교육 당국의 조사 논란에도…",
+      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094101",
+      "source": "경북일보",
+      "image": "http://www.bing.com/th?id=ONUT.17OiHyZytKw7DHl3l_Dpuw&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-13T09:50:00.000Z",
+      "collectedAt": "2026-12-14T00:08:00.930Z",
+      "thumb": "/thumbs/f0f21d7c1f1a.jpg"
+    },
+    {
+      "id": "f02e3a1f13da",
+      "kind": "video",
+      "lang": "en",
+      "title": "True Facts: The Incredible Sandhill Crane Migration",
+      "summary": "This is a pro-bono fundraiser for the Crane Trust!",
+      "detail": "This is a pro-bono fundraiser for the Crane Trust! True Facts gives back.",
+      "link": "https://www.youtube.com/watch?v=Hg_8W3dXIkQ",
+      "source": "Ze Frank",
+      "image": "https://i1.ytimg.com/vi/Hg_8W3dXIkQ/hqdefault.jpg",
+      "views": 668965,
+      "category": "인기",
+      "publishedAt": "2026-12-02T16:30:33.000Z",
+      "collectedAt": "2026-12-14T00:08:00.930Z",
+      "titleKo": "진실: 놀라운 Sandhill 크레인 마이그레이션",
+      "summaryKo": "이것은 Crane Trust를 위한 무료 모금 행사입니다!",
+      "translator": "google",
+      "detailKo": "이것은 Crane Trust를 위한 무료 모금 행사입니다! True Facts는 돌려드립니다.",
+      "thumb": "/thumbs/f02e3a1f13da.jpg"
+    },
+    {
+      "id": "02ed7f85d4b9",
+      "kind": "video",
+      "lang": "en",
+      "title": "Why Green Mammals Don’t Exist",
+      "summary": "All over the animal kingdom, animals have evolved to…",
+      "detail": "All over the animal kingdom, animals have evolved to blend into the green places where they live. But there’s one pretty obvious exception:…",
+      "link": "https://www.youtube.com/watch?v=rXba_rlNCjo",
+      "source": "MinuteEarth",
+      "image": "https://i3.ytimg.com/vi/rXba_rlNCjo/hqdefault.jpg",
+      "views": 1718969,
+      "category": "인기",
+      "publishedAt": "2026-11-30T19:14:05.000Z",
+      "collectedAt": "2026-12-14T00:08:00.930Z",
+      "titleKo": "녹색 포유류가 존재하지 않는 이유",
+      "summaryKo": "동물의 왕국 전체에서 동물은 다음과 같이 진화했습니다",
+      "translator": "google",
+      "detailKo": "동물계 전체에서 동물은 자신이 사는 녹지와 조화를 이루도록 진화했습니다. 하지만 아주 명백한 예외가 하나 있습니다.",
+      "thumb": "/thumbs/02ed7f85d4b9.jpg"
+    },
     {
       "id": "67e8e2b11532",
       "kind": "news",
@@ -873,7 +1000,7 @@
       "summaryKo": "큰 오리발과 꼬리는 지방이 많은 동물을 돕습니다…",
       "translator": "google",
       "detailKo": "큰 오리발과 꼬리는 지방이 많은 동물이 시원함을 유지하는 데 도움이 됩니다.",
-      "thumb": "/thumbs/1092c8ff6092.png"
+      "thumb": "/thumbs/1092c8ff6092.jpg"
     },
     {
       "id": "881b6a37f78f",
@@ -891,7 +1018,7 @@
       "summaryKo": "미세플라스틱이 야생동물에 어떻게 축적되는지 이해…",
       "translator": "google",
       "detailKo": "야생동물에 미세플라스틱이 어떻게 축적되는지 이해하는 것은 그러한 오염물질이 생태계와 지구에 어떤 영향을 미치는지 평가하는 데 중요합니다.",
-      "thumb": "/thumbs/881b6a37f78f.png"
+      "thumb": "/thumbs/881b6a37f78f.jpg"
     },
     {
       "id": "b04f0eed3eb8",
@@ -1122,7 +1249,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.png"
+      "thumb": "/thumbs/2a44989547b3.jpg"
     },
     {
       "id": "3ea233ff8a1a",
@@ -1461,7 +1588,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.png"
+      "thumb": "/thumbs/844b22fa07a6.jpg"
     },
     {
       "id": "fe1d4c2504e0",
@@ -1479,7 +1606,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.png"
+      "thumb": "/thumbs/fe1d4c2504e0.jpg"
     },
     {
       "id": "2b3f7c9f518b",
@@ -1497,7 +1624,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.png"
+      "thumb": "/thumbs/2b3f7c9f518b.jpg"
     },
     {
       "id": "f272e1ca6d27",
@@ -1638,7 +1765,7 @@
       "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
       "summaryKo": "피터 뭄비",
       "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
+      "thumb": "/thumbs/bsky-3n4clml46v22b.webp"
     },
     {
       "id": "bsky-3n4clhvdxd22b",
@@ -1720,7 +1847,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T08:01:15.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/3e8ee79583ad.png"
+      "thumb": "/thumbs/3e8ee79583ad.jpg"
     },
     {
       "id": "d214a860efd7",
@@ -1748,7 +1875,7 @@
       "category": "입시",
       "publishedAt": "2026-12-10T07:26:13.000Z",
       "collectedAt": "2026-12-10T12:10:37.868Z",
-      "thumb": "/thumbs/4dfc2af72364.png"
+      "thumb": "/thumbs/4dfc2af72364.jpg"
     },
     {
       "id": "65effdee9c4d",
@@ -2296,128 +2423,6 @@
       "publishedAt": "2026-12-09T07:31:00.000Z",
       "collectedAt": "2026-12-10T00:10:03.538Z",
       "thumb": "/thumbs/73e2f132ab84.jpg"
-    },
-    {
-      "id": "14c32717400b",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국립한밭대 화학생명공학과, '2026 한국수소및신에너지학회 추계학술대회' 우수 학술 발표상 다수 수상",
-      "summary": "국립한밭대(총장직무대리 박준식) 화학생명공학과 대학원생들이 지난 11월 25일부터 27일까지 열린…",
-      "detail": "국립한밭대(총장직무대리 박준식) 화학생명공학과 대학원생들이 지난 11월 25일부터 27일까지 열린 '2026 한국수소및신에너지학회 추계학술대회'에서 우수 학술 발표상을 다수 수상했다고 밝혔다.이번 학술대회는 '수소가 여는 탄소중립의 미래-수소!…",
-      "link": "https://www.veritas-a.com/news/articleView.html?idxno=642024",
-      "source": "베리타스알파",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-09T05:56:00.000Z",
-      "collectedAt": "2026-12-10T00:10:03.538Z",
-      "thumb": "/thumbs/14c32717400b.jpg"
-    },
-    {
-      "id": "de1ec21692f1",
-      "kind": "news",
-      "lang": "en",
-      "title": "Ancient DNA traces the origins of European dog breeds",
-      "summary": "An ancient-DNA study of dog remains in Europe from the…",
-      "detail": "An ancient-DNA study of dog remains in Europe from the past 4,000 years begins to identify the dog populations that were genetic precursors…",
-      "link": "https://www.nature.com/articles/d41586-026-03619-6",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "collectedAt": "2026-12-10T00:10:03.538Z",
-      "titleKo": "고대 DNA는 유럽 개 품종의 기원을 추적합니다",
-      "summaryKo": "개에 대한 고대 DNA 연구가 유럽에 남아 있습니다",
-      "translator": "google",
-      "detailKo": "지난 4,000년 동안 유럽에 남아 있는 개 유적에 대한 고대 DNA 연구를 통해 유전적 조상이었던 개 개체군이 밝혀지기 시작했습니다.",
-      "thumb": "/thumbs/de1ec21692f1.png"
-    },
-    {
-      "id": "d8bf096665e3",
-      "kind": "news",
-      "lang": "en",
-      "title": "Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA",
-      "summary": "A newfound enzyme snips open the mitochondrial genome…",
-      "detail": "A newfound enzyme snips open the mitochondrial genome in fruit-fly sperm, paving the way for dominance of maternal DNA.",
-      "link": "https://www.nature.com/articles/d41586-026-04004-z",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "collectedAt": "2026-12-10T00:10:03.538Z",
-      "titleKo": "정자 '가위'는 미토콘드리아에 아빠의 DNA가 없는 이유를 설명하는 데 도움이 됩니다",
-      "summaryKo": "새로 발견된 효소가 미토콘드리아 게놈을 엽니다…",
-      "translator": "google",
-      "detailKo": "새로 발견된 효소가 초파리 정자에서 미토콘드리아 게놈을 열어 모체 DNA가 우세할 수 있는 길을 열었습니다.",
-      "thumb": "/thumbs/d8bf096665e3.png"
-    },
-    {
-      "id": "e60dc111c99c",
-      "kind": "news",
-      "lang": "en",
-      "title": "Lineages leading to European dog breeds diverged by the high Middle Ages",
-      "summary": "A palaeogenomic analysis of 51 ancient dog genomes…",
-      "detail": "A palaeogenomic analysis of 51 ancient dog genomes uncovers the genetic history leading to modern dog breeds in Europe, and reveals that…",
-      "link": "https://www.nature.com/articles/s41586-026-11383-w",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "collectedAt": "2026-12-10T00:10:03.538Z",
-      "titleKo": "유럽의 개 품종으로 이어지는 혈통은 중세 시대로 인해 갈라졌습니다",
-      "summaryKo": "51개의 고대 개 게놈에 대한 고생물학 분석…",
-      "translator": "google",
-      "detailKo": "51개의 고대 개 게놈에 대한 고생물학 분석을 통해 유럽의 현대 개 품종으로 이어지는 유전적 역사를 밝히고 다음과 같은 사실을 밝혀냈습니다.",
-      "thumb": "/thumbs/e60dc111c99c.png"
-    },
-    {
-      "id": "3007af2f5fa1",
-      "kind": "news",
-      "lang": "ko",
-      "title": "강원도 교사 3명, 2026년 올해의 과학교사상 수상",
-      "summary": "강원특별자치도교육청은 12월 1일, 과학기술정보통신부가 주최하고 한국과학창의재단이 주관하는…",
-      "detail": "강원특별자치도교육청은 12월 1일, 과학기술정보통신부가 주최하고 한국과학창의재단이 주관하는 ‘2026년 올해의 과학교사상’에 도내 초·중등 과학교사 3명이 선정됐다고 밝혔다. 비두초 박가람 교사는 환경 문제 탐구와 AI 기반 과학수업 연구로,…",
-      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2406205",
-      "source": "webeconomy",
-      "image": "http://www.bing.com/th?id=ONUT.Zl8PsrsIUdpSkrS1EsV9dg&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-07T12:35:00.000Z",
-      "collectedAt": "2026-12-10T00:10:03.538Z",
-      "thumb": "/thumbs/3007af2f5fa1.jpg"
-    },
-    {
-      "id": "3da040dc413a",
-      "kind": "news",
-      "lang": "en",
-      "title": "People may have sailed the seas with wallabies in tow 42,000 years ago",
-      "summary": "Bones discovered on a remote Indonesian island suggest…",
-      "detail": "Bones discovered on a remote Indonesian island suggest that the kangaroo-like creatures were among the first animals deliberately…",
-      "link": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea",
-      "source": "Science News",
-      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120326_JB_wallabies_main.jpg?w=800",
-      "category": "해외",
-      "publishedAt": "2026-12-03T19:00:00.000Z",
-      "collectedAt": "2026-12-10T00:10:03.538Z",
-      "titleKo": "사람들은 42,000년 전에 왈라비를 끌고 바다를 항해했을지도 모릅니다",
-      "summaryKo": "인도네시아 외딴 섬에서 발견된 뼈는…",
-      "translator": "google",
-      "detailKo": "인도네시아의 외딴 섬에서 발견된 뼈는 캥거루와 비슷한 생물이 의도적으로 최초의 동물 중 하나였음을 시사합니다.",
-      "thumb": "/thumbs/3da040dc413a.jpg"
-    },
-    {
-      "id": "e6b19ee69b9a",
-      "kind": "video",
-      "lang": "en",
-      "title": "This AI Company Has No Shame",
-      "summary": "Is AI Slop going to destroy kurzgesagt?",
-      "detail": "Is AI Slop going to destroy kurzgesagt? Research, factchecking, human effort, creativity, love and time we continuously put into these…",
-      "link": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
-      "source": "Kurzgesagt",
-      "image": "https://i4.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
-      "views": 8504466,
-      "category": "인기",
-      "publishedAt": "2026-12-03T15:00:01.000Z",
-      "collectedAt": "2026-12-10T00:10:03.538Z",
-      "titleKo": "이 AI 회사는 부끄러움이 없습니다",
-      "summaryKo": "AI Slop이 kurzgesagt를 파괴할 예정인가요?",
-      "translator": "google",
-      "detailKo": "AI Slop이 kurzgesagt를 파괴할 예정인가요? 연구, 사실 확인, 인간의 노력, 창의성, 사랑과 시간을 지속적으로 투자합니다…",
-      "thumb": "/thumbs/e6b19ee69b9a.jpg"
     }
   ]
 }

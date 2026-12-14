@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-13T12:09:11.632Z",
+  "updatedAt": "2026-12-14T00:08:00.930Z",
   "items": [
+    {
+      "id": "bsky-3n4l76z5qb22a",
+      "kind": "news",
+      "lang": "en",
+      "title": "Many tumors show up on PET scans with the help of a tracer that targets cells doing heaps of sugar breakdown, or glycolysis.",
+      "summary": "But some cancers don’t depend on high levels of…",
+      "link": "https://bsky.app/profile/cenmag.bsky.social/post/3n4l76z5qb22a",
+      "source": "Bluesky C&EN",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u4u4yeik2uube2g6ov7wr35p/bafkreiauckwtuobow4mdeazmlvdimde66oywzyj3twfhex7tk6xnmilqre",
+      "likes": "19",
+      "category": "인기",
+      "publishedAt": "2026-12-13T19:54:10.893Z",
+      "collectedAt": "2026-12-14T00:08:00.930Z",
+      "titleKo": "많은 종양은 설탕 분해 또는 해당작용을 하는 세포를 표적으로 삼는 추적자의 도움으로 PET 스캔에 나타납니다.",
+      "summaryKo": "하지만 일부 암은 높은 수치에 의존하지 않습니다",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4l76z5qb22a.webp"
+    },
+    {
+      "id": "5f8a7167fdcb",
+      "kind": "news",
+      "lang": "ko",
+      "title": "‘최연소’ 한국 13살 과학올림피아드 세계 1위…“AI에 답 안 물어, 그 대신”",
+      "summary": "전 세계 39개국 과학 영재 200여명이 참가한 국제중등과학올림피아드에서 종합 1위를 차지한 학성중…",
+      "detail": "전 세계 39개국 과학 영재 200여명이 참가한 국제중등과학올림피아드에서 종합 1위를 차지한 학성중 1학년 김주하(13)군은 공부할 때 인공지능(AI)을 어떻게 활용할까. 김군은 직접적으로 문제의 답을 묻기보다 “주로 내 생각의 방향이 어떤지, 혹시…",
+      "link": "https://www.hani.co.kr/arti/society/schooling/1291775.html",
+      "source": "한겨레",
+      "image": "http://www.bing.com/th?id=ONUT._iLUkcULVUtkQv1Njad3fA&pid=News",
+      "category": "대회·행사",
+      "publishedAt": "2026-12-13T14:18:00.000Z",
+      "collectedAt": "2026-12-14T00:08:00.930Z",
+      "thumb": "/thumbs/5f8a7167fdcb.jpg"
+    },
+    {
+      "id": "f0f21d7c1f1a",
+      "kind": "news",
+      "lang": "ko",
+      "title": "조희대 탄핵소추 후폭풍…한동훈 의원, 대구과학고 시국선언 조사 비판",
+      "summary": "한동훈 무소속 의원이 조희대 대법원장 탄핵소추안 가결을 두고 연일 비판의 목소리를 내고 있다",
+      "detail": "한동훈 무소속 의원이 조희대 대법원장 탄핵소추안 가결을 두고 연일 비판의 목소리를 내고 있다. 탄핵 추진의 정당성뿐만 아니라 사법부 독립과 헌법재판의 공정성 문제를 제기하는 데 이어 대구·경북에서 벌어진 학생 시국선언과 교육 당국의 조사 논란에도…",
+      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094101",
+      "source": "경북일보",
+      "image": "http://www.bing.com/th?id=ONUT.17OiHyZytKw7DHl3l_Dpuw&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-13T09:50:00.000Z",
+      "collectedAt": "2026-12-14T00:08:00.930Z",
+      "thumb": "/thumbs/f0f21d7c1f1a.jpg"
+    },
     {
       "id": "5f8587252c76",
       "kind": "news",
@@ -12,12 +60,26 @@
       "source": "C&EN",
       "category": "해외",
       "publishedAt": "2026-12-11T23:00:02.000Z",
-      "collectedAt": "2026-12-13T12:09:11.632Z",
+      "collectedAt": "2026-12-14T00:08:00.930Z",
       "titleKo": "'생화학' 차기 편집장 임명",
       "summaryKo": "스콰이어 J",
       "translator": "google",
       "detailKo": "펜실베니아 대학의 스콰이어 J. 부커(Squire J. Booker) 교수가 1월 1일부터 저널을 이끌게 됩니다.",
       "thumb": "/thumbs/5f8587252c76.webp"
+    },
+    {
+      "id": "be47726fccce",
+      "kind": "news",
+      "lang": "ko",
+      "title": "UNIST '24시간 자율실험실' 개소···신약·신소재 후보 찾는다",
+      "summary": "인공지능(AI)과 로봇으로 24시간 연속 실험이 가능한 '24시간 자율실험실'이 문을…",
+      "detail": "인공지능(AI)과 로봇으로 24시간 연속 실험이 가능한 '24시간 자율실험실'이 문을 열었다.울산과학기술원(UNIST·총장 박종래)은 9일 '오토노머스 랩(AUTONOMOUS LAB·자율실험실)' 개소식을 열었다고 이날 밝혔다.바이오·화학…",
+      "link": "http://www.hellodd.com/news/articleView.html?idxno=114171",
+      "source": "헬로디디",
+      "category": "소재·에너지",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "collectedAt": "2026-12-14T00:08:00.930Z",
+      "thumb": "/thumbs/be47726fccce.png"
     },
     {
       "id": "487218d720fa",
@@ -1938,7 +2000,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T09:00:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/2995c6800dd0.png"
+      "thumb": "/thumbs/2995c6800dd0.jpg"
     },
     {
       "id": "fc5ef8900196",
@@ -2118,7 +2180,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-09T01:06:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/8e79800ca113.png"
+      "thumb": "/thumbs/8e79800ca113.jpg"
     },
     {
       "id": "02739ee6b7ac",
@@ -2370,70 +2432,6 @@
       "publishedAt": "2026-12-08T15:30:00.000Z",
       "collectedAt": "2026-12-09T00:00:16.103Z",
       "thumb": "/thumbs/91ba5beda8d1.jpg"
-    },
-    {
-      "id": "bsky-3n465isyjt22x",
-      "kind": "news",
-      "lang": "en",
-      "title": "There are two prize puzzles on this page: the cryptic elements crossword and the quick crossword.",
-      "summary": "Try the December puzzles by 13 December 2026 for a…",
-      "link": "https://bsky.app/profile/chemistryworld.com/post/3n465isyjt22x",
-      "source": "Bluesky Chemistry World",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6v2nwmzy4dozxcftobscktc3/bafkreibxtfcv5u5hr6bzofc4qswlo2agkzpspg7h4i2aaztix5xspgwgo4",
-      "likes": "1",
-      "category": "인기",
-      "publishedAt": "2026-12-08T15:19:15.893Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "titleKo": "이 페이지에는 비밀 요소 크로스워드와 빠른 크로스워드라는 두 가지 상품 퍼즐이 있습니다.",
-      "summaryKo": "2026년 12월 13일까지 12월 퍼즐을 풀어보세요…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n465isyjt22x.webp"
-    },
-    {
-      "id": "277671557d5e",
-      "kind": "news",
-      "lang": "ko",
-      "title": "DGIST, 구리 이온 전자 하나로 ‘물에 강한 재사용 촉매’ 개발",
-      "summary": "구리 이온에 전자 하나를 더하는 방식으로 물에 약한 촉매 소재의 구조적 한계를 극복할 수 있는 길이…",
-      "detail": "구리 이온에 전자 하나를 더하는 방식으로 물에 약한 촉매 소재의 구조적 한계를 극복할 수 있는 길이 열렸다.DGIST(총장 이건우) 화학물리학과 정낙천 교수 연구팀은 금속유기구조체(MOF) 내부의 구리 이온 상태를 조절해 수분에 대한 안정성과 촉매…",
-      "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850363.html",
-      "source": "뉴데일리 대구·경북",
-      "category": "소재·에너지",
-      "publishedAt": "2026-12-08T14:00:00.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "thumb": "/thumbs/277671557d5e.jpg"
-    },
-    {
-      "id": "bsky-3n45s46grac2p",
-      "kind": "news",
-      "lang": "en",
-      "title": "If you’re tuning into the chemistry Nobel prize lecture and are confused over any of the underlying science, Chemistry World science…",
-      "summary": "correspondent Jamie Durrani dives into the work in our…",
-      "link": "https://bsky.app/profile/chemistryworld.com/post/3n45s46grac2p",
-      "source": "Bluesky Chemistry World",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6v2nwmzy4dozxcftobscktc3/bafkreiak6ptijpcru7b3vreuxxbykcxb5nht36e2oln4gkurbqhvmnggeu",
-      "category": "인기",
-      "publishedAt": "2026-12-08T11:55:20.525Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "titleKo": "노벨상 화학 강의를 듣다가 기초 과학이 무엇인지 헷갈린다면, 화학 세계 과학…",
-      "summaryKo": "Jamie Durrani 특파원이 우리의 작업에 대해 자세히 설명합니다",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n45s46grac2p.webp"
-    },
-    {
-      "id": "647ceb165586",
-      "kind": "news",
-      "lang": "ko",
-      "title": "전기 끊겼다 이어지기에도 성능 그대로 '수소생산용 촉매' 개발",
-      "summary": "포스텍 (POSTECH)은 신소재공학과·친환경소재학과·배터리공학과 김용태 교수 연구팀이…",
-      "detail": "포스텍 (POSTECH)은 신소재공학과·친환경소재학과·배터리공학과 김용태 교수 연구팀이 재생에너지처럼 전기가 끊겼다 이어지기를 반복해도 성능이 떨어지지 않는 수소 생산용 촉매를 개발했다고 9일 밝혔다.",
-      "link": "https://www.yna.co.kr/view/AKR20261209031200053",
-      "source": "연합뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.jvZqMhhChhfOMPcu1LqVuw&pid=News",
-      "category": "소재·에너지",
-      "publishedAt": "2026-12-08T10:53:00.000Z",
-      "collectedAt": "2026-12-09T00:00:16.103Z",
-      "thumb": "/thumbs/647ceb165586.jpg"
     }
   ]
 }
