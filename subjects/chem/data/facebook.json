@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-15T12:14:20.389Z",
+  "updatedAt": "2026-12-15T23:24:19.941Z",
   "items": [
     {
-      "id": "fb-a8f56277f3f2",
+      "id": "fb-b79645882c5e",
       "kind": "news",
       "lang": "en",
       "title": "Catch up on days 5–8 of Chem Advent: Cooling candy canes",
       "summary": "",
-      "link": "https://www.facebook.com/compoundchem/posts/pfbid0P1F5YTYFahvDEaD6mxatwJKKoAKWhxHW9GoJP7Hau5uywihvUC1LcYngkff5KXFKl",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid02Srgnj8U5SAGFCNBrfgZ2KYaStZXVBoxWm8j5CvtFyznDkcTFx4esFY5GerhAQDQ3l",
       "source": "Facebook Compound Interest",
       "category": "인기",
-      "publishedAt": "2026-12-14T22:13:06.176Z",
-      "thumb": "/social/fb/fb-a8f56277f3f2.jpg",
+      "publishedAt": "2026-12-14T23:23:47.711Z",
+      "thumb": "/social/fb/fb-b79645882c5e.jpg",
       "refs": [],
-      "collectedAt": "2026-12-15T00:13:40.244Z",
+      "collectedAt": "2026-12-15T23:24:19.941Z",
       "titleKo": "Chem Advent 5~8일차 소식 확인: 사탕수수 식히기",
       "summaryKo": "",
       "translator": "google"
@@ -338,23 +338,6 @@
       "refs": [],
       "collectedAt": "2026-11-19T00:55:26.485Z",
       "titleKo": "이제 ACS 공공 정책 펠로십 신청이 시작되었습니다.",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-d5e319477ff9",
-      "kind": "news",
-      "lang": "en",
-      "title": "That's a wrap on Chemistry Week 2026!",
-      "summary": "",
-      "link": "https://www.facebook.com/RoyalSocietyofChemistry/posts/pfbid02kun2X3hcXzFUj7ZaVthENztKe23myVHYVWyYLsvJjanFGSGPCofeJfipYxbwaJ5xl",
-      "source": "Facebook Royal Society of Chemistry",
-      "category": "인기",
-      "publishedAt": "2026-11-15T16:20:21.398Z",
-      "thumb": "/social/fb/fb-d5e319477ff9.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-16T06:20:32.596Z",
-      "titleKo": "이상으로 2026년 화학 주간이 끝났습니다!",
       "summaryKo": "",
       "translator": "google"
     }

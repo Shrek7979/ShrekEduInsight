@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-15T12:14:06.890Z",
+  "updatedAt": "2026-12-15T23:24:10.520Z",
   "items": [
+    {
+      "id": "fb-337822ee9a43",
+      "kind": "news",
+      "lang": "en",
+      "title": "A metal’s resistance shouldn’t rise to infinity at absolute zero, but that’s what a theory developed in 1964 by Jun Kondo – anchored in…",
+      "summary": "experiments by Myriam Sarachik",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid02gaq2op8D69ei1WRMGutEzZETnpR92MzFyhFeWiUMKvn3QVZZuUWNnTvg1xHX8QfQl",
+      "source": "Facebook Physics World",
+      "category": "인기",
+      "publishedAt": "2026-12-15T17:23:37.463Z",
+      "thumb": "/social/fb/fb-337822ee9a43.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-15T23:24:10.520Z",
+      "titleKo": "금속의 저항은 절대 영도에서 무한대로 상승해서는 안 되지만, 이것이 1964년 곤도 준이 개발한 이론입니다.",
+      "summaryKo": "미리암 사라칙(Myriam Sarachik)의 실험",
+      "translator": "google"
+    },
     {
       "id": "fb-c4929722c76f",
       "kind": "news",
