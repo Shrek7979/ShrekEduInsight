@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:14:37.361Z",
+  "updatedAt": "2026-12-15T12:15:14.664Z",
   "items": [
     {
       "id": "fb-14e9cca6b617",
@@ -16,6 +16,23 @@
       "collectedAt": "2026-12-15T00:14:37.361Z",
       "titleKo": "2006년 야마나카 신야 박사의 유도만능줄기세포(iPSC) 발견은 생물학의 새로운 시대를 열었습니다.",
       "summaryKo": "이번 줄기세포 보고서(Stem Cell Reports) 특별호는 다음 사항을 반영합니다.",
+      "translator": "google"
+    },
+    {
+      "id": "fb-066479e5809f",
+      "kind": "news",
+      "lang": "en",
+      "title": "Inspired by the wonders of our underwater world D",
+      "summary": "",
+      "link": "https://www.facebook.com/bbcearth/posts/pfbid0pnYomreeVmBxr91ufzsa6W5zRhkUFW4rgxGyEPD82P1Y4SCg4LJeuqK3zndsgi6bl",
+      "source": "Facebook BBC Earth",
+      "category": "인기",
+      "publishedAt": "2026-12-14T12:15:14.645Z",
+      "thumb": "/social/fb/fb-066479e5809f.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-15T12:15:14.664Z",
+      "titleKo": "수중 세계의 경이로움에서 영감을 얻었습니다 D",
+      "summaryKo": "",
       "translator": "google"
     },
     {

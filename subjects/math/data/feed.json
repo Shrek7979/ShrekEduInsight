@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-15T12:08:24.535Z",
+  "updatedAt": "2026-12-15T12:11:01.828Z",
   "items": [
+    {
+      "id": "dfbb7c7ede9b",
+      "kind": "news",
+      "lang": "ko",
+      "title": "전북 의예과 398~400점…정시, 수학·탐구가 가른다",
+      "summary": "2027학년도 대학수학능력시험에서 영어 1등급 비율이 지난해보다 3배 이상 늘고 사회탐구를 선택한…",
+      "detail": "2027학년도 대학수학능력시험에서 영어 1등급 비율이 지난해보다 3배 이상 늘고 사회탐구를 선택한 수험생도 증가하면서 정시 지원 전략에 변화가 예상된다. 국어와 영어의 변별력이 약해진 가운데 수학과 탐구 영역의 영향력이 커질 것으로 전망된다.…",
+      "link": "https://www.msn.com/ko-kr/news/other/%EC%A0%84%EB%B6%81-%EC%9D%98%EC%98%88%EA%B3%BC-398-400%EC%A0%90-%EC%A0%95%EC%8B%9C-%EC%88%98%ED%95%99-%ED%83%90%EA%B5%AC%EA%B0%80-%EA%B0%80%EB%A5%B8%EB%8B%A4/ar-AA2jzVcf",
+      "source": "전북일보",
+      "image": "http://www.bing.com/th?id=ONUT.M3hnnPj1q7x5QmQ9ulZz-A&pid=News",
+      "category": "입시",
+      "publishedAt": "2026-12-14T23:51:49.000Z",
+      "collectedAt": "2026-12-15T12:11:01.828Z",
+      "thumb": "/thumbs/dfbb7c7ede9b.jpg"
+    },
+    {
+      "id": "93c96fd51ec9",
+      "kind": "news",
+      "lang": "ko",
+      "title": "경북교육청, 150개 학교와 체험·탐구형 수학교육 성과 공유",
+      "summary": "경북교육청이 학생 참여 중심의 수학교육 확산과 창의융합형 수학교육 활성화에 나섰다.경북교육청은 8일…",
+      "detail": "경북교육청이 학생 참여 중심의 수학교육 확산과 창의융합형 수학교육 활성화에 나섰다.경북교육청은 8일 더케이호텔 경주에서 도내 수학교육 내실화 및 활성화 공모사업 운영학교 150교가 참여한 가운데 ‘2026 수학교육 내실화 및 활성화 공모사업…",
+      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093713",
+      "source": "경북일보",
+      "image": "http://www.bing.com/th?id=ONUT.EVAVySyBQxTLmsnaLmW1VQ&pid=News",
+      "category": "수업",
+      "publishedAt": "2026-12-09T09:37:00.000Z",
+      "collectedAt": "2026-12-15T12:11:01.828Z",
+      "thumb": "/thumbs/93c96fd51ec9.jpg"
+    },
     {
       "id": "6d0e1662dc6b",
       "kind": "news",
@@ -192,7 +222,7 @@
       "link": "https://www.youtube.com/watch?v=weZzvVO6vWg",
       "source": "Andy Math",
       "image": "https://i4.ytimg.com/vi/weZzvVO6vWg/hqdefault.jpg",
-      "views": 86042,
+      "views": 86038,
       "category": "문제·증명",
       "publishedAt": "2026-11-26T17:15:58.000Z",
       "collectedAt": "2026-12-15T12:08:24.535Z",
@@ -210,7 +240,7 @@
       "link": "https://www.youtube.com/watch?v=E32_98a1M4k",
       "source": "수능 수학은 이동준",
       "image": "https://i2.ytimg.com/vi/E32_98a1M4k/hqdefault.jpg",
-      "views": 110091,
+      "views": 110088,
       "category": "인기",
       "publishedAt": "2026-11-25T14:58:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.535Z",
@@ -257,7 +287,7 @@
       "link": "https://www.youtube.com/shorts/Jtf3Tkzy9PQ",
       "source": "MrGee Math",
       "image": "https://i3.ytimg.com/vi/Jtf3Tkzy9PQ/hqdefault.jpg",
-      "views": 1159829,
+      "views": 1159858,
       "category": "인기",
       "publishedAt": "2026-12-06T14:00:24.000Z",
       "collectedAt": "2026-12-15T00:10:56.079Z",
@@ -282,7 +312,7 @@
       "summaryKo": "컨포멀 매핑(Conformal Mapping)은 다음을 수행하는 데 사용되는 수학적 기술입니다",
       "translator": "google",
       "detailKo": "등각 매핑(Conformal Mapping)은 하나의 수학적 문제와 솔루션을 다른 문제로 변환(또는 매핑)하는 데 사용되는 수학적 기술입니다. …",
-      "thumb": "/thumbs/cbbf7adc4b2e.png"
+      "thumb": "/thumbs/cbbf7adc4b2e.jpg"
     },
     {
       "id": "cc8384f5b96d",
@@ -373,7 +403,7 @@
       "link": "https://www.youtube.com/shorts/jDa0PE8k-5o",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg",
-      "views": 286934,
+      "views": 286919,
       "category": "문제·증명",
       "publishedAt": "2026-11-30T21:30:49.000Z",
       "collectedAt": "2026-12-15T00:08:32.923Z",
@@ -392,7 +422,7 @@
       "link": "https://www.youtube.com/watch?v=pOSSpd8mb4Y",
       "source": "Stand-up Maths",
       "image": "https://i1.ytimg.com/vi/pOSSpd8mb4Y/hqdefault.jpg",
-      "views": 557401,
+      "views": 557382,
       "category": "인기",
       "publishedAt": "2026-11-25T20:48:22.000Z",
       "collectedAt": "2026-12-15T00:08:32.923Z",
@@ -411,7 +441,7 @@
       "link": "https://www.youtube.com/shorts/2rFYBoIkpmE",
       "source": "Oxford Mathematics",
       "image": "https://i3.ytimg.com/vi/2rFYBoIkpmE/hqdefault.jpg",
-      "views": 115745,
+      "views": 115747,
       "category": "인기",
       "publishedAt": "2026-11-25T16:05:11.000Z",
       "collectedAt": "2026-12-15T00:08:32.923Z",
@@ -643,7 +673,7 @@
       "link": "https://www.youtube.com/watch?v=djpA5Dmt_E8",
       "source": "수학한수",
       "image": "https://i1.ytimg.com/vi/djpA5Dmt_E8/hqdefault.jpg",
-      "views": 72832,
+      "views": 72824,
       "category": "인기",
       "publishedAt": "2026-12-05T05:30:44.000Z",
       "collectedAt": "2026-12-14T12:07:13.141Z",
@@ -792,7 +822,7 @@
       "link": "https://www.youtube.com/watch?v=_4DPACc3wqc",
       "source": "수학하는 땅우",
       "image": "https://i4.ytimg.com/vi/_4DPACc3wqc/hqdefault.jpg",
-      "views": 4049910,
+      "views": 4049929,
       "category": "인기",
       "publishedAt": "2026-11-16T14:43:16.000Z",
       "collectedAt": "2026-12-13T12:09:11.629Z",
@@ -977,7 +1007,7 @@
       "link": "https://www.youtube.com/shorts/FRxrnyYaNuc",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/FRxrnyYaNuc/hqdefault.jpg",
-      "views": 342664,
+      "views": 342610,
       "category": "인기",
       "publishedAt": "2026-12-11T14:39:45.000Z",
       "collectedAt": "2026-12-13T12:07:21.390Z",
@@ -996,7 +1026,7 @@
       "link": "https://www.youtube.com/watch?v=_1MNcFr3ZcA",
       "source": "The Math Sorcerer",
       "image": "https://i4.ytimg.com/vi/_1MNcFr3ZcA/hqdefault.jpg",
-      "views": 285672,
+      "views": 285324,
       "category": "인기",
       "publishedAt": "2026-12-08T22:57:33.000Z",
       "collectedAt": "2026-12-13T12:07:21.390Z",
@@ -1063,7 +1093,7 @@
       "link": "https://www.youtube.com/watch?v=OURyWqHb5M4",
       "source": "Numberphile",
       "image": "https://i4.ytimg.com/vi/OURyWqHb5M4/hqdefault.jpg",
-      "views": 2903877,
+      "views": 2904560,
       "category": "인기",
       "publishedAt": "2026-12-08T13:36:28.000Z",
       "collectedAt": "2026-12-13T00:08:03.323Z",
@@ -1101,7 +1131,7 @@
       "link": "https://www.youtube.com/watch?v=PKVBn7PgqrI",
       "source": "수학하는 땅우",
       "image": "https://i1.ytimg.com/vi/PKVBn7PgqrI/hqdefault.jpg",
-      "views": 349160,
+      "views": 349159,
       "category": "인기",
       "publishedAt": "2026-11-17T09:34:55.000Z",
       "collectedAt": "2026-12-13T00:08:03.323Z",
@@ -1151,7 +1181,7 @@
       "link": "https://www.youtube.com/watch?v=EP8aPpTvyuQ",
       "source": "Ray 수학",
       "image": "https://i2.ytimg.com/vi/EP8aPpTvyuQ/hqdefault.jpg",
-      "views": 92120,
+      "views": 92122,
       "category": "인기",
       "publishedAt": "2026-12-05T03:00:19.000Z",
       "collectedAt": "2026-12-12T12:07:51.949Z",
@@ -1334,7 +1364,7 @@
       "link": "https://www.youtube.com/watch?v=P7P0f83aXIM",
       "source": "TabletClass Math",
       "image": "https://i1.ytimg.com/vi/P7P0f83aXIM/hqdefault.jpg",
-      "views": 271812,
+      "views": 271832,
       "category": "인기",
       "publishedAt": "2026-12-02T22:14:51.000Z",
       "collectedAt": "2026-12-11T12:11:29.821Z",
@@ -1417,7 +1447,7 @@
       "category": "연구",
       "publishedAt": "2026-12-11T03:35:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.269Z",
-      "thumb": "/thumbs/e3113fef06de.webp"
+      "thumb": "/thumbs/e3113fef06de.png"
     },
     {
       "id": "17d31ec2980e",
@@ -1583,7 +1613,7 @@
       "link": "https://www.youtube.com/shorts/ViE5z-I_uFU",
       "source": "Math Scribbles",
       "image": "https://i3.ytimg.com/vi/ViE5z-I_uFU/hqdefault.jpg",
-      "views": 616737,
+      "views": 616758,
       "category": "인기",
       "publishedAt": "2026-12-04T19:19:48.000Z",
       "collectedAt": "2026-12-11T00:16:13.251Z",
@@ -1659,7 +1689,7 @@
       "category": "연구",
       "publishedAt": "2026-12-10T15:30:15.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
-      "thumb": "/thumbs/497798d8ca9e.jpg"
+      "thumb": "/thumbs/497798d8ca9e.png"
     },
     {
       "id": "1dc61f290acb",
@@ -1747,7 +1777,7 @@
       "link": "https://www.youtube.com/shorts/vYHr-stb68Q",
       "source": "Ray 수학",
       "image": "https://i3.ytimg.com/vi/vYHr-stb68Q/hqdefault.jpg",
-      "views": 159400,
+      "views": 159456,
       "category": "인기",
       "publishedAt": "2026-12-09T11:00:13.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -1837,7 +1867,7 @@
       "link": "https://www.youtube.com/watch?v=_YFGnQJxDKQ",
       "source": "달콤수학Dalcom",
       "image": "https://i4.ytimg.com/vi/_YFGnQJxDKQ/hqdefault.jpg",
-      "views": 95376,
+      "views": 95374,
       "category": "인기",
       "publishedAt": "2026-11-20T11:40:36.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -1913,7 +1943,7 @@
       "category": "AI·에듀테크",
       "publishedAt": "2026-12-09T20:41:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/77d0ebd51d7b.jpg"
+      "thumb": "/thumbs/77d0ebd51d7b.png"
     },
     {
       "id": "67d7e47fda9b",
@@ -1987,7 +2017,7 @@
       "category": "입시",
       "publishedAt": "2026-12-09T18:18:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/2b3802323d99.png"
+      "thumb": "/thumbs/2b3802323d99.jpg"
     },
     {
       "id": "efba76dd460d",
@@ -2091,7 +2121,7 @@
       "category": "수업",
       "publishedAt": "2026-12-09T14:59:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/56a597a0ab74.jpg"
+      "thumb": "/thumbs/56a597a0ab74.png"
     },
     {
       "id": "55e670b3b3fc",
@@ -2353,7 +2383,7 @@
       "link": "https://www.youtube.com/watch?v=p6mVsQObBxs",
       "source": "MindYourDecisions",
       "image": "https://i1.ytimg.com/vi/p6mVsQObBxs/hqdefault.jpg",
-      "views": 248965,
+      "views": 248984,
       "category": "문제·증명",
       "publishedAt": "2026-12-02T21:31:56.000Z",
       "collectedAt": "2026-12-10T00:10:03.663Z",
@@ -2380,43 +2410,6 @@
       "translator": "google",
       "detailKo": "널리 연구된 공정성과 시기심에 대한 벤치마크가 항상 달성될 수는 없다는 사실을 수학자들은 이제 알고 있습니다.",
       "thumb": "/thumbs/b1536cee7ea8.webp"
-    },
-    {
-      "id": "fd7cabdb901a",
-      "kind": "news",
-      "lang": "en",
-      "title": "David Roe on AI, Proofs and Shared Math Infrastructure",
-      "summary": "Scientific Software Research Faculty Fellow David Roe…",
-      "detail": "Scientific Software Research Faculty Fellow David Roe builds databases and open-source tools that help mathematicians discover, test and…",
-      "link": "https://www.simonsfoundation.org/news/david-roe-on-ai-proofs-and-shared-math-infrastructure/",
-      "source": "Simons Foundation",
-      "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/11/Lede_DavidRoe_c.Ken-Richardson-for-Simons-Foundation-1024x683.jpg",
-      "category": "학회·기관",
-      "publishedAt": "2026-12-02T14:00:46.000Z",
-      "collectedAt": "2026-12-10T00:10:03.663Z",
-      "titleKo": "AI, 증명 및 공유 수학 인프라에 관한 David Roe",
-      "summaryKo": "과학 소프트웨어 연구 교수 David Roe…",
-      "translator": "google",
-      "detailKo": "과학 소프트웨어 연구 교수 David Roe는 수학자들이 발견하고 테스트하고…",
-      "thumb": "/thumbs/fd7cabdb901a.jpg"
-    },
-    {
-      "id": "eae84153c810",
-      "kind": "news",
-      "lang": "en",
-      "title": "Global Existence of Finite-Energy Weak Solutions to the 2D Isothermal Compressible…",
-      "summary": "Global Existence of Finite-Energy Weak Solutions to the…",
-      "detail": "Global Existence of Finite-Energy Weak Solutions to the 2D Isothermal Compressible Navier–Stokes Equations Helen Stringer 09 Dec 2026 09:53…",
-      "link": "https://www.maths.ox.ac.uk/node/86706",
-      "source": "Oxford Mathematics",
-      "category": "학회·기관",
-      "publishedAt": "2026-12-09T09:53:19.000Z",
-      "collectedAt": "2026-12-09T11:11:12.740Z",
-      "titleKo": "2D 등온 압축성에 대한 유한 에너지 약한 솔루션의 글로벌 존재…",
-      "summaryKo": "유한 에너지 약한 솔루션의 글로벌 존재…",
-      "translator": "google",
-      "detailKo": "2차원 등온 압축성 나비에-스토크스 방정식에 대한 유한 에너지 약한 솔루션의 글로벌 존재 Helen Stringer 2026년 12월 9일 09:53…",
-      "thumb": "/thumbs/eae84153c810.png"
     }
   ]
 }

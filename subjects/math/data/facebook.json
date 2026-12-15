@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-14T00:15:33.285Z",
+  "updatedAt": "2026-12-15T12:16:03.869Z",
   "items": [
+    {
+      "id": "fb-b10c4aa0583c",
+      "kind": "video",
+      "lang": "en",
+      "title": "Did you know Ed Pegg, our resident mathematical games expert, hosts a monthly livestream on a variety of games and puzzles using Wolfram…",
+      "summary": "Language?",
+      "link": "https://www.facebook.com/reel/1164219519795323/",
+      "source": "Facebook Wolfram Research",
+      "category": "인기",
+      "publishedAt": "2026-12-14T23:15:42.662Z",
+      "thumb": "/social/fb/fb-b10c4aa0583c.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-15T12:16:03.869Z",
+      "titleKo": "우리 상주 수학 게임 전문가인 Ed Pegg가 Wolfram을 사용하여 다양한 게임과 퍼즐에 대한 월간 라이브 스트리밍을 주최한다는 사실을 알고 계셨습니까?",
+      "summaryKo": "언어?",
+      "translator": "google"
+    },
+    {
+      "id": "fb-0fbf7b001979",
+      "kind": "news",
+      "lang": "en",
+      "title": "Levent Alpöge, the Anthropic mathematician who obtained the proof of the Riemann hypothesis, announced a long series of major results in…",
+      "summary": "number theory",
+      "link": "https://www.facebook.com/QuantaNews/posts/pfbid02uxYjS8NHTaWdrAXfsmfD6baQRUCfoosYzX7MvSt815mveqitw6nmRUT9NeSa6MpAl",
+      "source": "Facebook Quanta Magazine",
+      "category": "인기",
+      "publishedAt": "2026-12-14T19:15:53.096Z",
+      "thumb": "/social/fb/fb-0fbf7b001979.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-15T12:16:03.869Z",
+      "titleKo": "리만 가설의 증거를 얻은 인류 수학자 레벤트 알포게(Levent Alpöge)는 다음과 같은 일련의 주요 결과를 발표했습니다.",
+      "summaryKo": "정수론",
+      "translator": "google"
+    },
     {
       "id": "fb-79aa87b266d1",
       "kind": "news",
@@ -16,6 +50,23 @@
       "collectedAt": "2026-12-14T00:15:33.285Z",
       "titleKo": "Wolfram의 선물: AI Access Pro 1개월 무료 이용.",
       "summaryKo": "더욱 정교한 모델, 더욱 복잡한 상호작용…",
+      "translator": "google"
+    },
+    {
+      "id": "fb-7e072213da4e",
+      "kind": "news",
+      "lang": "en",
+      "title": "You used A_{quaSplash}=rgb(133, 206, 209), too?!",
+      "summary": "",
+      "link": "https://www.facebook.com/desmosinc/posts/pfbid02MHrwA3UHAxaqvPhUR5bTamqAZBZqfyfv5cwE49GTbTvTKRqjWVGsmDjNPXevFqVRl",
+      "source": "Facebook Desmos",
+      "category": "인기",
+      "publishedAt": "2026-12-11T12:15:31.304Z",
+      "thumb": "/social/fb/fb-7e072213da4e.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-15T12:16:03.869Z",
+      "titleKo": "A_{quaSplash}=rgb(133, 206, 209)도 사용하셨나요?!",
+      "summaryKo": "",
       "translator": "google"
     },
     {

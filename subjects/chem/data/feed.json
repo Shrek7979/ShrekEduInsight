@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-15T12:08:24.566Z",
+  "updatedAt": "2026-12-15T12:11:01.891Z",
   "items": [
+    {
+      "id": "041444533a35",
+      "kind": "video",
+      "lang": "en",
+      "title": "Making the world's most extreme candy (it short-circuits my brain)",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=9nDSmqqkq8E",
+      "source": "NileBlue",
+      "image": "https://i2.ytimg.com/vi/9nDSmqqkq8E/hqdefault.jpg",
+      "views": 16250659,
+      "category": "인기",
+      "publishedAt": "2026-11-01T17:10:24.000Z",
+      "collectedAt": "2026-12-15T12:11:01.891Z",
+      "titleKo": "세상에서 가장 극단적인 사탕 만들기 (그것은 내 뇌를 단락시킵니다)",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/041444533a35.jpg"
+    },
     {
       "id": "df216049c35b",
       "kind": "news",
@@ -66,7 +85,7 @@
       "category": "연구",
       "publishedAt": "2026-12-15T03:59:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/e4fbbda94d15.jpg"
+      "thumb": "/thumbs/e4fbbda94d15.webp"
     },
     {
       "id": "ea8162c9cc1d",
@@ -217,7 +236,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T14:48:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/60f1790ddf82.png"
+      "thumb": "/thumbs/60f1790ddf82.jpg"
     },
     {
       "id": "0ca1da226a14",
@@ -466,7 +485,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T04:25:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.906Z",
-      "thumb": "/thumbs/af728a245dc4.jpg"
+      "thumb": "/thumbs/af728a245dc4.png"
     },
     {
       "id": "2bbe5b6ede77",
@@ -590,7 +609,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.113Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "0e9091ed88fa",
@@ -2423,25 +2442,6 @@
       "translator": "google",
       "detailKo": "Rigoberto Hernandez와 Wayne Jones가 올해의 축하 행사에 맨 앞줄에 앉아 가장 중요한 내용과 재미있는 사실을 공유합니다.",
       "thumb": "/thumbs/60429b03f449.webp"
-    },
-    {
-      "id": "bsky-3n4b5mukoi22g",
-      "kind": "video",
-      "lang": "en",
-      "title": "Have you made an embarrassing lab mistake?",
-      "summary": "",
-      "link": "https://bsky.app/profile/cenmag.bsky.social/post/3n4b5mukoi22g",
-      "source": "Bluesky C&EN",
-      "image": "https://video.bsky.app/watch/did%3Aplc%3Au4u4yeik2uube2g6ov7wr35p/bafkreiaotv3qbs6re33kbpfvmtgjwgzgvs5xunyqdomhd25raqtsvlgm4q/thumbnail.jpg",
-      "likes": "8",
-      "category": "인기",
-      "publishedAt": "2026-12-09T19:59:30.969Z",
-      "collectedAt": "2026-12-10T00:10:03.539Z",
-      "titleKo": "당황스러운 실험실 실수를 저질렀습니까?",
-      "summaryKo": "",
-      "translator": "google",
-      "detail": "",
-      "thumb": "/thumbs/bsky-3n4b5mukoi22g.jpg"
     }
   ]
 }

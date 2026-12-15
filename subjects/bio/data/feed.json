@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-15T12:08:24.486Z",
+  "updatedAt": "2026-12-15T12:11:01.896Z",
   "items": [
+    {
+      "id": "e165fe8a2803",
+      "kind": "video",
+      "lang": "en",
+      "title": "Something Is Very Wrong Inside Neptune",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
+      "source": "Kurzgesagt",
+      "image": "https://i4.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
+      "views": 8034387,
+      "category": "인기",
+      "publishedAt": "2026-12-01T15:11:25.000Z",
+      "collectedAt": "2026-12-15T12:11:01.896Z",
+      "titleKo": "해왕성 내부에 뭔가 매우 잘못되었습니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/e165fe8a2803.jpg"
+    },
+    {
+      "id": "f257d5709536",
+      "kind": "video",
+      "lang": "en",
+      "title": "Geologists Blame Everything on Theia",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=IAVZ8p_igiU",
+      "source": "SciShow",
+      "image": "https://i2.ytimg.com/vi/IAVZ8p_igiU/hqdefault.jpg",
+      "views": 724723,
+      "category": "인기",
+      "publishedAt": "2026-11-27T18:00:08.000Z",
+      "collectedAt": "2026-12-15T12:11:01.896Z",
+      "titleKo": "지질학자들은 테이아의 모든 것을 비난합니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/f257d5709536.jpg"
+    },
+    {
+      "id": "4a44bd0fa350",
+      "kind": "video",
+      "lang": "ko",
+      "title": "조현병은 왜 '귀신 들린 병'이 됐을까 | 정신과 의사가 말하는 의학의 역사",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=jWSFypZq2R8",
+      "source": "닥터프렌즈",
+      "image": "https://i3.ytimg.com/vi/jWSFypZq2R8/hqdefault.jpg",
+      "views": 1600780,
+      "category": "인기",
+      "publishedAt": "2026-11-22T08:00:26.000Z",
+      "collectedAt": "2026-12-15T12:11:01.896Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/4a44bd0fa350.jpg"
+    },
     {
       "id": "bsky-3n4pd5a7q6w27",
       "kind": "news",
@@ -212,7 +267,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-14T17:12:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.486Z",
-      "thumb": "/thumbs/37a318e26d52.png"
+      "thumb": "/thumbs/37a318e26d52.jpg"
     },
     {
       "id": "3528b88107e6",
@@ -242,23 +297,6 @@
       "publishedAt": "2026-12-14T14:54:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.486Z",
       "thumb": "/thumbs/02d640d32fb6.jpg"
-    },
-    {
-      "id": "ec2cb3c21bc4",
-      "kind": "news",
-      "lang": "en",
-      "title": "Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.nature.com/articles/s41586-026-11517-0",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "collectedAt": "2026-12-15T12:08:24.486Z",
-      "titleKo": "철회 참고 사항: 유비퀴틴 브레이크의 출시로 쌀에서 OsCERK1에 의해 유발되는 면역이 활성화됩니다.",
-      "summaryKo": "",
-      "translator": "google",
-      "thumb": "/thumbs/ec2cb3c21bc4.png"
     },
     {
       "id": "0bbb1e19b47f",
@@ -880,7 +918,7 @@
       "summaryKo": "학계와 활동가들은 오랫동안 논쟁을 벌여 왔습니다",
       "translator": "google",
       "detailKo": "학계와 활동가들은 외래 식물과 동물이 서식지를 파괴하는 것을 방지할 수 있는지 여부와 방법을 오랫동안 논의해 왔습니다. 새로운 책…",
-      "thumb": "/thumbs/f070e060e561.jpg"
+      "thumb": "/thumbs/f070e060e561.png"
     },
     {
       "id": "fd3fa53a6302",
@@ -898,7 +936,7 @@
       "summaryKo": "노벨상 수상 화학자의 업적은 다음과 같습니다",
       "translator": "google",
       "detailKo": "노벨상 수상 화학자의 업적은 놀랍습니다. 그런데 왜 그녀는 많은 사람들이 꼽을 수 있는 유일한 여성 과학자일까요?",
-      "thumb": "/thumbs/fd3fa53a6302.jpg"
+      "thumb": "/thumbs/fd3fa53a6302.png"
     },
     {
       "id": "32006eb9d111",
@@ -2095,7 +2133,7 @@
       "summaryKo": "큰 오리발과 꼬리는 지방이 많은 동물을 돕습니다…",
       "translator": "google",
       "detailKo": "큰 오리발과 꼬리는 지방이 많은 동물이 시원함을 유지하는 데 도움이 됩니다.",
-      "thumb": "/thumbs/1092c8ff6092.jpg"
+      "thumb": "/thumbs/1092c8ff6092.png"
     },
     {
       "id": "881b6a37f78f",
@@ -2113,7 +2151,7 @@
       "summaryKo": "미세플라스틱이 야생동물에 어떻게 축적되는지 이해…",
       "translator": "google",
       "detailKo": "야생동물에 미세플라스틱이 어떻게 축적되는지 이해하는 것은 그러한 오염물질이 생태계와 지구에 어떤 영향을 미치는지 평가하는 데 중요합니다.",
-      "thumb": "/thumbs/881b6a37f78f.jpg"
+      "thumb": "/thumbs/881b6a37f78f.png"
     },
     {
       "id": "b04f0eed3eb8",
@@ -2344,7 +2382,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.jpg"
+      "thumb": "/thumbs/2a44989547b3.png"
     },
     {
       "id": "3ea233ff8a1a",
@@ -2374,36 +2412,6 @@
       "publishedAt": "2026-12-10T14:27:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
       "thumb": "/thumbs/d53849d12d02.png"
-    },
-    {
-      "id": "97239af29dee",
-      "kind": "news",
-      "lang": "ko",
-      "title": "매일 밤 얼굴 비비는 베개, 일주일이면 세균·곰팡이 득실",
-      "summary": "숙면은 잠자리 위생에서 시작된다",
-      "detail": "숙면은 잠자리 위생에서 시작된다. 그중 매일 밤 얼굴이 닿는 곳이 베갯잇이다. 자는 동안 땀과 피지, 각질이 침구에 쌓이고 세균과 곰팡이는 이를 먹이 삼아 증식한다. 겉보기엔 멀쩡해도 일주일이면 사정이 달라진다.",
-      "link": "https://www.vanchosun.com/news/main/frame.php?main=1&boardId=17&bdId=88652",
-      "source": "밴쿠버 조선일보",
-      "image": "http://www.bing.com/th?id=ONUT.GX8vEe41XQIdrPdwyYGANg&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-09T20:34:00.000Z",
-      "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/97239af29dee.jpg"
-    },
-    {
-      "id": "4cfa8cb73932",
-      "kind": "news",
-      "lang": "ko",
-      "title": "우리그린사이언스, 헴프 발효소재 특허 출원…\"항산화·항염 기능 높여\"",
-      "summary": "우리그린사이언스 LED 기반 밀폐형 식물공장 내부",
-      "detail": "우리그린사이언스 LED 기반 밀폐형 식물공장 내부. /사진=우리그린사이언스 제공 우리그린사이언스가 미생물 발효를 활용해 헴프(대마) 꽃 추출물의 항산화·항염 활성을 높이는 기술을 개발했다. 우리이앤엘하루틴의 자회사인 우리그린사이언스는…",
-      "link": "https://www.hankyung.com/article/202612102877i",
-      "source": "한국경제",
-      "image": "http://www.bing.com/th?id=ONUT.2VtDIoRg4p3ewom2bQ5auA&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-10T10:37:00.000Z",
-      "collectedAt": "2026-12-11T00:16:13.281Z",
-      "thumb": "/thumbs/4cfa8cb73932.jpg"
     }
   ]
 }
