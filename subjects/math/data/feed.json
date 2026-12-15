@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-15T00:08:32.923Z",
+  "updatedAt": "2026-12-15T00:10:56.079Z",
   "items": [
+    {
+      "id": "b9a101bc4709",
+      "kind": "news",
+      "lang": "ko",
+      "title": "수도권 초등 수학 선생님, 12월 29일까지 미래엔 수비수학 ACE 스터디 신청",
+      "summary": "교과서 발행 부수 1위 기업 미래엔이 오는 12월 29일까지 초등 수학 단계별 브랜드 ‘수비수학…",
+      "detail": "교과서 발행 부수 1위 기업 미래엔이 오는 12월 29일까지 초등 수학 단계별 브랜드 ‘수비수학 ACE(에이스)’를 활용한 온·오프라인 스터디에 참여할 초등 수학 선생님을 모집한다.‘수비수학’은 초등 수학 상위권 달성을 위한 ‘수학 공부 비법’에서…",
+      "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=495443",
+      "source": "스페셜타임스",
+      "category": "수업",
+      "publishedAt": "2026-12-08T04:10:00.000Z",
+      "collectedAt": "2026-12-15T00:10:56.079Z",
+      "thumb": "/thumbs/b9a101bc4709.jpg"
+    },
+    {
+      "id": "9fd3c68eca63",
+      "kind": "video",
+      "lang": "en",
+      "title": "Dreidel is Mathematically Unfair",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/shorts/Jtf3Tkzy9PQ",
+      "source": "MrGee Math",
+      "image": "https://i3.ytimg.com/vi/Jtf3Tkzy9PQ/hqdefault.jpg",
+      "views": 1153146,
+      "category": "인기",
+      "publishedAt": "2026-12-06T14:00:24.000Z",
+      "collectedAt": "2026-12-15T00:10:56.079Z",
+      "titleKo": "Dreidel은 수학적으로 불공평하다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/9fd3c68eca63.jpg"
+    },
     {
       "id": "cbbf7adc4b2e",
       "kind": "news",
@@ -17,7 +50,7 @@
       "summaryKo": "컨포멀 매핑(Conformal Mapping)은 다음을 수행하는 데 사용되는 수학적 기술입니다",
       "translator": "google",
       "detailKo": "등각 매핑(Conformal Mapping)은 하나의 수학적 문제와 솔루션을 다른 문제로 변환(또는 매핑)하는 데 사용되는 수학적 기술입니다. …",
-      "thumb": "/thumbs/cbbf7adc4b2e.png"
+      "thumb": "/thumbs/cbbf7adc4b2e.jpg"
     },
     {
       "id": "cc8384f5b96d",
@@ -89,7 +122,7 @@
       "link": "https://www.youtube.com/watch?v=_rvHkmQZo0c",
       "source": "The Math Sorcerer",
       "image": "https://i4.ytimg.com/vi/_rvHkmQZo0c/hqdefault.jpg",
-      "views": 100351,
+      "views": 100362,
       "category": "인기",
       "publishedAt": "2026-12-07T01:07:03.000Z",
       "collectedAt": "2026-12-15T00:08:32.923Z",
@@ -108,7 +141,7 @@
       "link": "https://www.youtube.com/shorts/jDa0PE8k-5o",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg",
-      "views": 286047,
+      "views": 286059,
       "category": "문제·증명",
       "publishedAt": "2026-11-30T21:30:49.000Z",
       "collectedAt": "2026-12-15T00:08:32.923Z",
@@ -127,7 +160,7 @@
       "link": "https://www.youtube.com/watch?v=pOSSpd8mb4Y",
       "source": "Stand-up Maths",
       "image": "https://i1.ytimg.com/vi/pOSSpd8mb4Y/hqdefault.jpg",
-      "views": 555347,
+      "views": 555374,
       "category": "인기",
       "publishedAt": "2026-11-25T20:48:22.000Z",
       "collectedAt": "2026-12-15T00:08:32.923Z",
@@ -545,7 +578,7 @@
       "link": "https://www.youtube.com/watch?v=_4DPACc3wqc",
       "source": "수학하는 땅우",
       "image": "https://i4.ytimg.com/vi/_4DPACc3wqc/hqdefault.jpg",
-      "views": 4048319,
+      "views": 4048325,
       "category": "인기",
       "publishedAt": "2026-11-16T14:43:16.000Z",
       "collectedAt": "2026-12-13T12:09:11.629Z",
@@ -749,7 +782,7 @@
       "link": "https://www.youtube.com/watch?v=_1MNcFr3ZcA",
       "source": "The Math Sorcerer",
       "image": "https://i4.ytimg.com/vi/_1MNcFr3ZcA/hqdefault.jpg",
-      "views": 255923,
+      "views": 256472,
       "category": "인기",
       "publishedAt": "2026-12-08T22:57:33.000Z",
       "collectedAt": "2026-12-13T12:07:21.390Z",
@@ -768,7 +801,7 @@
       "link": "https://www.youtube.com/watch?v=3XYWWVHVm6o",
       "source": "수학GOAT🐐",
       "image": "https://i4.ytimg.com/vi/3XYWWVHVm6o/hqdefault.jpg",
-      "views": 1270216,
+      "views": 1270200,
       "category": "인기",
       "publishedAt": "2026-11-15T08:08:29.000Z",
       "collectedAt": "2026-12-13T12:07:21.390Z",
@@ -833,7 +866,7 @@
       "link": "https://www.youtube.com/watch?v=OURyWqHb5M4",
       "source": "Numberphile",
       "image": "https://i4.ytimg.com/vi/OURyWqHb5M4/hqdefault.jpg",
-      "views": 2790449,
+      "views": 2789047,
       "category": "인기",
       "publishedAt": "2026-12-08T13:36:28.000Z",
       "collectedAt": "2026-12-13T00:08:03.323Z",
@@ -852,7 +885,7 @@
       "link": "https://www.youtube.com/watch?v=ByR4bijbtWg",
       "source": "Dr. Trefor Bazett",
       "image": "https://i3.ytimg.com/vi/ByR4bijbtWg/hqdefault.jpg",
-      "views": 766458,
+      "views": 766462,
       "category": "인기",
       "publishedAt": "2026-11-24T16:30:40.000Z",
       "collectedAt": "2026-12-13T00:08:03.323Z",
@@ -921,7 +954,7 @@
       "link": "https://www.youtube.com/watch?v=EP8aPpTvyuQ",
       "source": "Ray 수학",
       "image": "https://i2.ytimg.com/vi/EP8aPpTvyuQ/hqdefault.jpg",
-      "views": 91730,
+      "views": 91725,
       "category": "인기",
       "publishedAt": "2026-12-05T03:00:19.000Z",
       "collectedAt": "2026-12-12T12:07:51.949Z",
@@ -1032,7 +1065,7 @@
       "link": "https://www.youtube.com/watch?v=Frwu_zSalsk",
       "source": "blackpenredpen",
       "image": "https://i3.ytimg.com/vi/Frwu_zSalsk/hqdefault.jpg",
-      "views": 165643,
+      "views": 165649,
       "category": "문제·증명",
       "publishedAt": "2026-12-03T18:56:22.000Z",
       "collectedAt": "2026-12-12T00:09:04.333Z",
@@ -1052,7 +1085,7 @@
       "link": "https://www.youtube.com/watch?v=K_uiDuNNWQc",
       "source": "Andy Math",
       "image": "https://i4.ytimg.com/vi/K_uiDuNNWQc/hqdefault.jpg",
-      "views": 84467,
+      "views": 84464,
       "category": "문제·증명",
       "publishedAt": "2026-11-19T22:43:35.000Z",
       "collectedAt": "2026-12-12T00:09:04.333Z",
@@ -1104,7 +1137,7 @@
       "link": "https://www.youtube.com/watch?v=P7P0f83aXIM",
       "source": "TabletClass Math",
       "image": "https://i1.ytimg.com/vi/P7P0f83aXIM/hqdefault.jpg",
-      "views": 266062,
+      "views": 266102,
       "category": "인기",
       "publishedAt": "2026-12-02T22:14:51.000Z",
       "collectedAt": "2026-12-11T12:11:29.821Z",
@@ -1122,7 +1155,7 @@
       "link": "https://www.youtube.com/watch?v=8b6cVodSGmA",
       "source": "어피셜 수학",
       "image": "https://i1.ytimg.com/vi/8b6cVodSGmA/hqdefault.jpg",
-      "views": 112824,
+      "views": 112826,
       "category": "인기",
       "publishedAt": "2026-11-19T13:15:01.000Z",
       "collectedAt": "2026-12-11T12:11:29.821Z",
@@ -1187,7 +1220,7 @@
       "category": "연구",
       "publishedAt": "2026-12-11T03:35:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.269Z",
-      "thumb": "/thumbs/e3113fef06de.webp"
+      "thumb": "/thumbs/e3113fef06de.png"
     },
     {
       "id": "17d31ec2980e",
@@ -1353,7 +1386,7 @@
       "link": "https://www.youtube.com/shorts/ViE5z-I_uFU",
       "source": "Math Scribbles",
       "image": "https://i3.ytimg.com/vi/ViE5z-I_uFU/hqdefault.jpg",
-      "views": 610477,
+      "views": 610567,
       "category": "인기",
       "publishedAt": "2026-12-04T19:19:48.000Z",
       "collectedAt": "2026-12-11T00:16:13.251Z",
@@ -1429,7 +1462,7 @@
       "category": "연구",
       "publishedAt": "2026-12-10T15:30:15.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
-      "thumb": "/thumbs/497798d8ca9e.jpg"
+      "thumb": "/thumbs/497798d8ca9e.png"
     },
     {
       "id": "1dc61f290acb",
@@ -1517,7 +1550,7 @@
       "link": "https://www.youtube.com/shorts/vYHr-stb68Q",
       "source": "Ray 수학",
       "image": "https://i3.ytimg.com/vi/vYHr-stb68Q/hqdefault.jpg",
-      "views": 156652,
+      "views": 156687,
       "category": "인기",
       "publishedAt": "2026-12-09T11:00:13.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -1587,7 +1620,7 @@
       "link": "https://www.youtube.com/watch?v=dy9RT3T8KjU",
       "source": "blackpenredpen",
       "image": "https://i1.ytimg.com/vi/dy9RT3T8KjU/hqdefault.jpg",
-      "views": 157362,
+      "views": 157369,
       "category": "문제·증명",
       "publishedAt": "2026-11-25T12:05:47.000Z",
       "collectedAt": "2026-12-11T00:09:33.414Z",
@@ -1683,7 +1716,7 @@
       "category": "AI·에듀테크",
       "publishedAt": "2026-12-09T20:41:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/77d0ebd51d7b.jpg"
+      "thumb": "/thumbs/77d0ebd51d7b.png"
     },
     {
       "id": "67d7e47fda9b",
@@ -1757,7 +1790,7 @@
       "category": "입시",
       "publishedAt": "2026-12-09T18:18:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/2b3802323d99.png"
+      "thumb": "/thumbs/2b3802323d99.jpg"
     },
     {
       "id": "efba76dd460d",
@@ -1861,7 +1894,7 @@
       "category": "수업",
       "publishedAt": "2026-12-09T14:59:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.911Z",
-      "thumb": "/thumbs/56a597a0ab74.jpg"
+      "thumb": "/thumbs/56a597a0ab74.png"
     },
     {
       "id": "55e670b3b3fc",
@@ -2123,7 +2156,7 @@
       "link": "https://www.youtube.com/watch?v=p6mVsQObBxs",
       "source": "MindYourDecisions",
       "image": "https://i1.ytimg.com/vi/p6mVsQObBxs/hqdefault.jpg",
-      "views": 245259,
+      "views": 245296,
       "category": "문제·증명",
       "publishedAt": "2026-12-02T21:31:56.000Z",
       "collectedAt": "2026-12-10T00:10:03.663Z",
@@ -2389,40 +2422,6 @@
       "publishedAt": "2026-12-08T15:30:21.000Z",
       "collectedAt": "2026-12-09T11:11:12.740Z",
       "thumb": "/thumbs/711be5458ab7.png"
-    },
-    {
-      "id": "f79cdb8261d8",
-      "kind": "video",
-      "lang": "en",
-      "title": "Many Ways to Explore This Brilliant Limit",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=weZzvVO6vWg",
-      "source": "Andy Math",
-      "image": "https://i4.ytimg.com/vi/weZzvVO6vWg/hqdefault.jpg",
-      "views": 85967,
-      "category": "문제·증명",
-      "publishedAt": "2026-11-26T17:15:58.000Z",
-      "collectedAt": "2026-12-09T11:11:12.740Z",
-      "titleKo": "이 놀라운 한계를 탐색하는 다양한 방법",
-      "summaryKo": "",
-      "translator": "google",
-      "thumb": "/thumbs/f79cdb8261d8.jpg"
-    },
-    {
-      "id": "2089793d4012",
-      "kind": "video",
-      "lang": "ko",
-      "title": "이날만을 기다렸습니다. (2028 이동준T OT)",
-      "summary": "🔻2028 이동준T 인강 / 현강 신청하기🔻",
-      "link": "https://www.youtube.com/watch?v=E32_98a1M4k",
-      "source": "수능 수학은 이동준",
-      "image": "https://i2.ytimg.com/vi/E32_98a1M4k/hqdefault.jpg",
-      "views": 110024,
-      "category": "인기",
-      "publishedAt": "2026-11-25T14:58:00.000Z",
-      "collectedAt": "2026-12-09T00:02:17.747Z",
-      "thumb": "/thumbs/2089793d4012.jpg"
     }
   ]
 }

@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-14T00:13:44.930Z",
+  "updatedAt": "2026-12-15T00:13:31.423Z",
   "items": [
+    {
+      "id": "fb-c4929722c76f",
+      "kind": "news",
+      "lang": "en",
+      "title": "Physicists think that colliding light nuclei could create a quark-gluon plasma.",
+      "summary": "Here's how it could be observed",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid02MGfFwpAkxhptHUk16RC4J612H5an5CAuRMEQcFWeC3FTha7GRdJ2tWJYtY5Xxrucl",
+      "source": "Facebook Physics World",
+      "category": "인기",
+      "publishedAt": "2026-12-14T17:12:56.006Z",
+      "thumb": "/social/fb/fb-c4929722c76f.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-15T00:13:31.423Z",
+      "titleKo": "물리학자들은 충돌하는 가벼운 핵이 쿼크-글루온 플라즈마를 생성할 수 있다고 생각합니다.",
+      "summaryKo": "관찰 방법은 다음과 같습니다.",
+      "translator": "google"
+    },
+    {
+      "id": "fb-febb9cd39189",
+      "kind": "video",
+      "lang": "en",
+      "title": "A day in the life of a PhD student at CERN",
+      "summary": "",
+      "link": "https://www.facebook.com/reel/1027491759856001/",
+      "source": "Facebook CERN",
+      "category": "인기",
+      "publishedAt": "2026-12-14T16:13:19.980Z",
+      "thumb": "/social/fb/fb-febb9cd39189.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-15T00:13:31.423Z",
+      "titleKo": "CERN 박사과정 학생의 하루",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-6138f345e4cf",
       "kind": "news",
@@ -274,18 +308,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-2c11e3422df8",
+      "id": "fb-0a7644a2439d",
       "kind": "news",
       "lang": "en",
       "title": "New Video!",
       "summary": "Guitar Harmonics are WEIRD",
-      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid0cW4UciCaTKAu2VJAhmtRAJ8eqDfHQqU496p9NvpZTnPHukprv3pwDQiomFKMpNfVl",
+      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid0cKuUKZvqdt1rg2yrCMJoLDPxB4KpNQnp9FyxWHyKgnzRPaHXGre4aiLQb3m5yXNVl",
       "source": "Facebook minutephysics",
       "category": "인기",
       "publishedAt": "2026-12-01T12:00:00.000Z",
-      "thumb": "/social/fb/fb-2c11e3422df8.jpg",
+      "thumb": "/social/fb/fb-0a7644a2439d.jpg",
       "refs": [],
-      "collectedAt": "2026-12-13T00:11:40.653Z",
+      "collectedAt": "2026-12-15T00:13:31.423Z",
       "titleKo": "새로운 비디오!",
       "summaryKo": "기타 하모닉스는 이상합니다",
       "translator": "google"
@@ -560,23 +594,6 @@
       "collectedAt": "2026-11-17T17:51:03.008Z",
       "titleKo": "이제 2027년 물리학 분야 여성 대학원 및 소수자를 위한 컨퍼런스(Gradu*iP) 참석 신청이 시작되었습니다.",
       "summaryKo": "이번 컨퍼런스는 대학원생들에게",
-      "translator": "google"
-    },
-    {
-      "id": "fb-4868f45a615d",
-      "kind": "news",
-      "lang": "en",
-      "title": "Quantum computing isn’t just a hardware story.",
-      "summary": "Software is where useful, trusted answers begin",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid02RV4E886nYcP5SPNaajM5t8AcvRZHq2FJ4vSawTxGCn4R22w3c83kVCznfR2wKPEdl",
-      "source": "Facebook Physics World",
-      "category": "인기",
-      "publishedAt": "2026-11-14T06:19:43.653Z",
-      "thumb": "/social/fb/fb-4868f45a615d.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-16T06:20:31.244Z",
-      "titleKo": "양자 컴퓨팅은 단순한 하드웨어 이야기가 아닙니다.",
-      "summaryKo": "소프트웨어는 유용하고 신뢰할 수 있는 답변이 시작되는 곳입니다.",
       "translator": "google"
     }
   ]

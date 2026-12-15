@@ -1,6 +1,93 @@
 {
-  "updatedAt": "2026-12-15T00:08:32.864Z",
+  "updatedAt": "2026-12-15T00:10:55.850Z",
   "items": [
+    {
+      "id": "ec2cb3c21bc4",
+      "kind": "news",
+      "lang": "en",
+      "title": "Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.nature.com/articles/s41586-026-11517-0",
+      "source": "Nature",
+      "category": "해외",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "collectedAt": "2026-12-15T00:10:55.850Z",
+      "titleKo": "철회 참고 사항: 유비퀴틴 브레이크의 출시로 쌀에서 OsCERK1에 의해 유발되는 면역이 활성화됩니다.",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/ec2cb3c21bc4.png"
+    },
+    {
+      "id": "bsky-3n4clml46v22b",
+      "kind": "news",
+      "lang": "en",
+      "title": "In the current issue: Q&A with marine ecologist and long-time advisory board member Pete Mumby",
+      "summary": "Peter Mumby",
+      "link": "https://bsky.app/profile/currentbiology.bsky.social/post/3n4clml46v22b",
+      "source": "Bluesky Current Biology",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iwhwhmcrfrlmpme5ybe6tdoh/bafkreiabm2tbtxsomqrkrnljyunxm75tdby37oiwenjxd47gnq4wm2g56q",
+      "likes": "2",
+      "category": "인기",
+      "publishedAt": "2026-12-10T09:42:33.180Z",
+      "collectedAt": "2026-12-15T00:10:55.850Z",
+      "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
+      "summaryKo": "피터 뭄비",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
+    },
+    {
+      "id": "bsky-3n4clhvdxd22b",
+      "kind": "news",
+      "lang": "en",
+      "title": "Be sure to check out our latest issue!",
+      "summary": "on the outside, a pretty parasitoid wasp positing her…",
+      "link": "https://bsky.app/profile/currentbiology.bsky.social/post/3n4clhvdxd22b",
+      "source": "Bluesky Current Biology",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:iwhwhmcrfrlmpme5ybe6tdoh/bafkreihtglhu7wkeljgj5y6yeaz6squra6gfxqtp4j5zu7muo6ny636rm4",
+      "likes": "15",
+      "category": "인기",
+      "publishedAt": "2026-12-10T09:39:56.144Z",
+      "collectedAt": "2026-12-15T00:10:55.850Z",
+      "titleKo": "최신호를 꼭 확인해 보세요!",
+      "summaryKo": "바깥에는 예쁜 기생 말벌이 그녀를 기다리고 있습니다…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4clhvdxd22b.webp"
+    },
+    {
+      "id": "6defda7bde9d",
+      "kind": "news",
+      "lang": "ko",
+      "title": "한국 과학 꿈나무들 쾌거···중등과학올림피아드 전원 금메달·개인 종합 1위까지",
+      "summary": "국제중등과학올림피아드에서 한국대표단 6명 전원이 금메달을 획득했다",
+      "detail": "국제중등과학올림피아드에서 한국대표단 6명 전원이 금메달을 획득했다. 과학기술정보통신부(부총리 겸 과학기술정보통신부 장관 배경훈), 한국과학창의재단(이사장 정우성)은 지난 2일부터 9일까지 불가리아 소피아에서 열린 '제23회 국제중등과학올림피아드'에…",
+      "link": "http://www.hellodd.com/news/articleView.html?idxno=114192",
+      "source": "헬로디디",
+      "category": "대회·행사",
+      "publishedAt": "2026-12-10T08:40:00.000Z",
+      "collectedAt": "2026-12-15T00:10:55.850Z",
+      "thumb": "/thumbs/6defda7bde9d.png"
+    },
+    {
+      "id": "cc142bdfa4ee",
+      "kind": "video",
+      "lang": "en",
+      "title": "Sponges | NO BONE ZONE | Lindsay Nikole",
+      "summary": "Is a sponge really an animal?",
+      "detail": "Is a sponge really an animal? And what do you call a creature with no organs that has been around for over half a billion years? Dive into…",
+      "link": "https://www.youtube.com/watch?v=sHG2yw-AuE4",
+      "source": "Lindsay Nikole",
+      "image": "https://i4.ytimg.com/vi/sHG2yw-AuE4/hqdefault.jpg",
+      "views": 733252,
+      "category": "인기",
+      "publishedAt": "2026-11-28T21:00:04.000Z",
+      "collectedAt": "2026-12-15T00:10:55.850Z",
+      "titleKo": "스폰지 | 뼈가 없는 구역 | 린제이 니콜",
+      "summaryKo": "스펀지는 정말 동물일까?",
+      "translator": "google",
+      "detailKo": "스펀지는 정말 동물일까? 그리고 5억년 넘게 주변에 존재해 온 장기가 없는 생물을 무엇이라고 부를까요? 자세히 알아보기",
+      "thumb": "/thumbs/cc142bdfa4ee.jpg"
+    },
     {
       "id": "bsky-3n4nnbjydo22x",
       "kind": "news",
@@ -192,23 +279,6 @@
       "publishedAt": "2026-12-14T07:00:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.864Z",
       "thumb": "/thumbs/25a57a254b16.jpg"
-    },
-    {
-      "id": "ec2cb3c21bc4",
-      "kind": "news",
-      "lang": "en",
-      "title": "Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.nature.com/articles/s41586-026-11517-0",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "collectedAt": "2026-12-15T00:08:32.864Z",
-      "titleKo": "철회 참고 사항: 유비퀴틴 브레이크의 출시로 쌀에서 OsCERK1에 의해 유발되는 면역이 활성화됩니다.",
-      "summaryKo": "",
-      "translator": "google",
-      "thumb": "/thumbs/ec2cb3c21bc4.png"
     },
     {
       "id": "586ec9a70389",
@@ -511,7 +581,7 @@
       "summaryKo": "학계와 활동가들은 오랫동안 논쟁을 벌여 왔습니다",
       "translator": "google",
       "detailKo": "학계와 활동가들은 외래 식물과 동물이 서식지를 파괴하는 것을 방지할 수 있는지 여부와 방법을 오랫동안 논의해 왔습니다. 새로운 책…",
-      "thumb": "/thumbs/f070e060e561.jpg"
+      "thumb": "/thumbs/f070e060e561.png"
     },
     {
       "id": "fd3fa53a6302",
@@ -529,7 +599,7 @@
       "summaryKo": "노벨상 수상 화학자의 업적은 다음과 같습니다",
       "translator": "google",
       "detailKo": "노벨상 수상 화학자의 업적은 놀랍습니다. 그런데 왜 그녀는 많은 사람들이 꼽을 수 있는 유일한 여성 과학자일까요?",
-      "thumb": "/thumbs/fd3fa53a6302.jpg"
+      "thumb": "/thumbs/fd3fa53a6302.png"
     },
     {
       "id": "32006eb9d111",
@@ -1726,7 +1796,7 @@
       "summaryKo": "큰 오리발과 꼬리는 지방이 많은 동물을 돕습니다…",
       "translator": "google",
       "detailKo": "큰 오리발과 꼬리는 지방이 많은 동물이 시원함을 유지하는 데 도움이 됩니다.",
-      "thumb": "/thumbs/1092c8ff6092.jpg"
+      "thumb": "/thumbs/1092c8ff6092.png"
     },
     {
       "id": "881b6a37f78f",
@@ -1744,7 +1814,7 @@
       "summaryKo": "미세플라스틱이 야생동물에 어떻게 축적되는지 이해…",
       "translator": "google",
       "detailKo": "야생동물에 미세플라스틱이 어떻게 축적되는지 이해하는 것은 그러한 오염물질이 생태계와 지구에 어떤 영향을 미치는지 평가하는 데 중요합니다.",
-      "thumb": "/thumbs/881b6a37f78f.jpg"
+      "thumb": "/thumbs/881b6a37f78f.png"
     },
     {
       "id": "b04f0eed3eb8",
@@ -1975,7 +2045,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-10T16:12:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.197Z",
-      "thumb": "/thumbs/2a44989547b3.jpg"
+      "thumb": "/thumbs/2a44989547b3.png"
     },
     {
       "id": "3ea233ff8a1a",
@@ -2314,7 +2384,7 @@
       "summaryKo": "젊음으로 돌아갈 수 있는 작은 해파리…",
       "translator": "google",
       "detailKo": "젊은 상태로 돌아갈 수 있는 작은 해파리는 노화를 되돌리는 방법에 대한 단서를 제공할 수 있습니다.",
-      "thumb": "/thumbs/844b22fa07a6.jpg"
+      "thumb": "/thumbs/844b22fa07a6.png"
     },
     {
       "id": "fe1d4c2504e0",
@@ -2332,7 +2402,7 @@
       "summaryKo": "인플레이션, 세금, 노벨의 조정…",
       "translator": "google",
       "detailKo": "인플레이션, 과세 및 노벨 재단의 조정은 과학의 가장 유명한 상이 보이는 것만큼 항상 가치 있는 것은 아니라는 것을 의미합니다.",
-      "thumb": "/thumbs/fe1d4c2504e0.jpg"
+      "thumb": "/thumbs/fe1d4c2504e0.png"
     },
     {
       "id": "2b3f7c9f518b",
@@ -2350,73 +2420,7 @@
       "summaryKo": "단일 돌연변이가 종양-뇌 통신을 촉발합니다…",
       "translator": "google",
       "detailKo": "단일 돌연변이는 암의 성장을 돕는 종양-뇌 커뮤니케이션을 촉발합니다.",
-      "thumb": "/thumbs/2b3f7c9f518b.jpg"
-    },
-    {
-      "id": "f272e1ca6d27",
-      "kind": "news",
-      "lang": "en",
-      "title": "The Picasso principle for AI-assisted science",
-      "summary": "Pablo Picasso spent decades industrializing the…",
-      "detail": "Pablo Picasso spent decades industrializing the production of his artwork. The results teach us something about which parts of a creative…",
-      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01280-8?rss=yes",
-      "source": "Cell",
-      "category": "연구",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "collectedAt": "2026-12-11T00:09:33.368Z",
-      "titleKo": "AI 지원 과학을 위한 피카소 원리",
-      "summaryKo": "파블로 피카소는 수십 년 동안 산업화에 전념했습니다",
-      "translator": "google",
-      "detailKo": "파블로 피카소는 자신의 작품을 산업화하는 데 수십 년을 보냈습니다. 결과는 우리에게 광고 소재의 어떤 부분에 대해 알려줍니다...",
-      "thumb": "/thumbs/f272e1ca6d27.png"
-    },
-    {
-      "id": "343788780d96",
-      "kind": "news",
-      "lang": "ko",
-      "title": "릴리 자가면역질환 신약개발사 투자",
-      "summary": "일라이 릴리가 자가면역 및 만성 염증 질환에 신약을 개발하는 에파나의 투자에 동참했다",
-      "detail": "일라이 릴리가 자가면역 및 만성 염증 질환에 신약을 개발하는 에파나의 투자에 동참했다. 에파나는 릴리 등으로부터 1억1800만달러를 투자받아 출범한다고 발표했다.",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018444",
-      "source": "의학신문",
-      "image": "http://www.bing.com/th?id=ONUT.qrWo17SNf_9ojCQgT5q50w&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-09T00:58:00.000Z",
-      "collectedAt": "2026-12-11T00:09:33.368Z",
-      "thumb": "/thumbs/343788780d96.png"
-    },
-    {
-      "id": "4020866b3b06",
-      "kind": "news",
-      "lang": "en",
-      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-      "summary": "Snow flies stay alive and active in temperatures that…",
-      "detail": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the…",
-      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-      "source": "Quanta Magazine",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp",
-      "category": "해외",
-      "publishedAt": "2026-12-04T15:16:26.000Z",
-      "collectedAt": "2026-12-11T00:09:33.368Z",
-      "titleKo": "'그들은 죽어야 한다': 눈벌레가 영하의 온도에서 살아남는 방법",
-      "summaryKo": "눈파리는 다음과 같은 온도에서도 살아 있고 활동적입니다",
-      "translator": "google",
-      "detailKo": "눈파리는 대부분의 다른 생명체를 죽일 수 있는 온도에서도 살아 있고 활동적입니다. 이를 위해 그들은 전 세계에서 부동액 전략을 모집합니다.",
-      "thumb": "/thumbs/4020866b3b06.jpg"
-    },
-    {
-      "id": "70157ce3b1a3",
-      "kind": "news",
-      "lang": "ko",
-      "title": "겨울 간식의 주인공! 붕어빵? 잉어빵? 잉어 vs 붕어",
-      "summary": "날씨가 점점 쌀쌀해지면 길거리에서 하나둘 모습을 드러내는 따끈따끈한 간식들이 있죠!",
-      "detail": "날씨가 점점 쌀쌀해지면 길거리에서 하나둘 모습을 드러내는 따끈따끈한 간식들이 있죠! 그중에서도 지나치기 어려운 간식은 바로 달콤한 팥소가 가득한 붕어빵인데요! 그런데 길을 걷다 보면 붕어빵과 비슷하게 생긴 ‘잉어빵’도 만날 수 있습니다. 붕어빵과…",
-      "link": "https://blog.naver.com/nibr_bio/224499989041?fromRss=true&trackingCode=rss",
-      "source": "네이버 블로그 국립생물자원관",
-      "category": "인기",
-      "publishedAt": "2026-12-01T08:25:16.000Z",
-      "collectedAt": "2026-12-11T00:09:33.368Z",
-      "thumb": "/thumbs/70157ce3b1a3.png"
+      "thumb": "/thumbs/2b3f7c9f518b.png"
     }
   ]
 }

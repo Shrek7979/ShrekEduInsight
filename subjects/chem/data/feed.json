@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-15T00:08:32.906Z",
+  "updatedAt": "2026-12-15T00:10:55.784Z",
   "items": [
+    {
+      "id": "0ca1da226a14",
+      "kind": "news",
+      "lang": "ko",
+      "title": "삼척여고, ‘전국청소년과학탐구대회 금상·동상 쾌거’",
+      "summary": "삼척여고(교장:안정수)가 제44회 전국 청소년과학탐구대회 YSC 발표대회에서 교내 과학 동아리인…",
+      "detail": "삼척여고(교장:안정수)가 제44회 전국 청소년과학탐구대회 YSC 발표대회에서 교내 과학 동아리인 ‘과학자적체험활동’ 소속 두팀이 각각 금상과 동상을 수상하는 쾌거를 올렸다. 과학기술정보통신부가 주최하고 한국과학창의재단이 주관하는 전국…",
+      "link": "https://kwnews.co.kr/article/20261212500107",
+      "source": "강원일보",
+      "image": "http://www.bing.com/th?id=ONUT.bIgtCP59y7b4oWSOKnp4NQ&pid=News",
+      "category": "대회·행사",
+      "publishedAt": "2026-12-13T07:47:00.000Z",
+      "collectedAt": "2026-12-15T00:10:55.784Z",
+      "thumb": "/thumbs/0ca1da226a14.jpg"
+    },
     {
       "id": "bsky-3n4nxmtkehc2v",
       "kind": "news",
@@ -233,7 +248,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T04:25:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.906Z",
-      "thumb": "/thumbs/af728a245dc4.jpg"
+      "thumb": "/thumbs/af728a245dc4.png"
     },
     {
       "id": "2bbe5b6ede77",
@@ -357,7 +372,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.113Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "0e9091ed88fa",
@@ -2431,20 +2446,6 @@
       "publishedAt": "2026-12-09T09:01:26.000Z",
       "collectedAt": "2026-12-09T11:11:12.681Z",
       "thumb": "/thumbs/94e67bdc31db.jpg"
-    },
-    {
-      "id": "2995c6800dd0",
-      "kind": "news",
-      "lang": "ko",
-      "title": "나노 뚝심과 AI '궁합'···신소재에 반도체 '러브콜'<br>내일테크놀로지, 글로벌 진출 '포문'",
-      "summary": "\"이 소재가 빛을 볼 수 있는 시기가 다가오는 것 같습니다.\"김재우 내일테크놀로지 대표가 지난…",
-      "detail": "\"이 소재가 빛을 볼 수 있는 시기가 다가오는 것 같습니다.\"김재우 내일테크놀로지 대표가 지난 10여 년의 창업 여정을 돌아보며 꺼낸 말이다. 내일테크놀로지는 지난 2015년 설립 이후 11년간 질화붕소나노튜브(BNNT) 개발과 생산기술 확보에…",
-      "link": "http://www.hellodd.com/news/articleView.html?idxno=114055",
-      "source": "헬로디디",
-      "category": "소재·에너지",
-      "publishedAt": "2026-12-09T09:00:00.000Z",
-      "collectedAt": "2026-12-09T11:11:12.681Z",
-      "thumb": "/thumbs/2995c6800dd0.jpg"
     }
   ]
 }

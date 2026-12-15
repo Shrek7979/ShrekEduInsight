@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-15T00:08:32.905Z",
+  "updatedAt": "2026-12-15T00:10:56.023Z",
   "items": [
+    {
+      "id": "6a75de10f198",
+      "kind": "news",
+      "lang": "en",
+      "title": "Airy Functions from Quantum M Theory",
+      "summary": "Author(s): Pietro Benetti Genolini, Florian Gaar,…",
+      "detail": "Author(s): Pietro Benetti Genolini, Florian Gaar, Jerome P. Gauntlett, Jaeha Park, and James SparksWe show that Airy function partition…",
+      "link": "http://link.aps.org/doi/10.1103/hxwv-chdc",
+      "source": "Physical Review Letters",
+      "category": "연구",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "collectedAt": "2026-12-15T00:10:56.023Z",
+      "titleKo": "양자 M 이론의 Airy 함수",
+      "summaryKo": "저자: Pietro Benetti Genolini, Florian Gaar,…",
+      "translator": "google",
+      "detailKo": "저자: Pietro Benetti Genolini, Florian Gaar, Jerome P. Gauntlett, Jaeha Park, and James Sparks Airy 함수 분할을 보여줍니다…",
+      "thumb": "/thumbs/6a75de10f198.png"
+    },
+    {
+      "id": "995eafdda8f0",
+      "kind": "news",
+      "lang": "en",
+      "title": "Lattice QCD Determination of the $γZ$ Box Contribution to the Proton Weak Charge",
+      "summary": "Author(s): Zhao-long Zhang, Xu Feng, Mikhail Gorchtein,…",
+      "detail": "Author(s): Zhao-long Zhang, Xu Feng, Mikhail Gorchtein, Lu-Chang Jin, Chuan Liu, and Chien-Yeah SengWe present the first lattice QCD…",
+      "link": "http://link.aps.org/doi/10.1103/zk63-p5q3",
+      "source": "Physical Review Letters",
+      "category": "연구",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "collectedAt": "2026-12-15T00:10:56.023Z",
+      "titleKo": "양성자 약전하에 대한 $γZ$ 상자 기여의 격자 QCD 결정",
+      "summaryKo": "저자: Zhao-long Zhang, Xu Feng, Mikhail Gorchtein,…",
+      "translator": "google",
+      "detailKo": "저자: Zhao-long Zhang, Xu Feng, Mikhail Gorchtein, Lu-Chang Jin, Chuan Liu, Chien-Yeah Seng첫 번째 격자 QCD를 선보입니다…",
+      "thumb": "/thumbs/995eafdda8f0.png"
+    },
+    {
+      "id": "873de4f0797b",
+      "kind": "video",
+      "lang": "en",
+      "title": "Stealth is so much weirder than I thought...",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=A_5xGnBny0k",
+      "source": "Veritasium",
+      "image": "https://i2.ytimg.com/vi/A_5xGnBny0k/hqdefault.jpg",
+      "views": 9110369,
+      "category": "인기",
+      "publishedAt": "2026-12-07T16:43:48.000Z",
+      "collectedAt": "2026-12-15T00:10:56.023Z",
+      "titleKo": "스텔스는 생각보다 너무 이상해요...",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/873de4f0797b.jpg"
+    },
+    {
+      "id": "6a0ba41828df",
+      "kind": "video",
+      "lang": "en",
+      "title": "We Can See Forces Now",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=FaxbxdI64UM",
+      "source": "Steve Mould",
+      "image": "https://i3.ytimg.com/vi/FaxbxdI64UM/hqdefault.jpg",
+      "views": 3164717,
+      "category": "인기",
+      "publishedAt": "2026-11-30T22:32:17.000Z",
+      "collectedAt": "2026-12-15T00:10:56.023Z",
+      "titleKo": "우리는 이제 힘을 볼 수 있습니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/6a0ba41828df.jpg"
+    },
+    {
+      "id": "0031ff4e13c5",
+      "kind": "video",
+      "lang": "ko",
+      "title": "만약 화산에 액체질소 탱크로리 3,000대를 쏟아부으면?",
+      "summary": "화산 분화구에 영하 196도 액체질소를 탱크로리 3,000대(약 6만 톤) 쏟아부으면 1,100도…",
+      "detail": "화산 분화구에 영하 196도 액체질소를 탱크로리 3,000대(약 6만 톤) 쏟아부으면 1,100도 용암을 식혀 굳힐 수 있을까요? 액체질소로 용암을 얼리는 사고실험을 끝까지 따라가 봤습니다.",
+      "link": "https://www.youtube.com/shorts/V0ZOwfpIGkc",
+      "source": "이과형",
+      "image": "https://i3.ytimg.com/vi/V0ZOwfpIGkc/hqdefault.jpg",
+      "views": 318966,
+      "category": "인기",
+      "publishedAt": "2026-11-25T07:30:38.000Z",
+      "collectedAt": "2026-12-15T00:10:56.023Z",
+      "thumb": "/thumbs/0031ff4e13c5.jpg"
+    },
     {
       "id": "0d93fc3dd6ad",
       "kind": "video",
@@ -137,7 +227,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-14T13:20:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.905Z",
-      "thumb": "/thumbs/e86c280a88d1.jpg"
+      "thumb": "/thumbs/e86c280a88d1.png"
     },
     {
       "id": "7ac87a2155e8",
@@ -307,7 +397,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "3d867d7f454b",
@@ -1114,7 +1204,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T16:00:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.281Z",
-      "thumb": "/thumbs/8c36786c9386.png"
+      "thumb": "/thumbs/8c36786c9386.jpg"
     },
     {
       "id": "fa23526a8c27",
@@ -1375,7 +1465,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T08:50:00.000Z",
       "collectedAt": "2026-12-10T12:10:37.846Z",
-      "thumb": "/thumbs/1b3ec319247c.jpg"
+      "thumb": "/thumbs/1b3ec319247c.png"
     },
     {
       "id": "d214a860efd7",
@@ -1628,7 +1718,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-09T13:13:00.000Z",
       "collectedAt": "2026-12-10T02:53:10.238Z",
-      "thumb": "/thumbs/c692c9aaf0ec.jpg"
+      "thumb": "/thumbs/c692c9aaf0ec.png"
     },
     {
       "id": "46d672c9e047",
@@ -2375,77 +2465,6 @@
       "translator": "google",
       "detailKo": "이미지 미리보기 Roman의 세 가지 핵심 조사 NASA가 낸시 그레이스 로마 망원경의 눈부신 첫 번째 이미지를 공개한 후…",
       "thumb": "/thumbs/a2e36960f710.jpg"
-    },
-    {
-      "id": "4976b83de9ad",
-      "kind": "news",
-      "lang": "ko",
-      "title": "연세대 심은지 교수팀, 양자컴퓨터 분자 성질 예측, 정확히 계산해도 오차있다",
-      "summary": "연세대 화학과 심은지 교수팀이 양자컴퓨터로 분자의 성질을 예측할 때 에너지를 정확히 계산해도 다른…",
-      "detail": "연세대 화학과 심은지 교수팀이 양자컴퓨터로 분자의 성질을 예측할 때 에너지를 정확히 계산해도 다른 물리적 성질에는 큰 오차가 발생할 수 있다는 사실을 밝혔다. 연구팀은 추가 양자 측정 없이 수소 분자의 전기적 성질 예측 오차를 99% 이상 줄이는…",
-      "link": "https://www.kyosu.net/news/articleView.html?idxno=213385",
-      "source": "교수신문",
-      "category": "양자·첨단",
-      "publishedAt": "2026-12-08T09:26:24.000Z",
-      "collectedAt": "2026-12-08T11:09:29.945Z",
-      "thumb": "/thumbs/4976b83de9ad.png"
-    },
-    {
-      "id": "5c9c45ac5486",
-      "kind": "news",
-      "lang": "ko",
-      "title": "전자기기에도 '패딩' 입힌다···POSTECH, 초미세 에어로겔 인쇄 성공",
-      "summary": "공기를 가둬 열을 막는 '꿈의 단열재' 에어로겔은 너무 잘 부서져 작은 전자기기에는 쓰기 어려웠다",
-      "detail": "공기를 가둬 열을 막는 '꿈의 단열재' 에어로겔은 너무 잘 부서져 작은 전자기기에는 쓰기 어려웠다. 국내 연구진이 이 에어로겔을 머리카락 10분의 1 굵기로 정밀하게 인쇄하는 기술을 개발했다.포항공과대학교(POSTECH·총장 김성근)는 손재성…",
-      "link": "http://www.hellodd.com/news/articleView.html?idxno=114162",
-      "source": "헬로디디",
-      "category": "교육",
-      "publishedAt": "2026-12-08T07:30:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.945Z",
-      "thumb": "/thumbs/5c9c45ac5486.jpg"
-    },
-    {
-      "id": "89777665301d",
-      "kind": "news",
-      "lang": "ko",
-      "title": "'허블보다 100배 넓게'…NASA 차세대 우주망원경 첫 사진 공개",
-      "summary": "로먼 우주망원경은 한 번에 촬영할 수 있는 영역이 허블 우주망원경의 약 100배에 달하고, 관측…",
-      "detail": "로먼 우주망원경은 한 번에 촬영할 수 있는 영역이 허블 우주망원경의 약 100배에 달하고, 관측 속도도 최대 1천배 빠르다. 이날 NASA가 공개한 사진 중 우리 은하의 중심부를 촬영한 사진에는 무려 3억개의 별이 담겼다. 28장의 사진을 합성한 이…",
-      "link": "https://www.yna.co.kr/view/AKR20261208055200009",
-      "source": "연합뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.rrMtBf-bXSk1LX_xoTXwjg&pid=News",
-      "category": "우주·천문",
-      "publishedAt": "2026-12-08T02:22:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.945Z",
-      "thumb": "/thumbs/89777665301d.jpg"
-    },
-    {
-      "id": "16fa4f6d1b3a",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국민대, 다군 모집 2배 확대…바이오·양자융합대학 신설",
-      "summary": "국민대학교는 2027학년도 정시모집에서 가군 510명, 나군 481명, 다군 184명 등 총…",
-      "detail": "국민대학교는 2027학년도 정시모집에서 가군 510명, 나군 481명, 다군 184명 등 총 1,175명을 선발한다. 올해 가장 큰 변화는 인문·자연계열의 수능 영역별 반영비율이 변경됐다는 점이다. 인문계열은 국어, 자연계열은 수학의 반영비율을…",
-      "link": "https://www.kyosu.net/news/articleView.html?idxno=213389",
-      "source": "교수신문",
-      "category": "입시",
-      "publishedAt": "2026-12-08T01:36:53.000Z",
-      "collectedAt": "2026-12-08T11:09:29.945Z",
-      "thumb": "/thumbs/16fa4f6d1b3a.png"
-    },
-    {
-      "id": "5ccc65f75b7e",
-      "kind": "news",
-      "lang": "ko",
-      "title": "바이낸스, 양자컴퓨터 위협 선제 대응…최소 1000만달러 투자",
-      "summary": "글로벌 디지털자산(가상자산) 거래소 바이낸스가 양자컴퓨터의 잠재적 보안 위협에 대응하기 위해…",
-      "detail": "글로벌 디지털자산(가상자산) 거래소 바이낸스가 양자컴퓨터의 잠재적 보안 위협에 대응하기 위해 블록체인 생태계 전반의 양자내성 보안 강화에 나선다. 바이낸스는 최소 1000만 달러 규모의 초기 자금을 투입해 '양자내성 지원 프로그램'을 신설한다고 8일…",
-      "link": "https://www.fnnews.com/news/202612080923080075",
-      "source": "파이낸셜뉴스",
-      "category": "양자·첨단",
-      "publishedAt": "2026-12-08T01:23:00.000Z",
-      "collectedAt": "2026-12-08T11:09:29.945Z",
-      "thumb": "/thumbs/5ccc65f75b7e.jpg"
     }
   ]
 }
