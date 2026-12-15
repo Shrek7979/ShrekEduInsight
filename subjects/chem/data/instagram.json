@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:04:07.882Z",
+  "updatedAt": "2026-12-15T00:05:16.136Z",
   "items": [
     {
       "id": "ig-DfsHkb1j4LB",
@@ -36,21 +36,21 @@
       "collectedAt": "2026-11-29T23:04:50.898Z"
     },
     {
-      "id": "ig-DfaF-OUG59E",
-      "kind": "video",
+      "id": "ig-DgvoL9EJdTu",
+      "kind": "news",
       "lang": "en",
-      "title": "This weird mushroom tastes like chicken",
-      "summary": "",
-      "link": "https://www.instagram.com/nile.red/reel/DfaF-OUG59E/",
+      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
+      "summary": "Only a limited quantity available so get it while you…",
+      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
       "source": "Instagram @nile.red",
       "category": "인기",
-      "publishedAt": "2026-11-05T15:00:00.000Z",
-      "likes": "7,990",
-      "thumb": "/social/ig/DfaF-OUG59E.jpg",
-      "titleKo": "이 이상한 버섯은 닭고기 맛이 나네요",
-      "summaryKo": "",
-      "translator": "google",
-      "collectedAt": "2026-12-14T12:04:07.882Z"
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "8,642",
+      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
+      "collectedAt": "2026-12-15T00:05:16.136Z",
+      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
+      "summaryKo": "한정수량만 준비되어 있으니 꼭 득템하세요...",
+      "translator": "google"
     },
     {
       "id": "ig-DgsYu5yIylf",
@@ -172,20 +172,20 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgZhhbcuJQQ",
-      "kind": "video",
+      "id": "ig-Dg8ciSZDaDM",
+      "kind": "news",
       "lang": "en",
-      "title": "It’s December, which means it’s Chem Advent time!",
-      "summary": "🎄 If you want to know the chemistry behind why some…",
-      "link": "https://www.instagram.com/compoundchem/reel/DgZhhbcuJQQ/",
+      "title": "Catch up on days 5–8 of Chem Advent: 🍬 Cooling candy canes 🍪 Zingy gingerbread flavours 🍷 Mulled wine spices ❄️ Fake snow polymers…",
+      "summary": "Follow along every day here:…",
+      "link": "https://www.instagram.com/compoundchem/p/Dg8ciSZDaDM/",
       "source": "Instagram @compoundchem",
       "category": "인기",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
-      "likes": "60",
-      "thumb": "/social/ig/DgZhhbcuJQQ.jpg",
-      "collectedAt": "2026-12-13T00:04:46.360Z",
-      "titleKo": "12월, 즉 화학강림절이 다가왔습니다!",
-      "summaryKo": "🎄 왜 어떤 이유 뒤에 숨어있는 화학을 알고 싶다면…",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "likes": "144",
+      "thumb": "/social/ig/Dg8ciSZDaDM.jpg",
+      "collectedAt": "2026-12-15T00:05:16.136Z",
+      "titleKo": "Chem Advent의 5~8일차 소식을 확인하세요: 🍬 시원한 사탕수수 🍪 징크진저브레드 맛 🍷 멀드 와인 향신료 ❄️ 가짜 스노우 폴리머…",
+      "summaryKo": "여기에서 매일 팔로우하세요:…",
       "translator": "google"
     },
     {
@@ -204,9 +204,43 @@
       "titleKo": "케미스트리가 상을 받을 만한 견습생을 알고 있나요?",
       "summaryKo": "후보가 과거와 어떤 차이를 만들 수 있는지 들어보세요…",
       "translator": "google"
+    },
+    {
+      "id": "ig-Dg8K1DpF_am",
+      "kind": "news",
+      "lang": "en",
+      "title": "Horizons Prizes celebrate incredible research teams.",
+      "summary": "Nominate an outstanding team and their collaborative…",
+      "link": "https://www.instagram.com/roysocchem/p/Dg8K1DpF_am/",
+      "source": "Instagram @roysocchem",
+      "category": "인기",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "likes": "4",
+      "thumb": "/social/ig/Dg8K1DpF_am.jpg",
+      "collectedAt": "2026-12-15T00:05:16.136Z",
+      "titleKo": "Horizons Prize는 놀라운 연구팀을 기념합니다.",
+      "summaryKo": "뛰어난 팀과 그들의 협력을 지명하십시오…",
+      "translator": "google"
     }
   ],
   "pool": [
+    {
+      "id": "ig-Dg8ciSZDaDM",
+      "kind": "news",
+      "lang": "en",
+      "title": "Catch up on days 5–8 of Chem Advent: 🍬 Cooling candy canes 🍪 Zingy gingerbread flavours 🍷 Mulled wine spices ❄️ Fake snow polymers…",
+      "summary": "Follow along every day here:…",
+      "link": "https://www.instagram.com/compoundchem/p/Dg8ciSZDaDM/",
+      "source": "Instagram @compoundchem",
+      "category": "인기",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "likes": "144",
+      "thumb": "/social/ig/Dg8ciSZDaDM.jpg",
+      "collectedAt": "2026-12-15T00:05:16.136Z",
+      "titleKo": "Chem Advent의 5~8일차 소식을 확인하세요: 🍬 시원한 사탕수수 🍪 징크진저브레드 맛 🍷 멀드 와인 향신료 ❄️ 가짜 스노우 폴리머…",
+      "summaryKo": "여기에서 매일 팔로우하세요:…",
+      "translator": "google"
+    },
     {
       "id": "ig-DgtBnp3G7CT",
       "kind": "news",
@@ -256,6 +290,22 @@
       "collectedAt": "2026-11-29T01:07:23.919Z",
       "titleKo": "곧 🙌",
       "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "ig-Dg79XFgitKm",
+      "kind": "news",
+      "lang": "en",
+      "title": "🍻 Tasty beer made from wild yeasts = Microbiology + Brewing science + Modern systems biology Wild yeasts provide beers with a wide variety…",
+      "summary": "of fruity and floral flavors",
+      "link": "https://www.instagram.com/amerchemsociety/p/Dg79XFgitKm/",
+      "source": "Instagram @amerchemsociety",
+      "category": "인기",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "likes": "107",
+      "thumb": "/social/ig/Dg79XFgitKm.jpg",
+      "titleKo": "🍻 야생 효모로 만든 맛있는 맥주 = 미생물학 + 양조 과학 + 현대 시스템 생물학 야생 효모는 다양한 맥주를 제공합니다…",
+      "summaryKo": "과일향과 꽃향기의",
       "translator": "google"
     },
     {
@@ -375,23 +425,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgdC7qVIWh0",
-      "kind": "news",
-      "lang": "en",
-      "title": "Muscle soreness?",
-      "summary": "Menstrual cramps?",
-      "link": "https://www.instagram.com/amerchemsociety/p/DgdC7qVIWh0/",
-      "source": "Instagram @amerchemsociety",
-      "category": "인기",
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "likes": "89",
-      "thumb": "/social/ig/DgdC7qVIWh0.jpg",
-      "collectedAt": "2026-12-02T23:05:24.144Z",
-      "titleKo": "근육통?",
-      "summaryKo": "월경통?",
-      "translator": "google"
-    },
-    {
       "id": "ig-Dg0Nzunq735",
       "kind": "video",
       "lang": "en",
@@ -405,6 +438,23 @@
       "thumb": "/social/ig/Dg0Nzunq735.jpg",
       "titleKo": "이 레이저는 텅스텐을 절단합니다.",
       "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DgvoL9EJdTu",
+      "kind": "news",
+      "lang": "en",
+      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
+      "summary": "Only a limited quantity available so get it while you…",
+      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
+      "source": "Instagram @nile.red",
+      "category": "인기",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "8,642",
+      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
+      "collectedAt": "2026-12-15T00:05:16.136Z",
+      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
+      "summaryKo": "한정수량만 준비되어 있으니 꼭 득템하세요...",
       "translator": "google"
     },
     {
@@ -489,6 +539,23 @@
       "summaryKo": "",
       "translator": "google",
       "collectedAt": "2026-12-14T12:04:07.882Z"
+    },
+    {
+      "id": "ig-Dg8K1DpF_am",
+      "kind": "news",
+      "lang": "en",
+      "title": "Horizons Prizes celebrate incredible research teams.",
+      "summary": "Nominate an outstanding team and their collaborative…",
+      "link": "https://www.instagram.com/roysocchem/p/Dg8K1DpF_am/",
+      "source": "Instagram @roysocchem",
+      "category": "인기",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "likes": "4",
+      "thumb": "/social/ig/Dg8K1DpF_am.jpg",
+      "collectedAt": "2026-12-15T00:05:16.136Z",
+      "titleKo": "Horizons Prize는 놀라운 연구팀을 기념합니다.",
+      "summaryKo": "뛰어난 팀과 그들의 협력을 지명하십시오…",
+      "translator": "google"
     },
     {
       "id": "ig-Dgsb2D5l2ns",

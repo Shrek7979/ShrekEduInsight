@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:00:13.769Z",
+  "updatedAt": "2026-12-15T00:00:17.539Z",
   "items": [
     {
       "id": "ig-DgtEWoToKuD",
@@ -45,7 +45,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-04T15:00:00.000Z",
-      "likes": "1,963",
+      "likes": "2,019",
       "thumb": "/social/ig/DgknDnsjEc4.jpg",
       "collectedAt": "2026-12-05T23:00:20.252Z",
       "titleKo": "1868년 오늘 태어난 아놀드 좀머펠트는 다른 어떤 물리학자보다 많은 84번의 노벨 물리학상 후보에 올랐습니다.",
@@ -67,23 +67,6 @@
       "collectedAt": "2026-12-07T23:00:19.311Z",
       "titleKo": "레오폴드 크로네커(Leopold Kronecker)가 203년 전 오늘 태어났습니다.",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgNYkQ8vLO5",
-      "kind": "video",
-      "lang": "en",
-      "title": "Summing Powers of 6!",
-      "summary": "This is a short, animated visual proof demonstrating…",
-      "link": "https://www.instagram.com/mathvisualproofs/reel/DgNYkQ8vLO5/",
-      "source": "Instagram @mathvisualproofs",
-      "category": "문제·증명",
-      "publishedAt": "2026-11-25T15:00:00.000Z",
-      "likes": "1,061",
-      "thumb": "/social/ig/DgNYkQ8vLO5.jpg",
-      "collectedAt": "2026-11-27T01:00:15.730Z",
-      "titleKo": "6의 합산 파워!",
-      "summaryKo": "이것은 짧은 애니메이션 시각적 증거입니다…",
       "translator": "google"
     },
     {
@@ -147,7 +130,7 @@
       "source": "Instagram @mathvisualproofs",
       "category": "문제·증명",
       "publishedAt": "2026-11-29T15:00:00.000Z",
-      "likes": "343",
+      "likes": "345",
       "thumb": "/social/ig/DgXkb6hvP7O.jpg",
       "collectedAt": "2026-12-03T23:00:19.697Z",
       "titleKo": "직각뿔의 부피(왜 1/3인가요?) 이것은 직각뿔의 부피를 찾는 방법을 보여주는 짧은 애니메이션 시각적 증거입니다.",
@@ -170,6 +153,23 @@
       "titleKo": "A_{quaSplash}=rgb(133, 206, 209)도 사용하셨나요?!",
       "summaryKo": "",
       "translator": "google"
+    },
+    {
+      "id": "ig-DgSa2-XPkkV",
+      "kind": "video",
+      "lang": "en",
+      "title": "A mathematical snowman!",
+      "summary": "Here’s a snowman created using several mathematical…",
+      "link": "https://www.instagram.com/mathvisualproofs/reel/DgSa2-XPkkV/",
+      "source": "Instagram @mathvisualproofs",
+      "category": "문제·증명",
+      "publishedAt": "2026-11-27T15:00:00.000Z",
+      "likes": "134",
+      "thumb": "/social/ig/DgSa2-XPkkV.jpg",
+      "titleKo": "수학적인 눈사람!",
+      "summaryKo": "여기 여러 가지 수학적 방법을 사용하여 만든 눈사람이 있습니다.",
+      "translator": "google",
+      "collectedAt": "2026-12-15T00:00:17.539Z"
     },
     {
       "id": "ig-DfprWa8mYxQ",
@@ -237,23 +237,6 @@
       "collectedAt": "2026-12-03T11:00:15.661Z"
     },
     {
-      "id": "ig-DgvUbvBF78E",
-      "kind": "news",
-      "lang": "en",
-      "title": "The AMS is pleased to announce that Larry Guth, from @mitmathematics, will receive the 2027 Elias M. Stein Prize for New Perspectives in…",
-      "summary": "Analysis for transformative contributions to harmonic…",
-      "link": "https://www.instagram.com/amermathsoc/p/DgvUbvBF78E/",
-      "source": "Instagram @amermathsoc",
-      "category": "인기",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "likes": "15",
-      "thumb": "/social/ig/DgvUbvBF78E.jpg",
-      "titleKo": "AMS는 @mitmathematics의 Larry Guth가 2027년 새로운 관점에 대한 Elias M. Stein 상을 수상하게 되었음을 발표하게 된 것을 기쁘게 생각합니다.",
-      "summaryKo": "고조파에 대한 혁신적인 기여 분석…",
-      "translator": "google",
-      "collectedAt": "2026-12-13T00:00:13.949Z"
-    },
-    {
       "id": "ig-DgfsoeUwNCz",
       "kind": "video",
       "lang": "en",
@@ -268,6 +251,23 @@
       "collectedAt": "2026-12-03T23:00:19.697Z",
       "titleKo": "NCTM의 Dewey Gottlieb 회장은 이번 달 작은 승리를 축하하며 이야기합니다.",
       "summaryKo": "당신이 축하하고 있는 작은 승리는 무엇입니까?",
+      "translator": "google"
+    },
+    {
+      "id": "ig-Dg8Ukc-F92E",
+      "kind": "news",
+      "lang": "en",
+      "title": "The AMS is proud to recognize the Mathematics Program at @gallaudetu with the 2027 AMS Mathematics Programs That Make a Difference award.",
+      "summary": "The program teaches Deaf and Hard-of-Hearing students…",
+      "link": "https://www.instagram.com/amermathsoc/p/Dg8Ukc-F92E/",
+      "source": "Instagram @amermathsoc",
+      "category": "인기",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "likes": "13",
+      "thumb": "/social/ig/Dg8Ukc-F92E.jpg",
+      "collectedAt": "2026-12-15T00:00:17.539Z",
+      "titleKo": "AMS는 @gallaudetu의 수학 프로그램을 2027 AMS 차이를 만드는 수학 프로그램 상으로 인정하게 된 것을 자랑스럽게 생각합니다.",
+      "summaryKo": "이 프로그램은 청각 장애가 있는 학생들을 가르칩니다…",
       "translator": "google"
     },
     {
@@ -461,6 +461,22 @@
       "translator": "google"
     },
     {
+      "id": "ig-Dg77O4wleAN",
+      "kind": "news",
+      "lang": "en",
+      "title": "Exactly 126 years ago, Max Planck presented a derivation of his blackbody formula to the German Physical Society, assuming energy comes in…",
+      "summary": "discrete quanta",
+      "link": "https://www.instagram.com/fermatslibrary/p/Dg77O4wleAN/",
+      "source": "Instagram @fermatslibrary",
+      "category": "인기",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "likes": "539",
+      "thumb": "/social/ig/Dg77O4wleAN.jpg",
+      "titleKo": "정확히 126년 전, 막스 플랑크는 에너지가 들어온다는 가정하에 독일 물리학회에 자신의 흑체 공식 유도를 발표했습니다.",
+      "summaryKo": "이산 양자",
+      "translator": "google"
+    },
+    {
       "id": "ig-Dg20_MHjB9V",
       "kind": "news",
       "lang": "en",
@@ -535,7 +551,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-04T15:00:00.000Z",
-      "likes": "1,963",
+      "likes": "2,019",
       "thumb": "/social/ig/DgknDnsjEc4.jpg",
       "collectedAt": "2026-12-05T23:00:20.252Z",
       "titleKo": "1868년 오늘 태어난 아놀드 좀머펠트는 다른 어떤 물리학자보다 많은 84번의 노벨 물리학상 후보에 올랐습니다.",
@@ -543,19 +559,19 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgiPz6bMZGU",
+      "id": "ig-Dg7qguyvyXe",
       "kind": "video",
       "lang": "en",
-      "title": "When the vertical and torsional oscillation frequencies of a Wilberforce pendulum are tuned to match, a curious phenomenon emerges: energy…",
-      "summary": "is periodically exchanged between the 2 modes, causing…",
-      "link": "https://www.instagram.com/fermatslibrary/reel/DgiPz6bMZGU/",
-      "source": "Instagram @fermatslibrary",
-      "category": "인기",
-      "publishedAt": "2026-12-03T15:00:00.000Z",
-      "likes": "342",
-      "thumb": "/social/ig/DgiPz6bMZGU.jpg",
-      "titleKo": "윌버포스 진자의 수직 및 비틀림 진동 주파수가 일치하도록 조정되면 이상한 현상이 나타납니다. 바로 에너지…",
-      "summaryKo": "두 가지 모드 간에 주기적으로 교환되므로…",
+      "title": "Snowing Koch Flakes!",
+      "summary": "Here’s a storm of Koch snowflakes",
+      "link": "https://www.instagram.com/mathvisualproofs/reel/Dg7qguyvyXe/",
+      "source": "Instagram @mathvisualproofs",
+      "category": "문제·증명",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "likes": "72",
+      "thumb": "/social/ig/Dg7qguyvyXe.jpg",
+      "titleKo": "스노잉 코크 플레이크!",
+      "summaryKo": "여기 코흐 눈송이의 폭풍이 있습니다",
       "translator": "google"
     },
     {
@@ -616,7 +632,7 @@
       "source": "Instagram @mathvisualproofs",
       "category": "문제·증명",
       "publishedAt": "2026-11-29T15:00:00.000Z",
-      "likes": "343",
+      "likes": "345",
       "thumb": "/social/ig/DgXkb6hvP7O.jpg",
       "collectedAt": "2026-12-03T23:00:19.697Z",
       "titleKo": "직각뿔의 부피(왜 1/3인가요?) 이것은 직각뿔의 부피를 찾는 방법을 보여주는 짧은 애니메이션 시각적 증거입니다.",
@@ -637,24 +653,8 @@
       "thumb": "/social/ig/DgSa2-XPkkV.jpg",
       "titleKo": "수학적인 눈사람!",
       "summaryKo": "여기 여러 가지 수학적 방법을 사용하여 만든 눈사람이 있습니다.",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgNYkQ8vLO5",
-      "kind": "video",
-      "lang": "en",
-      "title": "Summing Powers of 6!",
-      "summary": "This is a short, animated visual proof demonstrating…",
-      "link": "https://www.instagram.com/mathvisualproofs/reel/DgNYkQ8vLO5/",
-      "source": "Instagram @mathvisualproofs",
-      "category": "문제·증명",
-      "publishedAt": "2026-11-25T15:00:00.000Z",
-      "likes": "1,061",
-      "thumb": "/social/ig/DgNYkQ8vLO5.jpg",
-      "collectedAt": "2026-11-27T01:00:15.730Z",
-      "titleKo": "6의 합산 파워!",
-      "summaryKo": "이것은 짧은 애니메이션 시각적 증거입니다…",
-      "translator": "google"
+      "translator": "google",
+      "collectedAt": "2026-12-15T00:00:17.539Z"
     },
     {
       "id": "ig-DgxaRIRFoR_",
@@ -773,6 +773,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-Dg8Ukc-F92E",
+      "kind": "news",
+      "lang": "en",
+      "title": "The AMS is proud to recognize the Mathematics Program at @gallaudetu with the 2027 AMS Mathematics Programs That Make a Difference award.",
+      "summary": "The program teaches Deaf and Hard-of-Hearing students…",
+      "link": "https://www.instagram.com/amermathsoc/p/Dg8Ukc-F92E/",
+      "source": "Instagram @amermathsoc",
+      "category": "인기",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "likes": "13",
+      "thumb": "/social/ig/Dg8Ukc-F92E.jpg",
+      "collectedAt": "2026-12-15T00:00:17.539Z",
+      "titleKo": "AMS는 @gallaudetu의 수학 프로그램을 2027 AMS 차이를 만드는 수학 프로그램 상으로 인정하게 된 것을 자랑스럽게 생각합니다.",
+      "summaryKo": "이 프로그램은 청각 장애가 있는 학생들을 가르칩니다…",
+      "translator": "google"
+    },
+    {
       "id": "ig-Dg49Ey7DFwR",
       "kind": "news",
       "lang": "en",
@@ -836,39 +853,6 @@
       "titleKo": "2027년 Ivo 및 Renata Babuška 논문상 수상자인 Lauren Conger 박사와 Dhruv Kohli 박사에게 축하를 보냅니다.",
       "summaryKo": "박사",
       "translator": "google"
-    },
-    {
-      "id": "ig-Dgxpnvdjjx6",
-      "kind": "news",
-      "lang": "en",
-      "title": "Join the Directors of Grad & Undergrad Studies Focus Groups at JMM 2027!",
-      "summary": "Join fellow mathematical sciences program leaders for a…",
-      "link": "https://www.instagram.com/amermathsoc/p/Dgxpnvdjjx6/",
-      "source": "Instagram @amermathsoc",
-      "category": "인기",
-      "publishedAt": "2026-12-09T15:00:00.000Z",
-      "likes": "4",
-      "thumb": "/social/ig/Dgxpnvdjjx6.jpg",
-      "titleKo": "JMM 2027에서 대학원 및 학부 연구 포커스 그룹 디렉터에 참여하세요!",
-      "summaryKo": "동료 수학 과학 프로그램 리더들과 함께…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgvUbvBF78E",
-      "kind": "news",
-      "lang": "en",
-      "title": "The AMS is pleased to announce that Larry Guth, from @mitmathematics, will receive the 2027 Elias M. Stein Prize for New Perspectives in…",
-      "summary": "Analysis for transformative contributions to harmonic…",
-      "link": "https://www.instagram.com/amermathsoc/p/DgvUbvBF78E/",
-      "source": "Instagram @amermathsoc",
-      "category": "인기",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "likes": "15",
-      "thumb": "/social/ig/DgvUbvBF78E.jpg",
-      "titleKo": "AMS는 @mitmathematics의 Larry Guth가 2027년 새로운 관점에 대한 Elias M. Stein 상을 수상하게 되었음을 발표하게 된 것을 기쁘게 생각합니다.",
-      "summaryKo": "고조파에 대한 혁신적인 기여 분석…",
-      "translator": "google",
-      "collectedAt": "2026-12-13T00:00:13.949Z"
     },
     {
       "id": "ig-DgxWU8isGMz",
