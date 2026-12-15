@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:00:17.539Z",
+  "updatedAt": "2026-12-15T12:00:36.654Z",
   "items": [
     {
       "id": "ig-DgtEWoToKuD",
@@ -36,23 +36,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgknDnsjEc4",
-      "kind": "news",
-      "lang": "en",
-      "title": "Arnold Sommerfeld, born on this day in 1868, was nominated for the Nobel Prize in Physics 84 times, more than any other physicist, and…",
-      "summary": "never won",
-      "link": "https://www.instagram.com/fermatslibrary/p/DgknDnsjEc4/",
-      "source": "Instagram @fermatslibrary",
-      "category": "인기",
-      "publishedAt": "2026-12-04T15:00:00.000Z",
-      "likes": "2,019",
-      "thumb": "/social/ig/DgknDnsjEc4.jpg",
-      "collectedAt": "2026-12-05T23:00:20.252Z",
-      "titleKo": "1868년 오늘 태어난 아놀드 좀머펠트는 다른 어떤 물리학자보다 많은 84번의 노벨 물리학상 후보에 올랐습니다.",
-      "summaryKo": "한번도 이긴 적이 없다",
-      "translator": "google"
-    },
-    {
       "id": "ig-DgpWoyPlyGP",
       "kind": "news",
       "lang": "en",
@@ -84,6 +67,40 @@
       "collectedAt": "2026-12-12T00:00:14.818Z",
       "titleKo": "수학은 AI와 발견에 관한 하원 청문회에서 중심 무대를 차지했습니다.",
       "summaryKo": "12월 1일 테렌스 타오(UCLA) 의원은 하원에서 이렇게 말했습니다.",
+      "translator": "google"
+    },
+    {
+      "id": "ig-Dg77O4wleAN",
+      "kind": "news",
+      "lang": "en",
+      "title": "Exactly 126 years ago, Max Planck presented a derivation of his blackbody formula to the German Physical Society, assuming energy comes in…",
+      "summary": "discrete quanta",
+      "link": "https://www.instagram.com/fermatslibrary/p/Dg77O4wleAN/",
+      "source": "Instagram @fermatslibrary",
+      "category": "인기",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "likes": "751",
+      "thumb": "/social/ig/Dg77O4wleAN.jpg",
+      "collectedAt": "2026-12-15T12:00:36.654Z",
+      "titleKo": "정확히 126년 전, 막스 플랑크는 에너지가 들어온다는 가정하에 독일 물리학회에 자신의 흑체 공식 유도를 발표했습니다.",
+      "summaryKo": "이산 양자",
+      "translator": "google"
+    },
+    {
+      "id": "ig-Dg5AGuTkRVv",
+      "kind": "news",
+      "lang": "en",
+      "title": "Where you live, do you say math or maths?",
+      "summary": "Donde tú vives ¿se dice matemáticas o matemática?",
+      "link": "https://www.instagram.com/julia.salat/p/Dg5AGuTkRVv/",
+      "source": "Instagram @misterwootube",
+      "category": "인기",
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "likes": "603",
+      "thumb": "/social/ig/Dg5AGuTkRVv.jpg",
+      "collectedAt": "2026-12-15T12:00:36.654Z",
+      "titleKo": "당신이 사는 곳에서는 수학을 말합니까, 아니면 수학을 말합니까?",
+      "summaryKo": "Donde tú vives ¿se dice matemáticas or matemática?",
       "translator": "google"
     },
     {
@@ -461,6 +478,22 @@
       "translator": "google"
     },
     {
+      "id": "ig-Dg90V02F9Eb",
+      "kind": "news",
+      "lang": "en",
+      "title": "One of the questions that puzzled Wolfgang Pauli throughout his life was why the fine-structure constant is almost exactly 1/137.",
+      "summary": "In December 1958 he was hospitalized in Zurich and…",
+      "link": "https://www.instagram.com/fermatslibrary/p/Dg90V02F9Eb/",
+      "source": "Instagram @fermatslibrary",
+      "category": "문제·증명",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "likes": "345",
+      "thumb": "/social/ig/Dg90V02F9Eb.jpg",
+      "titleKo": "볼프강 파울리(Wolfgang Pauli)가 평생 동안 당혹스러워했던 질문 중 하나는 미세 구조 상수가 거의 정확히 1/137인 이유였습니다.",
+      "summaryKo": "1958년 12월 그는 취리히에 입원했고…",
+      "translator": "google"
+    },
+    {
       "id": "ig-Dg77O4wleAN",
       "kind": "news",
       "lang": "en",
@@ -470,8 +503,9 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "539",
+      "likes": "751",
       "thumb": "/social/ig/Dg77O4wleAN.jpg",
+      "collectedAt": "2026-12-15T12:00:36.654Z",
       "titleKo": "정확히 126년 전, 막스 플랑크는 에너지가 들어온다는 가정하에 독일 물리학회에 자신의 흑체 공식 유도를 발표했습니다.",
       "summaryKo": "이산 양자",
       "translator": "google"
@@ -539,23 +573,6 @@
       "collectedAt": "2026-12-07T23:00:19.311Z",
       "titleKo": "레오폴드 크로네커(Leopold Kronecker)가 203년 전 오늘 태어났습니다.",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgknDnsjEc4",
-      "kind": "news",
-      "lang": "en",
-      "title": "Arnold Sommerfeld, born on this day in 1868, was nominated for the Nobel Prize in Physics 84 times, more than any other physicist, and…",
-      "summary": "never won",
-      "link": "https://www.instagram.com/fermatslibrary/p/DgknDnsjEc4/",
-      "source": "Instagram @fermatslibrary",
-      "category": "인기",
-      "publishedAt": "2026-12-04T15:00:00.000Z",
-      "likes": "2,019",
-      "thumb": "/social/ig/DgknDnsjEc4.jpg",
-      "collectedAt": "2026-12-05T23:00:20.252Z",
-      "titleKo": "1868년 오늘 태어난 아놀드 좀머펠트는 다른 어떤 물리학자보다 많은 84번의 노벨 물리학상 후보에 올랐습니다.",
-      "summaryKo": "한번도 이긴 적이 없다",
       "translator": "google"
     },
     {
@@ -985,6 +1002,23 @@
       "collectedAt": "2026-12-12T00:00:14.818Z",
       "titleKo": "광활한 수학의 세계에서는 이제 언제든지 무슨 일이든 일어날 수 있는 것처럼 느껴집니다.",
       "summaryKo": "AI가 생성한 발견의 속도는 너무 빨라서…",
+      "translator": "google"
+    },
+    {
+      "id": "ig-Dg5AGuTkRVv",
+      "kind": "news",
+      "lang": "en",
+      "title": "Where you live, do you say math or maths?",
+      "summary": "Donde tú vives ¿se dice matemáticas o matemática?",
+      "link": "https://www.instagram.com/julia.salat/p/Dg5AGuTkRVv/",
+      "source": "Instagram @misterwootube",
+      "category": "인기",
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "likes": "603",
+      "thumb": "/social/ig/Dg5AGuTkRVv.jpg",
+      "collectedAt": "2026-12-15T12:00:36.654Z",
+      "titleKo": "당신이 사는 곳에서는 수학을 말합니까, 아니면 수학을 말합니까?",
+      "summaryKo": "Donde tú vives ¿se dice matemáticas or matemática?",
       "translator": "google"
     }
   ]
