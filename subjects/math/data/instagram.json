@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:00:36.654Z",
+  "updatedAt": "2026-12-16T00:00:38.634Z",
   "items": [
     {
       "id": "ig-DgtEWoToKuD",
@@ -53,23 +53,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-Dg0VCOQDATP",
-      "kind": "news",
-      "lang": "en",
-      "title": "Math took center stage at a House hearing on AI and discovery.",
-      "summary": "On December 1, Terence Tao (UCLA) told the House…",
-      "link": "https://www.instagram.com/amermathsoc/p/Dg0VCOQDATP/",
-      "source": "Instagram @amermathsoc",
-      "category": "인기",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "likes": "988",
-      "thumb": "/social/ig/Dg0VCOQDATP.jpg",
-      "collectedAt": "2026-12-12T00:00:14.818Z",
-      "titleKo": "수학은 AI와 발견에 관한 하원 청문회에서 중심 무대를 차지했습니다.",
-      "summaryKo": "12월 1일 테렌스 타오(UCLA) 의원은 하원에서 이렇게 말했습니다.",
-      "translator": "google"
-    },
-    {
       "id": "ig-Dg77O4wleAN",
       "kind": "news",
       "lang": "en",
@@ -79,7 +62,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "751",
+      "likes": "904",
       "thumb": "/social/ig/Dg77O4wleAN.jpg",
       "collectedAt": "2026-12-15T12:00:36.654Z",
       "titleKo": "정확히 126년 전, 막스 플랑크는 에너지가 들어온다는 가정하에 독일 물리학회에 자신의 흑체 공식 유도를 발표했습니다.",
@@ -286,6 +269,23 @@
       "titleKo": "AMS는 @gallaudetu의 수학 프로그램을 2027 AMS 차이를 만드는 수학 프로그램 상으로 인정하게 된 것을 자랑스럽게 생각합니다.",
       "summaryKo": "이 프로그램은 청각 장애가 있는 학생들을 가르칩니다…",
       "translator": "google"
+    },
+    {
+      "id": "ig-Dg49Ey7DFwR",
+      "kind": "news",
+      "lang": "en",
+      "title": "Apply now for the China Exchange travel grant, funded by the Ky and Yu-Fen Fan Fund.",
+      "summary": "This travel grant gives mathematicians from the…",
+      "link": "https://www.instagram.com/amermathsoc/p/Dg49Ey7DFwR/",
+      "source": "Instagram @amermathsoc",
+      "category": "인기",
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "likes": "13",
+      "thumb": "/social/ig/Dg49Ey7DFwR.jpg",
+      "titleKo": "Ky와 Yu-Fen Fan Fund가 지원하는 중국 교환 여행 보조금을 지금 신청하세요.",
+      "summaryKo": "이 여행 보조금은 전 세계의 수학자에게 제공됩니다.",
+      "translator": "google",
+      "collectedAt": "2026-12-16T00:00:38.634Z"
     },
     {
       "id": "ig-DgwEJ1JKHLX",
@@ -503,7 +503,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "751",
+      "likes": "904",
       "thumb": "/social/ig/Dg77O4wleAN.jpg",
       "collectedAt": "2026-12-15T12:00:36.654Z",
       "titleKo": "정확히 126년 전, 막스 플랑크는 에너지가 들어온다는 가정하에 독일 물리학회에 자신의 흑체 공식 유도를 발표했습니다.",
@@ -790,6 +790,22 @@
       "translator": "google"
     },
     {
+      "id": "ig-Dg-KZQGl8_g",
+      "kind": "news",
+      "lang": "en",
+      "title": "Attention Math Camp directors!",
+      "summary": "Apply now for a Young Scholars Program grant!",
+      "link": "https://www.instagram.com/amermathsoc/p/Dg-KZQGl8_g/",
+      "source": "Instagram @amermathsoc",
+      "category": "인기",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "likes": "10",
+      "thumb": "/social/ig/Dg-KZQGl8_g.jpg",
+      "titleKo": "수학 캠프 디렉터라면 주목하세요!",
+      "summaryKo": "지금 청년 학자 프로그램 보조금을 신청하세요!",
+      "translator": "google"
+    },
+    {
       "id": "ig-Dg8Ukc-F92E",
       "kind": "news",
       "lang": "en",
@@ -820,7 +836,8 @@
       "thumb": "/social/ig/Dg49Ey7DFwR.jpg",
       "titleKo": "Ky와 Yu-Fen Fan Fund가 지원하는 중국 교환 여행 보조금을 지금 신청하세요.",
       "summaryKo": "이 여행 보조금은 전 세계의 수학자에게 제공됩니다.",
-      "translator": "google"
+      "translator": "google",
+      "collectedAt": "2026-12-16T00:00:38.634Z"
     },
     {
       "id": "ig-Dg2XTY3DGGk",
@@ -836,39 +853,6 @@
       "thumb": "/social/ig/Dg2XTY3DGGk.jpg",
       "titleKo": "12월 특집 칼럼은 Ursula Whitcher의 \"Chain of Pyramids\"입니다.",
       "summaryKo": "정육면체의 대각선은 교차하는 한 쌍을 형성합니다…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-Dg0VCOQDATP",
-      "kind": "news",
-      "lang": "en",
-      "title": "Math took center stage at a House hearing on AI and discovery.",
-      "summary": "On December 1, Terence Tao (UCLA) told the House…",
-      "link": "https://www.instagram.com/amermathsoc/p/Dg0VCOQDATP/",
-      "source": "Instagram @amermathsoc",
-      "category": "인기",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "likes": "988",
-      "thumb": "/social/ig/Dg0VCOQDATP.jpg",
-      "collectedAt": "2026-12-12T00:00:14.818Z",
-      "titleKo": "수학은 AI와 발견에 관한 하원 청문회에서 중심 무대를 차지했습니다.",
-      "summaryKo": "12월 1일 테렌스 타오(UCLA) 의원은 하원에서 이렇게 말했습니다.",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgyB3SIjrIM",
-      "kind": "news",
-      "lang": "en",
-      "title": "Congratulations to Dr. Lauren Conger and Dr. Dhruv Kohli, the 2027 Ivo and Renata Babuška Thesis Prize recipients.",
-      "summary": "Dr",
-      "link": "https://www.instagram.com/amermathsoc/p/DgyB3SIjrIM/",
-      "source": "Instagram @amermathsoc",
-      "category": "인기",
-      "publishedAt": "2026-12-09T15:00:00.000Z",
-      "likes": "12",
-      "thumb": "/social/ig/DgyB3SIjrIM.jpg",
-      "titleKo": "2027년 Ivo 및 Renata Babuška 논문상 수상자인 Lauren Conger 박사와 Dhruv Kohli 박사에게 축하를 보냅니다.",
-      "summaryKo": "박사",
       "translator": "google"
     },
     {
