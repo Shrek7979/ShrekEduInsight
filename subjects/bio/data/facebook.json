@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-16T00:12:38.032Z",
+  "updatedAt": "2026-12-16T13:18:06.102Z",
   "items": [
+    {
+      "id": "fb-8db7f9e58b05",
+      "kind": "news",
+      "lang": "en",
+      "title": "'Tis the season for studying gene regulation Fa la la la la, la la la la",
+      "summary": "",
+      "link": "https://www.facebook.com/AmoebaSisters/posts/pfbid0kCJ4Vkc78aLGYB4M7tSz4c3FkEuzTyMfEAgedpdVonW85iZLbYTPvEWcLUiGyWV6l",
+      "source": "Facebook The Amoeba Sisters",
+      "category": "인기",
+      "publishedAt": "2026-12-16T02:16:52.538Z",
+      "thumb": "/social/fb/fb-8db7f9e58b05.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-16T13:18:06.102Z",
+      "titleKo": "유전자 조절을 연구하는 계절이 왔습니다 Fa la la la la, la la la la",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-56613915cd74",
       "kind": "news",

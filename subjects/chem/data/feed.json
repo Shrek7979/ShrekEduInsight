@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-16T12:10:04.224Z",
+  "updatedAt": "2026-12-16T13:13:14.972Z",
   "items": [
+    {
+      "id": "6ffeedf42086",
+      "kind": "news",
+      "lang": "en",
+      "title": "Chemistry Advent Calendar 2026",
+      "summary": "An introduction to the 2026 chemistry advent calendar:…",
+      "detail": "An introduction to the 2026 chemistry advent calendar: an interactive advent including 24 days of festive chemistry.",
+      "link": "https://www.compoundchem.com/2026/12/04/chemistryadvent2026/?utm_source=rss&utm_medium=rss&utm_campaign=chemistryadvent2026",
+      "source": "Compound Interest",
+      "category": "해외",
+      "publishedAt": "2026-12-04T09:25:00.000Z",
+      "collectedAt": "2026-12-16T13:13:14.972Z",
+      "titleKo": "화학 강림절 달력 2026",
+      "summaryKo": "2026년 화학 출현 달력 소개:…",
+      "translator": "google",
+      "detailKo": "2026년 화학 강림절 달력 소개: 24일간의 축제 화학을 포함한 대화형 강림절입니다.",
+      "thumb": "/thumbs/6ffeedf42086.jpg"
+    },
     {
       "id": "bsky-3n4rronpe242g",
       "kind": "news",
@@ -2450,21 +2468,6 @@
       "translator": "google",
       "detailKo": "Chem과의 인터뷰에서 Nuno Maulide는 음악과 화학의 연관성, 추구하는 과제에 대해 성찰합니다.",
       "thumb": "/thumbs/837844a94489.png"
-    },
-    {
-      "id": "2f9b708b62b7",
-      "kind": "news",
-      "lang": "ko",
-      "title": "노벨화학상 소아이 교수, \"대학, 학생, 공동연구자 덕분\"",
-      "summary": "올해 노벨상 시상식이 현지 시간으로 10일, 스웨덴 스톡홀름에서 열려, 화학상을 수상하는…",
-      "detail": "올해 노벨상 시상식이 현지 시간으로 10일, 스웨덴 스톡홀름에서 열려, 화학상을 수상하는 도쿄이과대학 영예교수 소아이 겐소 씨에게 스웨덴 국왕으로부터 기념 메달과 상장이 수여될 예정입니다.",
-      "link": "https://www3.nhk.or.jp/nhkworld/ko/news/20261210_RS20/",
-      "source": "NHK",
-      "image": "http://www.bing.com/th?id=ONUT.xUdEYB_L_Uf9royHZRyxxw&pid=News",
-      "category": "연구",
-      "publishedAt": "2026-12-09T16:00:00.000Z",
-      "collectedAt": "2026-12-11T00:16:13.256Z",
-      "thumb": "/thumbs/2f9b708b62b7.jpg"
     }
   ]
 }

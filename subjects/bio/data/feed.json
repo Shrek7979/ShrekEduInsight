@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-16T12:10:04.073Z",
+  "updatedAt": "2026-12-16T13:13:14.970Z",
   "items": [
+    {
+      "id": "bsky-3n4rzygirjz27",
+      "kind": "news",
+      "lang": "en",
+      "title": "How are attention, memory, and visual representations integrated across neural populations in goal-directed behavior?",
+      "summary": "This study identifies neural manifolds jointly encoding…",
+      "link": "https://bsky.app/profile/plosbiology.org/post/3n4rzygirjz27",
+      "source": "Bluesky PLOS Biology",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5522ztebtekoor5efelihqhb/bafkreifnic3hblc7xj57oh3h5nqgstfxo3v4zdgtniar375u7tv434f32i",
+      "category": "인기",
+      "publishedAt": "2026-12-16T13:09:39.424Z",
+      "collectedAt": "2026-12-16T13:13:14.970Z",
+      "titleKo": "목표 지향적 행동에서 신경 집단 전반에 걸쳐 주의력, 기억 및 시각적 표현이 어떻게 통합됩니까?",
+      "summaryKo": "이 연구는 공동으로 인코딩하는 신경 다양체를 식별합니다..",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4rzygirjz27.webp"
+    },
+    {
+      "id": "5b3470f06d8a",
+      "kind": "news",
+      "lang": "en",
+      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+      "summary": "Researchers have uncovered a hidden vulnerability in…",
+      "detail": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-16T11:12:40.000Z",
+      "collectedAt": "2026-12-16T13:13:14.970Z",
+      "titleKo": "치명적인 독소가 박테리아의 숨겨진 아킬레스건을 노출시켰습니다",
+      "summaryKo": "연구원들은 숨겨진 취약점을 발견했습니다…",
+      "translator": "google",
+      "detailKo": "연구자들은 박테리아의 숨겨진 취약성을 발견했습니다. 즉, 박테리아가 영양분을 얻기 위해 사용하는 것과 동일한 분자 관문이 독성 물질을…",
+      "thumb": "/thumbs/5b3470f06d8a.webp"
+    },
     {
       "id": "b1b206d80520",
       "kind": "news",
@@ -2367,40 +2402,6 @@
       "publishedAt": "2026-12-12T14:34:00.000Z",
       "collectedAt": "2026-12-13T12:07:21.377Z",
       "thumb": "/thumbs/0a8e009798b7.jpg"
-    },
-    {
-      "id": "d563cae753cb",
-      "kind": "news",
-      "lang": "en",
-      "title": "Carrier snails are picky decorators",
-      "summary": "Captured carrier snails and samples of their…",
-      "detail": "Captured carrier snails and samples of their surroundings reveal the critters have preferences for the objects to affix permanently to…",
-      "link": "https://www.sciencenews.org/article/carrier-snails-picky-decorators-shells",
-      "source": "Science News",
-      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120826_EG_snails_main.jpg?w=800",
-      "category": "해외",
-      "publishedAt": "2026-12-09T00:01:00.000Z",
-      "collectedAt": "2026-12-13T00:09:20.976Z",
-      "titleKo": "캐리어 달팽이는 까다로운 장식자입니다",
-      "summaryKo": "포획된 운반달팽이와 그 샘플…",
-      "translator": "google",
-      "detailKo": "포획한 운반 달팽이와 주변 환경 샘플을 통해 동물들은 물체를 영구적으로 부착하는 것을 선호하는 것으로 나타났습니다.",
-      "thumb": "/thumbs/d563cae753cb.jpg"
-    },
-    {
-      "id": "d0d749aac669",
-      "kind": "video",
-      "lang": "ko",
-      "title": "아구통 교수 vs 천연 위고비 원조, 비만치료 끝장 토론",
-      "summary": "닥터프렌즈 영상 보시고 기분 좋은 하루 되세요 😁",
-      "link": "https://www.youtube.com/watch?v=z43_ftfugHA",
-      "source": "닥터프렌즈",
-      "image": "https://i3.ytimg.com/vi/z43_ftfugHA/hqdefault.jpg",
-      "views": 989586,
-      "category": "인기",
-      "publishedAt": "2026-12-08T12:20:38.000Z",
-      "collectedAt": "2026-12-13T00:09:20.976Z",
-      "thumb": "/thumbs/d0d749aac669.jpg"
     }
   ]
 }
