@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-16T00:11:34.876Z",
+  "updatedAt": "2026-12-16T12:13:45.899Z",
   "items": [
+    {
+      "id": "fb-98f25cc1b6ac",
+      "kind": "video",
+      "lang": "en",
+      "title": "It’s timeee…",
+      "summary": "",
+      "link": "https://www.facebook.com/reel/1895555874973625/",
+      "source": "Facebook CERN",
+      "category": "인기",
+      "publishedAt": "2026-12-16T09:13:35.366Z",
+      "thumb": "/social/fb/fb-98f25cc1b6ac.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-16T12:13:45.899Z",
+      "titleKo": "시간이 됐어…",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-337822ee9a43",
       "kind": "news",
@@ -337,7 +354,7 @@
       "thumb": "/social/fb/fb-448539b5157a.jpg",
       "refs": [],
       "collectedAt": "2026-12-16T00:11:34.876Z",
-      "titleKo": "새로운 영상!",
+      "titleKo": "새로운 비디오!",
       "summaryKo": "기타 하모닉스는 이상합니다",
       "translator": "google"
     },

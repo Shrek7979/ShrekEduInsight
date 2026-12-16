@@ -1,6 +1,77 @@
 {
-  "updatedAt": "2026-12-16T12:07:17.070Z",
+  "updatedAt": "2026-12-16T12:10:04.073Z",
   "items": [
+    {
+      "id": "b1b206d80520",
+      "kind": "news",
+      "lang": "ko",
+      "title": "견과류 먹으면 장내 세균 달라진다... 당뇨병 위험도 낮아 / YTN 사이언스",
+      "summary": "호두 같은 이른바 견과류를 꾸준히 먹으면 장내 미생물 구성이 달라지고 혈액 속 대사물질도 좋아져…",
+      "detail": "호두 같은 이른바 견과류를 꾸준히 먹으면 장내 미생물 구성이 달라지고 혈액 속 대사물질도 좋아져 당뇨병 위험이 줄어든다는 연구 결과가 나왔습니다. 미국 하버드대 공중보건대학원 치 선 교수팀은 인종적 배경이 다양한 7천여 명의 식사 기록과 혈액 자료…",
+      "link": "https://www.msn.com/ko-kr/news/other/%EA%B2%AC%EA%B3%BC%EB%A5%98-%EB%A8%B9%EC%9C%BC%EB%A9%B4-%EC%9E%A5%EB%82%B4-%EC%84%B8%EA%B7%A0-%EB%8B%AC%EB%9D%BC%EC%A7%84%EB%8B%A4%EB%8B%B9%EB%87%A8%EB%B3%91-%EC%9C%84%ED%97%98%EB%8F%84-%EB%82%AE%EC%95%84-ytn-%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4/vi-AA2jFgG1",
+      "source": "YTN",
+      "image": "http://www.bing.com/th?id=ONUT.4KXKst8vGyhx97oTYyi_iA&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-15T23:52:45.000Z",
+      "collectedAt": "2026-12-16T12:10:04.073Z",
+      "thumb": "/thumbs/b1b206d80520.png"
+    },
+    {
+      "id": "1a6f5e77bd1f",
+      "kind": "news",
+      "lang": "en",
+      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+      "summary": "Fossilized vomit has revealed that plesiosaurs likely…",
+      "detail": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-13T05:47:04.000Z",
+      "collectedAt": "2026-12-16T12:10:04.073Z",
+      "titleKo": "화석화된 토사물이 쥐라기 바다 괴물의 비밀스런 삶을 드러낸다",
+      "summaryKo": "화석화된 토사물은 수장룡이 아마도…",
+      "translator": "google",
+      "detailKo": "화석화된 토사물을 통해 수장룡이 소화되지 않는 생물을 쫓아내기 위해 해안 가까이에서 수영하기 전에 깊은 바다에서 사냥을 했을 가능성이 있다는 사실이 밝혀졌습니다.",
+      "thumb": "/thumbs/1a6f5e77bd1f.webp"
+    },
+    {
+      "id": "a5e2321540c7",
+      "kind": "news",
+      "lang": "en",
+      "title": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth",
+      "summary": "Brain cancers rewire their metabolism to fuel growth…",
+      "detail": "Brain cancers rewire their metabolism to fuel growth and are supported by neuronal activity. In this issue of Cell, Abdullah et al. show…",
+      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01336-X?rss=yes",
+      "source": "Cell",
+      "category": "연구",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "collectedAt": "2026-12-16T12:10:04.073Z",
+      "titleKo": "신경교종 대사는 종양 성장을 촉진하기 위해 뉴런-종양 통신을 재구성합니다",
+      "summaryKo": "뇌암은 성장을 촉진하기 위해 신진대사를 재조정합니다…",
+      "translator": "google",
+      "detailKo": "뇌암은 성장을 촉진하기 위해 신진대사를 재조정하고 신경 활동에 의해 지원됩니다. 이번 호 Cell에서는 Abdullah et al. 보여주다…",
+      "thumb": "/thumbs/a5e2321540c7.png"
+    },
+    {
+      "id": "0f93fc36b06b",
+      "kind": "video",
+      "lang": "en",
+      "title": "Could You Have Two Hearts?",
+      "summary": "Could you have two hearts?",
+      "detail": "Could you have two hearts? If so, what kind of changes would your body need, and what would be the benefits?",
+      "link": "https://www.youtube.com/shorts/_ak28Nr7JAU",
+      "source": "Kurzgesagt",
+      "image": "https://i4.ytimg.com/vi/_ak28Nr7JAU/hqdefault.jpg",
+      "views": 1305986,
+      "category": "인기",
+      "publishedAt": "2026-12-07T15:00:03.000Z",
+      "collectedAt": "2026-12-16T12:10:04.073Z",
+      "titleKo": "두 개의 마음을 가질 수 있나요?",
+      "summaryKo": "하트가 두 개 있을 수 있나요?",
+      "translator": "google",
+      "detailKo": "하트가 두 개 있을 수 있나요? 그렇다면 신체에는 어떤 변화가 필요하며, 어떤 이점이 있습니까?",
+      "thumb": "/thumbs/0f93fc36b06b.jpg"
+    },
     {
       "id": "bsky-3n4rokms5yf23",
       "kind": "news",
@@ -714,7 +785,7 @@
       "summaryKo": "우리는 세계 최대 AI 연구의 과학자들에게 물었습니다…",
       "translator": "google",
       "detailKo": "우리는 세계 최대 규모의 AI 연구 컨퍼런스에 참석한 과학자들에게 예측을 물었습니다.",
-      "thumb": "/thumbs/21d2e52e1911.jpg"
+      "thumb": "/thumbs/21d2e52e1911.png"
     },
     {
       "id": "bc680c45bb30",
@@ -732,7 +803,7 @@
       "summaryKo": "일관된 인공 지능 도구 세트는 다음을 수행할 수 있습니다",
       "translator": "google",
       "detailKo": "일관적인 인공 지능 도구 세트를 통해 연구자들은 획기적인 발전을 발견하고, 가설을 세우고, 다양한 분야에서 작업할 수 있습니다.",
-      "thumb": "/thumbs/bc680c45bb30.jpg"
+      "thumb": "/thumbs/bc680c45bb30.png"
     },
     {
       "id": "d60c7e8317d4",
@@ -750,7 +821,7 @@
       "summaryKo": "연구원들은 새로운 시대가 열릴 것이라고 확신합니다",
       "translator": "google",
       "detailKo": "연구자들은 유전자 편집 치료법의 새로운 시대가 임박했다고 확신하지만, 이를 가로막는 몇 가지 장애물이 있습니다.",
-      "thumb": "/thumbs/d60c7e8317d4.jpg"
+      "thumb": "/thumbs/d60c7e8317d4.png"
     },
     {
       "id": "28a1967e3705",
@@ -780,7 +851,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-13T04:26:00.000Z",
       "collectedAt": "2026-12-15T23:20:55.815Z",
-      "thumb": "/thumbs/b80c9237bbec.jpg"
+      "thumb": "/thumbs/b80c9237bbec.png"
     },
     {
       "id": "e165fe8a2803",
@@ -1048,7 +1119,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-14T17:12:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.486Z",
-      "thumb": "/thumbs/37a318e26d52.png"
+      "thumb": "/thumbs/37a318e26d52.jpg"
     },
     {
       "id": "3528b88107e6",
@@ -1699,7 +1770,7 @@
       "summaryKo": "학계와 활동가들은 오랫동안 논쟁을 벌여 왔습니다",
       "translator": "google",
       "detailKo": "학계와 활동가들은 외래 식물과 동물이 서식지를 파괴하는 것을 방지할 수 있는지 여부와 방법을 오랫동안 논의해 왔습니다. 새로운 책…",
-      "thumb": "/thumbs/f070e060e561.jpg"
+      "thumb": "/thumbs/f070e060e561.png"
     },
     {
       "id": "fd3fa53a6302",
@@ -1717,7 +1788,7 @@
       "summaryKo": "노벨상 수상 화학자의 업적은 다음과 같습니다",
       "translator": "google",
       "detailKo": "노벨상 수상 화학자의 업적은 놀랍습니다. 그런데 왜 그녀는 많은 사람들이 꼽을 수 있는 유일한 여성 과학자일까요?",
-      "thumb": "/thumbs/fd3fa53a6302.jpg"
+      "thumb": "/thumbs/fd3fa53a6302.png"
     },
     {
       "id": "32006eb9d111",
@@ -2330,76 +2401,6 @@
       "publishedAt": "2026-12-08T12:20:38.000Z",
       "collectedAt": "2026-12-13T00:09:20.976Z",
       "thumb": "/thumbs/d0d749aac669.jpg"
-    },
-    {
-      "id": "bsky-3n4j4hoxmji2g",
-      "kind": "news",
-      "lang": "en",
-      "title": "\"Learning patient similarity from tumor genomics for precision oncology.\" Learn more in Cell: Eliezer M. Van Allen & colleagues…",
-      "summary": "@cp-cell.bsky.social",
-      "link": "https://bsky.app/profile/cellpress.bsky.social/post/3n4j4hoxmji2g",
-      "source": "Bluesky Cell Press",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dbehouwmds4bxla5z5glados/bafkreicyl7roc6aewgglqv526uirhd5djbhzzrver65clwimtake2pf2je",
-      "category": "인기",
-      "publishedAt": "2026-12-13T00:00:01.391Z",
-      "collectedAt": "2026-12-13T00:08:03.279Z",
-      "titleKo": "\"정밀 종양학을 위한 종양 유전체학으로부터 환자 유사성을 학습합니다.\" Cell에서 자세히 알아보세요: Eliezer M. Van Allen 및 동료…",
-      "summaryKo": "@cp-cell.bsky.social",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4j4hoxmji2g.webp"
-    },
-    {
-      "id": "bsky-3n4j2sfxh2m2j",
-      "kind": "news",
-      "lang": "en",
-      "title": "Oui or no, is Vincent van Gogh’s “The Starry Night” imaginative or based on a real night sky in France?",
-      "summary": "Was van Gogh’s ‘The Starry Night’ a flight of fancy or…",
-      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n4j2sfxh2m2j",
-      "source": "Bluesky Science News",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreihqxcweijylw5imywyklltj6kbsgszeyp3myqdoggnsxuqd44z2ga",
-      "likes": "1",
-      "category": "인기",
-      "publishedAt": "2026-12-12T23:30:12.832Z",
-      "collectedAt": "2026-12-13T00:08:03.279Z",
-      "titleKo": "아, 아니, 빈센트 반 고흐의 '별이 빛나는 밤'은 상상 속의 작품인가요, 아니면 실제 프랑스 밤하늘을 바탕으로 한 작품인가요?",
-      "summaryKo": "반 고흐의 '별이 빛나는 밤'은 환상의 비행이었던 걸까",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4j2sfxh2m2j.webp"
-    },
-    {
-      "id": "bsky-3n4iie2t3qi2c",
-      "kind": "news",
-      "lang": "en",
-      "title": "At Cell Press we have a commitment to providing exceptional service to our authors.",
-      "summary": "Here are results from our Author Feedback Programme,…",
-      "link": "https://bsky.app/profile/cellpress.bsky.social/post/3n4iie2t3qi2c",
-      "source": "Bluesky Cell Press",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dbehouwmds4bxla5z5glados/bafkreiazdwnptiiskvn3zd35xglfyzxbaimtnolcyyobp2am3qj7bx7m7i",
-      "category": "인기",
-      "publishedAt": "2026-12-12T18:00:04.761Z",
-      "collectedAt": "2026-12-13T00:08:03.279Z",
-      "titleKo": "Cell Press에서는 저자들에게 탁월한 서비스를 제공하기 위해 최선을 다하고 있습니다.",
-      "summaryKo": "저자 피드백 프로그램의 결과는 다음과 같습니다",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4iie2t3qi2c.webp"
-    },
-    {
-      "id": "bsky-3n4igonw74n2q",
-      "kind": "news",
-      "lang": "en",
-      "title": "Do you like jazz?",
-      "summary": "🐝 Well, a recent study shows how jazz and classical…",
-      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n4igonw74n2q",
-      "source": "Bluesky Science News",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreidclu3grnszmf3ly5izohb254c57k4dawhc3v7cq4lqe2dwqhnka4",
-      "likes": "2",
-      "category": "인기",
-      "publishedAt": "2026-12-12T17:30:12.263Z",
-      "collectedAt": "2026-12-13T00:08:03.279Z",
-      "titleKo": "재즈를 좋아하시나요?",
-      "summaryKo": "🐝 음, 최근 연구에 따르면 재즈와 클래식이 어떻게…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4igonw74n2q.webp"
     }
   ]
 }
