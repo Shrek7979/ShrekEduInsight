@@ -43,7 +43,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -110,5 +110,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
+      # 올린 직후에는 GitHub 가 묶음(github-pages)을 아직 못 찾아 실패하는 일이 있음 → 30초 뒤 한 번 더. 두 번째도 실패하면 실행 전체가 실패로 남음
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: 배포 재시도 전 30초 대기
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: deploy_retry
+        name: 배포 재시도
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
