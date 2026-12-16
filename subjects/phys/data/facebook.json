@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:24:10.520Z",
+  "updatedAt": "2026-12-16T00:11:34.876Z",
   "items": [
     {
       "id": "fb-337822ee9a43",
@@ -325,19 +325,19 @@
       "translator": "google"
     },
     {
-      "id": "fb-0a7644a2439d",
+      "id": "fb-448539b5157a",
       "kind": "news",
       "lang": "en",
       "title": "New Video!",
       "summary": "Guitar Harmonics are WEIRD",
-      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid0cKuUKZvqdt1rg2yrCMJoLDPxB4KpNQnp9FyxWHyKgnzRPaHXGre4aiLQb3m5yXNVl",
+      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid02gBMBWErfVFu2638nsFwDsUnTGTqgkb5kxYMdHEdPqkjwHMHgyjp4xSqTBhY89bncl",
       "source": "Facebook minutephysics",
       "category": "인기",
       "publishedAt": "2026-12-01T12:00:00.000Z",
-      "thumb": "/social/fb/fb-0a7644a2439d.jpg",
+      "thumb": "/social/fb/fb-448539b5157a.jpg",
       "refs": [],
-      "collectedAt": "2026-12-15T00:13:31.423Z",
-      "titleKo": "새로운 비디오!",
+      "collectedAt": "2026-12-16T00:11:34.876Z",
+      "titleKo": "새로운 영상!",
       "summaryKo": "기타 하모닉스는 이상합니다",
       "translator": "google"
     },

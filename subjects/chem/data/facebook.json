@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-15T23:24:19.941Z",
+  "updatedAt": "2026-12-16T00:11:44.739Z",
   "items": [
+    {
+      "id": "fb-cc447587ed52",
+      "kind": "news",
+      "lang": "en",
+      "title": "Horizons Prizes celebrate incredible research teams.",
+      "summary": "",
+      "link": "https://www.facebook.com/RoyalSocietyofChemistry/posts/pfbid0swuuW8rFELGeb4rccu6FgFHyFfEPtKeZMQPMoHvA5PjMVeoiGQjj4so2yNWNB5uNl",
+      "source": "Facebook Royal Society of Chemistry",
+      "category": "인기",
+      "publishedAt": "2026-12-15T00:11:34.094Z",
+      "thumb": "/social/fb/fb-cc447587ed52.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-16T00:11:44.739Z",
+      "titleKo": "Horizons Prize는 놀라운 연구팀을 기념합니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-b79645882c5e",
       "kind": "news",

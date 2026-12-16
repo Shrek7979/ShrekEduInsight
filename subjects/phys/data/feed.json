@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-15T23:20:55.823Z",
+  "updatedAt": "2026-12-16T00:09:19.101Z",
   "items": [
+    {
+      "id": "845a48925df4",
+      "kind": "news",
+      "lang": "ko",
+      "title": "양자컴퓨터, 바이오의약품 교육 현장에 들어온다…콴델라·국민대 융합 인재 양성",
+      "summary": "프랑스 광자 기반 양자컴퓨팅 기업 콴델라(Quandela)는 국민대학교 바이오의약품 생산공정 특성화…",
+      "detail": "프랑스 광자 기반 양자컴퓨팅 기업 콴델라(Quandela)는 국민대학교 바이오의약품 생산공정 특성화 인재양성 사업단과 광양자 클라우드 활용 교육 계약을 체결하고 바이오의약품 생산공정에 AI와 양자컴퓨팅 기술을 접목한 교육 콘텐츠를 공동 개발한다고…",
+      "link": "https://www.tech42.co.kr/%ec%96%91%ec%9e%90%ec%bb%b4%ed%93%a8%ed%84%b0-%eb%b0%94%ec%9d%b4%ec%98%a4%ec%9d%98%ec%95%bd%ed%92%88-%ea%b5%90%ec%9c%a1-%ed%98%84%ec%9e%a5%ec%97%90-%eb%93%a4%ec%96%b4%ec%98%a8%eb%8b%a4/",
+      "source": "테크42",
+      "image": "http://www.bing.com/th?id=ONUT.dc_2jBdr3IWV1qio_BVx2A&pid=News",
+      "category": "양자·첨단",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "collectedAt": "2026-12-16T00:09:19.101Z",
+      "thumb": "/thumbs/845a48925df4.jpg"
+    },
     {
       "id": "bsky-3n4qenijksx2g",
       "kind": "news",
@@ -2432,20 +2447,6 @@
       "publishedAt": "2026-12-08T21:40:00.000Z",
       "collectedAt": "2026-12-09T11:11:12.920Z",
       "thumb": "/thumbs/7a353ebe1321.jpg"
-    },
-    {
-      "id": "38d7424ed903",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[뉴스워커_한컴위드] 양자컴퓨터 시대 암호 해독 위협 대응…2027년 상반기 전 제품군 PQC 적용",
-      "summary": "한컴위드가 인공지능(AI) 발전과 미래 양자컴퓨터의 암호 해독 위협에 대응하기 위해…",
-      "detail": "한컴위드가 인공지능(AI) 발전과 미래 양자컴퓨터의 암호 해독 위협에 대응하기 위해 양자내성암호(PQC) 적용 제품군을 확대한다고 9일 밝혔다. 공공·금융기관에서 진행 중인 실증 사업을 기반으로 2027년 상반기까지 사용자 인증을 포함한 전 제품군에…",
-      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=518696",
-      "source": "뉴스워커",
-      "category": "양자·첨단",
-      "publishedAt": "2026-12-08T15:11:00.000Z",
-      "collectedAt": "2026-12-09T11:11:12.920Z",
-      "thumb": "/thumbs/38d7424ed903.jpg"
     }
   ]
 }
