@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:00:14.927Z",
+  "updatedAt": "2026-12-17T12:00:17.874Z",
   "items": [
     {
       "id": "ig-DgtEWoToKuD",
@@ -62,7 +62,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "1,034",
+      "likes": "1,072",
       "thumb": "/social/ig/Dg77O4wleAN.jpg",
       "collectedAt": "2026-12-15T12:00:36.654Z",
       "titleKo": "정확히 126년 전, 막스 플랑크는 에너지가 들어온다는 가정하에 독일 물리학회에 자신의 흑체 공식 유도를 발표했습니다.",
@@ -130,7 +130,7 @@
       "source": "Instagram @mathvisualproofs",
       "category": "문제·증명",
       "publishedAt": "2026-11-29T15:00:00.000Z",
-      "likes": "345",
+      "likes": "344",
       "thumb": "/social/ig/DgXkb6hvP7O.jpg",
       "collectedAt": "2026-12-03T23:00:19.697Z",
       "titleKo": "직각뿔의 부피(왜 1/3인가요?) 이것은 직각뿔의 부피를 찾는 방법을 보여주는 짧은 애니메이션 시각적 증거입니다.",
@@ -254,6 +254,20 @@
       "collectedAt": "2026-12-03T11:00:15.661Z"
     },
     {
+      "id": "ig-DhB13XVO3bU",
+      "kind": "video",
+      "lang": "ko",
+      "title": "초등수학사전 오늘의 용어, 평균📊 평균 80점 이상이면 선물을 받는다?!!",
+      "summary": "국어 85점, 수학 95점, 과학 30점..",
+      "link": "https://www.instagram.com/ebsmath/reel/DhB13XVO3bU/",
+      "source": "Instagram @ebsmath",
+      "category": "인기",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "likes": "16",
+      "thumb": "/social/ig/DhB13XVO3bU.jpg",
+      "collectedAt": "2026-12-17T12:00:17.874Z"
+    },
+    {
       "id": "ig-DgfsoeUwNCz",
       "kind": "video",
       "lang": "en",
@@ -320,23 +334,23 @@
       "summaryKo": "전면 및 중앙: 수업 분석 주기는…",
       "translator": "google",
       "collectedAt": "2026-12-09T11:00:16.271Z"
-    },
-    {
-      "id": "ig-Dgv0SBTu1pe",
-      "kind": "video",
-      "lang": "ko",
-      "title": "초등수학사전 오늘의 용어, 겉넓이 입체도형의 겉면 전체의 넓이를 뜻하는 겉넓이!",
-      "summary": "직육면체의 겉넓이: 여섯 면의 넓이를 모두 더한 값!📦 정육면체의 겉넓이: 모두 합동인 여섯 면…",
-      "link": "https://www.instagram.com/ebsmath/reel/Dgv0SBTu1pe/",
-      "source": "Instagram @ebsmath",
-      "category": "인기",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "likes": "9",
-      "thumb": "/social/ig/Dgv0SBTu1pe.jpg",
-      "collectedAt": "2026-12-10T12:00:22.215Z"
     }
   ],
   "pool": [
+    {
+      "id": "ig-DhB13XVO3bU",
+      "kind": "video",
+      "lang": "ko",
+      "title": "초등수학사전 오늘의 용어, 평균📊 평균 80점 이상이면 선물을 받는다?!!",
+      "summary": "국어 85점, 수학 95점, 과학 30점..",
+      "link": "https://www.instagram.com/ebsmath/reel/DhB13XVO3bU/",
+      "source": "Instagram @ebsmath",
+      "category": "인기",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "likes": "16",
+      "thumb": "/social/ig/DhB13XVO3bU.jpg",
+      "collectedAt": "2026-12-17T12:00:17.874Z"
+    },
     {
       "id": "ig-Dgv0SBTu1pe",
       "kind": "video",
@@ -364,20 +378,6 @@
       "likes": "19",
       "thumb": "/social/ig/Dgdr4nJOrTI.jpg",
       "collectedAt": "2026-12-03T11:00:15.661Z"
-    },
-    {
-      "id": "ig-DgLxIIVObgg",
-      "kind": "video",
-      "lang": "ko",
-      "title": "초등수학사전 오늘의 용어, 직육면체 직사각형 여섯 개로 이루어진 입체도형 직육면체📦 정사각형 여섯 개로 이루어져 모든 면이 합동인 정육면체🎲 주변에서 쉽게 찾아볼 수 있는 상자, 책, 주사위 속에는 어떤 재미있는 수학적 비밀이 숨어 있을까요?😮…",
-      "summary": "초등수학사전과 함께 신나는 입체도형의 세계로 떠나요!🚀",
-      "link": "https://www.instagram.com/ebsmath/reel/DgLxIIVObgg/",
-      "source": "Instagram @ebsmath",
-      "category": "인기",
-      "publishedAt": "2026-11-24T15:00:00.000Z",
-      "likes": "0",
-      "thumb": "/social/ig/DgLxIIVObgg.jpg",
-      "collectedAt": "2026-11-26T00:00:21.949Z"
     },
     {
       "id": "ig-Dg0YddlyTpL",
@@ -503,7 +503,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "1,034",
+      "likes": "1,072",
       "thumb": "/social/ig/Dg77O4wleAN.jpg",
       "collectedAt": "2026-12-15T12:00:36.654Z",
       "titleKo": "정확히 126년 전, 막스 플랑크는 에너지가 들어온다는 가정하에 독일 물리학회에 자신의 흑체 공식 유도를 발표했습니다.",
@@ -649,7 +649,7 @@
       "source": "Instagram @mathvisualproofs",
       "category": "문제·증명",
       "publishedAt": "2026-11-29T15:00:00.000Z",
-      "likes": "345",
+      "likes": "344",
       "thumb": "/social/ig/DgXkb6hvP7O.jpg",
       "collectedAt": "2026-12-03T23:00:19.697Z",
       "titleKo": "직각뿔의 부피(왜 1/3인가요?) 이것은 직각뿔의 부피를 찾는 방법을 보여주는 짧은 애니메이션 시각적 증거입니다.",

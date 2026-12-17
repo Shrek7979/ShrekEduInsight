@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:04:29.323Z",
+  "updatedAt": "2026-12-17T12:05:01.338Z",
   "items": [
     {
       "id": "ig-DfsHkb1j4LB",
@@ -36,21 +36,21 @@
       "collectedAt": "2026-11-29T23:04:50.898Z"
     },
     {
-      "id": "ig-DgvoL9EJdTu",
-      "kind": "news",
+      "id": "ig-DfaF-OUG59E",
+      "kind": "video",
       "lang": "en",
-      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
-      "summary": "Only a limited quantity available so get it while you…",
-      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
+      "title": "This weird mushroom tastes like chicken",
+      "summary": "",
+      "link": "https://www.instagram.com/nile.red/reel/DfaF-OUG59E/",
       "source": "Instagram @nile.red",
       "category": "인기",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "likes": "8,736",
-      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
-      "collectedAt": "2026-12-17T00:04:29.323Z",
-      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
-      "summaryKo": "한정 수량만 준비되어 있으니 서두르세요...",
-      "translator": "mymemory"
+      "publishedAt": "2026-11-05T15:00:00.000Z",
+      "likes": "7,990",
+      "thumb": "/social/ig/DfaF-OUG59E.jpg",
+      "titleKo": "이 이상한 버섯은 닭고기 맛이 나네요",
+      "summaryKo": "",
+      "translator": "google",
+      "collectedAt": "2026-12-17T12:05:01.338Z"
     },
     {
       "id": "ig-DgsYu5yIylf",
@@ -318,7 +318,7 @@
       "source": "Instagram @amerchemsociety",
       "category": "인기",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "192",
+      "likes": "196",
       "thumb": "/social/ig/Dg79XFgitKm.jpg",
       "titleKo": "🍻 야생 효모로 만든 맛있는 맥주 = 미생물학 + 양조 과학 + 현대 시스템 생물학 야생 효모는 다양한 맥주를 제공합니다…",
       "summaryKo": "과일향과 꽃향기의",
@@ -441,23 +441,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgvoL9EJdTu",
-      "kind": "news",
-      "lang": "en",
-      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
-      "summary": "Only a limited quantity available so get it while you…",
-      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
-      "source": "Instagram @nile.red",
-      "category": "인기",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "likes": "8,736",
-      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
-      "collectedAt": "2026-12-17T00:04:29.323Z",
-      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
-      "summaryKo": "한정 수량만 준비되어 있으니 서두르세요...",
-      "translator": "mymemory"
-    },
-    {
       "id": "ig-DgiMTiFlku-",
       "kind": "video",
       "lang": "en",
@@ -538,7 +521,7 @@
       "titleKo": "이 이상한 버섯은 닭고기 맛이 나네요",
       "summaryKo": "",
       "translator": "google",
-      "collectedAt": "2026-12-16T12:04:16.489Z"
+      "collectedAt": "2026-12-17T12:05:01.338Z"
     },
     {
       "id": "ig-Dg8K1DpF_am",
