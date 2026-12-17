@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-17T12:08:08.299Z",
+  "updatedAt": "2026-12-17T12:13:05.710Z",
   "items": [
+    {
+      "id": "b78ef96eecfa",
+      "kind": "video",
+      "lang": "ko",
+      "title": "[물질과 에너지] 외전 : 기말고사 벼락치기 문제풀이(3~4단원 전범위)",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=YOa1lodS2Ks",
+      "source": "티노화학",
+      "image": "https://i2.ytimg.com/vi/YOa1lodS2Ks/hqdefault.jpg",
+      "views": 4090,
+      "category": "인기",
+      "publishedAt": "2026-12-08T12:27:34.000Z",
+      "collectedAt": "2026-12-17T12:13:05.710Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/b78ef96eecfa.jpg"
+    },
+    {
+      "id": "0c1639981d7b",
+      "kind": "video",
+      "lang": "ko",
+      "title": "[화학연의 시간, 연구로 잇다] EP3. 신약 개발 연구원들의 전공 대결",
+      "summary": "화학 1명 vs 생물 2명, 이 조합의 케미는?",
+      "link": "https://www.youtube.com/watch?v=njQ1HX-3WJ8",
+      "source": "한국화학연구원 KRICT",
+      "image": "https://i3.ytimg.com/vi/njQ1HX-3WJ8/hqdefault.jpg",
+      "views": 11656,
+      "category": "인기",
+      "publishedAt": "2026-11-20T08:36:32.000Z",
+      "collectedAt": "2026-12-17T12:13:05.710Z",
+      "thumb": "/thumbs/0c1639981d7b.jpg"
+    },
     {
       "id": "bsky-3n4uc7sc4pc2x",
       "kind": "news",
@@ -995,7 +1027,7 @@
       "category": "연구",
       "publishedAt": "2026-12-15T03:59:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/e4fbbda94d15.jpg"
+      "thumb": "/thumbs/e4fbbda94d15.webp"
     },
     {
       "id": "ea8162c9cc1d",
@@ -1146,7 +1178,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T14:48:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/60f1790ddf82.png"
+      "thumb": "/thumbs/60f1790ddf82.jpg"
     },
     {
       "id": "0ca1da226a14",
@@ -1395,7 +1427,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T04:25:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.906Z",
-      "thumb": "/thumbs/af728a245dc4.jpg"
+      "thumb": "/thumbs/af728a245dc4.png"
     },
     {
       "id": "2bbe5b6ede77",
@@ -1519,7 +1551,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.113Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "0e9091ed88fa",
@@ -2445,39 +2477,6 @@
       "translator": "google",
       "detailKo": "이번에는 숲의 닭이라는 버섯을 먹어봤는데, 버섯을 싫어하는데도 이건 나쁘지 않았어요. 사실 요리하면...",
       "thumb": "/thumbs/a65cbbde28f6.jpg"
-    },
-    {
-      "id": "8f96ae50d826",
-      "kind": "news",
-      "lang": "en",
-      "title": "Editorial: Science journalism needs scientists",
-      "summary": "How you, dear readers, can help us stay on top of…",
-      "detail": "How you, dear readers, can help us stay on top of global science",
-      "link": "https://cen.acs.org/education/science-communication/editorial-science-journalism-needs-scientists/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "source": "C&EN",
-      "category": "해외",
-      "publishedAt": "2026-12-11T09:33:13.000Z",
-      "collectedAt": "2026-12-11T12:08:33.304Z",
-      "titleKo": "사설: 과학 저널리즘에는 과학자가 필요합니다",
-      "summaryKo": "사랑하는 독자 여러분, 우리가 최신 정보를 얻는 데 어떻게 도움이 될 수 있습니까?",
-      "translator": "google",
-      "detailKo": "사랑하는 독자 여러분, 우리가 글로벌 과학의 선두에 머물도록 어떻게 도울 수 있습니까?",
-      "thumb": "/thumbs/8f96ae50d826.webp"
-    },
-    {
-      "id": "4c28d0d05d72",
-      "kind": "news",
-      "lang": "ko",
-      "title": "\"어린이 화학안전부터 생태곤충까지\"… 세종시환경교육센터, 강사 역량강화 연수 운영",
-      "summary": "세종특별자치시환경교육센터(센터장 이채연)는 지난 12월 9일부터 11일까지 3일간 고운동…",
-      "detail": "세종특별자치시환경교육센터(센터장 이채연)는 지난 12월 9일부터 11일까지 3일간 고운동 복합커뮤니티센터에서 ‘2026 환경교육 강사 역량강화 연수’를 운영했다.이번 연수는 현장에서 활동하는 환경교육 전문강사와 종사자들의 역량을 높이고, 변화하는…",
-      "link": "http://www.newspeach.com/news/articleView.html?idxno=10696",
-      "source": "뉴스피치",
-      "image": "http://www.bing.com/th?id=ONUT.w-WLatnfn21T-JM5tHAzPw&pid=News",
-      "category": "환경·안전",
-      "publishedAt": "2026-12-11T03:21:00.000Z",
-      "collectedAt": "2026-12-11T12:08:33.304Z",
-      "thumb": "/thumbs/4c28d0d05d72.jpg"
     }
   ]
 }

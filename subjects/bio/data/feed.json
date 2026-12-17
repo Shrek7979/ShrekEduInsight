@@ -1,6 +1,81 @@
 {
-  "updatedAt": "2026-12-17T12:08:08.325Z",
+  "updatedAt": "2026-12-17T12:13:05.651Z",
   "items": [
+    {
+      "id": "5b3470f06d8a",
+      "kind": "news",
+      "lang": "en",
+      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+      "summary": "Researchers have uncovered a hidden vulnerability in…",
+      "detail": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-16T11:12:40.000Z",
+      "collectedAt": "2026-12-17T12:13:05.651Z",
+      "titleKo": "치명적인 독소가 박테리아의 숨겨진 아킬레스건을 노출시켰습니다",
+      "summaryKo": "연구원들은 숨겨진 취약점을 발견했습니다…",
+      "translator": "google",
+      "detailKo": "연구자들은 박테리아의 숨겨진 취약성을 발견했습니다. 즉, 박테리아가 영양분을 얻기 위해 사용하는 것과 동일한 분자 관문이 독성 물질을…",
+      "thumb": "/thumbs/5b3470f06d8a.webp"
+    },
+    {
+      "id": "e6b19ee69b9a",
+      "kind": "video",
+      "lang": "en",
+      "title": "This AI Company Has No Shame",
+      "summary": "Is AI Slop going to destroy kurzgesagt?",
+      "detail": "Is AI Slop going to destroy kurzgesagt? Research, factchecking, human effort, creativity, love and time we continuously put into these…",
+      "link": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+      "source": "Kurzgesagt",
+      "image": "https://i4.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
+      "views": 10966668,
+      "category": "인기",
+      "publishedAt": "2026-12-03T15:00:01.000Z",
+      "collectedAt": "2026-12-17T12:13:05.651Z",
+      "titleKo": "이 AI 회사는 부끄러움이 없습니다",
+      "summaryKo": "AI Slop이 kurzgesagt를 파괴할 예정인가요?",
+      "translator": "google",
+      "detailKo": "AI Slop이 kurzgesagt를 파괴할 예정인가요? 연구, 사실 확인, 인간의 노력, 창의성, 사랑과 시간을 지속적으로 투자합니다…",
+      "thumb": "/thumbs/e6b19ee69b9a.jpg"
+    },
+    {
+      "id": "02ed7f85d4b9",
+      "kind": "video",
+      "lang": "en",
+      "title": "Why Green Mammals Don’t Exist",
+      "summary": "All over the animal kingdom, animals have evolved to…",
+      "detail": "All over the animal kingdom, animals have evolved to blend into the green places where they live. But there’s one pretty obvious exception:…",
+      "link": "https://www.youtube.com/watch?v=rXba_rlNCjo",
+      "source": "MinuteEarth",
+      "image": "https://i3.ytimg.com/vi/rXba_rlNCjo/hqdefault.jpg",
+      "views": 1912249,
+      "category": "인기",
+      "publishedAt": "2026-11-30T19:14:05.000Z",
+      "collectedAt": "2026-12-17T12:13:05.651Z",
+      "titleKo": "녹색 포유류가 존재하지 않는 이유",
+      "summaryKo": "동물의 왕국 전체에서 동물은 다음과 같이 진화했습니다",
+      "translator": "google",
+      "detailKo": "동물계 전체에서 동물은 자신이 사는 녹지와 조화를 이루도록 진화했습니다. 하지만 아주 명백한 예외가 하나 있습니다.",
+      "thumb": "/thumbs/02ed7f85d4b9.jpg"
+    },
+    {
+      "id": "2a27d11fad5a",
+      "kind": "video",
+      "lang": "ko",
+      "title": "간이수영장에 물을 넣고 방치한지 어느덧 6개월! 들어가서 뜰채질을 해봤는데...",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=G_1Q9EC4gzs",
+      "source": "TV생물도감",
+      "image": "https://i4.ytimg.com/vi/G_1Q9EC4gzs/hqdefault.jpg",
+      "views": 1114936,
+      "category": "인기",
+      "publishedAt": "2026-11-21T02:00:19.000Z",
+      "collectedAt": "2026-12-17T12:13:05.651Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/2a27d11fad5a.jpg"
+    },
     {
       "id": "bsky-3n4udjeijqh2j",
       "kind": "news",
@@ -213,7 +288,7 @@
       "summaryKo": "천연 분자를 투여한 비만 쥐는 감소했습니다…",
       "translator": "google",
       "detailKo": "천연 분자를 투여받은 비만 쥐는 음식 섭취량을 줄이고 체지방을 줄였으나 예상되는 행동을 나타내지 않았습니다.",
-      "thumb": "/thumbs/ac6eb9c68396.jpg"
+      "thumb": "/thumbs/ac6eb9c68396.png"
     },
     {
       "id": "94c532e146f7",
@@ -231,7 +306,7 @@
       "summaryKo": "동물 연구의 저자들은 다음과 같은 사실을 언급하지 못했습니다",
       "translator": "google",
       "detailKo": "동물 연구의 저자들은 사망한 중국 소녀에게 치료를 제공했다는 사실을 언급하지 않았습니다.",
-      "thumb": "/thumbs/94c532e146f7.jpg"
+      "thumb": "/thumbs/94c532e146f7.png"
     },
     {
       "id": "3463a85b4f7e",
@@ -247,7 +322,7 @@
       "titleKo": "망막, 로봇, 열대우림: 전문가들이 한 해 동안의 놀라운 과학을 설명합니다.",
       "summaryKo": "2026년에 게시된 뉴스 및 견해의 주요 내용",
       "translator": "google",
-      "thumb": "/thumbs/3463a85b4f7e.jpg"
+      "thumb": "/thumbs/3463a85b4f7e.png"
     },
     {
       "id": "134909bb9f96",
@@ -456,24 +531,6 @@
       "publishedAt": "2026-12-16T15:49:00.000Z",
       "collectedAt": "2026-12-17T12:08:08.325Z",
       "thumb": "/thumbs/027f3201a017.jpg"
-    },
-    {
-      "id": "5b3470f06d8a",
-      "kind": "news",
-      "lang": "en",
-      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-      "summary": "Researchers have uncovered a hidden vulnerability in…",
-      "detail": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-16T11:12:40.000Z",
-      "collectedAt": "2026-12-17T12:08:08.325Z",
-      "titleKo": "치명적인 독소가 박테리아의 숨겨진 아킬레스건을 노출시켰습니다",
-      "summaryKo": "연구원들은 숨겨진 취약점을 발견했습니다…",
-      "translator": "google",
-      "detailKo": "연구자들은 박테리아의 숨겨진 취약성을 발견했습니다. 즉, 박테리아가 영양분을 얻기 위해 사용하는 것과 동일한 분자 관문이 독성 물질을…",
-      "thumb": "/thumbs/5b3470f06d8a.webp"
     },
     {
       "id": "ba4febfdf4ea",
@@ -742,7 +799,7 @@
       "summaryKo": "통증을 감지하는 신경이 만든 분자는…",
       "translator": "google",
       "detailKo": "통증을 감지하는 신경에서 만들어진 분자는 노화된 혈액줄기세포의 젊은 기능을 회복시킵니다.",
-      "thumb": "/thumbs/82f67bc94fda.jpg"
+      "thumb": "/thumbs/82f67bc94fda.png"
     },
     {
       "id": "e7796766f7bb",
@@ -760,7 +817,7 @@
       "summaryKo": "priapulid 벌레의 몸은 거의 변하지 않았습니다…",
       "translator": "google",
       "detailKo": "priapulid 벌레의 몸은 5억 4천만년 된 화석화된 친척의 몸과 거의 변하지 않았습니다. 두 가지의 게놈 분석…",
-      "thumb": "/thumbs/e7796766f7bb.jpg"
+      "thumb": "/thumbs/e7796766f7bb.png"
     },
     {
       "id": "60357993ef36",
@@ -778,7 +835,7 @@
       "summaryKo": "일련의 논문은 뇌 전체의 신경 세포 지도를 보고합니다…",
       "translator": "google",
       "detailKo": "일련의 논문은 이전에 알려지지 않았던 경로와…",
-      "thumb": "/thumbs/60357993ef36.jpg"
+      "thumb": "/thumbs/60357993ef36.png"
     },
     {
       "id": "d0d749aac669",
@@ -1596,7 +1653,7 @@
       "summaryKo": "우리는 세계 최대 AI 연구의 과학자들에게 물었습니다…",
       "translator": "google",
       "detailKo": "우리는 세계 최대 규모의 AI 연구 컨퍼런스에 참석한 과학자들에게 예측을 물었습니다.",
-      "thumb": "/thumbs/21d2e52e1911.jpg"
+      "thumb": "/thumbs/21d2e52e1911.png"
     },
     {
       "id": "bc680c45bb30",
@@ -1614,7 +1671,7 @@
       "summaryKo": "일관된 인공 지능 도구 세트는 다음을 수행할 수 있습니다",
       "translator": "google",
       "detailKo": "일관적인 인공 지능 도구 세트를 통해 연구자들은 획기적인 발전을 발견하고, 가설을 세우고, 다양한 분야에서 작업할 수 있습니다.",
-      "thumb": "/thumbs/bc680c45bb30.jpg"
+      "thumb": "/thumbs/bc680c45bb30.png"
     },
     {
       "id": "d60c7e8317d4",
@@ -1632,7 +1689,7 @@
       "summaryKo": "연구원들은 새로운 시대가 열릴 것이라고 확신합니다",
       "translator": "google",
       "detailKo": "연구자들은 유전자 편집 치료법의 새로운 시대가 임박했다고 확신하지만, 이를 가로막는 몇 가지 장애물이 있습니다.",
-      "thumb": "/thumbs/d60c7e8317d4.jpg"
+      "thumb": "/thumbs/d60c7e8317d4.png"
     },
     {
       "id": "28a1967e3705",
@@ -1662,7 +1719,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-13T04:26:00.000Z",
       "collectedAt": "2026-12-15T23:20:55.815Z",
-      "thumb": "/thumbs/b80c9237bbec.jpg"
+      "thumb": "/thumbs/b80c9237bbec.png"
     },
     {
       "id": "e165fe8a2803",
@@ -1930,7 +1987,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-14T17:12:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.486Z",
-      "thumb": "/thumbs/37a318e26d52.png"
+      "thumb": "/thumbs/37a318e26d52.jpg"
     },
     {
       "id": "3528b88107e6",
@@ -2359,56 +2416,6 @@
       "publishedAt": "2026-12-13T18:28:00.000Z",
       "collectedAt": "2026-12-14T12:09:08.375Z",
       "thumb": "/thumbs/15153645de77.jpg"
-    },
-    {
-      "id": "f6c39ed6c776",
-      "kind": "news",
-      "lang": "en",
-      "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
-      "summary": "Meat-eating dinosaurs may have used their razor-sharp…",
-      "detail": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-09T11:45:25.000Z",
-      "collectedAt": "2026-12-14T12:09:08.375Z",
-      "titleKo": "육식공룡은 우리가 생각했던 것과는 매우 다른 방식으로 먹었을 수도 있다",
-      "summaryKo": "육식 공룡은 면도날처럼 날카로운 칼날을 사용했을 수도 있습니다",
-      "translator": "google",
-      "detailKo": "육식공룡은 면도칼처럼 날카로운 이빨을 단검보다는 스테이크 칼처럼 사용했을 수도 있습니다. 실험 결과에 따르면…",
-      "thumb": "/thumbs/f6c39ed6c776.webp"
-    },
-    {
-      "id": "9ff3fdcb0705",
-      "kind": "news",
-      "lang": "en",
-      "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
-      "summary": "A mysterious snake specimen collected in 1965 has…",
-      "detail": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake. A university student’s keen…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-09T11:23:12.000Z",
-      "collectedAt": "2026-12-14T12:09:08.375Z",
-      "titleKo": "1965년에 채집된 신비한 뱀이 전혀 새로운 종으로 밝혀졌습니다.",
-      "summaryKo": "1965년에 수집된 신비한 뱀 표본은…",
-      "translator": "google",
-      "detailKo": "1965년에 수집된 신비한 뱀 표본이 완전히 새로운 종의 가터스 뱀으로 밝혀졌습니다. 대학생의 열심…",
-      "thumb": "/thumbs/9ff3fdcb0705.webp"
-    },
-    {
-      "id": "74961c2def99",
-      "kind": "news",
-      "lang": "ko",
-      "title": "2026년 국립생물자원관 SNS 만족도 조사 이벤트 당첨자 발표 안내",
-      "summary": "2026 국립생물자원관 SNS 채널 만족도조사 EVENT 당첨자 발표 2026 국립생물자원관 SNS…",
-      "detail": "2026 국립생물자원관 SNS 채널 만족도조사 EVENT 당첨자 발표 2026 국립생물자원관 SNS 채널 만족도조사 EVENT에 참여해 주신 모든 분들께 진심으로 감사드립니다 당첨자 안내 ※당첨자 명단은 참여해주신 [이름+연락처]이며 구글폼에…",
-      "link": "https://blog.naver.com/nibr_bio/224504213147?fromRss=true&trackingCode=rss",
-      "source": "네이버 블로그 국립생물자원관",
-      "category": "인기",
-      "publishedAt": "2026-12-04T08:28:53.000Z",
-      "collectedAt": "2026-12-14T12:09:08.375Z",
-      "thumb": "/thumbs/74961c2def99.png"
     }
   ]
 }

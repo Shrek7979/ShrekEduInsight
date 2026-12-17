@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-17T12:08:08.295Z",
+  "updatedAt": "2026-12-17T12:13:05.605Z",
   "items": [
+    {
+      "id": "2f5ab631eeac",
+      "kind": "video",
+      "lang": "ko",
+      "title": "AI가 인간을 뛰어넘는 시대, 인간은 뭘 하고 살아야 할까? (송길영 작가 1부)ㅣ범준에 물리다",
+      "summary": "🛒송길영 작가 - ‘시대예보: 수고인류의 시간’ 만나러 가기",
+      "link": "https://www.youtube.com/watch?v=PvuCf_uxAPE",
+      "source": "범준에 물리다",
+      "image": "https://i1.ytimg.com/vi/PvuCf_uxAPE/hqdefault.jpg",
+      "views": 385192,
+      "category": "인기",
+      "publishedAt": "2026-12-04T11:00:13.000Z",
+      "collectedAt": "2026-12-17T12:13:05.605Z",
+      "thumb": "/thumbs/2f5ab631eeac.jpg"
+    },
+    {
+      "id": "ab2cce2ff0a9",
+      "kind": "video",
+      "lang": "en",
+      "title": "Randomness is a lie. Let me explain",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=uXuQF_PPg5U",
+      "source": "Veritasium",
+      "image": "https://i2.ytimg.com/vi/uXuQF_PPg5U/hqdefault.jpg",
+      "views": 6211736,
+      "category": "인기",
+      "publishedAt": "2026-11-18T20:29:44.000Z",
+      "collectedAt": "2026-12-17T12:13:05.605Z",
+      "titleKo": "무작위성은 거짓말이다. 설명하겠습니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/ab2cce2ff0a9.jpg"
+    },
     {
       "id": "64109f53e75c",
       "kind": "news",
@@ -49,7 +83,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T08:10:00.000Z",
       "collectedAt": "2026-12-17T12:08:08.295Z",
-      "thumb": "/thumbs/35b640dbcd29.jpg"
+      "thumb": "/thumbs/35b640dbcd29.png"
     },
     {
       "id": "1522e48ebfb0",
@@ -1295,7 +1329,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-14T13:20:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.905Z",
-      "thumb": "/thumbs/e86c280a88d1.jpg"
+      "thumb": "/thumbs/e86c280a88d1.png"
     },
     {
       "id": "7ac87a2155e8",
@@ -1465,7 +1499,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "3d867d7f454b",
@@ -2272,7 +2306,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-10T16:00:00.000Z",
       "collectedAt": "2026-12-11T12:08:33.281Z",
-      "thumb": "/thumbs/8c36786c9386.png"
+      "thumb": "/thumbs/8c36786c9386.jpg"
     },
     {
       "id": "fa23526a8c27",
@@ -2415,39 +2449,6 @@
       "publishedAt": "2026-12-10T10:10:00.000Z",
       "collectedAt": "2026-12-11T00:09:33.368Z",
       "thumb": "/thumbs/6aca0de4a15c.jpg"
-    },
-    {
-      "id": "bcdad1df018b",
-      "kind": "news",
-      "lang": "ko",
-      "title": "노벨물리학상 수상자 라인하르트 겐첼, EBS ‘위대한 수업’서 블랙홀의 존재를 증명한 40년 연구 여정 공개",
-      "summary": "인류가 직접 볼 수 없는 블랙홀의 존재를 어떻게 증명할 수 있었을까",
-      "detail": "인류가 직접 볼 수 없는 블랙홀의 존재를 어떻게 증명할 수 있었을까. 빛조차 빠져나오지 못하는 블랙홀의 실체를 밝혀내기 위해 수십 년간 우리은하 중심을 관측하고 별들의 움직임을 추적해 온 세계적인 천문학자의 연구 여정이 공개된다.EBS ‘위대한…",
-      "link": "https://www.lecturernews.com/news/articleView.html?idxno=215178",
-      "source": "한국강사신문",
-      "category": "우주·천문",
-      "publishedAt": "2026-12-10T08:44:00.000Z",
-      "collectedAt": "2026-12-11T00:09:33.368Z",
-      "thumb": "/thumbs/bcdad1df018b.jpg"
-    },
-    {
-      "id": "beef237f3193",
-      "kind": "video",
-      "lang": "en",
-      "title": "This Is What You Should Actually Do In a Falling Elevator",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=Kik9uM6GdOM",
-      "source": "The Action Lab",
-      "image": "https://i4.ytimg.com/vi/Kik9uM6GdOM/hqdefault.jpg",
-      "views": 1984647,
-      "category": "인기",
-      "publishedAt": "2026-11-14T16:02:13.000Z",
-      "collectedAt": "2026-12-11T00:09:33.368Z",
-      "titleKo": "추락하는 엘리베이터에서 실제로 해야 할 일",
-      "summaryKo": "",
-      "translator": "google",
-      "thumb": "/thumbs/beef237f3193.jpg"
     }
   ]
 }

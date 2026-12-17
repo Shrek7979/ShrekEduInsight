@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-17T00:11:04.331Z",
+  "updatedAt": "2026-12-17T12:17:45.608Z",
   "items": [
+    {
+      "id": "fb-f7a1b8d83c67",
+      "kind": "news",
+      "lang": "en",
+      "title": "We are excited to share that four Royal Society of Chemistry journals are now covered under the Government of India's One Nation One…",
+      "summary": "Subscription (ONOS) initiative, wit",
+      "link": "https://www.facebook.com/RoyalSocietyofChemistry/posts/pfbid032TDR2qNGvURVPahwvoWnDHRJRbT1JbqwCmGb4dwcNftUaRaAH7mzKJqXwUyWaekTl",
+      "source": "Facebook Royal Society of Chemistry",
+      "category": "인기",
+      "publishedAt": "2026-12-17T08:17:33.739Z",
+      "thumb": "/social/fb/fb-f7a1b8d83c67.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-17T12:17:45.608Z",
+      "titleKo": "우리는 현재 인도 정부의 One Nation One에 따라 네 개의 Royal Society of Chemistry 저널이 다루어지고 있다는 소식을 공유하게 되어 기쁘게 생각합니다.",
+      "summaryKo": "ONOS(구독) 이니셔티브",
+      "translator": "google"
+    },
     {
       "id": "fb-f56e6e021f6f",
       "kind": "news",
@@ -36,18 +53,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-930e1bc5d887",
+      "id": "fb-c646bc8f6e52",
       "kind": "news",
       "lang": "en",
       "title": "Catch up on days 5–8 of Chem Advent: Cooling candy canes",
       "summary": "",
-      "link": "https://www.facebook.com/compoundchem/posts/pfbid0Nq65FKGWmA9KGwYzzBrrTKQucXkqk6NQj62nKXr9m7ezrYPmtdt9wa8ut2toXDEel",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid02SgXnRzCLcYvpZz4cjdiUesxRN1Wd7x27M9vJfh274dHMbG16wbQ6CJc73rP4qaeCl",
       "source": "Facebook Compound Interest",
       "category": "인기",
-      "publishedAt": "2026-12-15T12:13:19.659Z",
-      "thumb": "/social/fb/fb-930e1bc5d887.jpg",
+      "publishedAt": "2026-12-15T12:17:08.759Z",
+      "thumb": "/social/fb/fb-c646bc8f6e52.jpg",
       "refs": [],
-      "collectedAt": "2026-12-16T12:13:50.892Z",
+      "collectedAt": "2026-12-17T12:17:45.608Z",
       "titleKo": "Chem Advent 5~8일차 소식 확인: 사탕수수 식히기",
       "summaryKo": "",
       "translator": "google"
