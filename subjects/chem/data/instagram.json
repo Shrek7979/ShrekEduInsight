@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:04:16.489Z",
+  "updatedAt": "2026-12-17T00:04:29.323Z",
   "items": [
     {
       "id": "ig-DfsHkb1j4LB",
@@ -36,21 +36,21 @@
       "collectedAt": "2026-11-29T23:04:50.898Z"
     },
     {
-      "id": "ig-DfaF-OUG59E",
-      "kind": "video",
+      "id": "ig-DgvoL9EJdTu",
+      "kind": "news",
       "lang": "en",
-      "title": "This weird mushroom tastes like chicken",
-      "summary": "",
-      "link": "https://www.instagram.com/nile.red/reel/DfaF-OUG59E/",
+      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
+      "summary": "Only a limited quantity available so get it while you…",
+      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
       "source": "Instagram @nile.red",
       "category": "인기",
-      "publishedAt": "2026-11-05T15:00:00.000Z",
-      "likes": "7,990",
-      "thumb": "/social/ig/DfaF-OUG59E.jpg",
-      "titleKo": "이 이상한 버섯은 닭고기 맛이 나네요",
-      "summaryKo": "",
-      "translator": "google",
-      "collectedAt": "2026-12-16T12:04:16.489Z"
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "8,736",
+      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
+      "collectedAt": "2026-12-17T00:04:29.323Z",
+      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
+      "summaryKo": "한정 수량만 준비되어 있으니 서두르세요...",
+      "translator": "mymemory"
     },
     {
       "id": "ig-DgsYu5yIylf",
@@ -293,6 +293,22 @@
       "translator": "google"
     },
     {
+      "id": "ig-DhA4cJ7lLPf",
+      "kind": "news",
+      "lang": "en",
+      "title": "What an incredible way to wrap up the JACS Symposium Series this year!",
+      "summary": "Last week, @ACSPublications and the Atlantic Basin…",
+      "link": "https://www.instagram.com/amerchemsociety/p/DhA4cJ7lLPf/",
+      "source": "Instagram @amerchemsociety",
+      "category": "인기",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "likes": "219",
+      "thumb": "/social/ig/DhA4cJ7lLPf.jpg",
+      "titleKo": "올해 JACS 심포지엄 시리즈를 마무리하는 정말 놀라운 방법입니다!",
+      "summaryKo": "지난주 @ACSPublications와 Atlantic Basin…",
+      "translator": "google"
+    },
+    {
       "id": "ig-Dg79XFgitKm",
       "kind": "news",
       "lang": "en",
@@ -302,7 +318,7 @@
       "source": "Instagram @amerchemsociety",
       "category": "인기",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "184",
+      "likes": "192",
       "thumb": "/social/ig/Dg79XFgitKm.jpg",
       "titleKo": "🍻 야생 효모로 만든 맛있는 맥주 = 미생물학 + 양조 과학 + 현대 시스템 생물학 야생 효모는 다양한 맥주를 제공합니다…",
       "summaryKo": "과일향과 꽃향기의",
@@ -409,22 +425,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-Dgh--W2G3GV",
-      "kind": "news",
-      "lang": "en",
-      "title": "Carolyn Bertozzi, Ph.D., believes progress begins with curiosity.",
-      "summary": "When we open our minds to new possibilities, change can…",
-      "link": "https://www.instagram.com/amerchemsociety/p/Dgh--W2G3GV/",
-      "source": "Instagram @amerchemsociety",
-      "category": "인기",
-      "publishedAt": "2026-12-03T15:00:00.000Z",
-      "likes": "69",
-      "thumb": "/social/ig/Dgh--W2G3GV.jpg",
-      "titleKo": "Carolyn Bertozzi 박사는 발전이 호기심에서 시작된다고 믿습니다.",
-      "summaryKo": "우리가 새로운 가능성에 마음을 열 때 변화는…",
-      "translator": "google"
-    },
-    {
       "id": "ig-Dg0Nzunq735",
       "kind": "video",
       "lang": "en",
@@ -439,6 +439,23 @@
       "titleKo": "이 레이저는 텅스텐을 절단합니다.",
       "summaryKo": "",
       "translator": "google"
+    },
+    {
+      "id": "ig-DgvoL9EJdTu",
+      "kind": "news",
+      "lang": "en",
+      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
+      "summary": "Only a limited quantity available so get it while you…",
+      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
+      "source": "Instagram @nile.red",
+      "category": "인기",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "8,736",
+      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
+      "collectedAt": "2026-12-17T00:04:29.323Z",
+      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
+      "summaryKo": "한정 수량만 준비되어 있으니 서두르세요...",
+      "translator": "mymemory"
     },
     {
       "id": "ig-DgiMTiFlku-",
