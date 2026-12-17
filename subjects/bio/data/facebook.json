@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-16T13:18:06.102Z",
+  "updatedAt": "2026-12-17T00:12:03.455Z",
   "items": [
+    {
+      "id": "fb-b4da2118fa5b",
+      "kind": "news",
+      "lang": "en",
+      "title": "Reshaping the maternal body",
+      "summary": "",
+      "link": "https://www.facebook.com/elifesciences/posts/pfbid02T3cFssDjx2ojCmmPZdDEL5RBKzGqFyCSmTiDxEMGuCLz9s457ges2krg2yr92j5hl",
+      "source": "Facebook eLife",
+      "category": "인기",
+      "publishedAt": "2026-12-16T22:11:11.540Z",
+      "thumb": "/social/fb/fb-b4da2118fa5b.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-17T00:12:03.455Z",
+      "titleKo": "산모의 몸을 재구성하다",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-8db7f9e58b05",
       "kind": "news",
@@ -16,6 +33,23 @@
       "collectedAt": "2026-12-16T13:18:06.102Z",
       "titleKo": "유전자 조절을 연구하는 계절이 왔습니다 Fa la la la la, la la la la",
       "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "fb-ac6bb5e97908",
+      "kind": "news",
+      "lang": "en",
+      "title": "Mupedzanyika is also known as \"The one who wipes out the land\".",
+      "summary": "This retrovirus is one of the most effective killers,…",
+      "link": "https://www.facebook.com/Kurzgesagt/posts/pfbid0Kq1P4GDkwZwCTLJc9oXZG8dAp94vBDjSAKXgPtZ9nwPJJJZE6DqpDz1GjGvQcuJSl",
+      "source": "Facebook Kurzgesagt",
+      "category": "인기",
+      "publishedAt": "2026-12-16T00:11:53.232Z",
+      "thumb": "/social/fb/fb-ac6bb5e97908.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-17T00:12:03.455Z",
+      "titleKo": "무페자니카는 \"땅을 쓸어버리는 자\"라고도 알려져 있습니다.",
+      "summaryKo": "이 레트로바이러스는 가장 효과적인 살인자 중 하나입니다.",
       "translator": "google"
     },
     {
@@ -594,23 +628,6 @@
       "collectedAt": "2026-11-17T17:51:21.851Z",
       "titleKo": "eLife Pathways의 최신 블로그에서 그들은 모듈 과학의 현재 상태를 탐구하고 다른 분야의 작업을 강조합니다.",
       "summaryKo": "지역 사회",
-      "translator": "google"
-    },
-    {
-      "id": "fb-627defb22b07",
-      "kind": "news",
-      "lang": "en",
-      "title": "ASBMB Journals is at",
-      "summary": "",
-      "link": "https://www.facebook.com/asbmb/posts/pfbid07yjQXcWSc93wmVpFHyiL6usJeRwRVPXHARkQAuuQpJ9sc3FNHGBiirUwAqG9GR1kl",
-      "source": "Facebook ASBMB",
-      "category": "인기",
-      "publishedAt": "2026-11-16T20:51:11.230Z",
-      "thumb": "/social/fb/fb-627defb22b07.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-17T17:51:21.851Z",
-      "titleKo": "ASBMB 저널은 다음 위치에 있습니다.",
-      "summaryKo": "",
       "translator": "google"
     }
   ]

@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-16T13:17:13.295Z",
+  "updatedAt": "2026-12-17T00:11:04.331Z",
   "items": [
+    {
+      "id": "fb-f56e6e021f6f",
+      "kind": "news",
+      "lang": "en",
+      "title": "A high-speed imaging system beats the diffraction limit by converting near-field light into electrons.",
+      "summary": "",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid0G67gomKMCW4s5iC7hSvVotbMy3fy4aeY7TXHNAzob4AL4BzED9xufSsLXFkg31mel",
+      "source": "Facebook Royal Society of Chemistry",
+      "category": "인기",
+      "publishedAt": "2026-12-16T15:10:52.654Z",
+      "thumb": "/social/fb/fb-f56e6e021f6f.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-17T00:11:04.331Z",
+      "titleKo": "고속 이미징 시스템은 근거리 빛을 전자로 변환하여 회절 한계를 극복합니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-8308d36ffc6c",
       "kind": "news",
