@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:00:17.874Z",
+  "updatedAt": "2026-12-18T00:00:35.603Z",
   "items": [
     {
       "id": "ig-DgtEWoToKuD",
@@ -36,23 +36,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgpWoyPlyGP",
-      "kind": "news",
-      "lang": "en",
-      "title": "Leopold Kronecker was born 203 years ago today",
-      "summary": "",
-      "link": "https://www.instagram.com/fermatslibrary/p/DgpWoyPlyGP/",
-      "source": "Instagram @fermatslibrary",
-      "category": "인기",
-      "publishedAt": "2026-12-06T15:00:00.000Z",
-      "likes": "1,909",
-      "thumb": "/social/ig/DgpWoyPlyGP.jpg",
-      "collectedAt": "2026-12-07T23:00:19.311Z",
-      "titleKo": "레오폴드 크로네커(Leopold Kronecker)가 203년 전 오늘 태어났습니다.",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
       "id": "ig-Dg77O4wleAN",
       "kind": "news",
       "lang": "en",
@@ -62,11 +45,28 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "1,072",
+      "likes": "1,125",
       "thumb": "/social/ig/Dg77O4wleAN.jpg",
       "collectedAt": "2026-12-15T12:00:36.654Z",
       "titleKo": "정확히 126년 전, 막스 플랑크는 에너지가 들어온다는 가정하에 독일 물리학회에 자신의 흑체 공식 유도를 발표했습니다.",
       "summaryKo": "이산 양자",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DhDJMItjXZc",
+      "kind": "news",
+      "lang": "en",
+      "title": "It takes 2 neurons to ride a bike In this week’s paper, Matthew Cook asks how a computer can control a bicycle without solving the full…",
+      "summary": "nonlinear equations of motion, or spending an…",
+      "link": "https://www.instagram.com/fermatslibrary/p/DhDJMItjXZc/",
+      "source": "Instagram @fermatslibrary",
+      "category": "인기",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "861",
+      "thumb": "/social/ig/DhDJMItjXZc.jpg",
+      "collectedAt": "2026-12-18T00:00:35.603Z",
+      "titleKo": "자전거를 타려면 2개의 뉴런이 필요합니다. 이번 주 신문에서 Matthew Cook은 컴퓨터가 전체 문제를 해결하지 않고 어떻게 자전거를 제어할 수 있는지 묻습니다.",
+      "summaryKo": "비선형 운동 방정식, 또는 지출…",
       "translator": "google"
     },
     {
@@ -104,23 +104,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-Df44A6WAWFV",
-      "kind": "video",
-      "lang": "en",
-      "title": "A lot can happen in 13 years.",
-      "summary": "",
-      "link": "https://www.instagram.com/desmosstudio/reel/Df44A6WAWFV/",
-      "source": "Instagram @desmosstudio",
-      "category": "인기",
-      "publishedAt": "2026-11-17T15:00:00.000Z",
-      "likes": "516",
-      "thumb": "/social/ig/Df44A6WAWFV.jpg",
-      "collectedAt": "2026-11-19T00:00:15.315Z",
-      "titleKo": "13년 동안 많은 일이 일어날 수 있다.",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
       "id": "ig-DgXkb6hvP7O",
       "kind": "video",
       "lang": "en",
@@ -135,6 +118,23 @@
       "collectedAt": "2026-12-03T23:00:19.697Z",
       "titleKo": "직각뿔의 부피(왜 1/3인가요?) 이것은 직각뿔의 부피를 찾는 방법을 보여주는 짧은 애니메이션 시각적 증거입니다.",
       "summaryKo": "높이는 기본 길이와 동일합니다.",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DhDS33LgAT8",
+      "kind": "video",
+      "lang": "en",
+      "title": "Did you miss anything?",
+      "summary": "desmos.com/whats-new",
+      "link": "https://www.instagram.com/desmosstudio/reel/DhDS33LgAT8/",
+      "source": "Instagram @desmosstudio",
+      "category": "인기",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "248",
+      "thumb": "/social/ig/DhDS33LgAT8.jpg",
+      "collectedAt": "2026-12-18T00:00:35.603Z",
+      "titleKo": "혹시 놓친 게 있나요?",
+      "summaryKo": "desmos.com/whats-new",
       "translator": "google"
     },
     {
@@ -478,6 +478,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-DhDJMItjXZc",
+      "kind": "news",
+      "lang": "en",
+      "title": "It takes 2 neurons to ride a bike In this week’s paper, Matthew Cook asks how a computer can control a bicycle without solving the full…",
+      "summary": "nonlinear equations of motion, or spending an…",
+      "link": "https://www.instagram.com/fermatslibrary/p/DhDJMItjXZc/",
+      "source": "Instagram @fermatslibrary",
+      "category": "인기",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "861",
+      "thumb": "/social/ig/DhDJMItjXZc.jpg",
+      "collectedAt": "2026-12-18T00:00:35.603Z",
+      "titleKo": "자전거를 타려면 2개의 뉴런이 필요합니다. 이번 주 신문에서 Matthew Cook은 컴퓨터가 전체 문제를 해결하지 않고 어떻게 자전거를 제어할 수 있는지 묻습니다.",
+      "summaryKo": "비선형 운동 방정식, 또는 지출…",
+      "translator": "google"
+    },
+    {
       "id": "ig-Dg90V02F9Eb",
       "kind": "news",
       "lang": "en",
@@ -503,7 +520,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "1,072",
+      "likes": "1,125",
       "thumb": "/social/ig/Dg77O4wleAN.jpg",
       "collectedAt": "2026-12-15T12:00:36.654Z",
       "titleKo": "정확히 126년 전, 막스 플랑크는 에너지가 들어온다는 가정하에 독일 물리학회에 자신의 흑체 공식 유도를 발표했습니다.",
@@ -556,23 +573,6 @@
       "thumb": "/social/ig/DgrwQF8HIbI.jpg",
       "titleKo": "지금 당신의 얼굴에 비치는 햇빛은 약 8분 전입니다.",
       "summaryKo": "하지만 그 안에 있는 에너지는 태양의 중심부에서 만들어졌습니다.",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgpWoyPlyGP",
-      "kind": "news",
-      "lang": "en",
-      "title": "Leopold Kronecker was born 203 years ago today",
-      "summary": "",
-      "link": "https://www.instagram.com/fermatslibrary/p/DgpWoyPlyGP/",
-      "source": "Instagram @fermatslibrary",
-      "category": "인기",
-      "publishedAt": "2026-12-06T15:00:00.000Z",
-      "likes": "1,909",
-      "thumb": "/social/ig/DgpWoyPlyGP.jpg",
-      "collectedAt": "2026-12-07T23:00:19.311Z",
-      "titleKo": "레오폴드 크로네커(Leopold Kronecker)가 203년 전 오늘 태어났습니다.",
-      "summaryKo": "",
       "translator": "google"
     },
     {
@@ -674,6 +674,23 @@
       "collectedAt": "2026-12-15T00:00:17.539Z"
     },
     {
+      "id": "ig-DhDS33LgAT8",
+      "kind": "video",
+      "lang": "en",
+      "title": "Did you miss anything?",
+      "summary": "desmos.com/whats-new",
+      "link": "https://www.instagram.com/desmosstudio/reel/DhDS33LgAT8/",
+      "source": "Instagram @desmosstudio",
+      "category": "인기",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "248",
+      "thumb": "/social/ig/DhDS33LgAT8.jpg",
+      "collectedAt": "2026-12-18T00:00:35.603Z",
+      "titleKo": "혹시 놓친 게 있나요?",
+      "summaryKo": "desmos.com/whats-new",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgxaRIRFoR_",
       "kind": "news",
       "lang": "en",
@@ -707,19 +724,18 @@
       "translator": "google"
     },
     {
-      "id": "ig-Df44A6WAWFV",
+      "id": "ig-DhDr6WLqpxd",
       "kind": "video",
       "lang": "en",
-      "title": "A lot can happen in 13 years.",
+      "title": "momath1 인스타그램 게시물",
       "summary": "",
-      "link": "https://www.instagram.com/desmosstudio/reel/Df44A6WAWFV/",
-      "source": "Instagram @desmosstudio",
+      "link": "https://www.instagram.com/momath1/reel/DhDr6WLqpxd/",
+      "source": "Instagram @momath1",
       "category": "인기",
-      "publishedAt": "2026-11-17T15:00:00.000Z",
-      "likes": "516",
-      "thumb": "/social/ig/Df44A6WAWFV.jpg",
-      "collectedAt": "2026-11-19T00:00:15.315Z",
-      "titleKo": "13년 동안 많은 일이 일어날 수 있다.",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "4",
+      "thumb": "/social/ig/DhDr6WLqpxd.jpg",
+      "titleKo": "momath1 인스타그램 게시물",
       "summaryKo": "",
       "translator": "google"
     },
@@ -774,19 +790,19 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgqZg8XKAqG",
+      "id": "ig-DhDb2jIGzmo",
       "kind": "news",
       "lang": "en",
-      "title": "What can a straight line tell us about risk?",
-      "summary": "Join Andy Morton, Head of Markets at Citi, at MoMath…",
-      "link": "https://www.instagram.com/momath1/p/DgqZg8XKAqG/",
-      "source": "Instagram @momath1",
+      "title": "Bring scientific perspectives to Congress for a year as an AMS Congressional Fellow.",
+      "summary": "The AMS Congressional Fellow spends a year working on…",
+      "link": "https://www.instagram.com/amermathsoc/p/DhDb2jIGzmo/",
+      "source": "Instagram @amermathsoc",
       "category": "인기",
-      "publishedAt": "2026-12-06T15:00:00.000Z",
-      "likes": "2",
-      "thumb": "/social/ig/DgqZg8XKAqG.jpg",
-      "titleKo": "직선은 위험에 대해 무엇을 말해 줄 수 있습니까?",
-      "summaryKo": "MoMath에서 Citi의 시장 책임자인 Andy Morton과 함께 하세요…",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "5",
+      "thumb": "/social/ig/DhDb2jIGzmo.jpg",
+      "titleKo": "AMS 하원의원으로서 1년 동안 의회에 과학적 관점을 제시해 보세요.",
+      "summaryKo": "AMS 하원의원 펠로우(Congressional Fellow)는 1년 동안 다음 작업을 수행합니다.",
       "translator": "google"
     },
     {
@@ -853,23 +869,6 @@
       "thumb": "/social/ig/Dg-KZQGl8_g.jpg",
       "titleKo": "수학 캠프 디렉터라면 주목하세요!",
       "summaryKo": "지금 청년 학자 프로그램 보조금을 신청하세요!",
-      "translator": "google"
-    },
-    {
-      "id": "ig-Dg8Ukc-F92E",
-      "kind": "news",
-      "lang": "en",
-      "title": "The AMS is proud to recognize the Mathematics Program at @gallaudetu with the 2027 AMS Mathematics Programs That Make a Difference award.",
-      "summary": "The program teaches Deaf and Hard-of-Hearing students…",
-      "link": "https://www.instagram.com/amermathsoc/p/Dg8Ukc-F92E/",
-      "source": "Instagram @amermathsoc",
-      "category": "인기",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "13",
-      "thumb": "/social/ig/Dg8Ukc-F92E.jpg",
-      "collectedAt": "2026-12-15T00:00:17.539Z",
-      "titleKo": "AMS는 @gallaudetu의 수학 프로그램을 2027 AMS 차이를 만드는 수학 프로그램 상으로 인정하게 된 것을 자랑스럽게 생각합니다.",
-      "summaryKo": "이 프로그램은 청각 장애가 있는 학생들을 가르칩니다…",
       "translator": "google"
     },
     {
@@ -954,22 +953,6 @@
       "collectedAt": "2026-11-19T00:00:15.315Z",
       "titleKo": "자동차는 어떻게 거꾸로 날아갈 수 있나요?",
       "summaryKo": "이 게시물은 두 개의 Tesla Roadster 스턴트를 재구성합니다…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DfSkiY2y_j1",
-      "kind": "video",
-      "lang": "en",
-      "title": "A shrinking vortex.",
-      "summary": "A smooth force",
-      "link": "https://www.instagram.com/wolframresearch/reel/DfSkiY2y_j1/",
-      "source": "Instagram @wolframresearch",
-      "category": "인기",
-      "publishedAt": "2026-11-02T15:00:00.000Z",
-      "likes": "55",
-      "thumb": "/social/ig/DfSkiY2y_j1.jpg",
-      "titleKo": "줄어들고 있는 소용돌이.",
-      "summaryKo": "부드러운 힘",
       "translator": "google"
     },
     {

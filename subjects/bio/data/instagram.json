@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:06:06.440Z",
+  "updatedAt": "2026-12-18T00:05:57.961Z",
   "items": [
     {
       "id": "ig-DgNnJ3Cimbw",
@@ -11,7 +11,7 @@
       "source": "Instagram @natgeoanimals",
       "category": "인기",
       "publishedAt": "2026-11-25T15:00:00.000Z",
-      "likes": "68K",
+      "likes": "69K",
       "thumb": "/social/ig/DgNnJ3Cimbw.jpg",
       "collectedAt": "2026-12-03T23:06:32.965Z",
       "titleKo": "그녀는 코코넛 문어일지도 모르지만 휴대용 은신처를 만들고 배고픈 것으로부터 자신을 보호하기 위해 마음대로 무엇이든 사용할 것입니다…",
@@ -28,28 +28,11 @@
       "source": "Instagram @bbcearth",
       "category": "인기",
       "publishedAt": "2026-12-10T15:00:00.000Z",
-      "likes": "54K",
+      "likes": "55K",
       "thumb": "/social/ig/Dg0AGCjMVH3.jpg",
       "collectedAt": "2026-12-12T00:06:45.290Z",
       "titleKo": "차세대 표범상어 키우기 🦈 20년 전 15,000시간 동안 검색한 끝에 연구자들은 단 세 마리의 상어를 발견했습니다.",
       "summaryKo": "라자암팟의 표범상어",
-      "translator": "google"
-    },
-    {
-      "id": "ig-Dg-TwKRxoDr",
-      "kind": "video",
-      "lang": "en",
-      "title": "This undersea adventure is just getting started.",
-      "summary": "Enjoy a sneak peek of The Real Finding Nemo, narrated…",
-      "link": "https://www.instagram.com/natgeotv/reel/Dg-TwKRxoDr/",
-      "source": "Instagram @natgeoanimals",
-      "category": "인기",
-      "publishedAt": "2026-12-14T15:00:00.000Z",
-      "likes": "39K",
-      "thumb": "/social/ig/Dg-TwKRxoDr.jpg",
-      "collectedAt": "2026-12-16T00:06:20.430Z",
-      "titleKo": "이 해저 모험은 이제 막 시작되었습니다.",
-      "summaryKo": "내레이션으로 진행되는 진짜 니모를 찾아서를 미리 감상해 보세요.",
       "translator": "google"
     },
     {
@@ -87,6 +70,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-Dg_ZGRmhhdx",
+      "kind": "video",
+      "lang": "en",
+      "title": "Intelligent, graceful, and fabulous—this douc langur sure knew how to catch @joelsartore's attention 🧡 We’re celebrating 20 years of the…",
+      "summary": "National Geographic Photo Ark, an audacious project…",
+      "link": "https://www.instagram.com/natgeo/reel/Dg_ZGRmhhdx/",
+      "source": "Instagram @natgeoanimals",
+      "category": "인기",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "likes": "9,808",
+      "thumb": "/social/ig/Dg_ZGRmhhdx.jpg",
+      "titleKo": "총명하고 우아하며 멋진 이 두크 랑구르(douc langur)는 @joelsartore의 관심을 끄는 방법을 확실히 알고 있었습니다 🌺 우리는 20주년을 축하합니다…",
+      "summaryKo": "내셔널 지오그래픽 포토 아크(National Geographic Photo Ark), 대담한 프로젝트…",
+      "translator": "google",
+      "collectedAt": "2026-12-18T00:05:57.961Z"
+    },
+    {
       "id": "ig-Dgc07qbjQpH",
       "kind": "news",
       "lang": "en",
@@ -96,7 +96,7 @@
       "source": "Instagram @kurzgesagt",
       "category": "인기",
       "publishedAt": "2026-12-01T15:00:00.000Z",
-      "likes": "8,941",
+      "likes": "8,954",
       "thumb": "/social/ig/Dgc07qbjQpH.jpg",
       "collectedAt": "2026-12-04T23:06:14.394Z",
       "titleKo": "부드럽고 푸른 모습에도 불구하고 해왕성은 우리가 아는 가장 무섭고 신비한 행성 중 하나이며, 우리보다 훨씬 더 이상할 수도 있습니다.",
@@ -113,7 +113,7 @@
       "source": "Instagram @bbcearth",
       "category": "인기",
       "publishedAt": "2026-12-06T15:00:00.000Z",
-      "likes": "7,851",
+      "likes": "7,878",
       "thumb": "/social/ig/DgqBcLLsqXJ.jpg",
       "collectedAt": "2026-12-16T00:06:20.430Z",
       "titleKo": "지구상에서 가장 거친 바다에서 100마리가 넘는 고래로 둘러싸여 있습니다 🌊🐋 Blue Planet III 팀은 우뚝 솟은 바다와 먹이 사냥에 용감하게 맞서고 있습니다.",
@@ -291,20 +291,6 @@
       "collectedAt": "2026-12-10T00:06:23.589Z"
     },
     {
-      "id": "ig-Dgd8-zFT0TR",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[생태원 사람들] 먹황새 깃털의 축복이 끝이 없네…😂 평소처럼 먹황새를 돌보던 어느 날, 조류복원팀의 눈에 들어온 깃털 한 장!",
-      "summary": "그런데 이 작은 깃털에 먹황새의 생태 비밀이 숨겨져 있다면?!🦢 작은 호기심에서 시작된 깃털…",
-      "link": "https://www.instagram.com/nie_korea/p/Dgd8-zFT0TR/",
-      "source": "Instagram @nie_korea",
-      "category": "인기",
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "likes": "428",
-      "thumb": "/social/ig/Dgd8-zFT0TR.jpg",
-      "collectedAt": "2026-12-14T12:05:10.858Z"
-    },
-    {
       "id": "ig-Df2vUjYig0F",
       "kind": "video",
       "lang": "en",
@@ -339,23 +325,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgawyXCPcuy",
-      "kind": "video",
-      "lang": "en",
-      "title": "Did you know that giving back is good for you?",
-      "summary": "Be happier this holiday season with science!",
-      "link": "https://www.instagram.com/asapscience/reel/DgawyXCPcuy/",
-      "source": "Instagram @asapscience",
-      "category": "인기",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
-      "likes": "330",
-      "thumb": "/social/ig/DgawyXCPcuy.jpg",
-      "collectedAt": "2026-12-17T12:06:06.440Z",
-      "titleKo": "기부하는 것이 당신에게 좋다는 것을 알고 계셨습니까?",
-      "summaryKo": "이번 연휴는 과학과 함께 더욱 행복해지세요!",
-      "translator": "google"
-    },
-    {
       "id": "ig-DgegH21D45K",
       "kind": "news",
       "lang": "en",
@@ -365,7 +334,7 @@
       "source": "Instagram @cellpress",
       "category": "인기",
       "publishedAt": "2026-12-02T15:00:00.000Z",
-      "likes": "328",
+      "likes": "327",
       "thumb": "/social/ig/DgegH21D45K.jpg",
       "collectedAt": "2026-12-04T23:06:14.394Z",
       "titleKo": "인간 흉선은 새로운 면역 세포를 훈련시키기 위해 세포 의상을 입습니다👗👚 많은 어린이 TV 쇼에서 배우들은 의상을 입고…",
@@ -388,6 +357,23 @@
       "titleKo": "다음 출석요원은 Imogene Cancellare 박사입니다!",
       "summaryKo": "Imogene은 국제 보존 생물학자입니다.",
       "translator": "google"
+    },
+    {
+      "id": "ig-Df453mIhj1_",
+      "kind": "video",
+      "lang": "en",
+      "title": "donating sperm vs raising kids",
+      "summary": "",
+      "link": "https://www.instagram.com/the_sidenote_podcast/reel/Df453mIhj1_/",
+      "source": "Instagram @asapscience",
+      "category": "인기",
+      "publishedAt": "2026-11-17T15:00:00.000Z",
+      "likes": "251",
+      "thumb": "/social/ig/Df453mIhj1_.jpg",
+      "titleKo": "정자 기증 vs 아이 키우기",
+      "summaryKo": "",
+      "translator": "google",
+      "collectedAt": "2026-12-18T00:05:57.961Z"
     },
     {
       "id": "ig-DfnWkZPFw40",
@@ -433,6 +419,20 @@
       "likes": "153",
       "thumb": "/social/ig/DghB-RHzvbt.jpg",
       "collectedAt": "2026-12-14T12:05:10.858Z"
+    },
+    {
+      "id": "ig-Dgq09CdIbR3",
+      "kind": "news",
+      "lang": "ko",
+      "title": "도심 속 자연을 기록하다 멀리 떠나지 않아도 우리 곁에 숨 쉬고 있는 자연의 순간을 포착한 감성 사진을 소개하는 <도심 속 자연을 기록하다> 시간입니다.",
+      "summary": "오늘의 주인공은 고양이를 닮은 우리 땅의 야생동물 삵입니다",
+      "link": "https://www.instagram.com/nie_korea/p/Dgq09CdIbR3/",
+      "source": "Instagram @nie_korea",
+      "category": "인기",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "likes": "100",
+      "thumb": "/social/ig/Dgq09CdIbR3.jpg",
+      "collectedAt": "2026-12-18T00:05:57.961Z"
     },
     {
       "id": "ig-Dgx_wo-ANwC",
@@ -588,6 +588,22 @@
       "translator": "google"
     },
     {
+      "id": "ig-DhC9zUxGzJ1",
+      "kind": "news",
+      "lang": "en",
+      "title": "Giant panda pee could contain secrets to support the species' conservation🐼 Giant pandas are a flagship species for biodiversity…",
+      "summary": "conservation",
+      "link": "https://www.instagram.com/cellpress/p/DhC9zUxGzJ1/",
+      "source": "Instagram @cellpress",
+      "category": "인기",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "41",
+      "thumb": "/social/ig/DhC9zUxGzJ1.jpg",
+      "titleKo": "자이언트 판다의 오줌에는 종 보존을 지원하는 비밀이 담겨 있을 수 있습니다🐼 자이언트 판다는 생물 다양성의 주력종입니다…",
+      "summaryKo": "보존",
+      "translator": "google"
+    },
+    {
       "id": "ig-Dg1rTKOFaHC",
       "kind": "news",
       "lang": "en",
@@ -646,7 +662,7 @@
       "source": "Instagram @cellpress",
       "category": "인기",
       "publishedAt": "2026-12-02T15:00:00.000Z",
-      "likes": "328",
+      "likes": "327",
       "thumb": "/social/ig/DgegH21D45K.jpg",
       "collectedAt": "2026-12-04T23:06:14.394Z",
       "titleKo": "인간 흉선은 새로운 면역 세포를 훈련시키기 위해 세포 의상을 입습니다👗👚 많은 어린이 TV 쇼에서 배우들은 의상을 입고…",
@@ -716,22 +732,6 @@
       "collectedAt": "2026-11-19T00:06:32.090Z",
       "titleKo": "뉴런 특별호: 인간 줄기세포 신경과학 표지: 신경과학에서 가장 관련성이 높은 인간 생물학은 종종…",
       "summaryKo": "얻기 쉬운",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DfbY8-9iLel",
-      "kind": "news",
-      "lang": "en",
-      "title": "At Cell Press, we have a dedication to quality.",
-      "summary": "The Cell Press production team seeks out author…",
-      "link": "https://www.instagram.com/cellpress/p/DfbY8-9iLel/",
-      "source": "Instagram @cellpress",
-      "category": "인기",
-      "publishedAt": "2026-11-06T15:00:00.000Z",
-      "likes": "45",
-      "thumb": "/social/ig/DfbY8-9iLel.jpg",
-      "titleKo": "Cell Press에서는 품질에 전념하고 있습니다.",
-      "summaryKo": "셀프레스 제작진이 작가를 찾습니다…",
       "translator": "google"
     },
     {
@@ -925,7 +925,7 @@
       "source": "Instagram @natgeoanimals",
       "category": "인기",
       "publishedAt": "2026-11-25T15:00:00.000Z",
-      "likes": "68K",
+      "likes": "69K",
       "thumb": "/social/ig/DgNnJ3Cimbw.jpg",
       "collectedAt": "2026-12-03T23:06:32.965Z",
       "titleKo": "그녀는 코코넛 문어일지도 모르지만 휴대용 은신처를 만들고 배고픈 것으로부터 자신을 보호하기 위해 마음대로 무엇이든 사용할 것입니다…",
@@ -964,6 +964,54 @@
       "collectedAt": "2026-12-14T00:05:43.579Z",
       "titleKo": "야생 동물은 사진을 찍기 위해 포즈를 취하지 않습니다. 따라서 이와 같은 순간을 포착하려면 재능과 인내심이 필요하며 정확한 위치에 있어야 합니다.",
       "summaryKo": "적절한 시간",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DhB_Q-BRzjQ",
+      "kind": "video",
+      "lang": "en",
+      "title": "🎥 Video by @daisygilardini / Bears are master anglers, and their techniques vary with location, experience, and lessons learned from their…",
+      "summary": "mothers",
+      "link": "https://www.instagram.com/natgeoanimals/reel/DhB_Q-BRzjQ/",
+      "source": "Instagram @natgeoanimals",
+      "category": "인기",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "6,258",
+      "thumb": "/social/ig/DhB_Q-BRzjQ.jpg",
+      "titleKo": "🎥 @daisygilardini의 비디오 / 곰은 낚시의 대가이며, 그들의 기술은 위치, 경험, 그리고 곰에게서 배운 교훈에 따라 다릅니다.",
+      "summaryKo": "어머니들",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DhCZlGXF4ld",
+      "kind": "news",
+      "lang": "en",
+      "title": "There are estimated to be around 20,000 great white sharks in the world, and marine researchers at OCEARCH—a nonprofit organization that…",
+      "summary": "researches and tracks sharks and other marine…",
+      "link": "https://www.instagram.com/natgeoanimals/p/DhCZlGXF4ld/",
+      "source": "Instagram @natgeoanimals",
+      "category": "인기",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "1,801",
+      "thumb": "/social/ig/DhCZlGXF4ld.jpg",
+      "titleKo": "전 세계적으로 약 20,000마리의 백상아리가 있는 것으로 추산되며, 비영리 단체인 OCEARCH의 해양 연구원들은…",
+      "summaryKo": "상어 및 기타 해양 생물을 연구하고 추적합니다.",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DhDW91AifOl",
+      "kind": "video",
+      "lang": "en",
+      "title": "Actual footage of us btw 😋",
+      "summary": "",
+      "link": "https://www.instagram.com/natgeoanimals/reel/DhDW91AifOl/",
+      "source": "Instagram @natgeoanimals",
+      "category": "인기",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "3,962",
+      "thumb": "/social/ig/DhDW91AifOl.jpg",
+      "titleKo": "우리의 실제 영상 😋",
+      "summaryKo": "",
       "translator": "google"
     },
     {
@@ -1012,56 +1060,8 @@
       "thumb": "/social/ig/Dg_ZGRmhhdx.jpg",
       "titleKo": "총명하고 우아하며 멋진 이 두크 랑구르(douc langur)는 @joelsartore의 관심을 끄는 방법을 확실히 알고 있었습니다 🌺 우리는 20주년을 축하합니다…",
       "summaryKo": "내셔널 지오그래픽 포토 아크(National Geographic Photo Ark), 대담한 프로젝트…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-Dg_Sdvrzsvo",
-      "kind": "video",
-      "lang": "en",
-      "title": "Think you know what an alpha is?",
-      "summary": "Think again",
-      "link": "https://www.instagram.com/natgeo/reel/Dg_Sdvrzsvo/",
-      "source": "Instagram @natgeoanimals",
-      "category": "인기",
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "likes": "3,573",
-      "thumb": "/social/ig/Dg_Sdvrzsvo.jpg",
-      "titleKo": "알파가 무엇인지 아시나요?",
-      "summaryKo": "다시 생각해보세요",
-      "translator": "google"
-    },
-    {
-      "id": "ig-Dg-TwKRxoDr",
-      "kind": "video",
-      "lang": "en",
-      "title": "This undersea adventure is just getting started.",
-      "summary": "Enjoy a sneak peek of The Real Finding Nemo, narrated…",
-      "link": "https://www.instagram.com/natgeotv/reel/Dg-TwKRxoDr/",
-      "source": "Instagram @natgeoanimals",
-      "category": "인기",
-      "publishedAt": "2026-12-14T15:00:00.000Z",
-      "likes": "39K",
-      "thumb": "/social/ig/Dg-TwKRxoDr.jpg",
-      "collectedAt": "2026-12-16T00:06:20.430Z",
-      "titleKo": "이 해저 모험은 이제 막 시작되었습니다.",
-      "summaryKo": "내레이션으로 진행되는 진짜 니모를 찾아서를 미리 감상해 보세요.",
-      "translator": "google"
-    },
-    {
-      "id": "ig-Dg8tbkfDT5Y",
-      "kind": "news",
-      "lang": "en",
-      "title": "📸 Photo by @daisygilardini / The Inca tern is probably the only bird with such long “mustaches,” which serve primarily as an ornamental…",
-      "summary": "and sexual trait rather than a functional one",
-      "link": "https://www.instagram.com/natgeoanimals/p/Dg8tbkfDT5Y/",
-      "source": "Instagram @natgeoanimals",
-      "category": "인기",
-      "publishedAt": "2026-12-14T15:00:00.000Z",
-      "likes": "9,148",
-      "thumb": "/social/ig/Dg8tbkfDT5Y.jpg",
-      "titleKo": "📸 @daisygilardini 사진 / 잉카 제비갈매기는 아마도 주로 장식용으로 사용되는 긴 \"콧수염\"을 가진 유일한 새일 것입니다…",
-      "summaryKo": "기능적 특성보다는 성적 특성",
-      "translator": "google"
+      "translator": "google",
+      "collectedAt": "2026-12-18T00:05:57.961Z"
     },
     {
       "id": "ig-Dg83a99PSTy",
@@ -1075,6 +1075,19 @@
       "publishedAt": "2026-12-13T15:00:00.000Z",
       "likes": "89",
       "thumb": "/social/ig/Dg83a99PSTy.jpg"
+    },
+    {
+      "id": "ig-DhDMTyUB256",
+      "kind": "video",
+      "lang": "ko",
+      "title": "2천년 넘게 사는 식물의 장수비결",
+      "summary": "",
+      "link": "https://www.instagram.com/nie_korea/reel/DhDMTyUB256/",
+      "source": "Instagram @nie_korea",
+      "category": "인기",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "45",
+      "thumb": "/social/ig/DhDMTyUB256.jpg"
     },
     {
       "id": "ig-Dg9cYUEvFFG",
@@ -1115,7 +1128,7 @@
       "publishedAt": "2026-12-06T15:00:00.000Z",
       "likes": "100",
       "thumb": "/social/ig/Dgq09CdIbR3.jpg",
-      "collectedAt": "2026-12-08T11:07:15.441Z"
+      "collectedAt": "2026-12-18T00:05:57.961Z"
     },
     {
       "id": "ig-DgpFOGGv2r4",
@@ -1145,18 +1158,20 @@
       "collectedAt": "2026-12-14T12:05:10.858Z"
     },
     {
-      "id": "ig-Dgd8-zFT0TR",
+      "id": "ig-DhDdFfCpFdJ",
       "kind": "news",
-      "lang": "ko",
-      "title": "[생태원 사람들] 먹황새 깃털의 축복이 끝이 없네…😂 평소처럼 먹황새를 돌보던 어느 날, 조류복원팀의 눈에 들어온 깃털 한 장!",
-      "summary": "그런데 이 작은 깃털에 먹황새의 생태 비밀이 숨겨져 있다면?!🦢 작은 호기심에서 시작된 깃털…",
-      "link": "https://www.instagram.com/nie_korea/p/Dgd8-zFT0TR/",
-      "source": "Instagram @nie_korea",
+      "lang": "en",
+      "title": "In the 18th century, residents of the French region Gévaudan were no stranger to wolves.",
+      "summary": "On average, there have been two attacks per month,…",
+      "link": "https://www.instagram.com/kurzgesagt/p/DhDdFfCpFdJ/",
+      "source": "Instagram @kurzgesagt",
       "category": "인기",
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "likes": "428",
-      "thumb": "/social/ig/Dgd8-zFT0TR.jpg",
-      "collectedAt": "2026-12-14T12:05:10.858Z"
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "1,417",
+      "thumb": "/social/ig/DhDdFfCpFdJ.jpg",
+      "titleKo": "18세기 프랑스 Gévaudan 지역의 주민들은 늑대와 낯선 존재가 아니었습니다.",
+      "summaryKo": "평균적으로 한 달에 두 번의 공격이 있었습니다.",
+      "translator": "google"
     },
     {
       "id": "ig-Dg-Tcr1F-NE",
@@ -1218,7 +1233,7 @@
       "source": "Instagram @kurzgesagt",
       "category": "인기",
       "publishedAt": "2026-12-04T15:00:00.000Z",
-      "likes": "1,363",
+      "likes": "1,373",
       "thumb": "/social/ig/DgkjYjyDLCN.jpg",
       "titleKo": "이것은 우리가 제공한 것 중 가장 내부적인 접근입니다. 새로운 Space 비디오 아트북으로 우리의 창작 과정을 엿보세요 ✨ 보여드리겠습니다...",
       "summaryKo": "어떻게…",
@@ -1250,7 +1265,7 @@
       "source": "Instagram @kurzgesagt",
       "category": "인기",
       "publishedAt": "2026-12-01T15:00:00.000Z",
-      "likes": "8,941",
+      "likes": "8,954",
       "thumb": "/social/ig/Dgc07qbjQpH.jpg",
       "collectedAt": "2026-12-04T23:06:14.394Z",
       "titleKo": "부드럽고 푸른 모습에도 불구하고 해왕성은 우리가 아는 가장 무섭고 신비한 행성 중 하나이며, 우리보다 훨씬 더 이상할 수도 있습니다.",
@@ -1289,22 +1304,6 @@
       "summaryKo": "결과: 우리가 생각했던 것보다 더 많음",
       "translator": "google",
       "collectedAt": "2026-12-01T23:06:30.937Z"
-    },
-    {
-      "id": "ig-DgNYUnNly9W",
-      "kind": "news",
-      "lang": "en",
-      "title": "For centuries, the Moriori of the Chatham Islands followed a strict, sacred law: no matter the conflict, killing was forbidden.",
-      "summary": "But this rule was put to the test when hundreds of…",
-      "link": "https://www.instagram.com/kurzgesagt/p/DgNYUnNly9W/",
-      "source": "Instagram @kurzgesagt",
-      "category": "인기",
-      "publishedAt": "2026-11-25T15:00:00.000Z",
-      "likes": "3,619",
-      "thumb": "/social/ig/DgNYUnNly9W.jpg",
-      "titleKo": "수세기 동안 채텀 제도의 모리오리족은 엄격하고 신성한 법을 따랐습니다. 분쟁이 있어도 살인은 금지되었습니다.",
-      "summaryKo": "하지만 이 규칙은 수백 번의 테스트를 거쳐 시험대에 올랐습니다.",
-      "translator": "google"
     },
     {
       "id": "ig-Dg0fKSzPiAE",
@@ -1487,23 +1486,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgawyXCPcuy",
-      "kind": "video",
-      "lang": "en",
-      "title": "Did you know that giving back is good for you?",
-      "summary": "Be happier this holiday season with science!",
-      "link": "https://www.instagram.com/asapscience/reel/DgawyXCPcuy/",
-      "source": "Instagram @asapscience",
-      "category": "인기",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
-      "likes": "330",
-      "thumb": "/social/ig/DgawyXCPcuy.jpg",
-      "collectedAt": "2026-12-17T12:06:06.440Z",
-      "titleKo": "기부하는 것이 당신에게 좋다는 것을 알고 계셨습니까?",
-      "summaryKo": "이번 연휴는 과학과 함께 더욱 행복해지세요!",
-      "translator": "google"
-    },
-    {
       "id": "ig-Df453mIhj1_",
       "kind": "video",
       "lang": "en",
@@ -1518,7 +1500,7 @@
       "titleKo": "정자 기증 vs 아이 키우기",
       "summaryKo": "",
       "translator": "google",
-      "collectedAt": "2026-12-17T00:05:39.374Z"
+      "collectedAt": "2026-12-18T00:05:57.961Z"
     },
     {
       "id": "ig-Dfm7P3FuEnf",
@@ -1538,6 +1520,22 @@
       "collectedAt": "2026-12-01T23:06:30.937Z"
     },
     {
+      "id": "ig-DhDc433Mv8r",
+      "kind": "video",
+      "lang": "en",
+      "title": "Cutting carbon from concrete production 🧱 Traditional methods of making concrete produce carbon dioxide both by burning fossil fuels to…",
+      "summary": "heat kilns and when limestone – the material used to…",
+      "link": "https://www.instagram.com/bbcearth/reel/DhDc433Mv8r/",
+      "source": "Instagram @bbcearth",
+      "category": "인기",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "likes": "2,738",
+      "thumb": "/social/ig/DhDc433Mv8r.jpg",
+      "titleKo": "콘크리트 생산에서 탄소 절감 🧱 콘크리트를 만드는 전통적인 방법은 화석 연료를 태워 이산화탄소를 생성합니다.",
+      "summaryKo": "가열 가마 및 석회석 – 사용되는 재료…",
+      "translator": "google"
+    },
+    {
       "id": "ig-DhA4Cq9sCS-",
       "kind": "video",
       "lang": "en",
@@ -1547,7 +1545,7 @@
       "source": "Instagram @bbcearth",
       "category": "인기",
       "publishedAt": "2026-12-15T15:00:00.000Z",
-      "likes": "2,185",
+      "likes": "7,344",
       "thumb": "/social/ig/DhA4Cq9sCS-.jpg",
       "titleKo": "축제 기간에는 칼로리가 중요하지 않으니까요 🍫 블루 플래닛 III가 특별하고 새로운 이야기와 숨겨진 삶을 밝혀내기 위해 돌아왔습니다…",
       "summaryKo": "우리 바다 아래",
@@ -1595,7 +1593,7 @@
       "source": "Instagram @bbcearth",
       "category": "인기",
       "publishedAt": "2026-12-10T15:00:00.000Z",
-      "likes": "54K",
+      "likes": "55K",
       "thumb": "/social/ig/Dg0AGCjMVH3.jpg",
       "collectedAt": "2026-12-12T00:06:45.290Z",
       "titleKo": "차세대 표범상어 키우기 🦈 20년 전 15,000시간 동안 검색한 끝에 연구자들은 단 세 마리의 상어를 발견했습니다.",
@@ -1645,27 +1643,11 @@
       "source": "Instagram @bbcearth",
       "category": "인기",
       "publishedAt": "2026-12-06T15:00:00.000Z",
-      "likes": "7,851",
+      "likes": "7,878",
       "thumb": "/social/ig/DgqBcLLsqXJ.jpg",
       "collectedAt": "2026-12-16T00:06:20.430Z",
       "titleKo": "지구상에서 가장 거친 바다에서 100마리가 넘는 고래로 둘러싸여 있습니다 🌊🐋 Blue Planet III 팀은 우뚝 솟은 바다와 먹이 사냥에 용감하게 맞서고 있습니다.",
       "summaryKo": "긴수염고래에 카메라를 붙이려는 거인들의 광란",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgnxTISsPsP",
-      "kind": "video",
-      "lang": "en",
-      "title": "What happens when whales and humans compete for food?",
-      "summary": "Humpback whales have made an extraordinary recovery,…",
-      "link": "https://www.instagram.com/bbcearth/reel/DgnxTISsPsP/",
-      "source": "Instagram @bbcearth",
-      "category": "인기",
-      "publishedAt": "2026-12-05T15:00:00.000Z",
-      "likes": "2,000",
-      "thumb": "/social/ig/DgnxTISsPsP.jpg",
-      "titleKo": "고래와 인간이 먹이를 두고 경쟁하면 어떻게 될까요?",
-      "summaryKo": "혹등고래가 놀라운 회복세를 보였습니다…",
       "translator": "google"
     }
   ]
