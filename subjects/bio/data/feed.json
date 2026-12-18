@@ -1,6 +1,170 @@
 {
-  "updatedAt": "2026-12-18T00:08:07.875Z",
+  "updatedAt": "2026-12-18T00:10:25.562Z",
   "items": [
+    {
+      "id": "3bc999a47234",
+      "kind": "news",
+      "lang": "ko",
+      "title": "노화와 암, 함께 끄는 ‘공통 스위치’ 찾았다",
+      "summary": "분열을 멈춘 노화 세포와 무분별하게 증식하는 암세포가 성장 신호를 유지하는 공통의 분자 스위치를…",
+      "detail": "분열을 멈춘 노화 세포와 무분별하게 증식하는 암세포가 성장 신호를 유지하는 공통의 분자 스위치를 국내 연구진이 찾아냈다. 노화 관련 질환과 암, 나아가 항암제 내성까지 함께 겨냥할 차세대 치료 전략의 단초가 될 전망이다.",
+      "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=48984",
+      "source": "nursenews",
+      "image": "http://www.bing.com/th?id=ONUT.wBj5yimnVsJl0sZpqAnXGQ&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-17T11:05:00.000Z",
+      "collectedAt": "2026-12-18T00:10:25.562Z",
+      "thumb": "/thumbs/3bc999a47234.png"
+    },
+    {
+      "id": "9d6ea1e08116",
+      "kind": "news",
+      "lang": "ko",
+      "title": "로킷헬스케어, 장기재생 넘어 유전자 신약 개발…첫 적응증은 MASH",
+      "summary": "로킷헬스케어가 인공지능(AI) 기반 장기재생 사업에 유전자 치료제 파이프라인을 더한다",
+      "detail": "로킷헬스케어가 인공지능(AI) 기반 장기재생 사업에 유전자 치료제 파이프라인을 더한다. 노화 조절에 관여하는 단백질의 구조를 변형해 안정성과 기능 지속성을 높이는 기술을 확보하고, 대사이상 관련 지방간염(MASH)을 첫 번째 적응증으로 선정했다.…",
+      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632242",
+      "source": "메디컬투데이",
+      "image": "http://www.bing.com/th?id=ONUT.kpeteDlXIAXumySyDay7Tw&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-17T08:15:00.000Z",
+      "collectedAt": "2026-12-18T00:10:25.562Z",
+      "thumb": "/thumbs/9d6ea1e08116.png"
+    },
+    {
+      "id": "504891bfdf7e",
+      "kind": "news",
+      "lang": "ko",
+      "title": "섬 13곳에 국내 식물 24% 서식…멸종위기종 5종 확인",
+      "summary": "서해와 남해, 제주권 13개 섬에 우리나라 전체 등록 식물종의 약 24%에 해당하는 1398종이…",
+      "detail": "서해와 남해, 제주권 13개 섬에 우리나라 전체 등록 식물종의 약 24%에 해당하는 1398종이 서식하는 것으로 조사됐다. 연평도와 사옥도, 홍도에서는 멸종위기 야생생물 Ⅱ급 식물 5종의 분포도 확인했다. 특히 사옥도에서는 멸종위기 식물인 매화마름의…",
+      "link": "https://www.dailian.co.kr/news/view/1728623/%EC%84%AC-13%EA%B3%B3-%EA%B5%AD%EB%82%B4-%EC%8B%9D%EB%AC%BC-24-%EC%84%9C%EC%8B%9D%EB%A9%B8%EC%A2%85%EC%9C%84-2026",
+      "source": "데일리안",
+      "image": "http://www.bing.com/th?id=ONUT.vcmQF6HjjSaCKuTJB4cqrA&pid=News",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-17T06:03:00.000Z",
+      "collectedAt": "2026-12-18T00:10:25.562Z",
+      "thumb": "/thumbs/504891bfdf7e.jpg"
+    },
+    {
+      "id": "a8cd6a4a2c7f",
+      "kind": "news",
+      "lang": "ko",
+      "title": "암 치료 넘어 치료제 개발로…'암백신'이 바꿀 의료 현장 [K암백신 골든타임③]",
+      "summary": "모든 환자에게 같은 약을 쓰는 방식으로는 인류의 숙적 ‘암’을 완전히 정복할 수 없다",
+      "detail": "모든 환자에게 같은 약을 쓰는 방식으로는 인류의 숙적 ‘암’을 완전히 정복할 수 없다. 대안은 각자가 가진 면역세포의 공격력을 강화하는 것이다. 모더나와 머크(MSD)는 환자마다 다른 암세포 표지를 찾아 면역세포에 알려주는 방식의 개인맞춤형 mRNA…",
+      "link": "https://www.dailian.co.kr/news/view/1728115/%EC%95%94-%EC%B9%98%EB%A3%8C-%EB%84%98%EC%96%B4-%EC%B9%98%EB%A3%8C%EC%A0%9C-%EA%B0%9C%EB%B0%9C%EB%A1%9C%EC%95%94%EB%B0%B1%EC%8B%A0-%EB%B0%94-2026",
+      "source": "데일리안",
+      "image": "http://www.bing.com/th?id=ONUT.ckQeppYshncduagxXTDlhg&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-16T22:00:00.000Z",
+      "collectedAt": "2026-12-18T00:10:25.562Z",
+      "thumb": "/thumbs/a8cd6a4a2c7f.jpg"
+    },
+    {
+      "id": "5b3470f06d8a",
+      "kind": "news",
+      "lang": "en",
+      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+      "summary": "Researchers have uncovered a hidden vulnerability in…",
+      "detail": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-16T11:12:40.000Z",
+      "collectedAt": "2026-12-18T00:10:25.562Z",
+      "titleKo": "치명적인 독소가 박테리아의 숨겨진 아킬레스건을 노출시켰습니다",
+      "summaryKo": "연구원들은 숨겨진 취약점을 발견했습니다…",
+      "translator": "google",
+      "detailKo": "연구자들은 박테리아의 숨겨진 취약성을 발견했습니다. 즉, 박테리아가 영양분을 얻기 위해 사용하는 것과 동일한 분자 관문이 독성 물질을…",
+      "thumb": "/thumbs/5b3470f06d8a.webp"
+    },
+    {
+      "id": "0cc90640a3d3",
+      "kind": "news",
+      "lang": "ko",
+      "title": "[사이테크+] \"앞다리 짧은 조류 친척 공룡 발견\"",
+      "summary": "공룡이 조류로 진화하는 과정에서 몸집이 작아지고 앞다리가 길어져 날개로 발달했다는 기존 설명과…",
+      "detail": "공룡이 조류로 진화하는 과정에서 몸집이 작아지고 앞다리가 길어져 날개로 발달했다는 기존 설명과 달리, 조류와 가까운 친척이면서도 몸집이 비교적 크고 앞다리가 짧은 공룡 화석이 몽골에서 발견됐다.",
+      "link": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1454082",
+      "source": "koreancenter.or",
+      "image": "http://www.bing.com/th?id=ONUT.uymujush8do1-mCHAiuhSw&pid=News",
+      "category": "연구",
+      "publishedAt": "2026-12-15T02:10:00.000Z",
+      "collectedAt": "2026-12-18T00:10:25.562Z",
+      "thumb": "/thumbs/0cc90640a3d3.jpg"
+    },
+    {
+      "id": "a5f799cd50b6",
+      "kind": "news",
+      "lang": "en",
+      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+      "summary": "Mohammed AlQuraishi lived through the AI apocalypse in…",
+      "detail": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and…",
+      "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "source": "Quanta Magazine",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
+      "category": "해외",
+      "publishedAt": "2026-12-14T14:50:19.000Z",
+      "collectedAt": "2026-12-18T00:10:25.562Z",
+      "titleKo": "단백질 접힘 전문가는 수학자와의 대화를 원합니다",
+      "summaryKo": "모하메드 알쿠라이시(Mohammed AlQuraishi)는 AI 대재앙을 겪으며 살았습니다",
+      "translator": "google",
+      "detailKo": "Mohammed AlQuraishi는 구조 생물학 분야에서 AI 종말을 겪었습니다. 그는 해석 가능성, 개척지, 그리고…",
+      "thumb": "/thumbs/a5f799cd50b6.jpg"
+    },
+    {
+      "id": "586ec9a70389",
+      "kind": "video",
+      "lang": "ko",
+      "title": "장수거북은 왜 등딱지가 없을까? #장수거북 #바다거북 #등딱지",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/shorts/PegIIIZ2UYc",
+      "source": "과학드림",
+      "image": "https://i1.ytimg.com/vi/PegIIIZ2UYc/hqdefault.jpg",
+      "views": 398258,
+      "category": "인기",
+      "publishedAt": "2026-12-06T14:00:33.000Z",
+      "collectedAt": "2026-12-18T00:10:25.562Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/586ec9a70389.jpg"
+    },
+    {
+      "id": "3985fbb348a7",
+      "kind": "video",
+      "lang": "ko",
+      "title": "\"진짜 됩니다 ㄷㄷ\" 아들, 딸까지 나온다는 고대 임신테스트 실험을 직접 해보았습니다",
+      "summary": "약 3500년 전, 고대 이집트에서는 밀과 보리를 이용해 임신 여부를 확인했다고 합니다",
+      "link": "https://www.youtube.com/watch?v=zmton8K_J8c",
+      "source": "수상한생선 Life Science",
+      "image": "https://i3.ytimg.com/vi/zmton8K_J8c/hqdefault.jpg",
+      "views": 525123,
+      "category": "인기",
+      "publishedAt": "2026-12-02T08:00:15.000Z",
+      "collectedAt": "2026-12-18T00:10:25.562Z",
+      "thumb": "/thumbs/3985fbb348a7.jpg"
+    },
+    {
+      "id": "cc142bdfa4ee",
+      "kind": "video",
+      "lang": "en",
+      "title": "Sponges | NO BONE ZONE | Lindsay Nikole",
+      "summary": "Is a sponge really an animal?",
+      "detail": "Is a sponge really an animal? And what do you call a creature with no organs that has been around for over half a billion years? Dive into…",
+      "link": "https://www.youtube.com/watch?v=sHG2yw-AuE4",
+      "source": "Lindsay Nikole",
+      "image": "https://i4.ytimg.com/vi/sHG2yw-AuE4/hqdefault.jpg",
+      "views": 751562,
+      "category": "인기",
+      "publishedAt": "2026-11-28T21:00:04.000Z",
+      "collectedAt": "2026-12-18T00:10:25.562Z",
+      "titleKo": "스폰지 | 뼈가 없는 구역 | 린제이 니콜",
+      "summaryKo": "스펀지는 정말 동물일까?",
+      "translator": "google",
+      "detailKo": "스펀지는 정말 동물일까? 그리고 5억년 넘게 주변에 존재해 온 장기가 없는 생물을 무엇이라고 부를까요? 자세히 알아보기",
+      "thumb": "/thumbs/cc142bdfa4ee.jpg"
+    },
     {
       "id": "bsky-3n4vjrqrpjp2d",
       "kind": "news",
@@ -283,25 +447,7 @@
       "summaryKo": "연구자들은 무세포 단백질 발현을 확장합니다…",
       "translator": "google",
       "detailKo": "연구자들은 산소에 민감한 펩타이드를 포함하도록 무세포 단백질 발현 도구 상자를 확장했습니다.",
-      "thumb": "/thumbs/c6617c2d96d1.jpg"
-    },
-    {
-      "id": "5b3470f06d8a",
-      "kind": "news",
-      "lang": "en",
-      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-      "summary": "Researchers have uncovered a hidden vulnerability in…",
-      "detail": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-16T11:12:40.000Z",
-      "collectedAt": "2026-12-18T00:08:07.875Z",
-      "titleKo": "치명적인 독소가 박테리아의 숨겨진 아킬레스건을 노출시켰습니다",
-      "summaryKo": "연구원들은 숨겨진 취약점을 발견했습니다…",
-      "translator": "google",
-      "detailKo": "연구자들은 박테리아의 숨겨진 취약성을 발견했습니다. 즉, 박테리아가 영양분을 얻기 위해 사용하는 것과 동일한 분자 관문이 독성 물질을…",
-      "thumb": "/thumbs/5b3470f06d8a.webp"
+      "thumb": "/thumbs/c6617c2d96d1.png"
     },
     {
       "id": "74961c2def99",
@@ -606,7 +752,7 @@
       "summaryKo": "천연 분자를 투여한 비만 쥐는 감소했습니다…",
       "translator": "google",
       "detailKo": "천연 분자를 투여받은 비만 쥐는 음식 섭취량을 줄이고 체지방을 줄였으나 예상되는 행동을 나타내지 않았습니다.",
-      "thumb": "/thumbs/ac6eb9c68396.jpg"
+      "thumb": "/thumbs/ac6eb9c68396.png"
     },
     {
       "id": "94c532e146f7",
@@ -624,7 +770,7 @@
       "summaryKo": "동물 연구의 저자들은 다음과 같은 사실을 언급하지 못했습니다",
       "translator": "google",
       "detailKo": "동물 연구의 저자들은 사망한 중국 소녀에게 치료를 제공했다는 사실을 언급하지 않았습니다.",
-      "thumb": "/thumbs/94c532e146f7.jpg"
+      "thumb": "/thumbs/94c532e146f7.png"
     },
     {
       "id": "3463a85b4f7e",
@@ -640,7 +786,7 @@
       "titleKo": "망막, 로봇, 열대우림: 전문가들이 한 해 동안의 놀라운 과학을 설명합니다.",
       "summaryKo": "2026년에 게시된 뉴스 및 견해의 주요 내용",
       "translator": "google",
-      "thumb": "/thumbs/3463a85b4f7e.jpg"
+      "thumb": "/thumbs/3463a85b4f7e.png"
     },
     {
       "id": "134909bb9f96",
@@ -1117,7 +1263,7 @@
       "summaryKo": "통증을 감지하는 신경이 만든 분자는…",
       "translator": "google",
       "detailKo": "통증을 감지하는 신경에서 만들어진 분자는 노화된 혈액줄기세포의 젊은 기능을 회복시킵니다.",
-      "thumb": "/thumbs/82f67bc94fda.jpg"
+      "thumb": "/thumbs/82f67bc94fda.png"
     },
     {
       "id": "e7796766f7bb",
@@ -1135,7 +1281,7 @@
       "summaryKo": "priapulid 벌레의 몸은 거의 변하지 않았습니다…",
       "translator": "google",
       "detailKo": "priapulid 벌레의 몸은 5억 4천만년 된 화석화된 친척의 몸과 거의 변하지 않았습니다. 두 가지의 게놈 분석…",
-      "thumb": "/thumbs/e7796766f7bb.jpg"
+      "thumb": "/thumbs/e7796766f7bb.png"
     },
     {
       "id": "60357993ef36",
@@ -1153,7 +1299,7 @@
       "summaryKo": "일련의 논문은 뇌 전체의 신경 세포 지도를 보고합니다…",
       "translator": "google",
       "detailKo": "일련의 논문은 이전에 알려지지 않았던 경로와…",
-      "thumb": "/thumbs/60357993ef36.jpg"
+      "thumb": "/thumbs/60357993ef36.png"
     },
     {
       "id": "d0d749aac669",
@@ -1971,7 +2117,7 @@
       "summaryKo": "우리는 세계 최대 AI 연구의 과학자들에게 물었습니다…",
       "translator": "google",
       "detailKo": "우리는 세계 최대 규모의 AI 연구 컨퍼런스에 참석한 과학자들에게 예측을 물었습니다.",
-      "thumb": "/thumbs/21d2e52e1911.jpg"
+      "thumb": "/thumbs/21d2e52e1911.png"
     },
     {
       "id": "bc680c45bb30",
@@ -1989,7 +2135,7 @@
       "summaryKo": "일관된 인공 지능 도구 세트는 다음을 수행할 수 있습니다",
       "translator": "google",
       "detailKo": "일관적인 인공 지능 도구 세트를 통해 연구자들은 획기적인 발전을 발견하고, 가설을 세우고, 다양한 분야에서 작업할 수 있습니다.",
-      "thumb": "/thumbs/bc680c45bb30.jpg"
+      "thumb": "/thumbs/bc680c45bb30.png"
     },
     {
       "id": "d60c7e8317d4",
@@ -2007,7 +2153,7 @@
       "summaryKo": "연구원들은 새로운 시대가 열릴 것이라고 확신합니다",
       "translator": "google",
       "detailKo": "연구자들은 유전자 편집 치료법의 새로운 시대가 임박했다고 확신하지만, 이를 가로막는 몇 가지 장애물이 있습니다.",
-      "thumb": "/thumbs/d60c7e8317d4.jpg"
+      "thumb": "/thumbs/d60c7e8317d4.png"
     },
     {
       "id": "28a1967e3705",
@@ -2037,7 +2183,7 @@
       "category": "의학·바이오",
       "publishedAt": "2026-12-13T04:26:00.000Z",
       "collectedAt": "2026-12-15T23:20:55.815Z",
-      "thumb": "/thumbs/b80c9237bbec.jpg"
+      "thumb": "/thumbs/b80c9237bbec.png"
     },
     {
       "id": "e165fe8a2803",
@@ -2276,158 +2422,6 @@
       "publishedAt": "2026-12-14T19:49:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.486Z",
       "thumb": "/thumbs/4ac6b58c2f54.png"
-    },
-    {
-      "id": "4c73a0851458",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[최신과학뉴스] 소리 못 듣던 아이들, 유전자 한 방울에 귀가 열렸다…선천성 난청 유전자치료 8명 모두 청력 개선",
-      "summary": "이로운넷 = 김성현 기자태어날 때부터 소리를 듣지 못하던 아이들이 유전자치료 한 번으로 소리를 듣기…",
-      "detail": "이로운넷 = 김성현 기자태어날 때부터 소리를 듣지 못하던 아이들이 유전자치료 한 번으로 소리를 듣기 시작했다. 중국 상하이교통대 의대 등 공동 연구팀은 OTOF 유전자 이상으로 생긴 선천성 난청 환자 8명에게 귀 속 '내유모세포'만을 겨냥한…",
-      "link": "https://www.eroun.net/news/articleView.html?idxno=98351",
-      "source": "이로운넷",
-      "image": "http://www.bing.com/th?id=ONUT.NMM9r6au4buKVQDE-_OVcg&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-14T17:51:00.000Z",
-      "collectedAt": "2026-12-15T12:08:24.486Z",
-      "thumb": "/thumbs/4c73a0851458.jpg"
-    },
-    {
-      "id": "37a318e26d52",
-      "kind": "news",
-      "lang": "ko",
-      "title": "평창군, 감염병 대응·예방관리 분야 우수기관 2관왕…전문 방역인력 양성·결핵관리 성과",
-      "summary": "평창군이 14일 강원특별자치도 감염병 역량강화 연찬회에서 감염병 대응과 예방관리 분야 우수기관상…",
-      "detail": "평창군이 14일 강원특별자치도 감염병 역량강화 연찬회에서 감염병 대응과 예방관리 분야 우수기관상 2개를 받았다. 군은 수습역학조사관 2명과 예비방역인력 10명의 교육 이수를 지원하고 보건의료원 전 직원 대상 현장 대응 훈련을 실시했다. 노인요양시설…",
-      "link": "https://www.kukinews.com/article/view/kuk202612150140",
-      "source": "쿠키뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.4f58EvPAmyMQyndWOf9PXA&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-14T17:12:00.000Z",
-      "collectedAt": "2026-12-15T12:08:24.486Z",
-      "thumb": "/thumbs/37a318e26d52.png"
-    },
-    {
-      "id": "3528b88107e6",
-      "kind": "news",
-      "lang": "ko",
-      "title": "건강검진 데이터로 면역기능 저하 예측",
-      "summary": "건강검진 데이터로 우리 몸의 핵심 면역 지표인 자연살해세포(Natural Killer Cell,…",
-      "detail": "건강검진 데이터로 우리 몸의 핵심 면역 지표인 자연살해세포(Natural Killer Cell, NK세포) 활성도 저하 위험을 인공지능(AI)으로 예측할 수 있는 길이 열렸다.차움 디톡스슬리밍클리닉 오효주 교수와 차의과학대학교 소프트웨어융합전공…",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=254176",
-      "source": "병원신문",
-      "image": "http://www.bing.com/th?id=ONUT.AOrUkoCKIyszurWcPosTaw&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-14T16:50:00.000Z",
-      "collectedAt": "2026-12-15T12:08:24.486Z",
-      "thumb": "/thumbs/3528b88107e6.jpg"
-    },
-    {
-      "id": "02d640d32fb6",
-      "kind": "news",
-      "lang": "ko",
-      "title": "멸종위기 삵 폐사체서 검출된 H5N1…‘새만 잡던 방역’ 포유류 생태계로 넓혀야",
-      "summary": "야생포유류인 멸종위기 야생생물 II급 삵 폐사체에서 고병원성 조류인플루엔자(AI) H5N1형…",
-      "detail": "야생포유류인 멸종위기 야생생물 II급 삵 폐사체에서 고병원성 조류인플루엔자(AI) H5N1형 바이러스가 확인되면서 방역과 생태계 감시 체계 전반에 위험 신호가 켜졌다.그동안 조류인플루엔자 방역과 예찰이 철새 도래지와 가금농장을 중심으로 이뤄져 왔다는…",
-      "link": "https://www.weeklyseoul.net/news/articleView.html?idxno=87869",
-      "source": "위클리서울",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-14T14:54:00.000Z",
-      "collectedAt": "2026-12-15T12:08:24.486Z",
-      "thumb": "/thumbs/02d640d32fb6.jpg"
-    },
-    {
-      "id": "0bbb1e19b47f",
-      "kind": "video",
-      "lang": "en",
-      "title": "Molting Is Horrifying",
-      "summary": "Having an exoskeleton can be awesome; it can protect…",
-      "detail": "Having an exoskeleton can be awesome; it can protect animals from predators, make them super-strong relative to their size, and buffer them…",
-      "link": "https://www.youtube.com/watch?v=C7NEj5te4L4",
-      "source": "MinuteEarth",
-      "image": "https://i4.ytimg.com/vi/C7NEj5te4L4/hqdefault.jpg",
-      "views": 642769,
-      "category": "인기",
-      "publishedAt": "2026-12-11T18:01:05.000Z",
-      "collectedAt": "2026-12-15T12:08:24.486Z",
-      "titleKo": "털갈이는 끔찍하다",
-      "summaryKo": "외골격을 갖는 것은 정말 멋진 일이 될 수 있습니다",
-      "translator": "google",
-      "detailKo": "외골격을 갖는 것은 정말 멋진 일이 될 수 있습니다. 그것은 포식자로부터 동물을 보호하고, 크기에 비해 동물을 매우 강하게 만들고, 완충할 수 있습니다.",
-      "thumb": "/thumbs/0bbb1e19b47f.jpg"
-    },
-    {
-      "id": "f272e1ca6d27",
-      "kind": "news",
-      "lang": "en",
-      "title": "The Picasso principle for AI-assisted science",
-      "summary": "Pablo Picasso spent decades industrializing the…",
-      "detail": "Pablo Picasso spent decades industrializing the production of his artwork. The results teach us something about which parts of a creative…",
-      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01280-8?rss=yes",
-      "source": "Cell",
-      "category": "연구",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "collectedAt": "2026-12-15T12:08:24.486Z",
-      "titleKo": "AI 지원 과학을 위한 피카소 원리",
-      "summaryKo": "파블로 피카소는 수십 년 동안 산업화에 전념했습니다",
-      "translator": "google",
-      "detailKo": "파블로 피카소는 자신의 작품을 산업화하는 데 수십 년을 보냈습니다. 결과는 우리에게 광고 소재의 어떤 부분에 대해 알려줍니다...",
-      "thumb": "/thumbs/f272e1ca6d27.png"
-    },
-    {
-      "id": "4020866b3b06",
-      "kind": "news",
-      "lang": "en",
-      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-      "summary": "Snow flies stay alive and active in temperatures that…",
-      "detail": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the…",
-      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-      "source": "Quanta Magazine",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp",
-      "category": "해외",
-      "publishedAt": "2026-12-04T15:16:26.000Z",
-      "collectedAt": "2026-12-15T12:08:24.486Z",
-      "titleKo": "'그들은 죽어야 한다': 눈벌레가 영하의 온도에서 살아남는 방법",
-      "summaryKo": "눈파리는 다음과 같은 온도에서도 살아 있고 활동적입니다",
-      "translator": "google",
-      "detailKo": "눈파리는 대부분의 다른 생물을 죽일 수 있는 온도에서도 살아 있고 활동적입니다. 이를 위해 그들은 전 세계에서 부동액 전략을 모집합니다.",
-      "thumb": "/thumbs/4020866b3b06.jpg"
-    },
-    {
-      "id": "bsky-3n4clml46v22b",
-      "kind": "news",
-      "lang": "en",
-      "title": "In the current issue: Q&A with marine ecologist and long-time advisory board member Pete Mumby",
-      "summary": "Peter Mumby",
-      "link": "https://bsky.app/profile/currentbiology.bsky.social/post/3n4clml46v22b",
-      "source": "Bluesky Current Biology",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iwhwhmcrfrlmpme5ybe6tdoh/bafkreiabm2tbtxsomqrkrnljyunxm75tdby37oiwenjxd47gnq4wm2g56q",
-      "likes": "2",
-      "category": "인기",
-      "publishedAt": "2026-12-10T09:42:33.180Z",
-      "collectedAt": "2026-12-15T00:10:55.850Z",
-      "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
-      "summaryKo": "피터 뭄비",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
-    },
-    {
-      "id": "bsky-3n4clhvdxd22b",
-      "kind": "news",
-      "lang": "en",
-      "title": "Be sure to check out our latest issue!",
-      "summary": "on the outside, a pretty parasitoid wasp positing her…",
-      "link": "https://bsky.app/profile/currentbiology.bsky.social/post/3n4clhvdxd22b",
-      "source": "Bluesky Current Biology",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:iwhwhmcrfrlmpme5ybe6tdoh/bafkreihtglhu7wkeljgj5y6yeaz6squra6gfxqtp4j5zu7muo6ny636rm4",
-      "likes": "15",
-      "category": "인기",
-      "publishedAt": "2026-12-10T09:39:56.144Z",
-      "collectedAt": "2026-12-15T00:10:55.850Z",
-      "titleKo": "최신호를 꼭 확인해 보세요!",
-      "summaryKo": "바깥에는 예쁜 기생 말벌이 그녀를 기다리고 있습니다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clhvdxd22b.webp"
     }
   ]
 }

@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-17T12:18:38.768Z",
+  "updatedAt": "2026-12-18T00:14:30.110Z",
   "items": [
+    {
+      "id": "fb-7ee54c385260",
+      "kind": "video",
+      "lang": "en",
+      "title": "Cutting carbon from concrete production",
+      "summary": "",
+      "link": "https://www.facebook.com/reel/1192703596564543/",
+      "source": "Facebook BBC Earth",
+      "category": "인기",
+      "publishedAt": "2026-12-17T15:14:29.715Z",
+      "thumb": "/social/fb/fb-7ee54c385260.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-18T00:14:30.110Z",
+      "titleKo": "콘크리트 생산에서 탄소 절감",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-b4da2118fa5b",
       "kind": "news",
@@ -611,23 +628,6 @@
       "collectedAt": "2026-11-19T01:08:22.195Z",
       "titleKo": "암과의 싸움에서 새로운 지평을 열고 있는 연구실의 HHMI 과학자들이 등장하는 세 개의 새로운 비디오를 발표합니다!",
       "summaryKo": "비디오는 현재 교실과 관련된 과학을 제시합니다.",
-      "translator": "google"
-    },
-    {
-      "id": "fb-d83c92d2f5d6",
-      "kind": "news",
-      "lang": "en",
-      "title": "In the latest blog from eLife Pathways they explore the current state of modular science, including highlighting the work of others in the…",
-      "summary": "community",
-      "link": "https://www.facebook.com/elifesciences/posts/pfbid0XADYoRQmvXfes8wi9d6HH2z4hStvGSzsntGx4g8weZDcYW6YaPK8DTHoJ56HPhKal",
-      "source": "Facebook eLife",
-      "category": "인기",
-      "publishedAt": "2026-11-17T15:50:50.207Z",
-      "thumb": "/social/fb/fb-d83c92d2f5d6.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-17T17:51:21.851Z",
-      "titleKo": "eLife Pathways의 최신 블로그에서 그들은 모듈 과학의 현재 상태를 탐구하고 다른 분야의 작업을 강조합니다.",
-      "summaryKo": "지역 사회",
       "translator": "google"
     }
   ]

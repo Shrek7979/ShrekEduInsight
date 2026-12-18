@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-17T12:17:31.908Z",
+  "updatedAt": "2026-12-18T00:13:26.260Z",
   "items": [
+    {
+      "id": "fb-9a0d7740f896",
+      "kind": "news",
+      "lang": "en",
+      "title": "Scientists have helped shape the Marvel Cinematic Universe.",
+      "summary": "Ahead of Avengers: Doomsday, physicists who consulted…",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid02hvoiSDvbTsLccWQY9AkcksXZL64Mhsg6rnxnATRj4oAtSRJDYPw1uiTDERG3XXJ2l",
+      "source": "Facebook American Physical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-17T19:13:03.533Z",
+      "thumb": "/social/fb/fb-9a0d7740f896.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-18T00:13:26.260Z",
+      "titleKo": "과학자들은 Marvel Cinematic Universe를 형성하는 데 도움을 주었습니다.",
+      "summaryKo": "'어벤져스: 둠스데이' 앞두고 자문한 물리학자…",
+      "translator": "google"
+    },
+    {
+      "id": "fb-44657eac27c7",
+      "kind": "news",
+      "lang": "en",
+      "title": "One down, just 391 left to go…",
+      "summary": "",
+      "link": "https://www.facebook.com/cern/posts/pfbid0JZ5ALHuSGrsQiLsxPnpFJVWpRUa8fkRazae35yvM7vGjAP7pKaXuwHsxY8ULvScRl",
+      "source": "Facebook CERN",
+      "category": "인기",
+      "publishedAt": "2026-12-17T14:13:15.142Z",
+      "thumb": "/social/fb/fb-44657eac27c7.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-18T00:13:26.260Z",
+      "titleKo": "한 명 남았고 이제 391명 남았다…",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-46495181b4cf",
       "kind": "video",

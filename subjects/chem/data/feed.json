@@ -1,6 +1,97 @@
 {
-  "updatedAt": "2026-12-18T00:08:07.875Z",
+  "updatedAt": "2026-12-18T00:10:25.430Z",
   "items": [
+    {
+      "id": "c4d3f99978d8",
+      "kind": "video",
+      "lang": "en",
+      "title": "Easily understand two-photon microscopy with this unique \"mesoscope\"",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=wWyB3UKfO0c",
+      "source": "Applied Science",
+      "image": "https://i4.ytimg.com/vi/wWyB3UKfO0c/hqdefault.jpg",
+      "views": 207207,
+      "category": "인기",
+      "publishedAt": "2026-12-02T04:54:20.000Z",
+      "collectedAt": "2026-12-18T00:10:25.430Z",
+      "titleKo": "이 독특한 \"메스코프\"로 2광자 현미경을 쉽게 이해할 수 있습니다.",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/c4d3f99978d8.jpg"
+    },
+    {
+      "id": "b7bd4208b0a4",
+      "kind": "video",
+      "lang": "ko",
+      "title": "[물질과 에너지] 17편(마지막편). 4단원 문제풀이",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=S--5WlWtaYM",
+      "source": "티노화학",
+      "image": "https://i4.ytimg.com/vi/S--5WlWtaYM/hqdefault.jpg",
+      "views": 2462,
+      "category": "인기",
+      "publishedAt": "2026-11-25T08:46:40.000Z",
+      "collectedAt": "2026-12-18T00:10:25.430Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/b7bd4208b0a4.jpg"
+    },
+    {
+      "id": "0801fa5249b5",
+      "kind": "video",
+      "lang": "ko",
+      "title": "[물질과 에너지] 16편. 유효 충돌과 활성화 에너지 / 반응 속도에 영향을 주는 여러 가지 요인",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=PQxm49JNCvw",
+      "source": "티노화학",
+      "image": "https://i1.ytimg.com/vi/PQxm49JNCvw/hqdefault.jpg",
+      "views": 2928,
+      "category": "인기",
+      "publishedAt": "2026-11-24T12:30:13.000Z",
+      "collectedAt": "2026-12-18T00:10:25.430Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/0801fa5249b5.jpg"
+    },
+    {
+      "id": "ea37418430c9",
+      "kind": "video",
+      "lang": "en",
+      "title": "I am tired of paying for bouncy balls.",
+      "summary": "Thank you Formlabs for sending us this printer and…",
+      "link": "https://www.youtube.com/shorts/5ZOvgZLvKgc",
+      "source": "NileBlue",
+      "image": "https://i2.ytimg.com/vi/5ZOvgZLvKgc/hqdefault.jpg",
+      "views": 2330853,
+      "category": "인기",
+      "publishedAt": "2026-11-17T15:10:55.000Z",
+      "collectedAt": "2026-12-18T00:10:25.430Z",
+      "titleKo": "나는 탄력있는 공에 돈을 지불하는 데 지쳤습니다.",
+      "summaryKo": "이 프린터를 보내주신 Formlabs에 감사드립니다",
+      "translator": "google",
+      "thumb": "/thumbs/ea37418430c9.jpg"
+    },
+    {
+      "id": "0728144fb984",
+      "kind": "video",
+      "lang": "en",
+      "title": "Examining my wiener at the nanoscale",
+      "summary": "A little while ago icspi lent us this atomic force…",
+      "detail": "A little while ago icspi lent us this atomic force microscope, and I want to use it, to examine my wiener (hot dog) at the nanoscale.",
+      "link": "https://www.youtube.com/shorts/TWLUmt6ueSk",
+      "source": "NileBlue",
+      "image": "https://i1.ytimg.com/vi/TWLUmt6ueSk/hqdefault.jpg",
+      "views": 1289124,
+      "category": "인기",
+      "publishedAt": "2026-11-10T19:31:09.000Z",
+      "collectedAt": "2026-12-18T00:10:25.430Z",
+      "titleKo": "나노 크기로 내 소시지 검사하기",
+      "summaryKo": "얼마 전 icspi가 우리에게 원자력을 빌려줬는데…",
+      "translator": "google",
+      "detailKo": "얼마 전에 icspi가 우리에게 이 원자력 현미경을 빌려줬는데, 나는 그것을 사용하여 나노 크기의 소시지(핫도그)를 검사하고 싶습니다.",
+      "thumb": "/thumbs/0728144fb984.jpg"
+    },
     {
       "id": "c3096cb52c34",
       "kind": "news",
@@ -1195,7 +1286,7 @@
       "category": "연구",
       "publishedAt": "2026-12-15T03:59:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/e4fbbda94d15.jpg"
+      "thumb": "/thumbs/e4fbbda94d15.webp"
     },
     {
       "id": "ea8162c9cc1d",
@@ -1346,7 +1437,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T14:48:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/60f1790ddf82.png"
+      "thumb": "/thumbs/60f1790ddf82.jpg"
     },
     {
       "id": "0ca1da226a14",
@@ -1595,7 +1686,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T04:25:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.906Z",
-      "thumb": "/thumbs/af728a245dc4.jpg"
+      "thumb": "/thumbs/af728a245dc4.png"
     },
     {
       "id": "2bbe5b6ede77",
@@ -1719,7 +1810,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.113Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "0e9091ed88fa",
@@ -2395,85 +2486,6 @@
       "summaryKo": "화학 제조를 더욱 친환경적으로 만들다",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n4fzkunnjc27.webp"
-    },
-    {
-      "id": "bsky-3n4fjm7inrc2s",
-      "kind": "news",
-      "lang": "en",
-      "title": "Taken by target development scientist Emily Elizabeth Reynolds at the UK’s Central Laser Facility, the winning image includes an unexpected…",
-      "summary": "error caused during the printing process",
-      "link": "https://bsky.app/profile/chemistryworld.com/post/3n4fjm7inrc2s",
-      "source": "Bluesky Chemistry World",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6v2nwmzy4dozxcftobscktc3/bafkreifb2f2xwodw2pu5mapoac5ymkakroe5nivisqf5naqgtpemtshwgi",
-      "likes": "1",
-      "category": "인기",
-      "publishedAt": "2026-12-11T13:44:32.736Z",
-      "collectedAt": "2026-12-12T00:09:04.313Z",
-      "titleKo": "영국 중앙 레이저 시설의 타겟 개발 과학자 Emily Elizabeth Reynolds가 촬영한 우승 이미지에는 예상치 못한 내용이 포함되어 있습니다.",
-      "summaryKo": "인쇄 과정에서 발생한 오류",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4fjm7inrc2s.webp"
-    },
-    {
-      "id": "bsky-3n4ffuyvjdc2b",
-      "kind": "news",
-      "lang": "en",
-      "title": "‘On UCAS, I said chemistry kept me thinking about what’s next, a hint at finding truth beyond simplified models we worked with.",
-      "summary": "All that was true but there was another, less high-brow…",
-      "link": "https://bsky.app/profile/chemistryworld.com/post/3n4ffuyvjdc2b",
-      "source": "Bluesky Chemistry World",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6v2nwmzy4dozxcftobscktc3/bafkreifka3fxdotyvspgd2pxvo77tbzphkpiai33w7zg7aaxvptmmcp72q",
-      "likes": "3",
-      "category": "인기",
-      "publishedAt": "2026-12-11T12:37:52.840Z",
-      "collectedAt": "2026-12-12T00:09:04.313Z",
-      "titleKo": "'UCAS에서 저는 화학이 다음 단계에 대해 생각하게 만들었다고 말했습니다. 우리가 작업한 단순화된 모델을 넘어서는 진실을 찾는 힌트가 되었습니다.",
-      "summaryKo": "모두 사실이었지만, 눈살이 덜 찌푸려지는 또 다른 일이 있었습니다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4ffuyvjdc2b.webp"
-    },
-    {
-      "id": "f8e9aec02277",
-      "kind": "news",
-      "lang": "ko",
-      "title": "울산 남구 용잠로서 화학물질 소량 누출…인명피해 없어",
-      "summary": "안정섭 기자 = 11일 오후 2시59분께 울산 남구 용잠로의 한 화학물질 제조업체에서 소량의 유해성…",
-      "detail": "안정섭 기자 = 11일 오후 2시59분께 울산 남구 용잠로의 한 화학물질 제조업체에서 소량의 유해성 화학물질이 누출됐다.해당 업체 직원이 사업장 외곽을 순찰하던 중 배수구 주변에서 이상한 냄새를 감지하고 울산화학재난합동방재센터에 신고했다.현장에…",
-      "link": "https://www.newsis.com/view/NISX20261211_0003906042",
-      "source": "뉴시스",
-      "image": "http://www.bing.com/th?id=ONUT.jBsVWsGSwj9C4bpPSvy-Mg&pid=News",
-      "category": "환경·안전",
-      "publishedAt": "2026-12-11T12:19:00.000Z",
-      "collectedAt": "2026-12-12T00:09:04.313Z",
-      "thumb": "/thumbs/f8e9aec02277.jpg"
-    },
-    {
-      "id": "e19cb69f91ae",
-      "kind": "news",
-      "lang": "ko",
-      "title": "코렌스알티엑스, 백금촉매 양산 기술로 장관상",
-      "summary": "코렌스 계열사인 코렌스알티엑스가 지난 9일 열린 ‘2026 코리아 테크 페스티벌’에서 연료전지용…",
-      "detail": "코렌스 계열사인 코렌스알티엑스가 지난 9일 열린 ‘2026 코리아 테크 페스티벌’에서 연료전지용 백금촉매 양산 기술로 ‘올해의 산업기술혁신상’ 산업통상부 장관상을 받았다.백금촉매는 수소연료전지의 성능과 수명, 가격 경쟁력을 좌우하는 핵심 소재다.",
-      "link": "https://www.mhns.co.kr/news/articleView.html?idxno=772470",
-      "source": "문화뉴스",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-11T11:50:00.000Z",
-      "collectedAt": "2026-12-12T00:09:04.313Z",
-      "thumb": "/thumbs/e19cb69f91ae.jpg"
-    },
-    {
-      "id": "2a90463dfc79",
-      "kind": "news",
-      "lang": "ko",
-      "title": "고려대·이대 공동 연구팀, AI 설계 촉매 실제 물질 찾는 기술 개발",
-      "summary": "고려대와 이화여대 공동 연구팀은 인공지능(AI)이 설계한 촉매 표면에 대응하는 물질의 결정 구조를…",
-      "detail": "고려대와 이화여대 공동 연구팀은 인공지능(AI)이 설계한 촉매 표면에 대응하는 물질의 결정 구조를 찾아내는 기술을 개발했다. 수소 생산 등 에너지 전환에 필요한 고성능 촉매 개발에 활용될 것으로 기대된다.",
-      "link": "https://www.fnnews.com/news/202612111030108341",
-      "source": "파이낸셜뉴스",
-      "category": "소재·에너지",
-      "publishedAt": "2026-12-11T02:30:00.000Z",
-      "collectedAt": "2026-12-12T00:09:04.313Z",
-      "thumb": "/thumbs/2a90463dfc79.jpg"
     }
   ]
 }
