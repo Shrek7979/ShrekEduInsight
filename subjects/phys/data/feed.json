@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-18T12:07:16.263Z",
+  "updatedAt": "2026-12-18T12:09:31.079Z",
   "items": [
+    {
+      "id": "d427a16a9502",
+      "kind": "news",
+      "lang": "en",
+      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "summary": "Physicists have found their strongest evidence yet for…",
+      "detail": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-12T13:45:03.000Z",
+      "collectedAt": "2026-12-18T12:09:31.079Z",
+      "titleKo": "5,000분의 1 확률의 힉스 보손 붕괴가 자연의 근본적인 비밀을 밝힐 수 있습니다.",
+      "summaryKo": "물리학자들이 지금까지 가장 강력한 증거를 발견했습니다..",
+      "translator": "mymemory",
+      "detailKo": "물리학자들은 매우 희귀한 힉스 보손 붕괴에 대한 가장 강력한 증거를 발견했는데, 이는 어떻게…",
+      "thumb": "/thumbs/d427a16a9502.webp"
+    },
     {
       "id": "bsky-3n4wwcjxfrp2d",
       "kind": "news",
@@ -698,7 +716,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T08:10:00.000Z",
       "collectedAt": "2026-12-17T12:08:08.295Z",
-      "thumb": "/thumbs/35b640dbcd29.jpg"
+      "thumb": "/thumbs/35b640dbcd29.png"
     },
     {
       "id": "1522e48ebfb0",
@@ -1944,7 +1962,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-14T13:20:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.905Z",
-      "thumb": "/thumbs/e86c280a88d1.jpg"
+      "thumb": "/thumbs/e86c280a88d1.png"
     },
     {
       "id": "7ac87a2155e8",
@@ -2114,7 +2132,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "3d867d7f454b",
@@ -2424,21 +2442,6 @@
       "publishedAt": "2026-12-13T04:00:00.000Z",
       "collectedAt": "2026-12-13T12:07:21.377Z",
       "thumb": "/thumbs/0e0a99cc96ae.jpg"
-    },
-    {
-      "id": "de46bda21bf4",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[최주영의 2028 수능 로드맵 - 통합과학] 통합과학 인강은 강사의 전공이 아닌 단원을 들어 봐라",
-      "summary": "▲ 최주영 대치IDA입시연구소 대외협력이사",
-      "detail": "▲ 최주영 대치IDA입시연구소 대외협력이사. ⓒ 곽정일 기자 통합과학은 물리, 화학, 생명과학, 지구과학을 전부 본다. 25문제를 40분 동안 푸는데 네 영역이 다 나온다. 고1 때 배운 내용이라 깊이는 깊지 않다. 하지만 지금까지 과학탐구는 두…",
-      "link": "https://www.betanews.net/article/view/beta202612070141",
-      "source": "베타뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.vKeXT7l5Yxdg69BbOMsY0w&pid=News",
-      "category": "입시",
-      "publishedAt": "2026-12-13T01:08:00.000Z",
-      "collectedAt": "2026-12-13T12:07:21.377Z",
-      "thumb": "/thumbs/de46bda21bf4.png"
     }
   ]
 }

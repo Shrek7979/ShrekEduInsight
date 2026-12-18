@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-18T00:13:33.065Z",
+  "updatedAt": "2026-12-18T12:13:17.585Z",
   "items": [
+    {
+      "id": "fb-f63635e1336d",
+      "kind": "news",
+      "lang": "en",
+      "title": "Season's Greetings from the Royal Society of Chemistry",
+      "summary": "",
+      "link": "https://www.facebook.com/RoyalSocietyofChemistry/posts/pfbid0rAiCVZBdHA2D6W9AcrUT5XwXRdKYaS7C3p1uTDTVtzkq9yR12EFg3u5gGVqzMkg4l",
+      "source": "Facebook Royal Society of Chemistry",
+      "category": "인기",
+      "publishedAt": "2026-12-18T11:13:05.557Z",
+      "thumb": "/social/fb/fb-f63635e1336d.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-18T12:13:17.585Z",
+      "titleKo": "왕립화학회의 시즌 인사말",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-f7a1b8d83c67",
       "kind": "news",
@@ -53,18 +70,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-c646bc8f6e52",
+      "id": "fb-8a3977ad0bef",
       "kind": "news",
       "lang": "en",
       "title": "Catch up on days 5–8 of Chem Advent: Cooling candy canes",
       "summary": "",
-      "link": "https://www.facebook.com/compoundchem/posts/pfbid02SgXnRzCLcYvpZz4cjdiUesxRN1Wd7x27M9vJfh274dHMbG16wbQ6CJc73rP4qaeCl",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid0P8tbWpZymNikJgUGcLz5XzXGiEYYAc5CsLx2pUXB1PodWLZ6PxTwfJZJBufRTfAQl",
       "source": "Facebook Compound Interest",
       "category": "인기",
-      "publishedAt": "2026-12-15T12:17:08.759Z",
-      "thumb": "/social/fb/fb-c646bc8f6e52.jpg",
+      "publishedAt": "2026-12-15T12:12:42.518Z",
+      "thumb": "/social/fb/fb-8a3977ad0bef.jpg",
       "refs": [],
-      "collectedAt": "2026-12-17T12:17:45.608Z",
+      "collectedAt": "2026-12-18T12:13:17.585Z",
       "titleKo": "Chem Advent 5~8일차 소식 확인: 사탕수수 식히기",
       "summaryKo": "",
       "translator": "google"
@@ -87,21 +104,21 @@
       "translator": "google"
     },
     {
-      "id": "fb-5b863c4cef82",
+      "id": "fb-6ba16e66cbef",
       "kind": "news",
       "lang": "en",
       "title": "The lab results are in!",
       "summary": "",
-      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid0gv3uehrhunV6Y5ENptaG7NMX5nJss3MaQtNpEKrDCkw2LhRStwyEeoWTYNMRsmoCl",
+      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid0gjtuMZay6Qrpt25xQWdBLLhr3VYsguen8TbUK6uGBvc9tkVQT8HEV4CDixSDrwuEl",
       "source": "Facebook American Chemical Society",
       "category": "인기",
-      "publishedAt": "2026-12-12T12:13:09.769Z",
-      "thumb": "/social/fb/fb-5b863c4cef82.jpg",
+      "publishedAt": "2026-12-12T12:12:30.472Z",
+      "thumb": "/social/fb/fb-6ba16e66cbef.jpg",
       "refs": [],
-      "collectedAt": "2026-12-16T12:13:50.892Z",
-      "titleKo": "실험실 결과가 나왔습니다!",
+      "collectedAt": "2026-12-18T12:13:17.585Z",
+      "titleKo": "검사실 결과가 나왔습니다!",
       "summaryKo": "",
-      "translator": "google"
+      "translator": "mymemory"
     },
     {
       "id": "fb-9e07e6b1ae2d",
@@ -337,9 +354,9 @@
       "thumb": "/social/fb/fb-9c9057db750c.jpg",
       "refs": [],
       "collectedAt": "2026-11-26T13:11:33.647Z",
-      "titleKo": "나는 여기에 대한 답을 실제로 아는 사람이 있다고 확신하지 않습니다.",
-      "summaryKo": "기존의 모든 설명이 의미가 있습니다.",
-      "translator": "google"
+      "titleKo": "이 질문에 대한 답을 정말로 아는 사람이 있을 거라고는 생각하지 않습니다.",
+      "summaryKo": "기존의 모든 설명은 타당합니다...",
+      "translator": "mymemory"
     },
     {
       "id": "fb-8701295cd18b",

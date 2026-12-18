@@ -1,6 +1,77 @@
 {
-  "updatedAt": "2026-12-18T12:07:16.259Z",
+  "updatedAt": "2026-12-18T12:09:30.920Z",
   "items": [
+    {
+      "id": "5171274bfd39",
+      "kind": "news",
+      "lang": "ko",
+      "title": "한국환경보전원, 화학안전 전문인력 308명 배출…산업현장 안전관리 역량 강화",
+      "summary": "화학물질 안전관리 규제 대응과 산업현장의 사고 예방을 뒷받침할 전문인력 양성사업이 성과를 거두고 있다",
+      "detail": "화학물질 안전관리 규제 대응과 산업현장의 사고 예방을 뒷받침할 전문인력 양성사업이 성과를 거두고 있다. 한국환경보전원이 전국 7개 대학과 함께 5년간 석·박사급 화학안전 전문인력 308명을 배출한 가운데 인공지능 (AI)과 빅데이터를 접목한…",
+      "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206318",
+      "source": "에너지데일리",
+      "image": "http://www.bing.com/th?id=ONUT.S8myExVD7Wfth1ftWqWhUQ&pid=News",
+      "category": "환경·안전",
+      "publishedAt": "2026-12-18T02:39:00.000Z",
+      "collectedAt": "2026-12-18T12:09:30.920Z",
+      "thumb": "/thumbs/5171274bfd39.jpg"
+    },
+    {
+      "id": "bsky-3n4vpihqe5c24",
+      "kind": "news",
+      "lang": "en",
+      "title": "In the wake of the Nuclear Age and Space Race and now amid the artificial intelligence revolution, what role can a professional society for…",
+      "summary": "chemists play today or tomorrow?",
+      "link": "https://bsky.app/profile/cenmag.bsky.social/post/3n4vpihqe5c24",
+      "source": "Bluesky C&EN",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u4u4yeik2uube2g6ov7wr35p/bafkreibavu4citvb7gh7m74qq2qgdmqtasvtycvpqzckmvmykyazsw5dky",
+      "likes": "3",
+      "category": "인기",
+      "publishedAt": "2026-12-18T00:12:25.426Z",
+      "collectedAt": "2026-12-18T12:09:30.920Z",
+      "titleKo": "핵시대와 우주 경쟁의 여파 속에서, 그리고 이제는 인공지능 혁명의 한가운데에서, 전문 학술 단체가...",
+      "summaryKo": "오늘이나 내일 어떤 역할을 할까요?",
+      "translator": "mymemory",
+      "thumb": "/thumbs/bsky-3n4vpihqe5c24.webp"
+    },
+    {
+      "id": "bsky-3n4v2tzu4gs2a",
+      "kind": "news",
+      "lang": "en",
+      "title": "Scientists, economists, and global health experts are working together to make the pharmaceutical supply chain more sustainable.",
+      "summary": "chemsky 🧪",
+      "link": "https://bsky.app/profile/cenmag.bsky.social/post/3n4v2tzu4gs2a",
+      "source": "Bluesky C&EN",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u4u4yeik2uube2g6ov7wr35p/bafkreifjibopmb3x2f5zctylhaa2zobfsbor6mytkywqlqrlqpm75rd7aq",
+      "likes": "7",
+      "category": "인기",
+      "publishedAt": "2026-12-17T18:03:04.944Z",
+      "collectedAt": "2026-12-18T12:09:30.920Z",
+      "titleKo": "과학자, 경제학자, 글로벌 보건 전문가들이 협력하여 제약 공급망을 보다 지속 가능한 방식으로 전환하고 있습니다.",
+      "summaryKo": "케미스카이 🧪",
+      "translator": "mymemory",
+      "thumb": "/thumbs/bsky-3n4v2tzu4gs2a.webp"
+    },
+    {
+      "id": "63a1f6347b00",
+      "kind": "video",
+      "lang": "en",
+      "title": "Super powerful laser gun vs grass",
+      "summary": "Allen Pan has tasked us to see how well our ridiculous…",
+      "detail": "Allen Pan has tasked us to see how well our ridiculous and super powerful laser gun can cut grass.",
+      "link": "https://www.youtube.com/shorts/ni7l4DzbFcQ",
+      "source": "NileBlue",
+      "image": "https://i3.ytimg.com/vi/ni7l4DzbFcQ/hqdefault.jpg",
+      "views": 1119323,
+      "category": "인기",
+      "publishedAt": "2026-11-05T17:22:17.000Z",
+      "collectedAt": "2026-12-18T12:09:30.920Z",
+      "titleKo": "초강력 레이저 총 vs 잔디",
+      "summaryKo": "앨런 팬이 우리에게 얼마나 터무니없는..",
+      "translator": "mymemory",
+      "detailKo": "Allen Pan은 우리의 우스꽝스럽고 강력한 레이저 총이 잔디를 얼마나 잘 자를 수 있는지 알아보는 임무를 맡았습니다.",
+      "thumb": "/thumbs/63a1f6347b00.jpg"
+    },
     {
       "id": "bsky-3n4wrk4e4yc2m",
       "kind": "news",
@@ -1460,7 +1531,7 @@
       "category": "연구",
       "publishedAt": "2026-12-15T03:59:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/e4fbbda94d15.jpg"
+      "thumb": "/thumbs/e4fbbda94d15.webp"
     },
     {
       "id": "ea8162c9cc1d",
@@ -1611,7 +1682,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T14:48:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/60f1790ddf82.png"
+      "thumb": "/thumbs/60f1790ddf82.jpg"
     },
     {
       "id": "0ca1da226a14",
@@ -1860,7 +1931,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T04:25:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.906Z",
-      "thumb": "/thumbs/af728a245dc4.jpg"
+      "thumb": "/thumbs/af728a245dc4.png"
     },
     {
       "id": "2bbe5b6ede77",
@@ -1984,7 +2055,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.113Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "0e9091ed88fa",
@@ -2401,73 +2472,6 @@
       "summaryKo": "C&EN 주간 화학 뉴스 퀴즈, 12월",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n4insna3cc2n.webp"
-    },
-    {
-      "id": "e28295c17c74",
-      "kind": "news",
-      "lang": "en",
-      "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
-      "summary": "Researchers have discovered a way to slow the movement…",
-      "detail": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-12T13:22:11.000Z",
-      "collectedAt": "2026-12-13T00:08:03.279Z",
-      "titleKo": "새로운 플라스틱은 원자 혼돈을 이용해 강도를 희생하지 않고 열을 차단합니다.",
-      "summaryKo": "연구원들은 움직임을 늦추는 방법을 발견했습니다…",
-      "translator": "google",
-      "detailKo": "연구원들은 원자 수준에서 진동을 방해하여 플라스틱을 통한 열의 이동을 늦추는 방법을 발견했습니다.",
-      "thumb": "/thumbs/e28295c17c74.webp"
-    },
-    {
-      "id": "e6c31ebfef37",
-      "kind": "news",
-      "lang": "ko",
-      "title": "한국환경공단, 공공기관 혁신사례 경진대회 특별상 수상…화학안전 관리시스템 통합 성과 인정",
-      "summary": "기후에너지환경부 산하 한국환경공단은 10일 한국행정학회가 주관한 '2026 공공기관 혁신사례…",
-      "detail": "기후에너지환경부 산하 한국환경공단은 10일 한국행정학회가 주관한 '2026 공공기관 혁신사례 경진대회'에서 '경계를 넘어 협력하는 공공혁신' 분야 ‘특별상’을 받았다고 밝혔다.공단은 3개 검사기관의 유해화학물질 취급시설 관리 시스템을 통합해 사업장의…",
-      "link": "https://www.queen.co.kr/news/articleView.html?idxno=467725",
-      "source": "Queen",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-10T03:20:00.000Z",
-      "collectedAt": "2026-12-13T00:08:03.279Z",
-      "thumb": "/thumbs/e6c31ebfef37.png"
-    },
-    {
-      "id": "a1cf7e7faabc",
-      "kind": "video",
-      "lang": "en",
-      "title": "Nobel Prize in Chemistry 2026 - Periodic Table of Videos",
-      "summary": "The 2026 Nobel Prize in Chemistry is awarded to Henri…",
-      "detail": "The 2026 Nobel Prize in Chemistry is awarded to Henri Kagan and Kenso Soai for the discovery of non-linear effects and autocatalysis in…",
-      "link": "https://www.youtube.com/watch?v=3zmkq2uSFi4",
-      "source": "Periodic Videos",
-      "image": "https://i4.ytimg.com/vi/3zmkq2uSFi4/hqdefault.jpg",
-      "views": 90633,
-      "category": "인기",
-      "publishedAt": "2026-11-15T13:30:21.000Z",
-      "collectedAt": "2026-12-13T00:08:03.279Z",
-      "titleKo": "2026년 노벨 화학상 – 동영상 주기율표",
-      "summaryKo": "2026년 노벨 화학상 수상자 앙리…",
-      "translator": "google",
-      "detailKo": "2026년 노벨 화학상은 비선형 효과와 자가 촉매 작용을 발견한 공로로 헨리 카간(Henri Kagan)과 켄소 소아이(Kenso Soai)에게 수여됩니다.",
-      "thumb": "/thumbs/a1cf7e7faabc.jpg"
-    },
-    {
-      "id": "75d7150e848f",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[전남광주 교육단신] 숭의과학기술고·전남조리과학고, '국가기술자격 취득' 최우수상",
-      "summary": "'2026 책 출판 축제' 장면",
-      "detail": "'2026 책 출판 축제' 장면. (전남광주시교육청 제공, 재판매 및 DB 금지)/뉴스1 책쓰기 동아리 학생들이 자신이 출간한 책을 들고 기념촬영을 하고 있다. (전남광주시교육청 제공, 재판매 및 DB 금지)/뉴스1 정광고 학생들이 '학교로 찾아가는…",
-      "link": "https://www.fnnews.com/news/202612121011226109",
-      "source": "파이낸셜뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.P9vI3VQ3aGCbb77XJjZe4A&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-12T02:11:00.000Z",
-      "collectedAt": "2026-12-12T12:07:51.921Z",
-      "thumb": "/thumbs/75d7150e848f.jpg"
     }
   ]
 }

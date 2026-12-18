@@ -1,6 +1,71 @@
 {
-  "updatedAt": "2026-12-18T12:07:16.275Z",
+  "updatedAt": "2026-12-18T12:09:30.897Z",
   "items": [
+    {
+      "id": "5b3470f06d8a",
+      "kind": "news",
+      "lang": "en",
+      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+      "summary": "Researchers have uncovered a hidden vulnerability in…",
+      "detail": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-16T11:12:40.000Z",
+      "collectedAt": "2026-12-18T12:09:30.897Z",
+      "titleKo": "치명적인 독소가 박테리아의 숨겨진 아킬레스건을 노출시켰습니다",
+      "summaryKo": "연구원들은 숨겨진 취약점을 발견했습니다…",
+      "translator": "google",
+      "detailKo": "연구원들이 박테리아의 숨겨진 취약점을 발견했습니다. 박테리아가 영양분을 얻는 데 사용하는 것과 동일한 분자 통로가 독성 물질도 통과시킵니다...",
+      "thumb": "/thumbs/5b3470f06d8a.webp"
+    },
+    {
+      "id": "4b07fbfadc48",
+      "kind": "news",
+      "lang": "ko",
+      "title": "2027년 <생물지기> ❄️겨울호 보고 이모지 퀴즈 를 맞혀주세요!",
+      "summary": "기후에너지환경부 자연환경 연구기관 통합 소식지 2026년 <생물지기> ❄️겨울호 보고 이모지 퀴즈…",
+      "detail": "기후에너지환경부 자연환경 연구기관 통합 소식지 2026년 <생물지기> ❄️겨울호 보고 이모지 퀴즈 를 맞혀주세요! 정답을 맞힌 분들 중 15분을 선정해 '컬쳐랜드 전국편의점금액권 2만 원권'을 드립니다! '생물지기' 겨울호 발간 기념 이벤트!…",
+      "link": "https://blog.naver.com/nibr_bio/224517303830?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생물자원관",
+      "category": "인기",
+      "publishedAt": "2026-12-15T08:29:58.000Z",
+      "collectedAt": "2026-12-18T12:09:30.897Z",
+      "thumb": "/thumbs/4b07fbfadc48.png"
+    },
+    {
+      "id": "47adc1ede0e8",
+      "kind": "news",
+      "lang": "ko",
+      "title": "귀요미의 생생톡톡(talk) : 동물 찻길 사고, 이제 티맵으로 간편하게 신고하세요!",
+      "summary": "안녕하세요!",
+      "detail": "안녕하세요! 국립생태원의 귀염둥이 사막여우 귀요미에요! 여러분은 차를 타고 이동하다가 도로 위에서 동물 찻길 사고를 발견한 적 있나요? 신고하고 싶어도 어디에 연락해야 할지, 정확한 위치를 어떻게 설명해야 할지 막막했던 경험이 있으실 텐데요. 이제는…",
+      "link": "https://blog.naver.com/nie_korea/224517161748?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생태원",
+      "category": "인기",
+      "publishedAt": "2026-12-15T06:58:23.000Z",
+      "collectedAt": "2026-12-18T12:09:30.897Z",
+      "thumb": "/thumbs/47adc1ede0e8.png"
+    },
+    {
+      "id": "e165fe8a2803",
+      "kind": "video",
+      "lang": "en",
+      "title": "Something Is Very Wrong Inside Neptune",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
+      "source": "Kurzgesagt",
+      "image": "https://i4.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
+      "views": 8322530,
+      "category": "인기",
+      "publishedAt": "2026-12-01T15:11:25.000Z",
+      "collectedAt": "2026-12-18T12:09:30.897Z",
+      "titleKo": "해왕성 내부에는 심각한 문제가 있습니다.",
+      "summaryKo": "",
+      "translator": "mymemory",
+      "thumb": "/thumbs/e165fe8a2803.jpg"
+    },
     {
       "id": "bsky-3n4wtyacqbo2d",
       "kind": "news",
@@ -319,24 +384,6 @@
       "thumb": "/thumbs/228e11ba48a6.png"
     },
     {
-      "id": "5b3470f06d8a",
-      "kind": "news",
-      "lang": "en",
-      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-      "summary": "Researchers have uncovered a hidden vulnerability in…",
-      "detail": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-16T11:12:40.000Z",
-      "collectedAt": "2026-12-18T12:07:16.275Z",
-      "titleKo": "치명적인 독소가 박테리아의 숨겨진 아킬레스건을 노출시켰습니다",
-      "summaryKo": "연구원들은 숨겨진 취약점을 발견했습니다…",
-      "translator": "google",
-      "detailKo": "연구자들은 박테리아의 숨겨진 취약성을 발견했습니다. 즉, 박테리아가 영양분을 얻기 위해 사용하는 것과 동일한 분자 관문이 독성 물질을…",
-      "thumb": "/thumbs/5b3470f06d8a.webp"
-    },
-    {
       "id": "0bbb1e19b47f",
       "kind": "video",
       "lang": "en",
@@ -369,9 +416,9 @@
       "category": "인기",
       "publishedAt": "2026-12-10T09:42:33.180Z",
       "collectedAt": "2026-12-18T12:07:16.275Z",
-      "titleKo": "이번 호 특집: 해양 생태학자이자 오랫동안 자문위원회 위원으로 활동해 온 피트 멈비(Pete Mumby)와의 Q&A",
-      "summaryKo": "피터 멈비",
-      "translator": "mymemory",
+      "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
+      "summaryKo": "피터 뭄비",
+      "translator": "google",
       "thumb": "/thumbs/bsky-3n4clml46v22b.png"
     },
     {
@@ -857,7 +904,7 @@
       "summaryKo": "연구자들은 무세포 단백질 발현을 확장합니다…",
       "translator": "google",
       "detailKo": "연구자들은 산소에 민감한 펩타이드를 포함하도록 무세포 단백질 발현 도구 상자를 확장했습니다.",
-      "thumb": "/thumbs/c6617c2d96d1.jpg"
+      "thumb": "/thumbs/c6617c2d96d1.png"
     },
     {
       "id": "74961c2def99",
@@ -1162,7 +1209,7 @@
       "summaryKo": "천연 분자를 투여한 비만 쥐는 감소했습니다…",
       "translator": "google",
       "detailKo": "천연 분자를 투여받은 비만 쥐는 음식 섭취량을 줄이고 체지방을 줄였으나 예상되는 행동을 나타내지 않았습니다.",
-      "thumb": "/thumbs/ac6eb9c68396.jpg"
+      "thumb": "/thumbs/ac6eb9c68396.png"
     },
     {
       "id": "94c532e146f7",
@@ -1180,7 +1227,7 @@
       "summaryKo": "동물 연구의 저자들은 다음과 같은 사실을 언급하지 못했습니다",
       "translator": "google",
       "detailKo": "동물 연구의 저자들은 사망한 중국 소녀에게 치료를 제공했다는 사실을 언급하지 않았습니다.",
-      "thumb": "/thumbs/94c532e146f7.jpg"
+      "thumb": "/thumbs/94c532e146f7.png"
     },
     {
       "id": "3463a85b4f7e",
@@ -1196,7 +1243,7 @@
       "titleKo": "망막, 로봇, 열대우림: 전문가들이 한 해 동안의 놀라운 과학을 설명합니다.",
       "summaryKo": "2026년에 게시된 뉴스 및 견해의 주요 내용",
       "translator": "google",
-      "thumb": "/thumbs/3463a85b4f7e.jpg"
+      "thumb": "/thumbs/3463a85b4f7e.png"
     },
     {
       "id": "134909bb9f96",
@@ -1673,7 +1720,7 @@
       "summaryKo": "통증을 감지하는 신경이 만든 분자는…",
       "translator": "google",
       "detailKo": "통증을 감지하는 신경에서 만들어진 분자는 노화된 혈액줄기세포의 젊은 기능을 회복시킵니다.",
-      "thumb": "/thumbs/82f67bc94fda.jpg"
+      "thumb": "/thumbs/82f67bc94fda.png"
     },
     {
       "id": "e7796766f7bb",
@@ -1691,7 +1738,7 @@
       "summaryKo": "priapulid 벌레의 몸은 거의 변하지 않았습니다…",
       "translator": "google",
       "detailKo": "priapulid 벌레의 몸은 5억 4천만년 된 화석화된 친척의 몸과 거의 변하지 않았습니다. 두 가지의 게놈 분석…",
-      "thumb": "/thumbs/e7796766f7bb.jpg"
+      "thumb": "/thumbs/e7796766f7bb.png"
     },
     {
       "id": "60357993ef36",
@@ -1709,7 +1756,7 @@
       "summaryKo": "일련의 논문은 뇌 전체의 신경 세포 지도를 보고합니다…",
       "translator": "google",
       "detailKo": "일련의 논문은 이전에 알려지지 않았던 경로와…",
-      "thumb": "/thumbs/60357993ef36.jpg"
+      "thumb": "/thumbs/60357993ef36.png"
     },
     {
       "id": "d0d749aac669",
@@ -2371,56 +2418,6 @@
       "summaryKo": "동료 세포유전체학",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n4ppi5ng4w2j.png"
-    },
-    {
-      "id": "bsky-3n4pjcmcfiv2j",
-      "kind": "news",
-      "lang": "en",
-      "title": "Our newsletter delivers you the research summaries, thought-provoking opinion pieces, deep dives, and interviews you love from our magazine.",
-      "summary": "📥 Sign up to get it delivered straight to your inbox",
-      "link": "https://bsky.app/profile/elife.bsky.social/post/3n4pjcmcfiv2j",
-      "source": "Bluesky eLife",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreicdggtobjqyudvgpjmz6y7bviuanah6rjjqod3colrtfkmwljjoeq",
-      "category": "인기",
-      "publishedAt": "2026-12-15T13:05:47.983Z",
-      "collectedAt": "2026-12-15T23:20:55.815Z",
-      "titleKo": "우리의 뉴스레터는 우리 잡지에서 여러분이 좋아하는 연구 요약, 생각을 자극하는 의견, 심층 분석 및 인터뷰를 제공합니다.",
-      "summaryKo": "📥 받은편지함으로 직접 배달받으려면 등록하세요",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4pjcmcfiv2j.webp"
-    },
-    {
-      "id": "1e758fae9636",
-      "kind": "news",
-      "lang": "en",
-      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-      "summary": "Scientists have confirmed that a meter-long prehistoric…",
-      "detail": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-15T12:52:46.000Z",
-      "collectedAt": "2026-12-15T23:20:55.815Z",
-      "titleKo": "나무가 존재하기 전에 커피 테이블 크기의 전갈이 지구를 배회했습니다.",
-      "summaryKo": "과학자들은 1미터 길이의 선사 시대…",
-      "translator": "google",
-      "detailKo": "과학자들은 1미터 길이의 선사 시대 포식자가 지금까지 알려진 것 중 가장 큰 전갈이라는 것을 확인하여 화석 미스터리를 풀었습니다.",
-      "thumb": "/thumbs/1e758fae9636.webp"
-    },
-    {
-      "id": "b12a1c5f8e8f",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국립호남권생물자원관, 유해 남조류 선택적 제거 기술 특허 등록",
-      "summary": "기후에너지환경부 산하 국립호남권생물자원관은 전남광주 완도군 토양에서 발굴한 세균을 활용해 녹조를…",
-      "detail": "기후에너지환경부 산하 국립호남권생물자원관은 전남광주 완도군 토양에서 발굴한 세균을 활용해 녹조를 유발하는 유해 남조류를 선택적으로 제거하는 기술의 국내 특허 등록을 완료했다고 15일 밝혔다.녹조는 부영양화된 하천과 호수에서 남조류가 대량으로 증식하는…",
-      "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322634",
-      "source": "전국매일신문",
-      "image": "http://www.bing.com/th?id=ONUT._axW3q1bAWoeGO1evndtqQ&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-15T08:20:00.000Z",
-      "collectedAt": "2026-12-15T23:20:55.815Z",
-      "thumb": "/thumbs/b12a1c5f8e8f.png"
     }
   ]
 }
