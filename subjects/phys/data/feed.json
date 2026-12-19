@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-19T00:07:50.013Z",
+  "updatedAt": "2026-12-19T00:09:51.991Z",
   "items": [
+    {
+      "id": "f7debb1d52e7",
+      "kind": "video",
+      "lang": "ko",
+      "title": "공간이 아니라 시간축에 빛을 반사시키자 놀라운일이 벌어졌다",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=5rDm9etscUM",
+      "source": "지식보관소",
+      "image": "https://i2.ytimg.com/vi/5rDm9etscUM/hqdefault.jpg",
+      "views": 331135,
+      "category": "인기",
+      "publishedAt": "2026-12-10T14:03:48.000Z",
+      "collectedAt": "2026-12-19T00:09:51.991Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/f7debb1d52e7.jpg"
+    },
+    {
+      "id": "34f7c3f8c816",
+      "kind": "video",
+      "lang": "en",
+      "title": "New Weather Balloons Are MINDBLOWING - Smarter Every Day 318",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=J5xUnREwFhw",
+      "source": "SmarterEveryDay",
+      "image": "https://i3.ytimg.com/vi/J5xUnREwFhw/hqdefault.jpg",
+      "views": 1457797,
+      "category": "인기",
+      "publishedAt": "2026-11-23T15:00:07.000Z",
+      "collectedAt": "2026-12-19T00:09:51.991Z",
+      "titleKo": "놀라운 새로운 기상 관측용 풍선 - Smarter Every Day 318",
+      "summaryKo": "",
+      "translator": "mymemory",
+      "thumb": "/thumbs/34f7c3f8c816.jpg"
+    },
     {
       "id": "bsky-3n4xwd5hes22b",
       "kind": "news",
@@ -842,7 +878,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T08:10:00.000Z",
       "collectedAt": "2026-12-17T12:08:08.295Z",
-      "thumb": "/thumbs/35b640dbcd29.jpg"
+      "thumb": "/thumbs/35b640dbcd29.png"
     },
     {
       "id": "1522e48ebfb0",
@@ -2088,7 +2124,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-14T13:20:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.905Z",
-      "thumb": "/thumbs/e86c280a88d1.jpg"
+      "thumb": "/thumbs/e86c280a88d1.png"
     },
     {
       "id": "7ac87a2155e8",
@@ -2258,7 +2294,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "3d867d7f454b",
@@ -2425,39 +2461,6 @@
       "translator": "google",
       "detailKo": "물리학자들은 놀라운 가능성을 발견했습니다. 시간 자체는 본질적으로 불확실할 수 있습니다. 두 가지 색다른 양자 이론이 시사하는 바는…",
       "thumb": "/thumbs/cd9dd8d251d1.webp"
-    },
-    {
-      "id": "154bee3713fc",
-      "kind": "news",
-      "lang": "en",
-      "title": "Astronomers discover a record-breaking pair of supermassive black holes",
-      "summary": "NASA’s Chandra X-ray Observatory has helped uncover the…",
-      "detail": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-13T12:14:08.000Z",
-      "collectedAt": "2026-12-14T00:08:00.930Z",
-      "titleKo": "천문학자들, 기록적인 초거대 블랙홀 쌍 발견",
-      "summaryKo": "NASA의 찬드라 X선 관측소(Chandra X-ray Observatory)는 다음과 같은 현상을…",
-      "translator": "google",
-      "detailKo": "NASA의 찬드라 X선 관측소(Chandra X-ray Observatory)는 처음 20억년 동안 가장 가까운 것으로 확인된 초거대 블랙홀 쌍을 발견하는 데 도움을 주었습니다.",
-      "thumb": "/thumbs/154bee3713fc.webp"
-    },
-    {
-      "id": "f0f21d7c1f1a",
-      "kind": "news",
-      "lang": "ko",
-      "title": "조희대 탄핵소추 후폭풍…한동훈 의원, 대구과학고 시국선언 조사 비판",
-      "summary": "한동훈 무소속 의원이 조희대 대법원장 탄핵소추안 가결을 두고 연일 비판의 목소리를 내고 있다",
-      "detail": "한동훈 무소속 의원이 조희대 대법원장 탄핵소추안 가결을 두고 연일 비판의 목소리를 내고 있다. 탄핵 추진의 정당성뿐만 아니라 사법부 독립과 헌법재판의 공정성 문제를 제기하는 데 이어 대구·경북에서 벌어진 학생 시국선언과 교육 당국의 조사 논란에도…",
-      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094101",
-      "source": "경북일보",
-      "image": "http://www.bing.com/th?id=ONUT.17OiHyZytKw7DHl3l_Dpuw&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-13T09:50:00.000Z",
-      "collectedAt": "2026-12-14T00:08:00.930Z",
-      "thumb": "/thumbs/f0f21d7c1f1a.jpg"
     }
   ]
 }

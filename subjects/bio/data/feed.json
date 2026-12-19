@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-19T00:07:49.959Z",
+  "updatedAt": "2026-12-19T00:09:51.988Z",
   "items": [
+    {
+      "id": "9a9b71b96a0c",
+      "kind": "news",
+      "lang": "en",
+      "title": "The FDA has approved the first multicancer detection blood test",
+      "summary": "Approval of the Galleri test came despite reservations…",
+      "detail": "Approval of the Galleri test came despite reservations from experts. But many say next-generation versions could be beneficial.",
+      "link": "https://www.sciencenews.org/article/fda-galleri-multicancer-detection-blood-test",
+      "source": "Science News",
+      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/121526_MR_cancer-blood-test_main.jpg?w=800",
+      "category": "해외",
+      "publishedAt": "2026-12-15T22:15:27.000Z",
+      "collectedAt": "2026-12-19T00:09:51.988Z",
+      "titleKo": "미국 식품의약국(FDA)이 최초의 다중 암 검출 혈액 검사를 승인했습니다.",
+      "summaryKo": "갤러리 검사에 대한 승인은 우려에도 불구하고 이루어졌습니다..",
+      "translator": "mymemory",
+      "detailKo": "갤러리 검사는 전문가들의 우려에도 불구하고 승인되었습니다. 하지만 많은 전문가들이 차세대 버전은 유용할 수 있다고 말합니다.",
+      "thumb": "/thumbs/9a9b71b96a0c.jpg"
+    },
+    {
+      "id": "088cb52f20d5",
+      "kind": "video",
+      "lang": "en",
+      "title": "The Most Terrifying Virus on Earth",
+      "summary": "Sources & further reading:",
+      "link": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+      "source": "Kurzgesagt",
+      "image": "https://i1.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
+      "views": 7851391,
+      "category": "인기",
+      "publishedAt": "2026-12-15T15:00:07.000Z",
+      "collectedAt": "2026-12-19T00:09:51.988Z",
+      "titleKo": "지구상에서 가장 무서운 바이러스",
+      "summaryKo": "출처 및 추가 자료:",
+      "translator": "mymemory",
+      "thumb": "/thumbs/088cb52f20d5.jpg"
+    },
+    {
+      "id": "b04f0eed3eb8",
+      "kind": "video",
+      "lang": "ko",
+      "title": "아프리카왕달팽이가 아프리카를 벗어나면 벌어지는 일!",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=_vBhyptG77I",
+      "source": "과학드림",
+      "image": "https://i4.ytimg.com/vi/_vBhyptG77I/hqdefault.jpg",
+      "views": 389016,
+      "category": "인기",
+      "publishedAt": "2026-12-04T09:00:12.000Z",
+      "collectedAt": "2026-12-19T00:09:51.988Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/b04f0eed3eb8.jpg"
+    },
     {
       "id": "bsky-3n4y2aow2qm25",
       "kind": "news",
@@ -86,7 +140,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T15:51:00.000Z",
       "collectedAt": "2026-12-19T00:07:49.959Z",
-      "thumb": "/thumbs/dc8978a31bd9.webp"
+      "thumb": "/thumbs/dc8978a31bd9.png"
     },
     {
       "id": "bsky-3n4xbmuccit23",
@@ -170,7 +224,7 @@
       "summaryKo": "덥고 건조한 환경이 생태계를 약화시키고 있습니다",
       "translator": "google",
       "detailKo": "덥고 건조한 환경은 생태계의 온실가스 흡수 능력을 약화시키고 있으며, 이러한 패턴은 기온이 상승함에 따라 더욱 악화될 수 있습니다.",
-      "thumb": "/thumbs/1789d7e5413c.jpg"
+      "thumb": "/thumbs/1789d7e5413c.png"
     },
     {
       "id": "1e758fae9636",
@@ -1075,7 +1129,7 @@
       "summaryKo": "연구자들은 무세포 단백질 발현을 확장합니다…",
       "translator": "google",
       "detailKo": "연구자들은 산소에 민감한 펩타이드를 포함하도록 무세포 단백질 발현 도구 상자를 확장했습니다.",
-      "thumb": "/thumbs/c6617c2d96d1.jpg"
+      "thumb": "/thumbs/c6617c2d96d1.png"
     },
     {
       "id": "74961c2def99",
@@ -1380,7 +1434,7 @@
       "summaryKo": "천연 분자를 투여한 비만 쥐는 감소했습니다…",
       "translator": "google",
       "detailKo": "천연 분자를 투여받은 비만 쥐는 음식 섭취량을 줄이고 체지방을 줄였으나 예상되는 행동을 나타내지 않았습니다.",
-      "thumb": "/thumbs/ac6eb9c68396.jpg"
+      "thumb": "/thumbs/ac6eb9c68396.png"
     },
     {
       "id": "94c532e146f7",
@@ -1398,7 +1452,7 @@
       "summaryKo": "동물 연구의 저자들은 다음과 같은 사실을 언급하지 못했습니다",
       "translator": "google",
       "detailKo": "동물 연구의 저자들은 사망한 중국 소녀에게 치료를 제공했다는 사실을 언급하지 않았습니다.",
-      "thumb": "/thumbs/94c532e146f7.jpg"
+      "thumb": "/thumbs/94c532e146f7.png"
     },
     {
       "id": "3463a85b4f7e",
@@ -1414,7 +1468,7 @@
       "titleKo": "망막, 로봇, 열대우림: 전문가들이 한 해 동안의 놀라운 과학을 설명합니다.",
       "summaryKo": "2026년에 게시된 뉴스 및 견해의 주요 내용",
       "translator": "google",
-      "thumb": "/thumbs/3463a85b4f7e.jpg"
+      "thumb": "/thumbs/3463a85b4f7e.png"
     },
     {
       "id": "134909bb9f96",
@@ -1891,7 +1945,7 @@
       "summaryKo": "통증을 감지하는 신경이 만든 분자는…",
       "translator": "google",
       "detailKo": "통증을 감지하는 신경에서 만들어진 분자는 노화된 혈액줄기세포의 젊은 기능을 회복시킵니다.",
-      "thumb": "/thumbs/82f67bc94fda.jpg"
+      "thumb": "/thumbs/82f67bc94fda.png"
     },
     {
       "id": "e7796766f7bb",
@@ -1909,7 +1963,7 @@
       "summaryKo": "priapulid 벌레의 몸은 거의 변하지 않았습니다…",
       "translator": "google",
       "detailKo": "priapulid 벌레의 몸은 5억 4천만년 된 화석화된 친척의 몸과 거의 변하지 않았습니다. 두 가지의 게놈 분석…",
-      "thumb": "/thumbs/e7796766f7bb.jpg"
+      "thumb": "/thumbs/e7796766f7bb.png"
     },
     {
       "id": "60357993ef36",
@@ -1927,7 +1981,7 @@
       "summaryKo": "일련의 논문은 뇌 전체의 신경 세포 지도를 보고합니다…",
       "translator": "google",
       "detailKo": "일련의 논문은 이전에 알려지지 않았던 경로와…",
-      "thumb": "/thumbs/60357993ef36.jpg"
+      "thumb": "/thumbs/60357993ef36.png"
     },
     {
       "id": "d0d749aac669",
@@ -2365,54 +2419,6 @@
       "publishedAt": "2026-12-14T16:00:00.000Z",
       "collectedAt": "2026-12-16T12:07:17.070Z",
       "thumb": "/thumbs/0698d857138e.jpg"
-    },
-    {
-      "id": "e9c4c926e4ec",
-      "kind": "news",
-      "lang": "en",
-      "title": "This gene makes roller pigeons do backflips",
-      "summary": "Multiple breeds of roller pigeons do spontaneous…",
-      "detail": "Multiple breeds of roller pigeons do spontaneous backflips, even in the air. The cause may be a broken gene.",
-      "link": "https://www.sciencenews.org/article/glrx2-gene-roller-pigeons-backflips",
-      "source": "Science News",
-      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120826_TS_roller-pigeons_main-still.jpg?w=800",
-      "category": "해외",
-      "publishedAt": "2026-12-11T16:00:00.000Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "titleKo": "이 유전자는 롤러 비둘기가 공중제비를 하게 만듭니다",
-      "summaryKo": "여러 품종의 롤러 비둘기가 자발적으로 행동합니다…",
-      "translator": "google",
-      "detailKo": "여러 종류의 롤러 비둘기는 공중에서도 자발적으로 뒤로 재주 넘기를 합니다. 원인은 손상된 유전자일 수 있습니다.",
-      "thumb": "/thumbs/e9c4c926e4ec.jpg"
-    },
-    {
-      "id": "10172c85002b",
-      "kind": "news",
-      "lang": "ko",
-      "title": "노바티스 유전자치료제 졸겐스마 종양 위험에 의료계 추적검사 지침 마련 착수",
-      "summary": "노바티스의 척수성 근위축증(SMA) 유전자치료제 ‘졸겐스마(Zolgensma)’ 투여와 종양 발생…",
-      "detail": "노바티스의 척수성 근위축증(SMA) 유전자치료제 ‘졸겐스마(Zolgensma)’ 투여와 종양 발생 간 인과관계가 확인되면서 의료계가 환자들의 장기적인 안전성 관리를 위한 새로운 진료지침 마련에 나섰다.특히 유전자치료를 받은 환자들에게 어떤 검사를…",
-      "link": "https://www.msn.com/ko-kr/health/%EC%9D%BC%EB%B0%98/%EB%85%B8%EB%B0%94%ED%8B%B0%EC%8A%A4-%EC%9C%A0%EC%A0%84%EC%9E%90%EC%B9%98%EB%A3%8C%EC%A0%9C-%EC%A1%B8%EA%B2%90%EC%8A%A4%EB%A7%88-%EC%A2%85%EC%96%91-%EC%9C%84%ED%97%98%EC%97%90-%EC%9D%98%EB%A3%8C%EA%B3%84-%EC%B6%94%EC%A0%81%EA%B2%80%EC%82%AC-%EC%A7%80%EC%B9%A8-%EB%A7%88%EB%A0%A8-%EC%B0%A9%EC%88%98/ar-AA2jCJIb",
-      "source": "알파경제",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-15T15:17:58.000Z",
-      "collectedAt": "2026-12-16T00:09:19.217Z",
-      "thumb": "/thumbs/10172c85002b.png"
-    },
-    {
-      "id": "5a34967d9f8e",
-      "kind": "news",
-      "lang": "ko",
-      "title": "CRISPR 유전자 치료의 최대 7.4년 임상 추적…유전성 혈액질환의 증상 관리에서 기능적 완치의 가능성으로",
-      "summary": "[CRISPR 유전자 치료제의 최대 7.4년 임상 추적 결과에서 혈관폐쇄성 위기 감소와 장기적인…",
-      "detail": "[CRISPR 유전자 치료제의 최대 7.4년 임상 추적 결과에서 혈관폐쇄성 위기 감소와 장기적인 수혈 독립이 확인됐다. 유전성 혈액질환의 기능적 완치 가능성이 확대되는 가운데 장기 안전성과 치료 접근성이 새로운 과제로 부상하고 있다.] ...",
-      "link": "https://www.giprism.com/news/articleView.html?idxno=13244",
-      "source": "giprism",
-      "image": "http://www.bing.com/th?id=ONUT.z0meM-uOTaX20xRw_QhBBQ&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-15T10:43:00.000Z",
-      "collectedAt": "2026-12-16T00:09:19.217Z",
-      "thumb": "/thumbs/5a34967d9f8e.png"
     }
   ]
 }

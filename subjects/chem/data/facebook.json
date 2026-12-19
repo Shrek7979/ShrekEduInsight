@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-18T12:13:17.585Z",
+  "updatedAt": "2026-12-19T00:12:33.515Z",
   "items": [
+    {
+      "id": "fb-8a6c6f81da5e",
+      "kind": "news",
+      "lang": "en",
+      "title": "Have you had your flu vaccine?",
+      "summary": "It's the time of year when flu cases are surging in the…",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid0Vg4v3ieauXNWLUxwBMG9yQtsjQCA4buvK7n4iZYpxNz6nT4nHj9L25inBym22Hp6l",
+      "source": "Facebook Compound Interest",
+      "category": "인기",
+      "publishedAt": "2026-12-18T19:12:01.827Z",
+      "thumb": "/social/fb/fb-8a6c6f81da5e.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-19T00:12:33.515Z",
+      "titleKo": "독감 예방 접종을 받으셨나요?",
+      "summaryKo": "독감 환자가 급증하는 시기입니다...",
+      "translator": "mymemory"
+    },
+    {
+      "id": "fb-8aacf7bcdefc",
+      "kind": "news",
+      "lang": "en",
+      "title": "Start tracking your professional development, and get the recognition you deserve",
+      "summary": "",
+      "link": "https://www.facebook.com/RoyalSocietyofChemistry/posts/pfbid0fBgtbPpE6dL1fnMMqZjPuvk5PfRXTHPGuefQTxKw9vKSWSv35en8CH4GjRKzrJRXl",
+      "source": "Facebook Royal Society of Chemistry",
+      "category": "인기",
+      "publishedAt": "2026-12-18T16:12:23.309Z",
+      "thumb": "/social/fb/fb-8aacf7bcdefc.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-19T00:12:33.515Z",
+      "titleKo": "전문성 개발을 추적하고, 마땅히 받아야 할 인정을 받으세요.",
+      "summaryKo": "",
+      "translator": "mymemory"
+    },
     {
       "id": "fb-f63635e1336d",
       "kind": "news",
@@ -406,23 +440,6 @@
       "refs": [],
       "collectedAt": "2026-11-19T12:20:28.095Z",
       "titleKo": "ChemSci 2026: ISER Bhopal의 현장 심포지엄 리더들에서 정말 놀라운 며칠을 보냈습니다.",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-4074961ca15d",
-      "kind": "news",
-      "lang": "en",
-      "title": "Applications are now open for ACS Public Policy Fellowships.",
-      "summary": "",
-      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid0HEwHymgw6Zj35oa2VzeoDDq7gJDBHSfvE5RchaGaZZAfWHiVUcqze8F6ac7QaCL9l",
-      "source": "Facebook American Chemical Society",
-      "category": "인기",
-      "publishedAt": "2026-11-18T15:54:43.965Z",
-      "thumb": "/social/fb/fb-4074961ca15d.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-19T00:55:26.485Z",
-      "titleKo": "이제 ACS 공공 정책 펠로십 신청이 시작되었습니다.",
       "summaryKo": "",
       "translator": "google"
     }
