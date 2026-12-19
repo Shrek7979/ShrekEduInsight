@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-19T00:09:51.988Z",
+  "updatedAt": "2026-12-19T12:07:39.544Z",
   "items": [
+    {
+      "id": "bsky-3n4z5jnaxwq2b",
+      "kind": "news",
+      "lang": "en",
+      "title": "What happens in the brain when we focus on one voice in a crowd?",
+      "summary": "This study uses intracranial recordings to reveal…",
+      "link": "https://bsky.app/profile/plosbiology.org/post/3n4z5jnaxwq2b",
+      "source": "Bluesky PLOS Biology",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5522ztebtekoor5efelihqhb/bafkreibcljxtjx6bw7i3audlmwhszcsdwog6ukjqatgoovm5p6vv27bnz4",
+      "likes": "7",
+      "category": "인기",
+      "publishedAt": "2026-12-19T09:01:36.168Z",
+      "collectedAt": "2026-12-19T12:07:39.544Z",
+      "titleKo": "군중 속의 한 목소리에 집중하면 뇌에서는 어떤 일이 일어나는가?",
+      "summaryKo": "이 연구는 두개내 기록을 사용하여 다음을 밝혀냅니다",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4z5jnaxwq2b.webp"
+    },
+    {
+      "id": "dc93be528222",
+      "kind": "news",
+      "lang": "en",
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "summary": "Scientists have uncovered a surprising natural defense…",
+      "detail": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-19T04:11:40.000Z",
+      "collectedAt": "2026-12-19T12:07:39.544Z",
+      "titleKo": "꿀벌 정액에는 치명적인 기생충에 대항하는 비밀 무기가 들어 있습니다",
+      "summaryKo": "과학자들이 놀라운 자연 방어를 발견했습니다…",
+      "translator": "google",
+      "detailKo": "과학자들은 군집을 위협하는 치명적인 곰팡이 기생충으로부터 꿀벌을 보호하는 데 도움이 될 수 있는 놀라운 자연 방어 방법을 발견했습니다.",
+      "thumb": "/thumbs/dc93be528222.webp"
+    },
+    {
+      "id": "e855742dbea7",
+      "kind": "news",
+      "lang": "ko",
+      "title": "3g도 안 되는 콜로라도 뒤쥐, 1938년 이후 미국 첫 신종 육상 포유류",
+      "summary": "무게가 1.1~3g으로 각설탕 한 개보다 가벼운 뒤쥐 한 종이 콜로라도 산후안산맥에서 아무에게도…",
+      "detail": "무게가 1.1~3g으로 각설탕 한 개보다 가벼운 뒤쥐 한 종이 콜로라도 산후안산맥에서 아무에게도 알려지지 않은 채 살아왔다. 콜로라도대학교 볼더 연구진이 이 뒤쥐에 Sorex miipuvuchi라는 학명을 붙였다. 새로 채집한 개체를 바탕으로…",
+      "link": "https://ko.martincid.com/science-ko/3g%eb%8f%84-%ec%95%88-%eb%90%98%eb%8a%94-%ec%bd%9c%eb%a1%9c%eb%9d%bc%eb%8f%84-%eb%92%a4%ec%a5%90-1938%eb%85%84-%ec%9d%b4%ed%9b%84-%eb%af%b8%ea%b5%ad-%ec%b2%ab-%ec%8b%a0%ec%a2%85/",
+      "source": "ko.martincid",
+      "image": "http://www.bing.com/th?id=ONUT.0T_AcAZv6cviGTOcLsZC_g&pid=News",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-18T20:00:00.000Z",
+      "collectedAt": "2026-12-19T12:07:39.544Z",
+      "thumb": "/thumbs/e855742dbea7.jpg"
+    },
+    {
+      "id": "e54c191a9555",
+      "kind": "news",
+      "lang": "ko",
+      "title": "사천시미생물발효재단, 농·수산·식품 유용미생물 발굴 연구용역 최종보고회 개최",
+      "summary": "사천시미생물발효재단은 12월 18일 농·수산·식품 분야 유용미생물 발굴 및 활용 기술 개발을 위한…",
+      "detail": "사천시미생물발효재단은 12월 18일 농·수산·식품 분야 유용미생물 발굴 및 활용 기술 개발을 위한 연구용역 최종보고회를 개최했다. 이날 보고회는 재단 관계자와 국립부경대학교 전용재·민경훈·천병희 교수, 국립순천대학교 김상윤 교수, 국립목포대학교…",
+      "link": "https://www.newsfire.co.kr/news/articleView.html?idxno=2038164",
+      "source": "뉴스파이어",
+      "image": "http://www.bing.com/th?id=ONUT.7gHWq-onEf78hTfIMonf_w&pid=News",
+      "category": "연구",
+      "publishedAt": "2026-12-18T20:00:00.000Z",
+      "collectedAt": "2026-12-19T12:07:39.544Z",
+      "thumb": "/thumbs/e54c191a9555.jpg"
+    },
     {
       "id": "9a9b71b96a0c",
       "kind": "news",
@@ -14,9 +80,9 @@
       "category": "해외",
       "publishedAt": "2026-12-15T22:15:27.000Z",
       "collectedAt": "2026-12-19T00:09:51.988Z",
-      "titleKo": "미국 식품의약국(FDA)이 최초의 다중 암 검출 혈액 검사를 승인했습니다.",
-      "summaryKo": "갤러리 검사에 대한 승인은 우려에도 불구하고 이루어졌습니다..",
-      "translator": "mymemory",
+      "titleKo": "FDA는 최초의 다암 검출 혈액 검사를 승인했습니다.",
+      "summaryKo": "예약에도 불구하고 갤러리리 테스트 승인…",
+      "translator": "google",
       "detailKo": "갤러리 검사는 전문가들의 우려에도 불구하고 승인되었습니다. 하지만 많은 전문가들이 차세대 버전은 유용할 수 있다고 말합니다.",
       "thumb": "/thumbs/9a9b71b96a0c.jpg"
     },
@@ -35,7 +101,7 @@
       "collectedAt": "2026-12-19T00:09:51.988Z",
       "titleKo": "지구상에서 가장 무서운 바이러스",
       "summaryKo": "출처 및 추가 자료:",
-      "translator": "mymemory",
+      "translator": "google",
       "thumb": "/thumbs/088cb52f20d5.jpg"
     },
     {
@@ -140,7 +206,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T15:51:00.000Z",
       "collectedAt": "2026-12-19T00:07:49.959Z",
-      "thumb": "/thumbs/dc8978a31bd9.png"
+      "thumb": "/thumbs/dc8978a31bd9.webp"
     },
     {
       "id": "bsky-3n4xbmuccit23",
@@ -224,7 +290,7 @@
       "summaryKo": "덥고 건조한 환경이 생태계를 약화시키고 있습니다",
       "translator": "google",
       "detailKo": "덥고 건조한 환경은 생태계의 온실가스 흡수 능력을 약화시키고 있으며, 이러한 패턴은 기온이 상승함에 따라 더욱 악화될 수 있습니다.",
-      "thumb": "/thumbs/1789d7e5413c.png"
+      "thumb": "/thumbs/1789d7e5413c.jpg"
     },
     {
       "id": "1e758fae9636",
@@ -1129,7 +1195,7 @@
       "summaryKo": "연구자들은 무세포 단백질 발현을 확장합니다…",
       "translator": "google",
       "detailKo": "연구자들은 산소에 민감한 펩타이드를 포함하도록 무세포 단백질 발현 도구 상자를 확장했습니다.",
-      "thumb": "/thumbs/c6617c2d96d1.png"
+      "thumb": "/thumbs/c6617c2d96d1.jpg"
     },
     {
       "id": "74961c2def99",
@@ -1434,7 +1500,7 @@
       "summaryKo": "천연 분자를 투여한 비만 쥐는 감소했습니다…",
       "translator": "google",
       "detailKo": "천연 분자를 투여받은 비만 쥐는 음식 섭취량을 줄이고 체지방을 줄였으나 예상되는 행동을 나타내지 않았습니다.",
-      "thumb": "/thumbs/ac6eb9c68396.png"
+      "thumb": "/thumbs/ac6eb9c68396.jpg"
     },
     {
       "id": "94c532e146f7",
@@ -1452,7 +1518,7 @@
       "summaryKo": "동물 연구의 저자들은 다음과 같은 사실을 언급하지 못했습니다",
       "translator": "google",
       "detailKo": "동물 연구의 저자들은 사망한 중국 소녀에게 치료를 제공했다는 사실을 언급하지 않았습니다.",
-      "thumb": "/thumbs/94c532e146f7.png"
+      "thumb": "/thumbs/94c532e146f7.jpg"
     },
     {
       "id": "3463a85b4f7e",
@@ -1468,7 +1534,7 @@
       "titleKo": "망막, 로봇, 열대우림: 전문가들이 한 해 동안의 놀라운 과학을 설명합니다.",
       "summaryKo": "2026년에 게시된 뉴스 및 견해의 주요 내용",
       "translator": "google",
-      "thumb": "/thumbs/3463a85b4f7e.png"
+      "thumb": "/thumbs/3463a85b4f7e.jpg"
     },
     {
       "id": "134909bb9f96",
@@ -1945,7 +2011,7 @@
       "summaryKo": "통증을 감지하는 신경이 만든 분자는…",
       "translator": "google",
       "detailKo": "통증을 감지하는 신경에서 만들어진 분자는 노화된 혈액줄기세포의 젊은 기능을 회복시킵니다.",
-      "thumb": "/thumbs/82f67bc94fda.png"
+      "thumb": "/thumbs/82f67bc94fda.jpg"
     },
     {
       "id": "e7796766f7bb",
@@ -1963,7 +2029,7 @@
       "summaryKo": "priapulid 벌레의 몸은 거의 변하지 않았습니다…",
       "translator": "google",
       "detailKo": "priapulid 벌레의 몸은 5억 4천만년 된 화석화된 친척의 몸과 거의 변하지 않았습니다. 두 가지의 게놈 분석…",
-      "thumb": "/thumbs/e7796766f7bb.png"
+      "thumb": "/thumbs/e7796766f7bb.jpg"
     },
     {
       "id": "60357993ef36",
@@ -1981,7 +2047,7 @@
       "summaryKo": "일련의 논문은 뇌 전체의 신경 세포 지도를 보고합니다…",
       "translator": "google",
       "detailKo": "일련의 논문은 이전에 알려지지 않았던 경로와…",
-      "thumb": "/thumbs/60357993ef36.png"
+      "thumb": "/thumbs/60357993ef36.jpg"
     },
     {
       "id": "d0d749aac669",
@@ -2360,65 +2426,6 @@
       "publishedAt": "2026-12-15T18:37:00.000Z",
       "collectedAt": "2026-12-16T12:07:17.070Z",
       "thumb": "/thumbs/fdf8d27c06bc.jpg"
-    },
-    {
-      "id": "f5655678ee59",
-      "kind": "news",
-      "lang": "ko",
-      "title": "고려대 연구팀, 천연 효소 버금가는 활성산소 잡는 인공 효소 설계",
-      "summary": "이예인 인턴 기자 = 고려대학교는 최태수 생명과학부 교수 연구팀이 천연 효소에 버금가는 속도로…",
-      "detail": "이예인 인턴 기자 = 고려대학교는 최태수 생명과학부 교수 연구팀이 천연 효소에 버금가는 속도로 활성산소를 없애는 인공 효소를 설계했다고 16일 밝혔다.이번 연구는 이원석 박사과정생과 임동준 박사(현 세인트 주드 아동병원 박사후연구원)가 공동…",
-      "link": "https://www.newsis.com/view/NISX20261216_0003911501",
-      "source": "뉴시스",
-      "image": "http://www.bing.com/th?id=ONUT.uaJUjMo-jZyoj4LjUJ5bhg&pid=News",
-      "category": "연구",
-      "publishedAt": "2026-12-15T17:02:00.000Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "thumb": "/thumbs/f5655678ee59.png"
-    },
-    {
-      "id": "e84203c2c899",
-      "kind": "news",
-      "lang": "ko",
-      "title": "중원대 간호/뷰티/과학 교육발전특구 연구팀 괴산 청천중 학생 융합 진로체험 운영.. 괴산군 교육발전특구 사업 일환",
-      "summary": "중원대 간호/뷰티/과학 교육발전특구 연구팀이 15일 교내 실습실에서 괴산 청천중 학생들을 위한…",
-      "detail": "중원대 간호/뷰티/과학 교육발전특구 연구팀이 15일 교내 실습실에서 괴산 청천중 학생들을 위한 맞춤형 융합 진로체험 프로그램을 진행했다.괴산군 교육발전특구 사업의 하나로 마련된 이번 프로그램에는 청천중 학생 27명과 인솔교사 3명이 참가했다.…",
-      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643436",
-      "source": "베리타스알파",
-      "image": "http://www.bing.com/th?id=ONUT.7B4VTesc9ffnFckW_fmBpA&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-15T14:10:00.000Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "thumb": "/thumbs/e84203c2c899.jpg"
-    },
-    {
-      "id": "6ca0c6f8605c",
-      "kind": "news",
-      "lang": "ko",
-      "title": "'감염병 막을 전문인력 키웠다'…평창군, 우수기관 2관왕",
-      "summary": "이덕화 기자 = 강원 평창군이 감염병 대응 전문인력을 양성하고 지역사회 방역 역량을 높인 성과를…",
-      "detail": "이덕화 기자 = 강원 평창군이 감염병 대응 전문인력을 양성하고 지역사회 방역 역량을 높인 성과를 인정받아 도 단위 평가에서 우수기관상 2개를 받았다.전문 역학조사 인력 확보와 현장 대응 교육, 결핵 환자 조기 발견·관리 등을 꾸준히 추진한 점이 좋은…",
-      "link": "https://www.newsis.com/view/NISX20261215_0003909317",
-      "source": "뉴시스",
-      "image": "http://www.bing.com/th?id=ONUT.aBRzYVucacZgURS36NVfVQ&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-15T02:53:00.000Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "thumb": "/thumbs/6ca0c6f8605c.jpg"
-    },
-    {
-      "id": "0698d857138e",
-      "kind": "news",
-      "lang": "ko",
-      "title": "암세포 둘러싼 ‘벽’, 항암제 얼마나 통과할까?",
-      "summary": "부산대학교 연구팀이 3D 바이오프린팅으로 유방암 세포를 둘러싼 섬유화 장벽을 재현하는 3차원 종양…",
-      "detail": "부산대학교 연구팀이 3D 바이오프린팅으로 유방암 세포를 둘러싼 섬유화 장벽을 재현하는 3차원 종양 모델을 개발해, 항암제 침투 평가와 약물 내성 연구 분야에서 새로운 가능성을 제시했다. 부산대학교(총장 최재원) 의생명융합공학부 김병수 교수 연구팀은…",
-      "link": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?key=20261216.99099005407",
-      "source": "국제신문",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-14T16:00:00.000Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "thumb": "/thumbs/0698d857138e.jpg"
     }
   ]
 }

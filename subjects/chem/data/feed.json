@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-19T00:09:52.028Z",
+  "updatedAt": "2026-12-19T12:07:39.616Z",
   "items": [
+    {
+      "id": "ab85c372b368",
+      "kind": "news",
+      "lang": "en",
+      "title": "Design of 𝝅‑Conjugated Mesostructured Conductive Polymers as Novel Dual‐Mode Matrices…",
+      "summary": "The novel 𝝅-conjugated mesostructured conductive…",
+      "detail": "The novel 𝝅-conjugated mesostructured conductive polymer (𝝅-CMCPs) matrices are developed for high-performance MALDI-MS. Featuring…",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.5045168?af=R",
+      "source": "Angewandte Chemie",
+      "image": "https://onlinelibrary.wiley.com/cms/asset/174099ba-93df-4e4a-9440-3a3b977caa2a/anie76306-gra-0001-m.png",
+      "category": "연구",
+      "publishedAt": "2026-12-19T08:32:03.000Z",
+      "collectedAt": "2026-12-19T12:07:39.616Z",
+      "titleKo": "새로운 이중 모드 매트릭스로서 𝝅‑공액 메조구조 전도성 폴리머의 설계…",
+      "summaryKo": "새로운 𝝅-공액 메조구조 전도성…",
+      "translator": "google",
+      "detailKo": "새로운 𝝅-공액 메조구조 전도성 고분자(𝝅-CMCPs) 매트릭스는 고성능 MALDI-MS용으로 개발되었습니다. 특징…",
+      "thumb": "/thumbs/ab85c372b368.png"
+    },
+    {
+      "id": "67cc59d84c1a",
+      "kind": "news",
+      "lang": "en",
+      "title": "Hydrogen Bond Modulated Dopant‑Free Hole Transport Materials for High‑Performance…",
+      "summary": "Systematic hydrogen bonding (HB) engineering modulates…",
+      "detail": "Systematic hydrogen bonding (HB) engineering modulates intra- and intermolecular HB strengths in BT-based HTMs, revealing their…",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7529418?af=R",
+      "source": "Angewandte Chemie",
+      "image": "https://onlinelibrary.wiley.com/cms/asset/d1a9a922-20ac-4473-9fdd-241eadadddb5/anie76328-gra-0001-m.png",
+      "category": "연구",
+      "publishedAt": "2026-12-19T08:25:26.000Z",
+      "collectedAt": "2026-12-19T12:07:39.616Z",
+      "titleKo": "고성능을 위한 수소 결합 변조 도펀트 없는 정공 수송 재료…",
+      "summaryKo": "체계적인 수소 결합(HB) 엔지니어링 변조…",
+      "translator": "google",
+      "detailKo": "체계적인 수소 결합(HB) 엔지니어링은 BT 기반 HTM에서 분자 내 및 분자간 HB 강도를 조절하여…",
+      "thumb": "/thumbs/67cc59d84c1a.png"
+    },
+    {
+      "id": "2e89502ca6d5",
+      "kind": "news",
+      "lang": "ko",
+      "title": "국과수, 평택 창고 붕괴 사망자들 부검 “압착성 질식·화학물질 영향 모두 가능성”",
+      "summary": "경기 평택시의 한 위험물 보관창고에서 철제 선반이 무너져 숨진 작업자 2명을 부검한…",
+      "detail": "경기 평택시의 한 위험물 보관창고에서 철제 선반이 무너져 숨진 작업자 2명을 부검한 국립과학수사연구원이 정확한 사인에 관한 판단을 보류했다. 이 사고로 30대와 40대 남성 작업자 2명이 숨지고 40대 남성 작업자 1명이 다쳤다. 경기 평택시 위험물…",
+      "link": "https://www.khan.co.kr/article/202612191408001",
+      "source": "경향신문",
+      "category": "교육",
+      "publishedAt": "2026-12-18T18:01:00.000Z",
+      "collectedAt": "2026-12-19T12:07:39.616Z",
+      "thumb": "/thumbs/2e89502ca6d5.jpg"
+    },
     {
       "id": "bsky-3n4xrkuaz6s25",
       "kind": "news",
@@ -1754,7 +1806,7 @@
       "category": "연구",
       "publishedAt": "2026-12-15T03:59:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/e4fbbda94d15.webp"
+      "thumb": "/thumbs/e4fbbda94d15.jpg"
     },
     {
       "id": "ea8162c9cc1d",
@@ -1905,7 +1957,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T14:48:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/60f1790ddf82.jpg"
+      "thumb": "/thumbs/60f1790ddf82.png"
     },
     {
       "id": "0ca1da226a14",
@@ -2154,7 +2206,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T04:25:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.906Z",
-      "thumb": "/thumbs/af728a245dc4.png"
+      "thumb": "/thumbs/af728a245dc4.jpg"
     },
     {
       "id": "2bbe5b6ede77",
@@ -2278,7 +2330,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.113Z",
-      "thumb": "/thumbs/7aec324b4348.png"
+      "thumb": "/thumbs/7aec324b4348.jpg"
     },
     {
       "id": "0e9091ed88fa",
@@ -2445,60 +2497,6 @@
       "publishedAt": "2026-12-09T08:00:00.000Z",
       "collectedAt": "2026-12-14T00:08:00.930Z",
       "thumb": "/thumbs/be47726fccce.png"
-    },
-    {
-      "id": "487218d720fa",
-      "kind": "news",
-      "lang": "en",
-      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-      "summary": "Scientists have developed an innovative technology that…",
-      "detail": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-08T03:20:21.000Z",
-      "collectedAt": "2026-12-13T12:09:11.632Z",
-      "titleKo": "과학자들이 거의 파괴할 수 없는 “영원한 화학 물질”을 파괴하는 방법을 발견했습니다.",
-      "summaryKo": "과학자들은 혁신적인 기술을 개발했습니다…",
-      "translator": "google",
-      "detailKo": "과학자들은 수소와 팔라듐 나노입자를 사용하여 악명 높은 끈질긴 물질을 분해하는 혁신적인 기술을 개발했습니다.",
-      "thumb": "/thumbs/487218d720fa.webp"
-    },
-    {
-      "id": "bsky-3n3mqpaufcs2u",
-      "kind": "video",
-      "lang": "en",
-      "title": "It’s December, which means it’s Chem Advent time!",
-      "summary": "🎄 This year I’ve made it into a fully functional…",
-      "link": "https://bsky.app/profile/compoundchem.com/post/3n3mqpaufcs2u",
-      "source": "Bluesky Compound Interest",
-      "image": "https://video.bsky.app/watch/did%3Aplc%3Aelgkp22tjscka4ij6kqibtvt/bafkreihbrubtcjvqfurplhkyvlizlg5eeitb6pvra7p6j6nsjblrpl6k3y/thumbnail.jpg",
-      "likes": "36",
-      "category": "인기",
-      "publishedAt": "2026-12-01T17:14:57.567Z",
-      "collectedAt": "2026-12-13T12:09:11.632Z",
-      "titleKo": "12월, 즉 화학강림절이 다가왔습니다!",
-      "summaryKo": "🎄 올해는 완전한 기능을 갖춘…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n3mqpaufcs2u.jpg"
-    },
-    {
-      "id": "31b52af96eef",
-      "kind": "news",
-      "lang": "en",
-      "title": "Fighting flu: From virus to vaccine – in C&EN",
-      "summary": "Flu season is imminent in the northern hemisphere",
-      "detail": "Flu season is imminent in the northern hemisphere. Vaccines can help ward off illness, but you might have wondered why we need…",
-      "link": "https://www.compoundchem.com/2026/11/25/flu-vaccines/?utm_source=rss&utm_medium=rss&utm_campaign=flu-vaccines",
-      "source": "Compound Interest",
-      "category": "해외",
-      "publishedAt": "2026-11-25T21:44:28.000Z",
-      "collectedAt": "2026-12-13T12:09:11.632Z",
-      "titleKo": "독감 퇴치: 바이러스에서 백신까지 – C&EN",
-      "summaryKo": "북반구에 독감 시즌이 임박했습니다",
-      "translator": "google",
-      "detailKo": "북반구에 독감 시즌이 임박했습니다. 백신은 질병을 예방하는 데 도움이 될 수 있지만 왜 백신이 필요한지 궁금하실 것입니다…",
-      "thumb": "/thumbs/31b52af96eef.png"
     }
   ]
 }

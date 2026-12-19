@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-19T00:09:51.991Z",
+  "updatedAt": "2026-12-19T12:07:39.575Z",
   "items": [
+    {
+      "id": "ff066c880620",
+      "kind": "news",
+      "lang": "ko",
+      "title": "블랙홀 안에 들어가면? #위대한수업 #블랙홀 #우주 #사건의지평선 #라인하르트겐첼 #노벨물리학상",
+      "summary": "죄송합니다.",
+      "detail": "죄송합니다... '조희대 탄핵' 추진 사과한 민주당 의원 등장 북한이 100여 채 마을 통째 밀었다... 속초 앞바다 쐈던 그 미사일 기지에 섬뜩 김밥 나머지 2줄만 보내주세요... 배달기사 울린 영수증 한 줄 ...",
+      "link": "https://www.msn.com/ko-kr/news/other/%EB%B8%94%EB%9E%99%ED%99%80-%EC%95%88%EC%97%90-%EB%93%A4%EC%96%B4%EA%B0%80%EB%A9%B4-%EC%9C%84%EB%8C%80%ED%95%9C%EC%88%98%EC%97%85-%EB%B8%94%EB%9E%99%ED%99%80-%EC%9A%B0%EC%A3%BC-%EC%82%AC%EA%B1%B4%EC%9D%98%EC%A7%80%ED%8F%89%EC%84%A0-%EB%9D%BC%EC%9D%B8%ED%95%98%EB%A5%B4%ED%8A%B8%EA%B2%90%EC%B2%BC-%EB%85%B8%EB%B2%A8%EB%AC%BC%EB%A6%AC%ED%95%99%EC%83%81/vi-AA2jU86e",
+      "source": "EBS",
+      "image": "http://www.bing.com/th?id=ONUT.qij8Ycr_kRpcPROFqUzJMQ&pid=News",
+      "category": "우주·천문",
+      "publishedAt": "2026-12-18T19:00:19.000Z",
+      "collectedAt": "2026-12-19T12:07:39.575Z",
+      "thumb": "/thumbs/ff066c880620.png"
+    },
+    {
+      "id": "edb86ae25afc",
+      "kind": "news",
+      "lang": "en",
+      "title": "Locality of Quantum Theory Does Not Require Complex Numbers",
+      "summary": "Author(s): Timothée Hoffreumon and Mischa P",
+      "detail": "Author(s): Timothée Hoffreumon and Mischa P. WoodsComplex numbers are central to the standard formulation of quantum theory, but whether…",
+      "link": "http://link.aps.org/doi/10.1103/s5z8-5v7x",
+      "source": "Physical Review Letters",
+      "category": "연구",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "collectedAt": "2026-12-19T12:07:39.575Z",
+      "titleKo": "양자 이론의 지역성은 복소수를 요구하지 않습니다",
+      "summaryKo": "저자: Timothée Hoffreumon 및 Mischa P",
+      "translator": "google",
+      "detailKo": "저자: Timothée Hoffreumon 및 Mischa P. Woods복소수는 양자 이론의 표준 공식화의 핵심이지만…",
+      "thumb": "/thumbs/edb86ae25afc.png"
+    },
+    {
+      "id": "f859d4a1d37a",
+      "kind": "news",
+      "lang": "en",
+      "title": "Quantum Metrology of Mixed States via Purification",
+      "summary": "Author(s): Sisi ZhouMultiparameter quantum metrology is…",
+      "detail": "Author(s): Sisi ZhouMultiparameter quantum metrology is ubiquitous in physics, yet it remains fundamentally challenging. As reflected by…",
+      "link": "http://link.aps.org/doi/10.1103/cwjg-wvd6",
+      "source": "Physical Review Letters",
+      "category": "연구",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "collectedAt": "2026-12-19T12:07:39.575Z",
+      "titleKo": "정제를 통한 혼합 상태의 양자 계측학",
+      "summaryKo": "저자: Sisi Zhou다중 매개변수 양자 계측은…",
+      "translator": "google",
+      "detailKo": "저자: Sisi Zhou다중 매개변수 양자 계측은 물리학 어디에나 존재하지만 근본적으로 여전히 어려운 문제입니다. 다음에 의해 반영된 바와 같이…",
+      "thumb": "/thumbs/f859d4a1d37a.png"
+    },
     {
       "id": "f7debb1d52e7",
       "kind": "video",
@@ -32,9 +83,9 @@
       "category": "인기",
       "publishedAt": "2026-11-23T15:00:07.000Z",
       "collectedAt": "2026-12-19T00:09:51.991Z",
-      "titleKo": "놀라운 새로운 기상 관측용 풍선 - Smarter Every Day 318",
+      "titleKo": "새로운 날씨 풍선이 정말 놀랍습니다 - 매일 더 똑똑해집니다 318",
       "summaryKo": "",
-      "translator": "mymemory",
+      "translator": "google",
       "thumb": "/thumbs/34f7c3f8c816.jpg"
     },
     {
@@ -878,7 +929,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T08:10:00.000Z",
       "collectedAt": "2026-12-17T12:08:08.295Z",
-      "thumb": "/thumbs/35b640dbcd29.png"
+      "thumb": "/thumbs/35b640dbcd29.jpg"
     },
     {
       "id": "1522e48ebfb0",
@@ -2124,7 +2175,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-14T13:20:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.905Z",
-      "thumb": "/thumbs/e86c280a88d1.png"
+      "thumb": "/thumbs/e86c280a88d1.jpg"
     },
     {
       "id": "7ac87a2155e8",
@@ -2294,7 +2345,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/7aec324b4348.png"
+      "thumb": "/thumbs/7aec324b4348.jpg"
     },
     {
       "id": "3d867d7f454b",
@@ -2414,53 +2465,6 @@
       "publishedAt": "2026-12-13T17:00:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
       "thumb": "/thumbs/08ac2a7ea884.jpg"
-    },
-    {
-      "id": "bcc34cd0d309",
-      "kind": "news",
-      "lang": "ko",
-      "title": "노벨 물리학상 수상자 “AI 공격에 대형 은행 무너질 수도”",
-      "summary": "인공지능(AI)의 대부로 불리는 2024년 노벨물리학상 수상자 제프리 힌턴(Geoffrey…",
-      "detail": "인공지능(AI)의 대부로 불리는 2024년 노벨물리학상 수상자 제프리 힌턴(Geoffrey Hinton)이 AI의 사이버 공격에 대형 은행들이 무너질 가능성이 크다고 경고했다. 사우스차이나모닝포스트(SCMP)에 따르면 힌턴은 최근…",
-      "link": "https://www.coinreaders.com/278489",
-      "source": "코인리더스",
-      "category": "연구",
-      "publishedAt": "2026-12-13T16:00:00.000Z",
-      "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/bcc34cd0d309.png"
-    },
-    {
-      "id": "5f8a7167fdcb",
-      "kind": "news",
-      "lang": "ko",
-      "title": "‘최연소’ 한국 13살 과학올림피아드 세계 1위…“AI에 답 안 물어, 그 대신”",
-      "summary": "전 세계 39개국 과학 영재 200여명이 참가한 국제중등과학올림피아드에서 종합 1위를 차지한 학성중…",
-      "detail": "전 세계 39개국 과학 영재 200여명이 참가한 국제중등과학올림피아드에서 종합 1위를 차지한 학성중 1학년 김주하(13)군은 공부할 때 인공지능(AI)을 어떻게 활용할까. 김군은 직접적으로 문제의 답을 묻기보다 “주로 내 생각의 방향이 어떤지, 혹시…",
-      "link": "https://www.hani.co.kr/arti/society/schooling/1291775.html",
-      "source": "한겨레",
-      "image": "http://www.bing.com/th?id=ONUT._iLUkcULVUtkQv1Njad3fA&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-13T14:18:00.000Z",
-      "collectedAt": "2026-12-14T00:08:00.930Z",
-      "thumb": "/thumbs/5f8a7167fdcb.jpg"
-    },
-    {
-      "id": "cd9dd8d251d1",
-      "kind": "news",
-      "lang": "en",
-      "title": "Time itself may have a tiny flaw that no clock can escape",
-      "summary": "Physicists have uncovered a surprising possibility:…",
-      "detail": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-13T13:13:20.000Z",
-      "collectedAt": "2026-12-14T00:08:00.930Z",
-      "titleKo": "시간 자체에는 어떤 시계도 빠져나올 수 없는 작은 결함이 있을 수 있습니다.",
-      "summaryKo": "물리학자들은 놀라운 가능성을 발견했습니다",
-      "translator": "google",
-      "detailKo": "물리학자들은 놀라운 가능성을 발견했습니다. 시간 자체는 본질적으로 불확실할 수 있습니다. 두 가지 색다른 양자 이론이 시사하는 바는…",
-      "thumb": "/thumbs/cd9dd8d251d1.webp"
     }
   ]
 }
