@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:13:26.836Z",
+  "updatedAt": "2026-12-19T12:12:29.111Z",
   "items": [
     {
       "id": "fb-2274089758cf",
@@ -14,9 +14,26 @@
       "thumb": "/social/fb/fb-2274089758cf.jpg",
       "refs": [],
       "collectedAt": "2026-12-19T00:13:26.836Z",
-      "titleKo": "약물이 우리 장에 서식하는 박테리아와 만나면 어떻게 될까요?",
+      "titleKo": "약물이 장에 살고 있는 박테리아와 만나면 어떻게 되나요?",
       "summaryKo": "",
-      "translator": "mymemory"
+      "translator": "google"
+    },
+    {
+      "id": "fb-bb26bee8615a",
+      "kind": "video",
+      "lang": "en",
+      "title": "It’s been a busy year!",
+      "summary": "We wanted to take this moment to reflect on all the…",
+      "link": "https://www.facebook.com/reel/1179850807904763/",
+      "source": "Facebook HHMI BioInteractive",
+      "category": "인기",
+      "publishedAt": "2026-12-18T17:11:48.168Z",
+      "thumb": "/social/fb/fb-bb26bee8615a.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-19T12:12:29.111Z",
+      "titleKo": "바쁜 한 해였습니다!",
+      "summaryKo": "우리는 이 순간을 통해 모든 것에 대해 생각해 보고 싶었습니다.",
+      "translator": "google"
     },
     {
       "id": "fb-81073e5ba962",
@@ -31,9 +48,9 @@
       "thumb": "/social/fb/fb-81073e5ba962.jpg",
       "refs": [],
       "collectedAt": "2026-12-19T00:13:26.836Z",
-      "titleKo": "저희는 Svaha가 만드는 모든 멋진 제품을 좋아합니다!",
-      "summaryKo": "(특히 저희 봉제 인형 )",
-      "translator": "mymemory"
+      "titleKo": "우리는 Svaha가 만드는 모든 놀라운 것들을 좋아합니다!",
+      "summaryKo": "(특히 우리 인형들)",
+      "translator": "google"
     },
     {
       "id": "fb-7ee54c385260",
@@ -48,9 +65,9 @@
       "thumb": "/social/fb/fb-7ee54c385260.jpg",
       "refs": [],
       "collectedAt": "2026-12-18T00:14:30.110Z",
-      "titleKo": "콘크리트 생산에서 탄소 배출량 감축",
+      "titleKo": "콘크리트 생산에서 탄소 절감",
       "summaryKo": "",
-      "translator": "mymemory"
+      "translator": "google"
     },
     {
       "id": "fb-e18d807120e8",
@@ -560,23 +577,6 @@
       "collectedAt": "2026-11-22T01:15:27.132Z",
       "titleKo": "ASHG 저자의 통찰력: 출판을 통해 인간 유전학을 발전시킵니다.",
       "summaryKo": "AJHG 저자이자 연구원인 Sarah Vergult 박사를 만나보세요",
-      "translator": "google"
-    },
-    {
-      "id": "fb-1158447935dc",
-      "kind": "news",
-      "lang": "en",
-      "title": "That's a wrap on",
-      "summary": "",
-      "link": "https://www.facebook.com/societyforneuroscience/posts/pfbid02DraNE9mzTJwKJW6xcUmJQ3Kwp1NWDxMtT5RBBaW3Yfwj5EmqRRZniTmP83CZ9AThl",
-      "source": "Facebook Society for Neuroscience",
-      "category": "인기",
-      "publishedAt": "2026-11-19T01:01:41.301Z",
-      "thumb": "/social/fb/fb-1158447935dc.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-19T01:08:22.195Z",
-      "titleKo": "그게 끝이야",
-      "summaryKo": "",
       "translator": "google"
     }
   ]

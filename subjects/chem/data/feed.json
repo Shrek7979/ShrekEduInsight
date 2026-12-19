@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-19T12:07:39.616Z",
+  "updatedAt": "2026-12-19T12:09:06.429Z",
   "items": [
+    {
+      "id": "487218d720fa",
+      "kind": "news",
+      "lang": "en",
+      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
+      "summary": "Scientists have developed an innovative technology that…",
+      "detail": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-08T03:20:21.000Z",
+      "collectedAt": "2026-12-19T12:09:06.429Z",
+      "titleKo": "과학자들이 거의 파괴할 수 없는 “영원한 화학 물질”을 파괴하는 방법을 발견했습니다.",
+      "summaryKo": "과학자들은 혁신적인 기술을 개발했습니다…",
+      "translator": "google",
+      "detailKo": "과학자들은 수소와 팔라듐 나노입자를 사용하여 악명 높은 끈질긴 물질을 분해하는 혁신적인 기술을 개발했습니다.",
+      "thumb": "/thumbs/487218d720fa.webp"
+    },
     {
       "id": "ab85c372b368",
       "kind": "news",
@@ -1806,7 +1824,7 @@
       "category": "연구",
       "publishedAt": "2026-12-15T03:59:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/e4fbbda94d15.jpg"
+      "thumb": "/thumbs/e4fbbda94d15.webp"
     },
     {
       "id": "ea8162c9cc1d",
@@ -1957,7 +1975,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T14:48:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/60f1790ddf82.png"
+      "thumb": "/thumbs/60f1790ddf82.jpg"
     },
     {
       "id": "0ca1da226a14",
@@ -2206,7 +2224,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T04:25:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.906Z",
-      "thumb": "/thumbs/af728a245dc4.jpg"
+      "thumb": "/thumbs/af728a245dc4.png"
     },
     {
       "id": "2bbe5b6ede77",
@@ -2330,7 +2348,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.113Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "0e9091ed88fa",
@@ -2483,20 +2501,6 @@
       "publishedAt": "2026-12-13T09:50:00.000Z",
       "collectedAt": "2026-12-14T00:08:00.930Z",
       "thumb": "/thumbs/f0f21d7c1f1a.jpg"
-    },
-    {
-      "id": "be47726fccce",
-      "kind": "news",
-      "lang": "ko",
-      "title": "UNIST '24시간 자율실험실' 개소···신약·신소재 후보 찾는다",
-      "summary": "인공지능(AI)과 로봇으로 24시간 연속 실험이 가능한 '24시간 자율실험실'이 문을…",
-      "detail": "인공지능(AI)과 로봇으로 24시간 연속 실험이 가능한 '24시간 자율실험실'이 문을 열었다.울산과학기술원(UNIST·총장 박종래)은 9일 '오토노머스 랩(AUTONOMOUS LAB·자율실험실)' 개소식을 열었다고 이날 밝혔다.바이오·화학…",
-      "link": "http://www.hellodd.com/news/articleView.html?idxno=114171",
-      "source": "헬로디디",
-      "category": "소재·에너지",
-      "publishedAt": "2026-12-09T08:00:00.000Z",
-      "collectedAt": "2026-12-14T00:08:00.930Z",
-      "thumb": "/thumbs/be47726fccce.png"
     }
   ]
 }

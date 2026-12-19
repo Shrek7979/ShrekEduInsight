@@ -1,12 +1,30 @@
 {
-  "updatedAt": "2026-12-19T12:07:39.575Z",
+  "updatedAt": "2026-12-19T12:09:06.431Z",
   "items": [
+    {
+      "id": "cd9dd8d251d1",
+      "kind": "news",
+      "lang": "en",
+      "title": "Time itself may have a tiny flaw that no clock can escape",
+      "summary": "Physicists have uncovered a surprising possibility:…",
+      "detail": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-13T13:13:20.000Z",
+      "collectedAt": "2026-12-19T12:09:06.431Z",
+      "titleKo": "시간 자체에는 어떤 시계도 빠져나올 수 없는 작은 결함이 있을 수 있습니다.",
+      "summaryKo": "물리학자들은 놀라운 가능성을 발견했습니다",
+      "translator": "google",
+      "detailKo": "물리학자들은 놀라운 가능성을 발견했습니다. 시간 자체는 본질적으로 불확실할 수 있습니다. 두 가지 색다른 양자 이론이 시사하는 바는…",
+      "thumb": "/thumbs/cd9dd8d251d1.webp"
+    },
     {
       "id": "ff066c880620",
       "kind": "news",
       "lang": "ko",
       "title": "블랙홀 안에 들어가면? #위대한수업 #블랙홀 #우주 #사건의지평선 #라인하르트겐첼 #노벨물리학상",
-      "summary": "죄송합니다.",
+      "summary": "죄송합니다",
       "detail": "죄송합니다... '조희대 탄핵' 추진 사과한 민주당 의원 등장 북한이 100여 채 마을 통째 밀었다... 속초 앞바다 쐈던 그 미사일 기지에 섬뜩 김밥 나머지 2줄만 보내주세요... 배달기사 울린 영수증 한 줄 ...",
       "link": "https://www.msn.com/ko-kr/news/other/%EB%B8%94%EB%9E%99%ED%99%80-%EC%95%88%EC%97%90-%EB%93%A4%EC%96%B4%EA%B0%80%EB%A9%B4-%EC%9C%84%EB%8C%80%ED%95%9C%EC%88%98%EC%97%85-%EB%B8%94%EB%9E%99%ED%99%80-%EC%9A%B0%EC%A3%BC-%EC%82%AC%EA%B1%B4%EC%9D%98%EC%A7%80%ED%8F%89%EC%84%A0-%EB%9D%BC%EC%9D%B8%ED%95%98%EB%A5%B4%ED%8A%B8%EA%B2%90%EC%B2%BC-%EB%85%B8%EB%B2%A8%EB%AC%BC%EB%A6%AC%ED%95%99%EC%83%81/vi-AA2jU86e",
       "source": "EBS",
@@ -929,7 +947,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T08:10:00.000Z",
       "collectedAt": "2026-12-17T12:08:08.295Z",
-      "thumb": "/thumbs/35b640dbcd29.jpg"
+      "thumb": "/thumbs/35b640dbcd29.png"
     },
     {
       "id": "1522e48ebfb0",
@@ -2175,7 +2193,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-14T13:20:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.905Z",
-      "thumb": "/thumbs/e86c280a88d1.jpg"
+      "thumb": "/thumbs/e86c280a88d1.png"
     },
     {
       "id": "7ac87a2155e8",
@@ -2345,7 +2363,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/7aec324b4348.jpg"
+      "thumb": "/thumbs/7aec324b4348.png"
     },
     {
       "id": "3d867d7f454b",
@@ -2450,21 +2468,6 @@
       "publishedAt": "2026-12-13T17:00:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
       "thumb": "/thumbs/94e8909fce99.jpg"
-    },
-    {
-      "id": "08ac2a7ea884",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[부산 수요기반 양자기술 실증·컨설팅 사업] 지역 주력산업 문제 해결하는 '양자 전환' 거점 도시 부산으로",
-      "summary": "부산시가 제조업 등 지역 주력산업 현장에서 겪는 문제를 첨단 양자 기술로 해결하는 양자 산업 전환…",
-      "detail": "부산시가 제조업 등 지역 주력산업 현장에서 겪는 문제를 첨단 양자 기술로 해결하는 양자 산업 전환 거점 도시로 발돋움한다. 지역의 연구개발(R&D) 및 산업 역량을 바탕으로 양자 기술의 산업 적용 모델을 실제로 구축하고 기존 산업의 본격적인 양자…",
-      "link": "https://www.etnews.com/20261214000099",
-      "source": "전자신문",
-      "image": "http://www.bing.com/th?id=ONUT.8YuZe6wJOgDpdUEcPcx6wA&pid=News",
-      "category": "양자·첨단",
-      "publishedAt": "2026-12-13T17:00:00.000Z",
-      "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/08ac2a7ea884.jpg"
     }
   ]
 }

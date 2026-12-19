@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-18T12:15:09.674Z",
+  "updatedAt": "2026-12-19T12:13:19.244Z",
   "items": [
+    {
+      "id": "fb-eabc24aac907",
+      "kind": "news",
+      "lang": "en",
+      "title": "In the future, math, biology, and other sciences will look “completely different,” said Mohammed AlQuraishi in a recent interview with…",
+      "summary": "Quanta",
+      "link": "https://www.facebook.com/QuantaNews/posts/pfbid02MCjNmvqUaZEvRmJyG53n8tTzCtc8qKjPSSvTfx6CoKUuADyUNJMwDojb8QAzppESl",
+      "source": "Facebook Quanta Magazine",
+      "category": "인기",
+      "publishedAt": "2026-12-18T22:13:08.619Z",
+      "thumb": "/social/fb/fb-eabc24aac907.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-19T12:13:19.244Z",
+      "titleKo": "모하메드 알쿠라이시(Mohammed AlQuraishi)는 최근 인터뷰에서 미래에 수학, 생물학 및 기타 과학이 \"완전히 다르게\" 보일 것이라고 말했습니다.",
+      "summaryKo": "퀀타",
+      "translator": "google"
+    },
     {
       "id": "fb-39ddd0919bcd",
       "kind": "news",
@@ -104,6 +121,23 @@
       "translator": "google"
     },
     {
+      "id": "fb-38c5d40c8c99",
+      "kind": "news",
+      "lang": "en",
+      "title": "NEW VIDEO",
+      "summary": "",
+      "link": "https://www.facebook.com/numberphile/posts/pfbid02Q69gccqymUmPGoMhLyuzkG5nNMih4TQaAXZZ2ATtkFFUjJKqvgbcwxSeFuR9gErjl",
+      "source": "Facebook Numberphile",
+      "category": "인기",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "thumb": "/social/fb/fb-38c5d40c8c99.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-19T12:13:19.244Z",
+      "titleKo": "새 비디오",
+      "summaryKo": "",
+      "translator": "google"
+    },
+    {
       "id": "fb-3b732a75125d",
       "kind": "video",
       "lang": "en",
@@ -118,40 +152,6 @@
       "collectedAt": "2026-12-02T11:16:44.268Z",
       "titleKo": "Wolfram과 함께 창의적인 코딩을 배워보세요.",
       "summaryKo": "Wolfram U의 창의적 계산 과정은 비디오와 짝을 이룹니다…",
-      "translator": "google"
-    },
-    {
-      "id": "fb-fd922622982c",
-      "kind": "news",
-      "lang": "en",
-      "title": "NEW VIDEO",
-      "summary": "",
-      "link": "https://www.facebook.com/numberphile/posts/pfbid033vpiy9AmFnNo7zqt1w9oymZJi64UVqrH4M163JAX7um8F9bZteGJSzZdLuU8FRMpl",
-      "source": "Facebook Numberphile",
-      "category": "인기",
-      "publishedAt": "2026-11-25T22:11:35.852Z",
-      "thumb": "/social/fb/fb-fd922622982c.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-26T13:13:04.651Z",
-      "titleKo": "새 비디오",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-216738d73f03",
-      "kind": "video",
-      "lang": "en",
-      "title": "It is the fate of mathematicians that they can work on a problem for years, even decades, with no great progress.",
-      "summary": "But then along comes an unexpected collaborator",
-      "link": "https://www.facebook.com/reel/1047884055004988/",
-      "source": "Facebook Oxford Mathematics",
-      "category": "인기",
-      "publishedAt": "2026-11-18T16:13:58.462Z",
-      "thumb": "/social/fb/fb-216738d73f03.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-19T01:15:03.979Z",
-      "titleKo": "수년, 심지어 수십 년 동안 큰 진전 없이 문제를 해결하는 것이 수학자들의 운명입니다.",
-      "summaryKo": "그런데 예상치 못한 협력자가 등장한다.",
       "translator": "google"
     }
   ]

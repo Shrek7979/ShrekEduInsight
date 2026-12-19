@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:12:33.515Z",
+  "updatedAt": "2026-12-19T12:11:34.580Z",
   "items": [
     {
       "id": "fb-8a6c6f81da5e",
@@ -14,9 +14,9 @@
       "thumb": "/social/fb/fb-8a6c6f81da5e.jpg",
       "refs": [],
       "collectedAt": "2026-12-19T00:12:33.515Z",
-      "titleKo": "독감 예방 접종을 받으셨나요?",
-      "summaryKo": "독감 환자가 급증하는 시기입니다...",
-      "translator": "mymemory"
+      "titleKo": "독감 백신을 맞으셨나요?",
+      "summaryKo": "매년 독감 환자가 급증하는 시기입니다.",
+      "translator": "google"
     },
     {
       "id": "fb-8aacf7bcdefc",
@@ -31,9 +31,9 @@
       "thumb": "/social/fb/fb-8aacf7bcdefc.jpg",
       "refs": [],
       "collectedAt": "2026-12-19T00:12:33.515Z",
-      "titleKo": "전문성 개발을 추적하고, 마땅히 받아야 할 인정을 받으세요.",
+      "titleKo": "귀하의 전문성 개발을 추적하고 귀하에게 합당한 인정을 받으십시오.",
       "summaryKo": "",
-      "translator": "mymemory"
+      "translator": "google"
     },
     {
       "id": "fb-f63635e1336d",
@@ -138,23 +138,6 @@
       "translator": "google"
     },
     {
-      "id": "fb-6ba16e66cbef",
-      "kind": "news",
-      "lang": "en",
-      "title": "The lab results are in!",
-      "summary": "",
-      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid0gjtuMZay6Qrpt25xQWdBLLhr3VYsguen8TbUK6uGBvc9tkVQT8HEV4CDixSDrwuEl",
-      "source": "Facebook American Chemical Society",
-      "category": "인기",
-      "publishedAt": "2026-12-12T12:12:30.472Z",
-      "thumb": "/social/fb/fb-6ba16e66cbef.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-18T12:13:17.585Z",
-      "titleKo": "검사실 결과가 나왔습니다!",
-      "summaryKo": "",
-      "translator": "mymemory"
-    },
-    {
       "id": "fb-9e07e6b1ae2d",
       "kind": "video",
       "lang": "en",
@@ -169,6 +152,23 @@
       "collectedAt": "2026-12-12T00:13:16.455Z",
       "titleKo": "“처음에는 준회원으로 시작했다가 회원으로 올라간 다음 공인 화학자를 취득했습니다.” RSC가 되는 이유를 들어보세요…",
       "summaryKo": "회원님의 선택은 옳았습니다",
+      "translator": "google"
+    },
+    {
+      "id": "fb-4335cdd77a5a",
+      "kind": "news",
+      "lang": "en",
+      "title": "The lab results are in!",
+      "summary": "",
+      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid02kbLcYEWnwf5W9sL5FzBBfMKUHVdyf6kkiwGoBHWySVAGjM4zNJter62bZyaKtjWHl",
+      "source": "Facebook American Chemical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "thumb": "/social/fb/fb-4335cdd77a5a.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-19T12:11:34.580Z",
+      "titleKo": "실험실 결과가 나왔습니다!",
+      "summaryKo": "",
       "translator": "google"
     },
     {
@@ -388,9 +388,9 @@
       "thumb": "/social/fb/fb-9c9057db750c.jpg",
       "refs": [],
       "collectedAt": "2026-11-26T13:11:33.647Z",
-      "titleKo": "이 질문에 대한 답을 정말로 아는 사람이 있을 거라고는 생각하지 않습니다.",
-      "summaryKo": "기존의 모든 설명은 타당합니다...",
-      "translator": "mymemory"
+      "titleKo": "나는 여기에 대한 답을 실제로 아는 사람이 있다고 확신하지 않습니다.",
+      "summaryKo": "기존의 모든 설명이 의미가 있습니다.",
+      "translator": "google"
     },
     {
       "id": "fb-8701295cd18b",
@@ -424,23 +424,6 @@
       "collectedAt": "2026-11-23T02:05:40.818Z",
       "titleKo": "ACS National Awards를 아시나요?",
       "summaryKo": "간단한 퀴즈를 통해 여러분의 지식을 시험해보세요…",
-      "translator": "google"
-    },
-    {
-      "id": "fb-6bb421a1f6c5",
-      "kind": "news",
-      "lang": "en",
-      "title": "What an incredible few days at ChemSci 2026: Leaders in the Field Symposium at IISER Bhopal.",
-      "summary": "",
-      "link": "https://www.facebook.com/RoyalSocietyofChemistry/posts/pfbid034bhUKrErzsXmZCKUSmYGjGidhSBh5wZXrkwmQ3mR4jE9B55guQian9imE5iw2iFDl",
-      "source": "Facebook Royal Society of Chemistry",
-      "category": "인기",
-      "publishedAt": "2026-11-19T11:20:18.280Z",
-      "thumb": "/social/fb/fb-6bb421a1f6c5.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-19T12:20:28.095Z",
-      "titleKo": "ChemSci 2026: ISER Bhopal의 현장 심포지엄 리더들에서 정말 놀라운 며칠을 보냈습니다.",
-      "summaryKo": "",
       "translator": "google"
     }
   ]
