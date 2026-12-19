@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:00:35.603Z",
+  "updatedAt": "2026-12-19T00:00:18.457Z",
   "items": [
     {
       "id": "ig-DgtEWoToKuD",
@@ -45,7 +45,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "1,125",
+      "likes": "1,196",
       "thumb": "/social/ig/Dg77O4wleAN.jpg",
       "collectedAt": "2026-12-15T12:00:36.654Z",
       "titleKo": "정확히 126년 전, 막스 플랑크는 에너지가 들어온다는 가정하에 독일 물리학회에 자신의 흑체 공식 유도를 발표했습니다.",
@@ -62,11 +62,28 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-16T15:00:00.000Z",
-      "likes": "861",
+      "likes": "1,134",
       "thumb": "/social/ig/DhDJMItjXZc.jpg",
       "collectedAt": "2026-12-18T00:00:35.603Z",
       "titleKo": "자전거를 타려면 2개의 뉴런이 필요합니다. 이번 주 신문에서 Matthew Cook은 컴퓨터가 전체 문제를 해결하지 않고 어떻게 자전거를 제어할 수 있는지 묻습니다.",
       "summaryKo": "비선형 운동 방정식, 또는 지출…",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DhGLng1FuPh",
+      "kind": "news",
+      "lang": "en",
+      "title": "“I’ve long puzzled over the way equations from different areas of physics can often take the same form, even though they describe unrelated…",
+      "summary": "phenomena or objects of vastly different scales,”…",
+      "link": "https://www.instagram.com/quantamag/p/DhGLng1FuPh/",
+      "source": "Instagram @quantamag",
+      "category": "문제·증명",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "likes": "1,030",
+      "thumb": "/social/ig/DhGLng1FuPh.jpg",
+      "collectedAt": "2026-12-19T00:00:18.457Z",
+      "titleKo": "“저는 서로 다른 물리학 분야의 방정식이 서로 관련이 없음에도 불구하고 종종 동일한 형식을 취할 수 있는 방식에 대해 오랫동안 고민해 왔습니다.",
+      "summaryKo": "매우 다른 규모의 현상이나 물체,”…",
       "translator": "google"
     },
     {
@@ -223,23 +240,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgtUppsq98I",
-      "kind": "news",
-      "lang": "en",
-      "title": "How do you fit infinity inside a frame?",
-      "summary": "Join Doris Schattschneider at MoMath on Thursday,…",
-      "link": "https://www.instagram.com/momath1/p/DgtUppsq98I/",
-      "source": "Instagram @momath1",
-      "category": "인기",
-      "publishedAt": "2026-12-07T15:00:00.000Z",
-      "likes": "35",
-      "thumb": "/social/ig/DgtUppsq98I.jpg",
-      "collectedAt": "2026-12-09T11:00:16.271Z",
-      "titleKo": "프레임 안에 무한대를 어떻게 맞추나요?",
-      "summaryKo": "목요일 MoMath에서 Doris Schattschneider와 함께하세요…",
-      "translator": "google"
-    },
-    {
       "id": "ig-Dgdr4nJOrTI",
       "kind": "video",
       "lang": "ko",
@@ -334,6 +334,23 @@
       "summaryKo": "전면 및 중앙: 수업 분석 주기는…",
       "translator": "google",
       "collectedAt": "2026-12-09T11:00:16.271Z"
+    },
+    {
+      "id": "ig-DhGVizZoK_-",
+      "kind": "news",
+      "lang": "en",
+      "title": "Mathematics is on the menu!",
+      "summary": "🥗 Introducing Square Meals by MoMath — a delicious new…",
+      "link": "https://www.instagram.com/momath1/p/DhGVizZoK_-/",
+      "source": "Instagram @momath1",
+      "category": "인기",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "likes": "8",
+      "thumb": "/social/ig/DhGVizZoK_-.jpg",
+      "collectedAt": "2026-12-19T00:00:18.457Z",
+      "titleKo": "메뉴에는 수학이 있어요!",
+      "summaryKo": "🥗 MoMath의 Square Meals를 소개합니다 — 맛있고 새로운…",
+      "translator": "google"
     }
   ],
   "pool": [
@@ -478,6 +495,22 @@
       "translator": "google"
     },
     {
+      "id": "ig-DhF6FTbD9I3",
+      "kind": "news",
+      "lang": "en",
+      "title": "J.J. Thomson was born exactly 170 years ago today.",
+      "summary": "He won the 1906 Nobel Prize for showing that the…",
+      "link": "https://www.instagram.com/fermatslibrary/p/DhF6FTbD9I3/",
+      "source": "Instagram @fermatslibrary",
+      "category": "인기",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "likes": "682",
+      "thumb": "/social/ig/DhF6FTbD9I3.jpg",
+      "titleKo": "J.J. 톰슨은 정확히 170년 전 오늘 태어났습니다.",
+      "summaryKo": "그는 다음과 같은 사실을 입증한 공로로 1906년 노벨상을 수상했습니다.",
+      "translator": "google"
+    },
+    {
       "id": "ig-DhDJMItjXZc",
       "kind": "news",
       "lang": "en",
@@ -487,7 +520,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-16T15:00:00.000Z",
-      "likes": "861",
+      "likes": "1,134",
       "thumb": "/social/ig/DhDJMItjXZc.jpg",
       "collectedAt": "2026-12-18T00:00:35.603Z",
       "titleKo": "자전거를 타려면 2개의 뉴런이 필요합니다. 이번 주 신문에서 Matthew Cook은 컴퓨터가 전체 문제를 해결하지 않고 어떻게 자전거를 제어할 수 있는지 묻습니다.",
@@ -520,7 +553,7 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "1,125",
+      "likes": "1,196",
       "thumb": "/social/ig/Dg77O4wleAN.jpg",
       "collectedAt": "2026-12-15T12:00:36.654Z",
       "titleKo": "정확히 126년 전, 막스 플랑크는 에너지가 들어온다는 가정하에 독일 물리학회에 자신의 흑체 공식 유도를 발표했습니다.",
@@ -557,22 +590,6 @@
       "thumb": "/social/ig/Dg0cjvzDKUW.jpg",
       "titleKo": "x² + 2y² + 7z² + 11w²로 쓸 수 없는 유일한 숫자는 다음과 같습니다.",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "ig-DgrwQF8HIbI",
-      "kind": "news",
-      "lang": "en",
-      "title": "The sunlight on your face right now is about 8 minutes old.",
-      "summary": "But the energy in it was made in the Sun's core up to…",
-      "link": "https://www.instagram.com/fermatslibrary/p/DgrwQF8HIbI/",
-      "source": "Instagram @fermatslibrary",
-      "category": "인기",
-      "publishedAt": "2026-12-07T15:00:00.000Z",
-      "likes": "165",
-      "thumb": "/social/ig/DgrwQF8HIbI.jpg",
-      "titleKo": "지금 당신의 얼굴에 비치는 햇빛은 약 8분 전입니다.",
-      "summaryKo": "하지만 그 안에 있는 에너지는 태양의 중심부에서 만들어졌습니다.",
       "translator": "google"
     },
     {
@@ -724,6 +741,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-DhGVizZoK_-",
+      "kind": "news",
+      "lang": "en",
+      "title": "Mathematics is on the menu!",
+      "summary": "🥗 Introducing Square Meals by MoMath — a delicious new…",
+      "link": "https://www.instagram.com/momath1/p/DhGVizZoK_-/",
+      "source": "Instagram @momath1",
+      "category": "인기",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "likes": "8",
+      "thumb": "/social/ig/DhGVizZoK_-.jpg",
+      "collectedAt": "2026-12-19T00:00:18.457Z",
+      "titleKo": "메뉴에는 수학이 있어요!",
+      "summaryKo": "🥗 MoMath의 Square Meals를 소개합니다 — 맛있고 새로운…",
+      "translator": "google"
+    },
+    {
       "id": "ig-DhDr6WLqpxd",
       "kind": "video",
       "lang": "en",
@@ -773,20 +807,19 @@
       "translator": "google"
     },
     {
-      "id": "ig-DgtUppsq98I",
+      "id": "ig-DhGPny1m0ta",
       "kind": "news",
       "lang": "en",
-      "title": "How do you fit infinity inside a frame?",
-      "summary": "Join Doris Schattschneider at MoMath on Thursday,…",
-      "link": "https://www.instagram.com/momath1/p/DgtUppsq98I/",
-      "source": "Instagram @momath1",
+      "title": "Deadline reminder: AMS Mass Media Fellowship applications are due January 4, 2027!",
+      "summary": "If you love math and love explaining it, this is your…",
+      "link": "https://www.instagram.com/amermathsoc/p/DhGPny1m0ta/",
+      "source": "Instagram @amermathsoc",
       "category": "인기",
-      "publishedAt": "2026-12-07T15:00:00.000Z",
-      "likes": "35",
-      "thumb": "/social/ig/DgtUppsq98I.jpg",
-      "collectedAt": "2026-12-09T11:00:16.271Z",
-      "titleKo": "프레임 안에 무한대를 어떻게 맞추나요?",
-      "summaryKo": "목요일 MoMath에서 Doris Schattschneider와 함께하세요…",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "likes": "3",
+      "thumb": "/social/ig/DhGPny1m0ta.jpg",
+      "titleKo": "마감일 알림: AMS Mass Media Fellowship 지원 마감일은 2027년 1월 4일입니다!",
+      "summaryKo": "수학을 좋아하고 수학을 설명하는 것을 좋아한다면 이 책은…",
       "translator": "google"
     },
     {
@@ -853,22 +886,6 @@
       "collectedAt": "2026-12-17T00:00:14.927Z",
       "titleKo": "공동 수학 회의를 자신만의 것으로 만들기 위한 내부자의 조언을 원하십니까?",
       "summaryKo": "Nir Gadish, 수학과 조교수…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-Dg-KZQGl8_g",
-      "kind": "news",
-      "lang": "en",
-      "title": "Attention Math Camp directors!",
-      "summary": "Apply now for a Young Scholars Program grant!",
-      "link": "https://www.instagram.com/amermathsoc/p/Dg-KZQGl8_g/",
-      "source": "Instagram @amermathsoc",
-      "category": "인기",
-      "publishedAt": "2026-12-14T15:00:00.000Z",
-      "likes": "10",
-      "thumb": "/social/ig/Dg-KZQGl8_g.jpg",
-      "titleKo": "수학 캠프 디렉터라면 주목하세요!",
-      "summaryKo": "지금 청년 학자 프로그램 보조금을 신청하세요!",
       "translator": "google"
     },
     {
@@ -953,6 +970,23 @@
       "collectedAt": "2026-11-19T00:00:15.315Z",
       "titleKo": "자동차는 어떻게 거꾸로 날아갈 수 있나요?",
       "summaryKo": "이 게시물은 두 개의 Tesla Roadster 스턴트를 재구성합니다…",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DhGLng1FuPh",
+      "kind": "news",
+      "lang": "en",
+      "title": "“I’ve long puzzled over the way equations from different areas of physics can often take the same form, even though they describe unrelated…",
+      "summary": "phenomena or objects of vastly different scales,”…",
+      "link": "https://www.instagram.com/quantamag/p/DhGLng1FuPh/",
+      "source": "Instagram @quantamag",
+      "category": "문제·증명",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "likes": "1,030",
+      "thumb": "/social/ig/DhGLng1FuPh.jpg",
+      "collectedAt": "2026-12-19T00:00:18.457Z",
+      "titleKo": "“저는 서로 다른 물리학 분야의 방정식이 서로 관련이 없음에도 불구하고 종종 동일한 형식을 취할 수 있는 방식에 대해 오랫동안 고민해 왔습니다.",
+      "summaryKo": "매우 다른 규모의 현상이나 물체,”…",
       "translator": "google"
     },
     {
