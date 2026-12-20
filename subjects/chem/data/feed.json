@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-19T12:09:06.429Z",
+  "updatedAt": "2026-12-20T00:07:02.911Z",
   "items": [
+    {
+      "id": "bsky-3n52iqm3ft22j",
+      "kind": "news",
+      "lang": "en",
+      "title": "The 2027 ACS president will focus on an interdisciplinary approach to solving global grand challenges, supporting industry members, and…",
+      "summary": "celebrating the links between chemistry and the arts",
+      "link": "https://bsky.app/profile/cenmag.bsky.social/post/3n52iqm3ft22j",
+      "source": "Bluesky C&EN",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u4u4yeik2uube2g6ov7wr35p/bafkreicudp2b6lwxef7i5iiegc2zft6dpbhoxzoihnk3urilvy5ano5y6e",
+      "likes": "4",
+      "category": "인기",
+      "publishedAt": "2026-12-19T21:55:00.916Z",
+      "collectedAt": "2026-12-20T00:07:02.911Z",
+      "titleKo": "2027년 ACS 회장은 글로벌 과제를 해결하고 업계 구성원을 지원하며…",
+      "summaryKo": "화학과 예술의 연결을 기념하는 행사",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n52iqm3ft22j.webp"
+    },
+    {
+      "id": "bsky-3n4zlgniq722n",
+      "kind": "news",
+      "lang": "en",
+      "title": "Missed any of days 9-12 of Chem Advent?",
+      "summary": "⚪ How glass baubles are silvered 🎁 Wrapping paper and…",
+      "link": "https://bsky.app/profile/compoundchem.com/post/3n4zlgniq722n",
+      "source": "Bluesky Compound Interest",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:elgkp22tjscka4ij6kqibtvt/bafkreie3sxjlq6wr6f53x37ef5et45hbuipzxuj4suskxbini6ts5kfmpe",
+      "likes": "33",
+      "category": "인기",
+      "publishedAt": "2026-12-19T13:10:28.070Z",
+      "collectedAt": "2026-12-20T00:07:02.911Z",
+      "titleKo": "Chem Advent의 9~12일을 놓치셨나요?",
+      "summaryKo": "⚪ 유리 싸구려를 은도금하는 방법 🎁 포장지와…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n4zlgniq722n.webp"
+    },
+    {
+      "id": "31b52af96eef",
+      "kind": "news",
+      "lang": "en",
+      "title": "Fighting flu: From virus to vaccine – in C&EN",
+      "summary": "Flu season is imminent in the northern hemisphere",
+      "detail": "Flu season is imminent in the northern hemisphere. Vaccines can help ward off illness, but you might have wondered why we need…",
+      "link": "https://www.compoundchem.com/2026/11/25/flu-vaccines/?utm_source=rss&utm_medium=rss&utm_campaign=flu-vaccines",
+      "source": "Compound Interest",
+      "category": "해외",
+      "publishedAt": "2026-11-25T21:44:28.000Z",
+      "collectedAt": "2026-12-20T00:07:02.911Z",
+      "titleKo": "독감 퇴치: 바이러스에서 백신까지 – C&EN",
+      "summaryKo": "북반구에 독감 시즌이 임박했습니다",
+      "translator": "google",
+      "detailKo": "북반구에 독감 시즌이 임박했습니다. 백신은 질병을 예방하는 데 도움이 될 수 있지만 왜 백신이 필요한지 궁금하셨을 것입니다…",
+      "thumb": "/thumbs/31b52af96eef.png"
+    },
     {
       "id": "487218d720fa",
       "kind": "news",
@@ -1824,7 +1878,7 @@
       "category": "연구",
       "publishedAt": "2026-12-15T03:59:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/e4fbbda94d15.webp"
+      "thumb": "/thumbs/e4fbbda94d15.jpg"
     },
     {
       "id": "ea8162c9cc1d",
@@ -1975,7 +2029,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T14:48:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/60f1790ddf82.jpg"
+      "thumb": "/thumbs/60f1790ddf82.png"
     },
     {
       "id": "0ca1da226a14",
@@ -2224,7 +2278,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T04:25:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.906Z",
-      "thumb": "/thumbs/af728a245dc4.png"
+      "thumb": "/thumbs/af728a245dc4.jpg"
     },
     {
       "id": "2bbe5b6ede77",
@@ -2348,7 +2402,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.113Z",
-      "thumb": "/thumbs/7aec324b4348.png"
+      "thumb": "/thumbs/7aec324b4348.jpg"
     },
     {
       "id": "0e9091ed88fa",
@@ -2453,54 +2507,6 @@
       "publishedAt": "2026-12-13T18:36:44.000Z",
       "collectedAt": "2026-12-14T12:07:13.113Z",
       "thumb": "/thumbs/e24776083b1c.jpg"
-    },
-    {
-      "id": "bsky-3n4l76z5qb22a",
-      "kind": "news",
-      "lang": "en",
-      "title": "Many tumors show up on PET scans with the help of a tracer that targets cells doing heaps of sugar breakdown, or glycolysis.",
-      "summary": "But some cancers don’t depend on high levels of…",
-      "link": "https://bsky.app/profile/cenmag.bsky.social/post/3n4l76z5qb22a",
-      "source": "Bluesky C&EN",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u4u4yeik2uube2g6ov7wr35p/bafkreiauckwtuobow4mdeazmlvdimde66oywzyj3twfhex7tk6xnmilqre",
-      "likes": "19",
-      "category": "인기",
-      "publishedAt": "2026-12-13T19:54:10.893Z",
-      "collectedAt": "2026-12-14T00:08:00.930Z",
-      "titleKo": "많은 종양은 설탕 분해 또는 해당작용을 하는 세포를 표적으로 삼는 추적자의 도움으로 PET 스캔에 나타납니다.",
-      "summaryKo": "하지만 일부 암은 높은 수치에 의존하지 않습니다",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4l76z5qb22a.webp"
-    },
-    {
-      "id": "5f8a7167fdcb",
-      "kind": "news",
-      "lang": "ko",
-      "title": "‘최연소’ 한국 13살 과학올림피아드 세계 1위…“AI에 답 안 물어, 그 대신”",
-      "summary": "전 세계 39개국 과학 영재 200여명이 참가한 국제중등과학올림피아드에서 종합 1위를 차지한 학성중…",
-      "detail": "전 세계 39개국 과학 영재 200여명이 참가한 국제중등과학올림피아드에서 종합 1위를 차지한 학성중 1학년 김주하(13)군은 공부할 때 인공지능(AI)을 어떻게 활용할까. 김군은 직접적으로 문제의 답을 묻기보다 “주로 내 생각의 방향이 어떤지, 혹시…",
-      "link": "https://www.hani.co.kr/arti/society/schooling/1291775.html",
-      "source": "한겨레",
-      "image": "http://www.bing.com/th?id=ONUT._iLUkcULVUtkQv1Njad3fA&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-13T14:18:00.000Z",
-      "collectedAt": "2026-12-14T00:08:00.930Z",
-      "thumb": "/thumbs/5f8a7167fdcb.jpg"
-    },
-    {
-      "id": "f0f21d7c1f1a",
-      "kind": "news",
-      "lang": "ko",
-      "title": "조희대 탄핵소추 후폭풍…한동훈 의원, 대구과학고 시국선언 조사 비판",
-      "summary": "한동훈 무소속 의원이 조희대 대법원장 탄핵소추안 가결을 두고 연일 비판의 목소리를 내고 있다",
-      "detail": "한동훈 무소속 의원이 조희대 대법원장 탄핵소추안 가결을 두고 연일 비판의 목소리를 내고 있다. 탄핵 추진의 정당성뿐만 아니라 사법부 독립과 헌법재판의 공정성 문제를 제기하는 데 이어 대구·경북에서 벌어진 학생 시국선언과 교육 당국의 조사 논란에도…",
-      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094101",
-      "source": "경북일보",
-      "image": "http://www.bing.com/th?id=ONUT.17OiHyZytKw7DHl3l_Dpuw&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-13T09:50:00.000Z",
-      "collectedAt": "2026-12-14T00:08:00.930Z",
-      "thumb": "/thumbs/f0f21d7c1f1a.jpg"
     }
   ]
 }

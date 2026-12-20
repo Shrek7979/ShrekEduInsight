@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-19T12:09:06.431Z",
+  "updatedAt": "2026-12-20T00:07:02.869Z",
   "items": [
+    {
+      "id": "bsky-3n52iotuexk22",
+      "kind": "news",
+      "lang": "en",
+      "title": "Read the interview:",
+      "summary": "",
+      "link": "https://bsky.app/profile/quantamagazine.org/post/3n52iotuexk22",
+      "source": "Bluesky Quanta Magazine",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:vfktz6qe6vy7serr3wqutpzt/bafkreicz2kherynhukms6qbnd7in3k3oynkiva3pzeg5bv43tebr2jqjbi",
+      "likes": "7",
+      "category": "인기",
+      "publishedAt": "2026-12-19T21:54:01.890Z",
+      "collectedAt": "2026-12-20T00:07:02.869Z",
+      "titleKo": "인터뷰 읽기:",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n52iotuexk22.webp"
+    },
+    {
+      "id": "9ddfbbfc5a5d",
+      "kind": "news",
+      "lang": "ko",
+      "title": "[사이언스 스코프]2027년, 양자컴퓨터는 슈퍼컴퓨터와 무엇을 풀까",
+      "summary": "새해에는 초전도 회로와 광자, 원자와 광자처럼 서로 다른 물리적 시스템을 결합해 오류에 강한…",
+      "detail": "새해에는 초전도 회로와 광자, 원자와 광자처럼 서로 다른 물리적 시스템을 결합해 오류에 강한 양자비트 (큐비트·qubit)를 구현하는 연구도 주목받을 전망이다. 이 연구의 관건은 서로 다른 시스템의 장점을 살려 양자 오류정정에 필요한 자원을 줄일 수…",
+      "link": "https://www.asiae.co.kr/article/2026121809002753021",
+      "source": "아시아경제",
+      "image": "http://www.bing.com/th?id=ONUT.uosN1HkYh-aQeroggVkwow&pid=News",
+      "category": "양자·첨단",
+      "publishedAt": "2026-12-19T09:01:00.000Z",
+      "collectedAt": "2026-12-20T00:07:02.869Z",
+      "thumb": "/thumbs/9ddfbbfc5a5d.jpg"
+    },
     {
       "id": "cd9dd8d251d1",
       "kind": "news",
@@ -947,7 +980,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T08:10:00.000Z",
       "collectedAt": "2026-12-17T12:08:08.295Z",
-      "thumb": "/thumbs/35b640dbcd29.png"
+      "thumb": "/thumbs/35b640dbcd29.jpg"
     },
     {
       "id": "1522e48ebfb0",
@@ -2193,7 +2226,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-14T13:20:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.905Z",
-      "thumb": "/thumbs/e86c280a88d1.png"
+      "thumb": "/thumbs/e86c280a88d1.jpg"
     },
     {
       "id": "7ac87a2155e8",
@@ -2363,7 +2396,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/7aec324b4348.png"
+      "thumb": "/thumbs/7aec324b4348.jpg"
     },
     {
       "id": "3d867d7f454b",
@@ -2438,36 +2471,6 @@
       "publishedAt": "2026-12-13T18:45:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
       "thumb": "/thumbs/c020c49cb08b.jpg"
-    },
-    {
-      "id": "e24776083b1c",
-      "kind": "news",
-      "lang": "ko",
-      "title": "10년 만에 29억8000만원 모였다… 국립부산과학관후원회, 과학교육 세대 확장",
-      "summary": "지역사회 과학교육 격차 해소와 미래 과학인재 양성을 위해 민간 후원 기반의 과학나눔 사업을 이어온…",
-      "detail": "지역사회 과학교육 격차 해소와 미래 과학인재 양성을 위해 민간 후원 기반의 과학나눔 사업을 이어온 국립부산과학관후원회가 창립 10주년을 맞아 향후 사업 방향을 논의했다. 지난 10년간 취약계층과 소외지역을 중심으로 과학교육 기회를 넓혀 온 데 이어,…",
-      "link": "https://www.msn.com/ko-kr/news/other/10%EB%85%84-%EB%A7%8C%EC%97%90-29%EC%96%B58000%EB%A7%8C%EC%9B%90-%EB%AA%A8%EC%98%80%EB%8B%A4-%EA%B5%AD%EB%A6%BD%EB%B6%80%EC%82%B0%EA%B3%BC%ED%95%99%EA%B4%80%ED%9B%84%EC%9B%90%ED%9A%8C-%EA%B3%BC%ED%95%99%EA%B5%90%EC%9C%A1-%EC%84%B8%EB%8C%80-%ED%99%95%EC%9E%A5/ar-AA2juwv7",
-      "source": "녹색경제신문",
-      "image": "http://www.bing.com/th?id=ONUT.-iOE5HQg1ZD-09ua6MPTdg&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-13T18:36:44.000Z",
-      "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/e24776083b1c.jpg"
-    },
-    {
-      "id": "94e8909fce99",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[부산 수요기반 양자기술 실증·컨설팅 사업] 부산대학교, 지역 제조기업의 양자 생태계 진입 파트너",
-      "summary": "부산대학교는 양자 기술을 미래 성장 동력으로 삼는 국가 정책에 발맞춰 2024년…",
-      "detail": "부산대학교는 양자 기술을 미래 성장 동력으로 삼는 국가 정책에 발맞춰 2024년 '양자과학기술센터(QSTC)'를 열고 지역 내 양자 기술 연구 기반을 강화하고 연관 산업의 전략적 육성을 주도하는 임무를 수행해왔다. 이번 '양자 자기장 센서 기반…",
-      "link": "https://www.etnews.com/20261214000104",
-      "source": "전자신문",
-      "image": "http://www.bing.com/th?id=ONUT.IQASCSKh63-cER_GOOLSMA&pid=News",
-      "category": "양자·첨단",
-      "publishedAt": "2026-12-13T17:00:00.000Z",
-      "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/94e8909fce99.jpg"
     }
   ]
 }
