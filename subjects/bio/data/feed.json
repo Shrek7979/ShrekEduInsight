@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-20T00:07:02.852Z",
+  "updatedAt": "2026-12-20T00:09:01.611Z",
   "items": [
+    {
+      "id": "f8ef17b966e2",
+      "kind": "news",
+      "lang": "ko",
+      "title": "고려대 연구팀, 활성산소 분해 ‘초고속 인공 효소’ 개발…네이처 게재",
+      "summary": "고려대학교 연구팀이 복잡한 구조를 단순화하고도 천연 효소에 버금가는 속도로 활성산소를 분해하는 인공…",
+      "detail": "고려대학교 연구팀이 복잡한 구조를 단순화하고도 천연 효소에 버금가는 속도로 활성산소를 분해하는 인공 효소를 개발했다. 고려대는 생명과학부 최태수 교수 연구팀이 미국 UC 샌디에이고 화학과 아키프 테잔(Akif Tezcan) 교수 연구팀과 공동으로…",
+      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91681",
+      "source": "인더스트리뉴스",
+      "category": "연구",
+      "publishedAt": "2026-12-17T01:34:00.000Z",
+      "collectedAt": "2026-12-20T00:09:01.611Z",
+      "thumb": "/thumbs/f8ef17b966e2.png"
+    },
     {
       "id": "bsky-3n52fopf7lj2c",
       "kind": "news",
@@ -259,7 +273,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T15:51:00.000Z",
       "collectedAt": "2026-12-19T00:07:49.959Z",
-      "thumb": "/thumbs/dc8978a31bd9.webp"
+      "thumb": "/thumbs/dc8978a31bd9.png"
     },
     {
       "id": "bsky-3n4xbmuccit23",
@@ -343,7 +357,7 @@
       "summaryKo": "덥고 건조한 환경이 생태계를 약화시키고 있습니다",
       "translator": "google",
       "detailKo": "덥고 건조한 환경은 생태계의 온실가스 흡수 능력을 약화시키고 있으며, 이러한 패턴은 기온이 상승함에 따라 더욱 악화될 수 있습니다.",
-      "thumb": "/thumbs/1789d7e5413c.jpg"
+      "thumb": "/thumbs/1789d7e5413c.png"
     },
     {
       "id": "1e758fae9636",
@@ -1248,7 +1262,7 @@
       "summaryKo": "연구자들은 무세포 단백질 발현을 확장합니다…",
       "translator": "google",
       "detailKo": "연구자들은 산소에 민감한 펩타이드를 포함하도록 무세포 단백질 발현 도구 상자를 확장했습니다.",
-      "thumb": "/thumbs/c6617c2d96d1.jpg"
+      "thumb": "/thumbs/c6617c2d96d1.png"
     },
     {
       "id": "74961c2def99",
@@ -1553,7 +1567,7 @@
       "summaryKo": "천연 분자를 투여한 비만 쥐는 감소했습니다…",
       "translator": "google",
       "detailKo": "천연 분자를 투여받은 비만 쥐는 음식 섭취량을 줄이고 체지방을 줄였으나 예상되는 행동을 나타내지 않았습니다.",
-      "thumb": "/thumbs/ac6eb9c68396.jpg"
+      "thumb": "/thumbs/ac6eb9c68396.png"
     },
     {
       "id": "94c532e146f7",
@@ -1571,7 +1585,7 @@
       "summaryKo": "동물 연구의 저자들은 다음과 같은 사실을 언급하지 못했습니다",
       "translator": "google",
       "detailKo": "동물 연구의 저자들은 사망한 중국 소녀에게 치료를 제공했다는 사실을 언급하지 않았습니다.",
-      "thumb": "/thumbs/94c532e146f7.jpg"
+      "thumb": "/thumbs/94c532e146f7.png"
     },
     {
       "id": "3463a85b4f7e",
@@ -1587,7 +1601,7 @@
       "titleKo": "망막, 로봇, 열대우림: 전문가들이 한 해 동안의 놀라운 과학을 설명합니다.",
       "summaryKo": "2026년에 게시된 뉴스 및 견해의 주요 내용",
       "translator": "google",
-      "thumb": "/thumbs/3463a85b4f7e.jpg"
+      "thumb": "/thumbs/3463a85b4f7e.png"
     },
     {
       "id": "134909bb9f96",
@@ -2064,7 +2078,7 @@
       "summaryKo": "통증을 감지하는 신경이 만든 분자는…",
       "translator": "google",
       "detailKo": "통증을 감지하는 신경에서 만들어진 분자는 노화된 혈액줄기세포의 젊은 기능을 회복시킵니다.",
-      "thumb": "/thumbs/82f67bc94fda.jpg"
+      "thumb": "/thumbs/82f67bc94fda.png"
     },
     {
       "id": "e7796766f7bb",
@@ -2082,7 +2096,7 @@
       "summaryKo": "priapulid 벌레의 몸은 거의 변하지 않았습니다…",
       "translator": "google",
       "detailKo": "priapulid 벌레의 몸은 5억 4천만년 된 화석화된 친척의 몸과 거의 변하지 않았습니다. 두 가지의 게놈 분석…",
-      "thumb": "/thumbs/e7796766f7bb.jpg"
+      "thumb": "/thumbs/e7796766f7bb.png"
     },
     {
       "id": "60357993ef36",
@@ -2100,7 +2114,7 @@
       "summaryKo": "일련의 논문은 뇌 전체의 신경 세포 지도를 보고합니다…",
       "translator": "google",
       "detailKo": "일련의 논문은 이전에 알려지지 않았던 경로와…",
-      "thumb": "/thumbs/60357993ef36.jpg"
+      "thumb": "/thumbs/60357993ef36.png"
     },
     {
       "id": "d0d749aac669",
@@ -2419,21 +2433,6 @@
       "publishedAt": "2026-12-15T20:21:00.000Z",
       "collectedAt": "2026-12-16T12:07:17.070Z",
       "thumb": "/thumbs/23f53d76801c.jpg"
-    },
-    {
-      "id": "cc38ded9f897",
-      "kind": "news",
-      "lang": "ko",
-      "title": "낙동강생물자원관, 생물 체험 교구 공모전 대상에 '낙동강 칠백리'",
-      "summary": "경북 상주 소재 국립낙동강생물자원관은 16일 '제3회 생물 체험 교구 개발 공모전' 시상식을…",
-      "detail": "경북 상주 소재 국립낙동강생물자원관은 16일 '제3회 생물 체험 교구 개발 공모전' 시상식을 했다.이번 공모전은 생물다양성과 기후위기를 주제로 학습자가 직접 조작하며 배울 수 있는 체험형 교구를 개발하기 위해 마련됐다.지난 10월14일부터…",
-      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436250",
-      "source": "데일리한국",
-      "image": "http://www.bing.com/th?id=ONUT.zqh2_Pe75uLC_D38t1HCLw&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-15T20:15:00.000Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "thumb": "/thumbs/cc38ded9f897.jpg"
     }
   ]
 }
