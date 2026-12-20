@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:08:15.278Z",
+  "updatedAt": "2026-12-20T12:10:19.897Z",
   "items": [
     {
       "id": "bsky-3n53urnfbin23",
@@ -10,14 +10,28 @@
       "link": "https://bsky.app/profile/elife.bsky.social/post/3n53urnfbin23",
       "source": "Bluesky eLife",
       "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreieptsuuj6eqsi54wnvlg4h5a5lgudxi4xl4rakb2ilmmocyvvlyt4",
-      "likes": "1",
+      "likes": "2",
       "category": "인기",
       "publishedAt": "2026-12-20T11:03:00.077Z",
-      "collectedAt": "2026-12-20T12:08:15.278Z",
+      "collectedAt": "2026-12-20T12:10:19.897Z",
       "titleKo": "2026년은 PRC 모델이 출시된 지 3년이 되는 해입니다.",
       "summaryKo": "3년 간의 업데이트와 함께 우리의 사설은…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n53urnfbin23.webp"
+    },
+    {
+      "id": "29d42ef03685",
+      "kind": "news",
+      "lang": "ko",
+      "title": "국립생태원 유튜브 구독 인증 EVENT 결과 발표!",
+      "summary": "안녕하세요, 국립생태원입니다!",
+      "detail": "",
+      "link": "https://blog.naver.com/nie_korea/224518491518?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생태원",
+      "category": "인기",
+      "publishedAt": "2026-12-16T01:30:00.000Z",
+      "collectedAt": "2026-12-20T12:10:19.897Z",
+      "thumb": "/thumbs/29d42ef03685.png"
     },
     {
       "id": "0991ffda9385",
@@ -93,7 +107,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T06:17:00.000Z",
       "collectedAt": "2026-12-20T12:08:15.278Z",
-      "thumb": "/thumbs/9b9ee6604e7d.png"
+      "thumb": "/thumbs/9b9ee6604e7d.jpg"
     },
     {
       "id": "f8ef17b966e2",
@@ -367,7 +381,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T15:51:00.000Z",
       "collectedAt": "2026-12-19T00:07:49.959Z",
-      "thumb": "/thumbs/dc8978a31bd9.webp"
+      "thumb": "/thumbs/dc8978a31bd9.png"
     },
     {
       "id": "bsky-3n4xbmuccit23",
@@ -451,7 +465,7 @@
       "summaryKo": "덥고 건조한 환경이 생태계를 약화시키고 있습니다",
       "translator": "google",
       "detailKo": "덥고 건조한 환경은 생태계의 온실가스 흡수 능력을 약화시키고 있으며, 이러한 패턴은 기온이 상승함에 따라 더욱 악화될 수 있습니다.",
-      "thumb": "/thumbs/1789d7e5413c.jpg"
+      "thumb": "/thumbs/1789d7e5413c.png"
     },
     {
       "id": "1e758fae9636",
@@ -1356,7 +1370,7 @@
       "summaryKo": "연구자들은 무세포 단백질 발현을 확장합니다…",
       "translator": "google",
       "detailKo": "연구자들은 산소에 민감한 펩타이드를 포함하도록 무세포 단백질 발현 도구 상자를 확장했습니다.",
-      "thumb": "/thumbs/c6617c2d96d1.jpg"
+      "thumb": "/thumbs/c6617c2d96d1.png"
     },
     {
       "id": "74961c2def99",
@@ -1661,7 +1675,7 @@
       "summaryKo": "천연 분자를 투여한 비만 쥐는 감소했습니다…",
       "translator": "google",
       "detailKo": "천연 분자를 투여받은 비만 쥐는 음식 섭취량을 줄이고 체지방을 줄였으나 예상되는 행동을 나타내지 않았습니다.",
-      "thumb": "/thumbs/ac6eb9c68396.jpg"
+      "thumb": "/thumbs/ac6eb9c68396.png"
     },
     {
       "id": "94c532e146f7",
@@ -1679,7 +1693,7 @@
       "summaryKo": "동물 연구의 저자들은 다음과 같은 사실을 언급하지 못했습니다",
       "translator": "google",
       "detailKo": "동물 연구의 저자들은 사망한 중국 소녀에게 치료를 제공했다는 사실을 언급하지 않았습니다.",
-      "thumb": "/thumbs/94c532e146f7.jpg"
+      "thumb": "/thumbs/94c532e146f7.png"
     },
     {
       "id": "3463a85b4f7e",
@@ -1695,7 +1709,7 @@
       "titleKo": "망막, 로봇, 열대우림: 전문가들이 한 해 동안의 놀라운 과학을 설명합니다.",
       "summaryKo": "2026년에 게시된 뉴스 및 견해의 주요 내용",
       "translator": "google",
-      "thumb": "/thumbs/3463a85b4f7e.jpg"
+      "thumb": "/thumbs/3463a85b4f7e.png"
     },
     {
       "id": "134909bb9f96",
@@ -2172,7 +2186,7 @@
       "summaryKo": "통증을 감지하는 신경이 만든 분자는…",
       "translator": "google",
       "detailKo": "통증을 감지하는 신경에서 만들어진 분자는 노화된 혈액줄기세포의 젊은 기능을 회복시킵니다.",
-      "thumb": "/thumbs/82f67bc94fda.jpg"
+      "thumb": "/thumbs/82f67bc94fda.png"
     },
     {
       "id": "e7796766f7bb",
@@ -2190,7 +2204,7 @@
       "summaryKo": "priapulid 벌레의 몸은 거의 변하지 않았습니다…",
       "translator": "google",
       "detailKo": "priapulid 벌레의 몸은 5억 4천만년 된 화석화된 친척의 몸과 거의 변하지 않았습니다. 두 가지의 게놈 분석…",
-      "thumb": "/thumbs/e7796766f7bb.jpg"
+      "thumb": "/thumbs/e7796766f7bb.png"
     },
     {
       "id": "60357993ef36",
@@ -2208,7 +2222,7 @@
       "summaryKo": "일련의 논문은 뇌 전체의 신경 세포 지도를 보고합니다…",
       "translator": "google",
       "detailKo": "일련의 논문은 이전에 알려지지 않았던 경로와…",
-      "thumb": "/thumbs/60357993ef36.jpg"
+      "thumb": "/thumbs/60357993ef36.png"
     },
     {
       "id": "d0d749aac669",
@@ -2424,21 +2438,6 @@
       "publishedAt": "2026-12-16T02:52:00.000Z",
       "collectedAt": "2026-12-16T12:07:17.070Z",
       "thumb": "/thumbs/6376359c625c.jpg"
-    },
-    {
-      "id": "690f90367675",
-      "kind": "news",
-      "lang": "ko",
-      "title": "한미약품 투스페티닙, AML 유전자 변이서 치료 반응 확인",
-      "summary": "한미약품의 급성골수성백혈병 (AML) 신약 후보물질 ‘투스페티닙 (Tuspetinib·TUS)’이…",
-      "detail": "한미약품의 급성골수성백혈병 (AML) 신약 후보물질 ‘투스페티닙 (Tuspetinib·TUS)’이 다양한 유전적 특성을 지닌 환자군에서 치료 반응을 나타냈다. 집중화학요법에 적합하지 않은 신규 진단 환자를 대상으로 글로벌 개발 전략을 구체화할…",
-      "link": "https://www.press9.kr/news/articleView.html?idxno=90276",
-      "source": "프레스나인",
-      "image": "http://www.bing.com/th?id=ONUT.VGQ51QsEGh7QpwWCD1tWPQ&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-16T02:24:00.000Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "thumb": "/thumbs/690f90367675.jpg"
     }
   ]
 }

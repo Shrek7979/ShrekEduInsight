@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-19T12:11:34.580Z",
+  "updatedAt": "2026-12-20T12:12:41.182Z",
   "items": [
+    {
+      "id": "fb-902b50886a63",
+      "kind": "news",
+      "lang": "en",
+      "title": "Missed any of days 9-12 of",
+      "summary": "",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid036cu4vH9vmBJha2WiwBxDkkf5TZ6ktQztmaBdCPB2xUgR1Fd9e8agtFWbkXirknFZl",
+      "source": "Facebook Compound Interest",
+      "category": "인기",
+      "publishedAt": "2026-12-19T13:12:10.599Z",
+      "thumb": "/social/fb/fb-902b50886a63.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-20T12:12:41.182Z",
+      "titleKo": "9~12일 중 하나라도 놓쳤습니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-8a6c6f81da5e",
       "kind": "news",
