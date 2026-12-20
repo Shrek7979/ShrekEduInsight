@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-20T00:09:01.589Z",
+  "updatedAt": "2026-12-20T12:08:15.278Z",
   "items": [
+    {
+      "id": "d861f2c35148",
+      "kind": "news",
+      "lang": "ko",
+      "title": "대구시교육청, 초·중·고 87팀 참여 ‘2026 과학탐구페스티벌’ 열어",
+      "summary": "허성호 기자 대구시교육청 산하 대구창의융합교육원은 지난 19일 초·중·고 87개 팀이 한 해 동안…",
+      "detail": "허성호 기자 대구시교육청 산하 대구창의융합교육원은 지난 19일 초·중·고 87개 팀이 한 해 동안 수행한 과학 탐구 성과를 발표하고 전시하는 ‘2026 과학탐구페스티벌’을 성황리에 개최했다.학생과 학부모, 교사, 시민 등 3,000여 명이 참여한…",
+      "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773267",
+      "source": "문화뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.R04DAmc2topS95o4XpXTsw&pid=News",
+      "category": "대회·행사",
+      "publishedAt": "2026-12-19T17:30:00.000Z",
+      "collectedAt": "2026-12-20T12:08:15.278Z",
+      "thumb": "/thumbs/d861f2c35148.jpg"
+    },
     {
       "id": "bsky-3n52iotuexk22",
       "kind": "news",
@@ -980,7 +995,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T08:10:00.000Z",
       "collectedAt": "2026-12-17T12:08:08.295Z",
-      "thumb": "/thumbs/35b640dbcd29.png"
+      "thumb": "/thumbs/35b640dbcd29.jpg"
     },
     {
       "id": "1522e48ebfb0",
@@ -2226,7 +2241,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-14T13:20:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.905Z",
-      "thumb": "/thumbs/e86c280a88d1.png"
+      "thumb": "/thumbs/e86c280a88d1.jpg"
     },
     {
       "id": "7ac87a2155e8",
@@ -2396,7 +2411,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-14T03:21:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/7aec324b4348.png"
+      "thumb": "/thumbs/7aec324b4348.jpg"
     },
     {
       "id": "3d867d7f454b",
@@ -2456,21 +2471,6 @@
       "publishedAt": "2026-12-13T18:59:00.000Z",
       "collectedAt": "2026-12-14T12:07:13.110Z",
       "thumb": "/thumbs/583e35c1b577.jpg"
-    },
-    {
-      "id": "c020c49cb08b",
-      "kind": "news",
-      "lang": "ko",
-      "title": "경기도교육청, 과학고 입시 사교육 의존 낮춘다…잠재력 중심 선발 추진",
-      "summary": "경기도교육청이 과학고 입시에서 사교육 의존도를 낮추고 학생의 잠재력과 성장 가능성에 무게를 둔 선발…",
-      "detail": "경기도교육청이 과학고 입시에서 사교육 의존도를 낮추고 학생의 잠재력과 성장 가능성에 무게를 둔 선발 체계 마련에 나섰다. 중학교 3학년 2학기 성적을 입학전형에 반영하고 면접에서 독서·예술·스포츠 역량과 협업 능력까지 평가하는 방안이 추진된다.…",
-      "link": "https://www.kgnews.co.kr/news/article.html?no=923737",
-      "source": "경기신문",
-      "image": "http://www.bing.com/th?id=ONUT.UfC33bnm1fqgrh3iZfcSrA&pid=News",
-      "category": "입시",
-      "publishedAt": "2026-12-13T18:45:00.000Z",
-      "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/c020c49cb08b.jpg"
     }
   ]
 }
