@@ -1,6 +1,83 @@
 {
-  "updatedAt": "2026-12-20T12:10:19.793Z",
+  "updatedAt": "2026-12-21T00:07:31.553Z",
   "items": [
+    {
+      "id": "f17072e1a409",
+      "kind": "news",
+      "lang": "ko",
+      "title": "[사설]강릉 ‘AI 특화 과학고’ 설립, 미래 먹거리 산실로",
+      "summary": "강원특별자치도교육청과 강릉시가 지난 17일 ‘강원 AI 과학고 강릉 설립을 위한 업무협약’을…",
+      "detail": "강원특별자치도교육청과 강릉시가 지난 17일 ‘강원 AI 과학고 강릉 설립을 위한 업무협약’을 체결하며 도내 두 번째 과학고 신설을 공식화했다. 목표대로 2031년 개교가 이뤄진다면, 1993년 원주에 강원과학고가 문을 연 지 무려 38년 만의…",
+      "link": "https://kwnews.co.kr/article/20261220501414",
+      "source": "강원일보",
+      "category": "교육",
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "thumb": "/thumbs/f17072e1a409.png"
+    },
+    {
+      "id": "ab6f1b57f863",
+      "kind": "news",
+      "lang": "ko",
+      "title": "이투스북, 통합사회·통합과학 실전 모의고사 ‘본 수능실전 500제’ 선보여",
+      "summary": "이투스북이 2028학년도 수능 탐구영역에 대비하기 위한 실전 모의고사 교재 ‘본 통합사회 수능실전…",
+      "detail": "이투스북이 2028학년도 수능 탐구영역에 대비하기 위한 실전 모의고사 교재 ‘본 통합사회 수능실전 500제’와 ‘본 통합과학 수능실전 500제’를 출간했다고 밝혔다. 이번 교재는 통합사회와 통합과학 2종으로, 각 교재에 25문항씩 20회, 총…",
+      "link": "https://www.gosiweek.com/article/1065579415780491",
+      "source": "피앤피뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.j2AzmTD3nDM3SmjV0Fr0Nw&pid=News",
+      "category": "입시",
+      "publishedAt": "2026-12-20T11:01:00.000Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "thumb": "/thumbs/ab6f1b57f863.jpg"
+    },
+    {
+      "id": "f2a4d1bae40f",
+      "kind": "news",
+      "lang": "ko",
+      "title": "해외 대형銀 절반 양자보안 채비…국내 은행은 이전 규격 머물러",
+      "summary": "해외 대형 은행을 중심으로 인터넷뱅킹 로그인 과정에 양자내성암호 (PQC)를 결합하려는 움직임이…",
+      "detail": "해외 대형 은행을 중심으로 인터넷뱅킹 로그인 과정에 양자내성암호 (PQC)를 결합하려는 움직임이 확산하고 있다. 세계 주요 은행의 절반 이상이 기존 암호와 PQC를 함께 사용하는 접속 방식을 지원하고 있는 반면 국내 5대 은행은 PQC를 적용하기…",
+      "link": "https://www.sedaily.com/article/20128889",
+      "source": "서울경제",
+      "image": "http://www.bing.com/th?id=ONUT.bx8uUueHBM0QWrK3g6w6Xw&pid=News",
+      "category": "양자·첨단",
+      "publishedAt": "2026-12-20T08:00:00.000Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "thumb": "/thumbs/f2a4d1bae40f.jpg"
+    },
+    {
+      "id": "d1da18731a97",
+      "kind": "news",
+      "lang": "ko",
+      "title": "자연과학교육원, 특별기획전시‘생각 중’운영",
+      "summary": "【청주일보】 유미숙 기자 = 충북도교육청 직속기관 자연과학교육원(원장 김희기)은 내년 2월…",
+      "detail": "【청주일보】 유미숙 기자 = 충북도교육청 직속기관 자연과학교육원(원장 김희기)은 내년 2월 28일까지 과학체험관 기획전시실에서 특별기획전시 을 운영한다.국립중앙과학관과 연계한 이번 전시는 과학과 예술, 인문학을 융합한 전시로, 동서양의 대표적인…",
+      "link": "https://www.cj-ilbo.com/news/articleView.html?idxno=1189626",
+      "source": "청주일보",
+      "category": "교육",
+      "publishedAt": "2026-12-20T06:04:00.000Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "thumb": "/thumbs/d1da18731a97.jpg"
+    },
+    {
+      "id": "027c6cdd03da",
+      "kind": "video",
+      "lang": "en",
+      "title": "This Bubble Could End the Entire Universe",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=UPRpsqS7XkU",
+      "source": "The Action Lab",
+      "image": "https://i2.ytimg.com/vi/UPRpsqS7XkU/hqdefault.jpg",
+      "views": 1490404,
+      "category": "인기",
+      "publishedAt": "2026-12-19T16:02:20.000Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "titleKo": "이 거품은 전체 우주를 끝낼 수 있습니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/027c6cdd03da.jpg"
+    },
     {
       "id": "d861f2c35148",
       "kind": "news",
@@ -995,7 +1072,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T08:10:00.000Z",
       "collectedAt": "2026-12-17T12:08:08.295Z",
-      "thumb": "/thumbs/35b640dbcd29.png"
+      "thumb": "/thumbs/35b640dbcd29.jpg"
     },
     {
       "id": "1522e48ebfb0",
@@ -2241,7 +2318,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-14T13:20:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.905Z",
-      "thumb": "/thumbs/e86c280a88d1.png"
+      "thumb": "/thumbs/e86c280a88d1.jpg"
     },
     {
       "id": "7ac87a2155e8",
@@ -2397,80 +2474,6 @@
       "translator": "google",
       "detailKo": "현재로서는 실용적이지 않지만 새로운 통신 기술은 전자기 또는 음향 신호에 의존하지 않습니다. 게시물을 보내고 싶습니다…",
       "thumb": "/thumbs/22ec37941a87.jpg"
-    },
-    {
-      "id": "7aec324b4348",
-      "kind": "news",
-      "lang": "ko",
-      "title": "AI에 답 묻지 않은 13세, 김주하군, 국제중등과학올림피아드 정상에",
-      "summary": "학원과 인공지능에 전적으로 기대지 않고 스스로 문제를 풀어온 김주하군이 국제중등과학올림피아드에서…",
-      "detail": "학원과 인공지능에 전적으로 기대지 않고 스스로 문제를 풀어온 김주하군이 국제중등과학올림피아드에서 전체 최고점을 받아 개인 종합 1위에 올랐다. 한국대표단은 참가 학생 6명 전원이 금메달을 따냈고, 실험 부문에서도 세계 2위를 기록했다.",
-      "link": "https://news.jkn.co.kr/post/1164654",
-      "source": "재경일보",
-      "image": "http://www.bing.com/th?id=ONUT.OHoGEOQcN0Ls6VGgq-7c8Q&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-14T03:21:00.000Z",
-      "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/7aec324b4348.png"
-    },
-    {
-      "id": "3d867d7f454b",
-      "kind": "news",
-      "lang": "ko",
-      "title": "핵융합에 1년 새 45억달러 몰렸다…AI 전력난이 앞당긴 '인공태양' 시계",
-      "summary": "전 세계 민간 핵융합 기업이 최근 1년 동안 유치한 투자금은 44억8000만달러다",
-      "detail": "전 세계 민간 핵융합 기업이 최근 1년 동안 유치한 투자금은 44억8000만달러다. 집계를 시작한 뒤 가장 많고, 전년보다 69% 늘었다. 한국 정부도 올해 핵융합 연구개발 예산을 1124억원으로 잡아 전년 (564억원)의 두 배 가까이로 늘렸다.…",
-      "link": "https://www.market-ink.co.kr/news/articleView.html?idxno=16897",
-      "source": "market-ink",
-      "category": "양자·첨단",
-      "publishedAt": "2026-12-14T03:06:00.000Z",
-      "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/3d867d7f454b.jpg"
-    },
-    {
-      "id": "38ebb26ebe54",
-      "kind": "news",
-      "lang": "ko",
-      "title": "경기도교육청, 사교육 의존 않는 잠재력·성장 가능성으로 과학고 신입생 뽑는다",
-      "summary": "경기도교육청이 사교육에 의존하지 않고 학생이 지닌 잠재력과 성장 가능성을 평가해 신입생을 선발할 수…",
-      "detail": "경기도교육청이 사교육에 의존하지 않고 학생이 지닌 잠재력과 성장 가능성을 평가해 신입생을 선발할 수 있도록 과학고 입학전형 혁신에 나섰다. 경기도교육청은 14일 남부청사 대강당에서 교원과 학부모 등 300여 명이 참석한 가운데 '2026 경기형…",
-      "link": "https://kpinews.kr/newsView/1065600534969699",
-      "source": "kpinews.kr",
-      "image": "http://www.bing.com/th?id=ONUT.jwIkRa3en7QLeT-Gwc4osw&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-13T19:27:00.000Z",
-      "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/38ebb26ebe54.jpg"
-    },
-    {
-      "id": "9210a683ec73",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[단독][2027수능] '사문 생윤 동점자쏠림이 가른 수시 수능최저'..'막판 극단적 사탐런 상대적 박탈감'",
-      "summary": "선택과목 마지막 체제인 2027 수능에서 사회문화/생활과윤리의 등급 변별력이 무너지면서 과탐을…",
-      "detail": "선택과목 마지막 체제인 2027 수능에서 사회문화/생활과윤리의 등급 변별력이 무너지면서 과탐을 고수한 수험생들의 상대적 박탈감이 커지고 있다. 올해 사문의 3등급 이내 비율은 30.09%로 상대평가 원칙인 23%를 훨씬 웃돌았다. 3등급을 나누는…",
-      "link": "https://www.veritas-a.com/news/articleView.html?idxno=642931",
-      "source": "베리타스알파",
-      "image": "http://www.bing.com/th?id=ONUT.itwTIyLYRSxe1ICXRh4nIA&pid=News",
-      "category": "입시",
-      "publishedAt": "2026-12-13T19:22:00.000Z",
-      "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/9210a683ec73.jpg"
-    },
-    {
-      "id": "583e35c1b577",
-      "kind": "news",
-      "lang": "ko",
-      "title": "경기교육청, 과학고 입시 전환…자기주도학습 능력 본다",
-      "summary": "김도희 기자 = 안민석 경기도교육감은 14일 \"기존의 방식과는 차별화된 과학고 입시전형을…",
-      "detail": "김도희 기자 = 안민석 경기도교육감은 14일 \"기존의 방식과는 차별화된 과학고 입시전형을 마련하겠다\"고 밝혔다.안 교육감은 이날 열린 '경기형 과학고 입학전형 대전환 공청회'에서 \"사교육으로 입시에 훈련된 아이들이 아니라 과학적 관심과 재능이…",
-      "link": "https://www.newsis.com/view/NISX20261214_0003908383",
-      "source": "뉴시스",
-      "image": "http://www.bing.com/th?id=ONUT.CUzQe8WGx-K1Uber85I5Yw&pid=News",
-      "category": "입시",
-      "publishedAt": "2026-12-13T18:59:00.000Z",
-      "collectedAt": "2026-12-14T12:07:13.110Z",
-      "thumb": "/thumbs/583e35c1b577.jpg"
     }
   ]
 }

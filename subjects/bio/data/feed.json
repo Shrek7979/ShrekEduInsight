@@ -1,6 +1,109 @@
 {
-  "updatedAt": "2026-12-20T12:10:19.897Z",
+  "updatedAt": "2026-12-21T00:07:31.553Z",
   "items": [
+    {
+      "id": "bsky-3n556ft5q5y2q",
+      "kind": "news",
+      "lang": "en",
+      "title": "Human CD1c-autoreactive T-cells recognise Mycobacterium tuberculosis-infected antigen-presenting cells and display cytotoxic effector…",
+      "summary": "programmes",
+      "link": "https://bsky.app/profile/elife.bsky.social/post/3n556ft5q5y2q",
+      "source": "Bluesky eLife",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreibr6rxg2vvdlwjazcd25nl36dmjkxhfuorv3slkfnyawmlsryqxoe",
+      "category": "인기",
+      "publishedAt": "2026-12-20T23:28:00.452Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "titleKo": "인간 CD1c 자가반응성 T 세포는 결핵균에 감염된 항원 제시 세포를 인식하고 세포 독성 효과기를 표시합니다.",
+      "summaryKo": "프로그램",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n556ft5q5y2q.webp"
+    },
+    {
+      "id": "bsky-3n554u6jtko2c",
+      "kind": "news",
+      "lang": "en",
+      "title": "Whether you’re watching the Jim Carrey version or the 1966 cartoon, there’s actually some science behind what it means for our hearts to be…",
+      "summary": "“two sizes too small.”",
+      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n554u6jtko2c",
+      "source": "Bluesky Science News",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreihb74j7u4rf7sizny72qogp3is24htfdfuvxhz3cybkavlpj5lbqq",
+      "likes": "3",
+      "category": "인기",
+      "publishedAt": "2026-12-20T23:00:14.307Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "titleKo": "Jim Carrey 버전을 보든 1966년 만화를 보든 실제로 우리 마음이 무엇을 의미하는지 뒤에는 몇 가지 과학이 있습니다.",
+      "summaryKo": "“두 사이즈가 너무 작아요.”",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n554u6jtko2c.webp"
+    },
+    {
+      "id": "bsky-3n5536hjimx2d",
+      "kind": "news",
+      "lang": "en",
+      "title": "We’re going to need a bigger umbrella.",
+      "summary": "A culprit for corrosion may have been operating under…",
+      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n5536hjimx2d",
+      "source": "Bluesky Science News",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreigl66uyvhfq4aol5r7m6jr2dewnlqbylztohstyfhh5r6seekja24",
+      "likes": "1",
+      "category": "인기",
+      "publishedAt": "2026-12-20T22:30:11.706Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "titleKo": "우리는 더 큰 우산이 필요할 거예요.",
+      "summaryKo": "부식의 원인은 다음과 같은 환경에서 작동되었을 수 있습니다",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n5536hjimx2d.webp"
+    },
+    {
+      "id": "bsky-3n552dndz272d",
+      "kind": "news",
+      "lang": "en",
+      "title": "Those handmade gifts your children make today may become future artifacts… so maybe let them stay on the fridge a little longer.",
+      "summary": "Stone Age children left fingerprints on ancient art…",
+      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n552dndz272d",
+      "source": "Bluesky Science News",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreifoh74zalgidbsslzarucy5jn62pipqrkrw6ph23lv7eyqkjbc4im",
+      "likes": "3",
+      "category": "인기",
+      "publishedAt": "2026-12-20T22:15:11.417Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "titleKo": "오늘 자녀가 만드는 손수 만든 선물은 미래의 유물이 될 수 있습니다. 따라서 냉장고에 조금 더 오래 보관할 수도 있습니다.",
+      "summaryKo": "석기시대 아이들, 고대 예술품에 지문 남겼다…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n552dndz272d.webp"
+    },
+    {
+      "id": "bsky-3n54fky5gh32c",
+      "kind": "news",
+      "lang": "en",
+      "title": "This is a fundamental study that clarifies the cellular mechanism of sound localization in the horizontal plane.",
+      "summary": "",
+      "link": "https://bsky.app/profile/elife.bsky.social/post/3n54fky5gh32c",
+      "source": "Bluesky eLife",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreihwtrowiqg4hml5hiedkbvkytc5s5mjhsrmp7ble5xr6wgnxhxrly",
+      "likes": "7",
+      "category": "인기",
+      "publishedAt": "2026-12-20T16:03:30.465Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "titleKo": "이것은 수평면에서 소리 위치 파악의 세포 메커니즘을 명확히하는 근본적인 연구입니다.",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n54fky5gh32c.webp"
+    },
+    {
+      "id": "f17072e1a409",
+      "kind": "news",
+      "lang": "ko",
+      "title": "[사설]강릉 ‘AI 특화 과학고’ 설립, 미래 먹거리 산실로",
+      "summary": "강원특별자치도교육청과 강릉시가 지난 17일 ‘강원 AI 과학고 강릉 설립을 위한 업무협약’을…",
+      "detail": "강원특별자치도교육청과 강릉시가 지난 17일 ‘강원 AI 과학고 강릉 설립을 위한 업무협약’을 체결하며 도내 두 번째 과학고 신설을 공식화했다. 목표대로 2031년 개교가 이뤄진다면, 1993년 원주에 강원과학고가 문을 연 지 무려 38년 만의…",
+      "link": "https://kwnews.co.kr/article/20261220501414",
+      "source": "강원일보",
+      "category": "교육",
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "thumb": "/thumbs/f17072e1a409.png"
+    },
     {
       "id": "bsky-3n53urnfbin23",
       "kind": "news",
@@ -10,14 +113,73 @@
       "link": "https://bsky.app/profile/elife.bsky.social/post/3n53urnfbin23",
       "source": "Bluesky eLife",
       "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreieptsuuj6eqsi54wnvlg4h5a5lgudxi4xl4rakb2ilmmocyvvlyt4",
-      "likes": "2",
+      "likes": "6",
       "category": "인기",
       "publishedAt": "2026-12-20T11:03:00.077Z",
-      "collectedAt": "2026-12-20T12:10:19.897Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
       "titleKo": "2026년은 PRC 모델이 출시된 지 3년이 되는 해입니다.",
       "summaryKo": "3년 간의 업데이트와 함께 우리의 사설은…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n53urnfbin23.webp"
+    },
+    {
+      "id": "838a0f580a8c",
+      "kind": "news",
+      "lang": "ko",
+      "title": "멸종위기 곤충 풀어주고 습지 소리 담고… 제주에선 마을이 교실",
+      "summary": "【파이낸셜뉴스 제주=정용복 기자】 제주 초등학생들은 마을 목장에 멸종위기 곤충을 풀어주고 습지의…",
+      "detail": "【파이낸셜뉴스 제주=정용복 기자】 제주 초등학생들은 마을 목장에 멸종위기 곤충을 풀어주고 습지의 소리를 기록했다. 고등학생들은 습지 생태를 다큐멘터리에 담고 기후위기 대응 정책을 제안했다. 제주의 자연과 마을을 교실로 삼아 학생들이 환경 문제의…",
+      "link": "https://www.fnnews.com/news/202612210837092964",
+      "source": "파이낸셜뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.LOSrJ5ZmiAsDBVO2jzL_oA&pid=News",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-20T10:41:00.000Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "thumb": "/thumbs/838a0f580a8c.png"
+    },
+    {
+      "id": "628ab547cfa3",
+      "kind": "news",
+      "lang": "ko",
+      "title": "국립낙동강생물자원관, 생물 체험 교구 공모전 대상에 '낙동강 칠백리'",
+      "summary": "기후에너지환경부 산하 국립낙동강생물자원관은 지난 16일 제3회 생물 체험 교구 개발 공모전 시상식을…",
+      "detail": "기후에너지환경부 산하 국립낙동강생물자원관은 지난 16일 제3회 생물 체험 교구 개발 공모전 시상식을 열고 수상작 4점에 대한 시상을 진행했다. 대상에 선정된 '낙동강 칠백리'는 지도에 표시된 단절된 물길을 이어가는 게임을 통해 담수어류의 생태적…",
+      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097287",
+      "source": "신아일보",
+      "image": "http://www.bing.com/th?id=ONUT.dKx88vr92VnHW2pklmSEkA&pid=News",
+      "category": "대회·행사",
+      "publishedAt": "2026-12-20T10:11:00.000Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "thumb": "/thumbs/628ab547cfa3.jpg"
+    },
+    {
+      "id": "04a6add9e3ca",
+      "kind": "news",
+      "lang": "ko",
+      "title": "[한국보건산업진흥원 2026년 창업도약패키지 선정기업] AI·디지털트윈 기반 '유전자치료제 통합 OS' 구축 원샷 심뇌혈관 치료제 ...",
+      "summary": "심뇌혈관 질환은 전 세계 주요 사망 원인으로 꼽히지만, 정밀 표적과 제조 공정의 높은 난도로 인해…",
+      "detail": "심뇌혈관 질환은 전 세계 주요 사망 원인으로 꼽히지만, 정밀 표적과 제조 공정의 높은 난도로 인해 상용화된 유전자치료제가 전무한 대표적 미개척지다. 이러한 산업적 난제를 해결하기 위해 인공지능(AI)과 로봇 자동화, 정밀 바이럴 벡터 기술을 결합해…",
+      "link": "https://www.msn.com/ko-kr/news/other/%ED%95%9C%EA%B5%AD%EB%B3%B4%EA%B1%B4%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EC%9B%90-2026%EB%85%84-%EC%B0%BD%EC%97%85%EB%8F%84%EC%95%BD%ED%8C%A8%ED%82%A4%EC%A7%80-%EC%84%A0%EC%A0%95%EA%B8%B0%EC%97%85-ai-%EB%94%94%EC%A7%80%ED%84%B8%ED%8A%B8%EC%9C%88-%EA%B8%B0%EB%B0%98-%EC%9C%A0%EC%A0%84%EC%9E%90%EC%B9%98%EB%A3%8C%EC%A0%9C-%ED%86%B5%ED%95%A9-os-%EA%B5%AC%EC%B6%95-%EC%9B%90%EC%83%B7-%EC%8B%AC%EB%87%8C%ED%98%88%EA%B4%80-%EC%B9%98%EB%A3%8C%EC%A0%9C-%EC%8B%9C%EC%9E%A5%EC%97%AC%EB%8A%94-%EA%B8%B0%EC%97%85-%EB%A7%88%ED%81%AC%ED%97%AC%EC%B8%A0/ar-AA2jZkXs",
+      "source": "매거진한경",
+      "image": "http://www.bing.com/th?id=ONUT.48gCvjxfLJGrQOEkBONajQ&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-20T06:47:16.000Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "thumb": "/thumbs/04a6add9e3ca.jpg"
+    },
+    {
+      "id": "d1da18731a97",
+      "kind": "news",
+      "lang": "ko",
+      "title": "자연과학교육원, 특별기획전시‘생각 중’운영",
+      "summary": "【청주일보】 유미숙 기자 = 충북도교육청 직속기관 자연과학교육원(원장 김희기)은 내년 2월…",
+      "detail": "【청주일보】 유미숙 기자 = 충북도교육청 직속기관 자연과학교육원(원장 김희기)은 내년 2월 28일까지 과학체험관 기획전시실에서 특별기획전시 을 운영한다.국립중앙과학관과 연계한 이번 전시는 과학과 예술, 인문학을 융합한 전시로, 동서양의 대표적인…",
+      "link": "https://www.cj-ilbo.com/news/articleView.html?idxno=1189626",
+      "source": "청주일보",
+      "category": "대회·행사",
+      "publishedAt": "2026-12-20T06:04:00.000Z",
+      "collectedAt": "2026-12-21T00:07:31.553Z",
+      "thumb": "/thumbs/d1da18731a97.jpg"
     },
     {
       "id": "29d42ef03685",
@@ -107,7 +269,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T06:17:00.000Z",
       "collectedAt": "2026-12-20T12:08:15.278Z",
-      "thumb": "/thumbs/9b9ee6604e7d.jpg"
+      "thumb": "/thumbs/9b9ee6604e7d.png"
     },
     {
       "id": "f8ef17b966e2",
@@ -381,7 +543,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T15:51:00.000Z",
       "collectedAt": "2026-12-19T00:07:49.959Z",
-      "thumb": "/thumbs/dc8978a31bd9.png"
+      "thumb": "/thumbs/dc8978a31bd9.webp"
     },
     {
       "id": "bsky-3n4xbmuccit23",
@@ -465,7 +627,7 @@
       "summaryKo": "덥고 건조한 환경이 생태계를 약화시키고 있습니다",
       "translator": "google",
       "detailKo": "덥고 건조한 환경은 생태계의 온실가스 흡수 능력을 약화시키고 있으며, 이러한 패턴은 기온이 상승함에 따라 더욱 악화될 수 있습니다.",
-      "thumb": "/thumbs/1789d7e5413c.png"
+      "thumb": "/thumbs/1789d7e5413c.jpg"
     },
     {
       "id": "1e758fae9636",
@@ -1370,7 +1532,7 @@
       "summaryKo": "연구자들은 무세포 단백질 발현을 확장합니다…",
       "translator": "google",
       "detailKo": "연구자들은 산소에 민감한 펩타이드를 포함하도록 무세포 단백질 발현 도구 상자를 확장했습니다.",
-      "thumb": "/thumbs/c6617c2d96d1.png"
+      "thumb": "/thumbs/c6617c2d96d1.jpg"
     },
     {
       "id": "74961c2def99",
@@ -1675,7 +1837,7 @@
       "summaryKo": "천연 분자를 투여한 비만 쥐는 감소했습니다…",
       "translator": "google",
       "detailKo": "천연 분자를 투여받은 비만 쥐는 음식 섭취량을 줄이고 체지방을 줄였으나 예상되는 행동을 나타내지 않았습니다.",
-      "thumb": "/thumbs/ac6eb9c68396.png"
+      "thumb": "/thumbs/ac6eb9c68396.jpg"
     },
     {
       "id": "94c532e146f7",
@@ -1693,7 +1855,7 @@
       "summaryKo": "동물 연구의 저자들은 다음과 같은 사실을 언급하지 못했습니다",
       "translator": "google",
       "detailKo": "동물 연구의 저자들은 사망한 중국 소녀에게 치료를 제공했다는 사실을 언급하지 않았습니다.",
-      "thumb": "/thumbs/94c532e146f7.png"
+      "thumb": "/thumbs/94c532e146f7.jpg"
     },
     {
       "id": "3463a85b4f7e",
@@ -1709,7 +1871,7 @@
       "titleKo": "망막, 로봇, 열대우림: 전문가들이 한 해 동안의 놀라운 과학을 설명합니다.",
       "summaryKo": "2026년에 게시된 뉴스 및 견해의 주요 내용",
       "translator": "google",
-      "thumb": "/thumbs/3463a85b4f7e.png"
+      "thumb": "/thumbs/3463a85b4f7e.jpg"
     },
     {
       "id": "134909bb9f96",
@@ -2186,7 +2348,7 @@
       "summaryKo": "통증을 감지하는 신경이 만든 분자는…",
       "translator": "google",
       "detailKo": "통증을 감지하는 신경에서 만들어진 분자는 노화된 혈액줄기세포의 젊은 기능을 회복시킵니다.",
-      "thumb": "/thumbs/82f67bc94fda.png"
+      "thumb": "/thumbs/82f67bc94fda.jpg"
     },
     {
       "id": "e7796766f7bb",
@@ -2204,7 +2366,7 @@
       "summaryKo": "priapulid 벌레의 몸은 거의 변하지 않았습니다…",
       "translator": "google",
       "detailKo": "priapulid 벌레의 몸은 5억 4천만년 된 화석화된 친척의 몸과 거의 변하지 않았습니다. 두 가지의 게놈 분석…",
-      "thumb": "/thumbs/e7796766f7bb.png"
+      "thumb": "/thumbs/e7796766f7bb.jpg"
     },
     {
       "id": "60357993ef36",
@@ -2222,7 +2384,7 @@
       "summaryKo": "일련의 논문은 뇌 전체의 신경 세포 지도를 보고합니다…",
       "translator": "google",
       "detailKo": "일련의 논문은 이전에 알려지지 않았던 경로와…",
-      "thumb": "/thumbs/60357993ef36.png"
+      "thumb": "/thumbs/60357993ef36.jpg"
     },
     {
       "id": "d0d749aac669",
@@ -2270,174 +2432,6 @@
       "publishedAt": "2026-12-15T23:52:45.000Z",
       "collectedAt": "2026-12-16T12:10:04.073Z",
       "thumb": "/thumbs/b1b206d80520.png"
-    },
-    {
-      "id": "1a6f5e77bd1f",
-      "kind": "news",
-      "lang": "en",
-      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-      "summary": "Fossilized vomit has revealed that plesiosaurs likely…",
-      "detail": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-13T05:47:04.000Z",
-      "collectedAt": "2026-12-16T12:10:04.073Z",
-      "titleKo": "화석화된 토사물이 쥐라기 바다 괴물의 비밀스런 삶을 드러낸다",
-      "summaryKo": "화석화된 토사물은 수장룡이 아마도…",
-      "translator": "google",
-      "detailKo": "화석화된 토사물을 통해 수장룡이 소화되지 않는 생물을 쫓아내기 위해 해안 가까이에서 수영하기 전에 깊은 바다에서 사냥을 했을 가능성이 있다는 사실이 밝혀졌습니다.",
-      "thumb": "/thumbs/1a6f5e77bd1f.webp"
-    },
-    {
-      "id": "a5e2321540c7",
-      "kind": "news",
-      "lang": "en",
-      "title": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth",
-      "summary": "Brain cancers rewire their metabolism to fuel growth…",
-      "detail": "Brain cancers rewire their metabolism to fuel growth and are supported by neuronal activity. In this issue of Cell, Abdullah et al. show…",
-      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01336-X?rss=yes",
-      "source": "Cell",
-      "category": "연구",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "collectedAt": "2026-12-16T12:10:04.073Z",
-      "titleKo": "신경교종 대사는 종양 성장을 촉진하기 위해 뉴런-종양 통신을 재구성합니다",
-      "summaryKo": "뇌암은 성장을 촉진하기 위해 신진대사를 재조정합니다…",
-      "translator": "google",
-      "detailKo": "뇌암은 성장을 촉진하기 위해 신진대사를 재조정하고 신경 활동에 의해 지원됩니다. 이번 호 Cell에서는 Abdullah et al. 보여주다…",
-      "thumb": "/thumbs/a5e2321540c7.png"
-    },
-    {
-      "id": "0f93fc36b06b",
-      "kind": "video",
-      "lang": "en",
-      "title": "Could You Have Two Hearts?",
-      "summary": "Could you have two hearts?",
-      "detail": "Could you have two hearts? If so, what kind of changes would your body need, and what would be the benefits?",
-      "link": "https://www.youtube.com/shorts/_ak28Nr7JAU",
-      "source": "Kurzgesagt",
-      "image": "https://i4.ytimg.com/vi/_ak28Nr7JAU/hqdefault.jpg",
-      "views": 1305986,
-      "category": "인기",
-      "publishedAt": "2026-12-07T15:00:03.000Z",
-      "collectedAt": "2026-12-16T12:10:04.073Z",
-      "titleKo": "두 개의 마음을 가질 수 있나요?",
-      "summaryKo": "하트가 두 개 있을 수 있나요?",
-      "translator": "google",
-      "detailKo": "하트가 두 개 있을 수 있나요? 그렇다면 신체에는 어떤 변화가 필요하며, 어떤 이점이 있습니까?",
-      "thumb": "/thumbs/0f93fc36b06b.jpg"
-    },
-    {
-      "id": "bsky-3n4rokms5yf23",
-      "kind": "news",
-      "lang": "en",
-      "title": "A great paper tells the story.",
-      "summary": "An author explainer video brings it to life",
-      "link": "https://bsky.app/profile/elife.bsky.social/post/3n4rokms5yf23",
-      "source": "Bluesky eLife",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreibtetxnfzbapx4kcd4lyne4c3l56aqdy3gfngevdoc7l5rjljpvqi",
-      "category": "인기",
-      "publishedAt": "2026-12-16T09:45:05.110Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "titleKo": "훌륭한 논문이 그 이야기를 말해줍니다.",
-      "summaryKo": "저자 설명 동영상을 통해 생생한 느낌을 받을 수 있습니다",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4rokms5yf23.webp"
-    },
-    {
-      "id": "bsky-3n4rmda2fvd2d",
-      "kind": "news",
-      "lang": "en",
-      "title": "Sylvatic dengue viruses can be missed by common diagnostic tests.",
-      "summary": "This Perspective call for the redesign of diagnostics…",
-      "link": "https://bsky.app/profile/plosbiology.org/post/3n4rmda2fvd2d",
-      "source": "Bluesky PLOS Biology",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5522ztebtekoor5efelihqhb/bafkreihp3mnknxw42mclkfvk7gehdjbil7iaakbbuwleijeqgqhv5d22ci",
-      "likes": "3",
-      "category": "인기",
-      "publishedAt": "2026-12-16T09:05:09.222Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "titleKo": "일반적인 진단 테스트에서는 실바틱 뎅기열 바이러스를 놓칠 수 있습니다.",
-      "summaryKo": "이 관점은 진단의 재설계를 요구합니다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4rmda2fvd2d.webp"
-    },
-    {
-      "id": "bsky-3n4rm4prcmn2w",
-      "kind": "news",
-      "lang": "en",
-      "title": "Humans frequently adopt inefficient movement patterns in novel environments, even after extensive practice.",
-      "summary": "This study by @nidhise.bsky.social &co shows that…",
-      "link": "https://bsky.app/profile/plosbiology.org/post/3n4rm4prcmn2w",
-      "source": "Bluesky PLOS Biology",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5522ztebtekoor5efelihqhb/bafkreig6urp6bwghrwgzcyftzxzgmdidhl5gkdct7g4admvkooridu5bpa",
-      "likes": "4",
-      "category": "인기",
-      "publishedAt": "2026-12-16T09:01:30.820Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "titleKo": "인간은 광범위한 연습 후에도 새로운 환경에서 비효율적인 움직임 패턴을 자주 채택합니다.",
-      "summaryKo": "@nidhise.bsky.social &co의 이 연구는 다음을 보여줍니다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4rm4prcmn2w.webp"
-    },
-    {
-      "id": "2a716dd68d26",
-      "kind": "news",
-      "lang": "ko",
-      "title": "계명대 서지혜·서영호 교수팀, 면역항암제 효과 높이는 신물질 개발",
-      "summary": "계명대 의과대학 서지혜 교수팀과 약학대학 서영호 교수팀이 인하대 의과대학 차종호 교수팀과 공동으로…",
-      "detail": "계명대 의과대학 서지혜 교수팀과 약학대학 서영호 교수팀이 인하대 의과대학 차종호 교수팀과 공동으로 면역항암제의 치료 효과를 높일 수 있는 신규 항암 후보물질 'PSY-3-11'을 개발했다고 밝혔다. 연구팀은 암세포 주변의 종양미세환경을 개선하는…",
-      "link": "https://www.kyosu.net/news/articleView.html?idxno=213869",
-      "source": "교수신문",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-16T05:49:07.000Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "thumb": "/thumbs/2a716dd68d26.jpg"
-    },
-    {
-      "id": "0a95a849f064",
-      "kind": "news",
-      "lang": "ko",
-      "title": "80년간 풀리지 않은 전립선암 호르몬 치료의 비밀…암세포 죽이는 ‘스위치’ 찾았다",
-      "summary": "전립선암 치료에 약 80년간 사용돼 온 남성호르몬 차단요법이 전립선 세포를 사멸시키는 핵심 분자…",
-      "detail": "전립선암 치료에 약 80년간 사용돼 온 남성호르몬 차단요법이 전립선 세포를 사멸시키는 핵심 분자 기전이 밝혀졌다. 남성호르몬 공급이 차단되면 세포막을 보호하는 두 가지 방어체계가 동시에 약화되면서 철에 의존하는 세포사멸 현상인 ‘페롭토시스…",
-      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631807",
-      "source": "메디컬투데이",
-      "image": "http://www.bing.com/th?id=ONUT.8gIjbYj3aaTaDi44Ahc-yQ&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-16T03:39:00.000Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "thumb": "/thumbs/0a95a849f064.jpg"
-    },
-    {
-      "id": "a023700c8c31",
-      "kind": "news",
-      "lang": "ko",
-      "title": "차의학연구원, 세포·유전자치료제 상용화 위한 연구개발 전략 제시",
-      "summary": "차의학연구원은 지난 9일 분당차병원에서 개최된 ‘2026 Progress Workshop’에서는…",
-      "detail": "차의학연구원은 지난 9일 분당차병원에서 개최된 ‘2026 Progress Workshop’에서는 세포·유전자치료제 (CGT), AI 기반 신약개발, 난치성 질환 치료제 등 주요 분야의 연구 성과와 2027년 사업 추진 전략이 발표됐다. 차의학연구원은…",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551516",
-      "source": "약사공론",
-      "image": "http://www.bing.com/th?id=ONUT.Yy0ebVyzXtDtPIzK2hSZUw&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-16T02:58:00.000Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "thumb": "/thumbs/a023700c8c31.jpg"
-    },
-    {
-      "id": "6376359c625c",
-      "kind": "news",
-      "lang": "ko",
-      "title": "차병원 \"세포·유전자치료제 개발부터 글로벌 사업화까지 잇는다\"",
-      "summary": "차의학연구원, 연구개발 전략과 내년도 사업 목표 공유AI·면역·난치성 질환 등 차세대 치료제 개발…",
-      "detail": "차의학연구원, 연구개발 전략과 내년도 사업 목표 공유AI·면역·난치성 질환 등 차세대 치료제 개발 역량 결집 차병원·차바이오그룹이 세포·유전자치료제(CGT)의 연구개발부터 임상, 생산, 사업화까지 아우르는 글로벌 바이오 혁신 생태계 구축에 속도를…",
-      "link": "https://www.news1.kr/bio/welfare-medical/6388579",
-      "source": "뉴스1",
-      "image": "http://www.bing.com/th?id=ONUT.BwlD-uqimOtYf0JmNMoJwQ&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-16T02:52:00.000Z",
-      "collectedAt": "2026-12-16T12:07:17.070Z",
-      "thumb": "/thumbs/6376359c625c.jpg"
     }
   ]
 }
