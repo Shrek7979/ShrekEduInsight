@@ -1,6 +1,55 @@
 {
-  "updatedAt": "2026-12-21T12:08:18.552Z",
+  "updatedAt": "2026-12-21T12:10:37.631Z",
   "items": [
+    {
+      "id": "6a117091be54",
+      "kind": "news",
+      "lang": "ko",
+      "title": "유해화학물질 온라인 판매 고지 위반 465건…5건 중 1건 미조치",
+      "summary": "화학물질안전원·쇼핑협회·환경정의, 불법유통 공동 대응온라인쇼핑협회 회원사 조치율 100%…비회원…",
+      "detail": "화학물질안전원·쇼핑협회·환경정의, 불법유통 공동 대응온라인쇼핑협회 회원사 조치율 100%…비회원 전문몰은 35% 온라인에서 유해화학물질을 판매하면서 구매자에게 안전 정보를 제대로 알리지 않은 게시물 465건이 확인됐다. 이 가운데 약 19%는 판매…",
+      "link": "https://www.news1.kr/economy/env-policy/6393046",
+      "source": "뉴스1",
+      "image": "http://www.bing.com/th?id=ONUT.SiWDc4dVuemMF97kkhRsww&pid=News",
+      "category": "환경·안전",
+      "publishedAt": "2026-12-21T04:00:00.000Z",
+      "collectedAt": "2026-12-21T12:10:37.631Z",
+      "thumb": "/thumbs/6a117091be54.jpg"
+    },
+    {
+      "id": "8d4b2e708318",
+      "kind": "video",
+      "lang": "ko",
+      "title": "폐암을 유발하는 담배와, 담배로 생산하는 폐암 항암제? 파클리탁셀의 발전!",
+      "summary": "주목나무에서 발견된 강력한 항암제 파클리탁셀!",
+      "link": "https://www.youtube.com/watch?v=E9zTBbuCqqs",
+      "source": "화학하악",
+      "image": "https://i2.ytimg.com/vi/E9zTBbuCqqs/hqdefault.jpg",
+      "views": 9905,
+      "category": "인기",
+      "publishedAt": "2026-12-14T11:13:02.000Z",
+      "collectedAt": "2026-12-21T12:10:37.631Z",
+      "thumb": "/thumbs/8d4b2e708318.jpg"
+    },
+    {
+      "id": "2bbe5b6ede77",
+      "kind": "video",
+      "lang": "en",
+      "title": "Making caffeine-free Red Bull (so I can finally drink it at night)",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=Ktyhmi9Eu4g",
+      "source": "NileBlue",
+      "image": "https://i4.ytimg.com/vi/Ktyhmi9Eu4g/hqdefault.jpg",
+      "views": 5304988,
+      "category": "인기",
+      "publishedAt": "2026-12-08T22:48:15.000Z",
+      "collectedAt": "2026-12-21T12:10:37.631Z",
+      "titleKo": "카페인 없는 레드불 만들기(드디어 밤에도 마실 수 있게)",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/2bbe5b6ede77.jpg"
+    },
     {
       "id": "3db58e00cf27",
       "kind": "news",
@@ -2251,7 +2300,7 @@
       "category": "연구",
       "publishedAt": "2026-12-15T03:59:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/e4fbbda94d15.jpg"
+      "thumb": "/thumbs/e4fbbda94d15.webp"
     },
     {
       "id": "ea8162c9cc1d",
@@ -2402,7 +2451,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T14:48:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/60f1790ddf82.png"
+      "thumb": "/thumbs/60f1790ddf82.jpg"
     },
     {
       "id": "0ca1da226a14",
@@ -2436,60 +2485,6 @@
       "summaryKo": "하지만 실제로 업계는 높은 에너지 속에서 어려움을 겪고 있습니다…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n4nxmtkehc2v.webp"
-    },
-    {
-      "id": "bsky-3n4nvqkubqk2c",
-      "kind": "news",
-      "lang": "en",
-      "title": "Catch up on days 5–8 of Chem Advent: 🍬 Cooling candy canes 🍪 Zingy gingerbread flavours 🍷 Mulled wine spices ❄️ Fake snow polymers…",
-      "summary": "Follow along every day here: Chem Sky 🧪",
-      "link": "https://bsky.app/profile/compoundchem.com/post/3n4nvqkubqk2c",
-      "source": "Bluesky Compound Interest",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:elgkp22tjscka4ij6kqibtvt/bafkreihpgdoi5pnwcvuzqeznorvq5pn25cgjphij224binfcfr2gbjvhcq",
-      "likes": "19",
-      "category": "인기",
-      "publishedAt": "2026-12-14T21:43:01.414Z",
-      "collectedAt": "2026-12-15T00:08:32.906Z",
-      "titleKo": "Chem Advent의 5~8일차 소식을 확인하세요: 🍬 시원한 사탕수수 🍪 징크진저브레드 맛 🍷 멀드 와인 향신료 ❄️ 가짜 스노우 폴리머…",
-      "summaryKo": "여기에서 매일 팔로우하세요: Chem Sky 🧪",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4nvqkubqk2c.webp"
-    },
-    {
-      "id": "bsky-3n4ntb3njvc2v",
-      "kind": "news",
-      "lang": "en",
-      "title": "Preview Health’s story began with the woman who could smell Parkinson’s disease.",
-      "summary": "Joy Milne became famous after she noticed that others…",
-      "link": "https://bsky.app/profile/cenmag.bsky.social/post/3n4ntb3njvc2v",
-      "source": "Bluesky C&EN",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u4u4yeik2uube2g6ov7wr35p/bafkreigen6vhwndkjkczgkqcmf5q25qsj7vt4yzmxhtn3jwgniucdafuky",
-      "likes": "15",
-      "category": "인기",
-      "publishedAt": "2026-12-14T20:58:34.929Z",
-      "collectedAt": "2026-12-15T00:08:32.906Z",
-      "titleKo": "프리뷰헬스의 이야기는 파킨슨병 냄새를 맡은 한 여성으로부터 시작됐다.",
-      "summaryKo": "Joy Milne은 다른 사람들이…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4ntb3njvc2v.webp"
-    },
-    {
-      "id": "8e0b78bdaa85",
-      "kind": "news",
-      "lang": "en",
-      "title": "Scientists get a brief reprieve in new US funding bill",
-      "summary": "White House proposal to require political review of…",
-      "detail": "White House proposal to require political review of federal grants has been put on hold again as Congress funds the federal government for…",
-      "link": "https://cen.acs.org/policy/research-funding/federal-funding-omb-grants-tsca-fees/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "source": "C&EN",
-      "category": "해외",
-      "publishedAt": "2026-12-14T20:21:27.000Z",
-      "collectedAt": "2026-12-15T00:08:32.906Z",
-      "titleKo": "과학자들은 새로운 미국 자금 법안에서 잠시 유예를 얻습니다.",
-      "summaryKo": "백악관, 정치적 검토 요구 제안…",
-      "translator": "google",
-      "detailKo": "연방 보조금에 대한 정치적 검토를 요구하는 백악관 제안은 의회가 연방 정부에 자금을 지원함에 따라 다시 보류되었습니다.",
-      "thumb": "/thumbs/8e0b78bdaa85.webp"
     }
   ]
 }
