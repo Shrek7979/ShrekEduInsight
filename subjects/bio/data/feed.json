@@ -1,6 +1,77 @@
 {
-  "updatedAt": "2026-12-21T00:07:31.553Z",
+  "updatedAt": "2026-12-21T00:09:04.833Z",
   "items": [
+    {
+      "id": "2c5a8cc8f871",
+      "kind": "news",
+      "lang": "ko",
+      "title": "사탐런 불붙이는 통합수능? 주요 대학들 성적 높은 1개 과목만",
+      "summary": "문·이과 통합을 목표로 도입되는 2028학년도 통합수능의 취지가 입시 과정에서 퇴색할 수 있다는…",
+      "detail": "문·이과 통합을 목표로 도입되는 2028학년도 통합수능의 취지가 입시 과정에서 퇴색할 수 있다는 우려가 나온다. 서울 주요 대학 상당수가 통합사회와 통합과학 가운데 성적이 높은 1개 과목만 대입에 반영하기로 하면서다. 수험생이 대학별 전형에 맞춰…",
+      "link": "https://www.msn.com/ko-kr/news/other/%EC%82%AC%ED%83%90%EB%9F%B0-%EB%B6%88%EB%B6%99%EC%9D%B4%EB%8A%94-%ED%86%B5%ED%95%A9%EC%88%98%EB%8A%A5-%EC%A3%BC%EC%9A%94-%EB%8C%80%ED%95%99%EB%93%A4-%EC%84%B1%EC%A0%81-%EB%86%92%EC%9D%80-1%EA%B0%9C-%EA%B3%BC%EB%AA%A9%EB%A7%8C/ar-AA2k0xwI",
+      "source": "머니투데이",
+      "image": "http://www.bing.com/th?id=ONUT.70n70jdGXo1I1bJ89_ysOQ&pid=News",
+      "category": "입시",
+      "publishedAt": "2026-12-20T15:50:12.000Z",
+      "collectedAt": "2026-12-21T00:09:04.833Z",
+      "thumb": "/thumbs/2c5a8cc8f871.jpg"
+    },
+    {
+      "id": "bsky-3n53urnfbin23",
+      "kind": "news",
+      "lang": "en",
+      "title": "2026 marked three years since the launch of our PRC model.",
+      "summary": "Alongside our three-year update, our editorial…",
+      "link": "https://bsky.app/profile/elife.bsky.social/post/3n53urnfbin23",
+      "source": "Bluesky eLife",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreieptsuuj6eqsi54wnvlg4h5a5lgudxi4xl4rakb2ilmmocyvvlyt4",
+      "likes": "6",
+      "category": "인기",
+      "publishedAt": "2026-12-20T11:03:00.077Z",
+      "collectedAt": "2026-12-21T00:09:04.833Z",
+      "titleKo": "2026년은 PRC 모델이 출시된 지 3년이 되는 해입니다.",
+      "summaryKo": "3년 간의 업데이트와 함께 우리의 사설은…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n53urnfbin23.webp"
+    },
+    {
+      "id": "a5e2321540c7",
+      "kind": "news",
+      "lang": "en",
+      "title": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth",
+      "summary": "Brain cancers rewire their metabolism to fuel growth…",
+      "detail": "Brain cancers rewire their metabolism to fuel growth and are supported by neuronal activity. In this issue of Cell, Abdullah et al. show…",
+      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01336-X?rss=yes",
+      "source": "Cell",
+      "category": "연구",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "collectedAt": "2026-12-21T00:09:04.833Z",
+      "titleKo": "신경교종 대사는 종양 성장을 촉진하기 위해 뉴런-종양 통신을 재구성합니다",
+      "summaryKo": "뇌암은 성장을 촉진하기 위해 신진대사를 재조정합니다…",
+      "translator": "google",
+      "detailKo": "뇌암은 성장을 촉진하기 위해 신진대사를 재구성하고 신경 활동에 의해 지원됩니다. 이번 호 Cell에서는 Abdullah et al. 보여주다…",
+      "thumb": "/thumbs/a5e2321540c7.png"
+    },
+    {
+      "id": "0f93fc36b06b",
+      "kind": "video",
+      "lang": "en",
+      "title": "Could You Have Two Hearts?",
+      "summary": "Could you have two hearts?",
+      "detail": "Could you have two hearts? If so, what kind of changes would your body need, and what would be the benefits?",
+      "link": "https://www.youtube.com/shorts/_ak28Nr7JAU",
+      "source": "Kurzgesagt",
+      "image": "https://i4.ytimg.com/vi/_ak28Nr7JAU/hqdefault.jpg",
+      "views": 1390494,
+      "category": "인기",
+      "publishedAt": "2026-12-07T15:00:03.000Z",
+      "collectedAt": "2026-12-21T00:09:04.833Z",
+      "titleKo": "두 개의 마음을 가질 수 있나요?",
+      "summaryKo": "심장이 두 개 있을 수 있나요?",
+      "translator": "google",
+      "detailKo": "심장이 두 개 있을 수 있나요? 그렇다면 신체에는 어떤 변화가 필요하며 어떤 이점이 있습니까?",
+      "thumb": "/thumbs/0f93fc36b06b.jpg"
+    },
     {
       "id": "bsky-3n556ft5q5y2q",
       "kind": "news",
@@ -103,24 +174,6 @@
       "publishedAt": "2026-12-20T16:00:00.000Z",
       "collectedAt": "2026-12-21T00:07:31.553Z",
       "thumb": "/thumbs/f17072e1a409.png"
-    },
-    {
-      "id": "bsky-3n53urnfbin23",
-      "kind": "news",
-      "lang": "en",
-      "title": "2026 marked three years since the launch of our PRC model.",
-      "summary": "Alongside our three-year update, our editorial…",
-      "link": "https://bsky.app/profile/elife.bsky.social/post/3n53urnfbin23",
-      "source": "Bluesky eLife",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreieptsuuj6eqsi54wnvlg4h5a5lgudxi4xl4rakb2ilmmocyvvlyt4",
-      "likes": "6",
-      "category": "인기",
-      "publishedAt": "2026-12-20T11:03:00.077Z",
-      "collectedAt": "2026-12-21T00:07:31.553Z",
-      "titleKo": "2026년은 PRC 모델이 출시된 지 3년이 되는 해입니다.",
-      "summaryKo": "3년 간의 업데이트와 함께 우리의 사설은…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n53urnfbin23.webp"
     },
     {
       "id": "838a0f580a8c",
@@ -269,7 +322,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T06:17:00.000Z",
       "collectedAt": "2026-12-20T12:08:15.278Z",
-      "thumb": "/thumbs/9b9ee6604e7d.png"
+      "thumb": "/thumbs/9b9ee6604e7d.jpg"
     },
     {
       "id": "f8ef17b966e2",
@@ -543,7 +596,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T15:51:00.000Z",
       "collectedAt": "2026-12-19T00:07:49.959Z",
-      "thumb": "/thumbs/dc8978a31bd9.webp"
+      "thumb": "/thumbs/dc8978a31bd9.png"
     },
     {
       "id": "bsky-3n4xbmuccit23",
@@ -627,7 +680,7 @@
       "summaryKo": "덥고 건조한 환경이 생태계를 약화시키고 있습니다",
       "translator": "google",
       "detailKo": "덥고 건조한 환경은 생태계의 온실가스 흡수 능력을 약화시키고 있으며, 이러한 패턴은 기온이 상승함에 따라 더욱 악화될 수 있습니다.",
-      "thumb": "/thumbs/1789d7e5413c.jpg"
+      "thumb": "/thumbs/1789d7e5413c.png"
     },
     {
       "id": "1e758fae9636",
@@ -1532,7 +1585,7 @@
       "summaryKo": "연구자들은 무세포 단백질 발현을 확장합니다…",
       "translator": "google",
       "detailKo": "연구자들은 산소에 민감한 펩타이드를 포함하도록 무세포 단백질 발현 도구 상자를 확장했습니다.",
-      "thumb": "/thumbs/c6617c2d96d1.jpg"
+      "thumb": "/thumbs/c6617c2d96d1.png"
     },
     {
       "id": "74961c2def99",
@@ -1837,7 +1890,7 @@
       "summaryKo": "천연 분자를 투여한 비만 쥐는 감소했습니다…",
       "translator": "google",
       "detailKo": "천연 분자를 투여받은 비만 쥐는 음식 섭취량을 줄이고 체지방을 줄였으나 예상되는 행동을 나타내지 않았습니다.",
-      "thumb": "/thumbs/ac6eb9c68396.jpg"
+      "thumb": "/thumbs/ac6eb9c68396.png"
     },
     {
       "id": "94c532e146f7",
@@ -1855,7 +1908,7 @@
       "summaryKo": "동물 연구의 저자들은 다음과 같은 사실을 언급하지 못했습니다",
       "translator": "google",
       "detailKo": "동물 연구의 저자들은 사망한 중국 소녀에게 치료를 제공했다는 사실을 언급하지 않았습니다.",
-      "thumb": "/thumbs/94c532e146f7.jpg"
+      "thumb": "/thumbs/94c532e146f7.png"
     },
     {
       "id": "3463a85b4f7e",
@@ -1871,7 +1924,7 @@
       "titleKo": "망막, 로봇, 열대우림: 전문가들이 한 해 동안의 놀라운 과학을 설명합니다.",
       "summaryKo": "2026년에 게시된 뉴스 및 견해의 주요 내용",
       "translator": "google",
-      "thumb": "/thumbs/3463a85b4f7e.jpg"
+      "thumb": "/thumbs/3463a85b4f7e.png"
     },
     {
       "id": "134909bb9f96",
@@ -2348,7 +2401,7 @@
       "summaryKo": "통증을 감지하는 신경이 만든 분자는…",
       "translator": "google",
       "detailKo": "통증을 감지하는 신경에서 만들어진 분자는 노화된 혈액줄기세포의 젊은 기능을 회복시킵니다.",
-      "thumb": "/thumbs/82f67bc94fda.jpg"
+      "thumb": "/thumbs/82f67bc94fda.png"
     },
     {
       "id": "e7796766f7bb",
@@ -2366,7 +2419,7 @@
       "summaryKo": "priapulid 벌레의 몸은 거의 변하지 않았습니다…",
       "translator": "google",
       "detailKo": "priapulid 벌레의 몸은 5억 4천만년 된 화석화된 친척의 몸과 거의 변하지 않았습니다. 두 가지의 게놈 분석…",
-      "thumb": "/thumbs/e7796766f7bb.jpg"
+      "thumb": "/thumbs/e7796766f7bb.png"
     },
     {
       "id": "60357993ef36",
@@ -2384,54 +2437,7 @@
       "summaryKo": "일련의 논문은 뇌 전체의 신경 세포 지도를 보고합니다…",
       "translator": "google",
       "detailKo": "일련의 논문은 이전에 알려지지 않았던 경로와…",
-      "thumb": "/thumbs/60357993ef36.jpg"
-    },
-    {
-      "id": "d0d749aac669",
-      "kind": "video",
-      "lang": "ko",
-      "title": "아구통 교수 vs 천연 위고비 원조, 비만치료 끝장 토론",
-      "summary": "닥터프렌즈 영상 보시고 기분 좋은 하루 되세요 😁",
-      "link": "https://www.youtube.com/watch?v=z43_ftfugHA",
-      "source": "닥터프렌즈",
-      "image": "https://i3.ytimg.com/vi/z43_ftfugHA/hqdefault.jpg",
-      "views": 1095863,
-      "category": "인기",
-      "publishedAt": "2026-12-08T12:20:38.000Z",
-      "collectedAt": "2026-12-17T00:08:17.088Z",
-      "thumb": "/thumbs/d0d749aac669.jpg"
-    },
-    {
-      "id": "bsky-3n4rzygirjz27",
-      "kind": "news",
-      "lang": "en",
-      "title": "How are attention, memory, and visual representations integrated across neural populations in goal-directed behavior?",
-      "summary": "This study identifies neural manifolds jointly encoding…",
-      "link": "https://bsky.app/profile/plosbiology.org/post/3n4rzygirjz27",
-      "source": "Bluesky PLOS Biology",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5522ztebtekoor5efelihqhb/bafkreifnic3hblc7xj57oh3h5nqgstfxo3v4zdgtniar375u7tv434f32i",
-      "category": "인기",
-      "publishedAt": "2026-12-16T13:09:39.424Z",
-      "collectedAt": "2026-12-16T13:13:14.970Z",
-      "titleKo": "목표 지향적 행동에서 신경 집단 전반에 걸쳐 주의력, 기억 및 시각적 표현이 어떻게 통합됩니까?",
-      "summaryKo": "이 연구는 공동으로 인코딩하는 신경 다양체를 식별합니다",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4rzygirjz27.webp"
-    },
-    {
-      "id": "b1b206d80520",
-      "kind": "news",
-      "lang": "ko",
-      "title": "견과류 먹으면 장내 세균 달라진다... 당뇨병 위험도 낮아 / YTN 사이언스",
-      "summary": "호두 같은 이른바 견과류를 꾸준히 먹으면 장내 미생물 구성이 달라지고 혈액 속 대사물질도 좋아져…",
-      "detail": "호두 같은 이른바 견과류를 꾸준히 먹으면 장내 미생물 구성이 달라지고 혈액 속 대사물질도 좋아져 당뇨병 위험이 줄어든다는 연구 결과가 나왔습니다. 미국 하버드대 공중보건대학원 치 선 교수팀은 인종적 배경이 다양한 7천여 명의 식사 기록과 혈액 자료…",
-      "link": "https://www.msn.com/ko-kr/news/other/%EA%B2%AC%EA%B3%BC%EB%A5%98-%EB%A8%B9%EC%9C%BC%EB%A9%B4-%EC%9E%A5%EB%82%B4-%EC%84%B8%EA%B7%A0-%EB%8B%AC%EB%9D%BC%EC%A7%84%EB%8B%A4%EB%8B%B9%EB%87%A8%EB%B3%91-%EC%9C%84%ED%97%98%EB%8F%84-%EB%82%AE%EC%95%84-ytn-%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4/vi-AA2jFgG1",
-      "source": "YTN",
-      "image": "http://www.bing.com/th?id=ONUT.4KXKst8vGyhx97oTYyi_iA&pid=News",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-15T23:52:45.000Z",
-      "collectedAt": "2026-12-16T12:10:04.073Z",
-      "thumb": "/thumbs/b1b206d80520.png"
+      "thumb": "/thumbs/60357993ef36.png"
     }
   ]
 }

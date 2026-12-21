@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-21T00:07:31.553Z",
+  "updatedAt": "2026-12-21T00:09:04.835Z",
   "items": [
+    {
+      "id": "2c5a8cc8f871",
+      "kind": "news",
+      "lang": "ko",
+      "title": "사탐런 불붙이는 통합수능? 주요 대학들 성적 높은 1개 과목만",
+      "summary": "문·이과 통합을 목표로 도입되는 2028학년도 통합수능의 취지가 입시 과정에서 퇴색할 수 있다는…",
+      "detail": "문·이과 통합을 목표로 도입되는 2028학년도 통합수능의 취지가 입시 과정에서 퇴색할 수 있다는 우려가 나온다. 서울 주요 대학 상당수가 통합사회와 통합과학 가운데 성적이 높은 1개 과목만 대입에 반영하기로 하면서다. 수험생이 대학별 전형에 맞춰…",
+      "link": "https://www.msn.com/ko-kr/news/other/%EC%82%AC%ED%83%90%EB%9F%B0-%EB%B6%88%EB%B6%99%EC%9D%B4%EB%8A%94-%ED%86%B5%ED%95%A9%EC%88%98%EB%8A%A5-%EC%A3%BC%EC%9A%94-%EB%8C%80%ED%95%99%EB%93%A4-%EC%84%B1%EC%A0%81-%EB%86%92%EC%9D%80-1%EA%B0%9C-%EA%B3%BC%EB%AA%A9%EB%A7%8C/ar-AA2k0xwI",
+      "source": "머니투데이",
+      "image": "http://www.bing.com/th?id=ONUT.70n70jdGXo1I1bJ89_ysOQ&pid=News",
+      "category": "입시",
+      "publishedAt": "2026-12-20T15:50:12.000Z",
+      "collectedAt": "2026-12-21T00:09:04.835Z",
+      "thumb": "/thumbs/2c5a8cc8f871.jpg"
+    },
     {
       "id": "bsky-3n553b2eick27",
       "kind": "news",
@@ -2037,7 +2052,7 @@
       "category": "연구",
       "publishedAt": "2026-12-15T03:59:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/e4fbbda94d15.jpg"
+      "thumb": "/thumbs/e4fbbda94d15.webp"
     },
     {
       "id": "ea8162c9cc1d",
@@ -2188,7 +2203,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T14:48:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.566Z",
-      "thumb": "/thumbs/60f1790ddf82.png"
+      "thumb": "/thumbs/60f1790ddf82.jpg"
     },
     {
       "id": "0ca1da226a14",
@@ -2437,7 +2452,7 @@
       "category": "소재·에너지",
       "publishedAt": "2026-12-14T04:25:00.000Z",
       "collectedAt": "2026-12-15T00:08:32.906Z",
-      "thumb": "/thumbs/af728a245dc4.jpg"
+      "thumb": "/thumbs/af728a245dc4.png"
     },
     {
       "id": "2bbe5b6ede77",
@@ -2493,23 +2508,6 @@
       "summaryKo": "기계화학은 연구자들이 다시 생각하도록 돕습니다…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n46h4xchbm23.webp"
-    },
-    {
-      "id": "bsky-3n4mrp7cynk24",
-      "kind": "news",
-      "lang": "en",
-      "title": "Strategies already exist for making hexa-substituted benzenes but either require multiple steps or, if more rapid, they are inefficient.",
-      "summary": "Here researchers rely on previously decorated building…",
-      "link": "https://bsky.app/profile/chemistryworld.com/post/3n4mrp7cynk24",
-      "source": "Bluesky Chemistry World",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6v2nwmzy4dozxcftobscktc3/bafkreib47y25lic4fkvm6gqpvnbv4ab57dugyberfemcjd7u3skbd7c4yi",
-      "category": "인기",
-      "publishedAt": "2026-12-14T10:58:01.317Z",
-      "collectedAt": "2026-12-14T12:07:13.113Z",
-      "titleKo": "6-치환 벤젠을 제조하기 위한 전략은 이미 존재하지만 여러 단계가 필요하거나 더 빠르더라도 비효율적입니다.",
-      "summaryKo": "여기서 연구자들은 이전에 장식된 건물에 의존합니다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4mrp7cynk24.webp"
     }
   ]
 }

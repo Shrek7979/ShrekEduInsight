@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:12:41.182Z",
+  "updatedAt": "2026-12-21T00:11:32.759Z",
   "items": [
     {
       "id": "fb-902b50886a63",
@@ -172,18 +172,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-4335cdd77a5a",
+      "id": "fb-ccd56afbeb25",
       "kind": "news",
       "lang": "en",
       "title": "The lab results are in!",
       "summary": "",
-      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid02kbLcYEWnwf5W9sL5FzBBfMKUHVdyf6kkiwGoBHWySVAGjM4zNJter62bZyaKtjWHl",
+      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid02kRBcF6F48GVGhaVrwS3CowBGXDA6Ck6ng3oR3FKUMiyxvEn1uwScBFvna4NcepYtl",
       "source": "Facebook American Chemical Society",
       "category": "인기",
       "publishedAt": "2026-12-11T12:00:00.000Z",
-      "thumb": "/social/fb/fb-4335cdd77a5a.jpg",
+      "thumb": "/social/fb/fb-ccd56afbeb25.jpg",
       "refs": [],
-      "collectedAt": "2026-12-19T12:11:34.580Z",
+      "collectedAt": "2026-12-21T00:11:32.759Z",
       "titleKo": "실험실 결과가 나왔습니다!",
       "summaryKo": "",
       "translator": "google"

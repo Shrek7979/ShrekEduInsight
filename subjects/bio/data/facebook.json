@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-19T12:12:29.111Z",
+  "updatedAt": "2026-12-21T00:12:28.469Z",
   "items": [
+    {
+      "id": "fb-82b81aa024fc",
+      "kind": "news",
+      "lang": "en",
+      "title": "We love all the amazing things Svaha makes!",
+      "summary": "(Especially our plushies )",
+      "link": "https://www.facebook.com/AmoebaSisters/posts/pfbid025pGTNCRRcrdXj9dr8geptEDKbknffBF2ctPRUvRjMnqFh2QrG6zck6jckeoJfccal",
+      "source": "Facebook The Amoeba Sisters",
+      "category": "인기",
+      "publishedAt": "2026-12-19T00:11:16.091Z",
+      "thumb": "/social/fb/fb-82b81aa024fc.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-21T00:12:28.469Z",
+      "titleKo": "우리는 Svaha가 만드는 모든 놀라운 것들을 좋아합니다!",
+      "summaryKo": "(특히 우리 인형들)",
+      "translator": "google"
+    },
     {
       "id": "fb-2274089758cf",
       "kind": "news",
@@ -33,23 +50,6 @@
       "collectedAt": "2026-12-19T12:12:29.111Z",
       "titleKo": "바쁜 한 해였습니다!",
       "summaryKo": "우리는 이 순간을 통해 모든 것에 대해 생각해 보고 싶었습니다.",
-      "translator": "google"
-    },
-    {
-      "id": "fb-81073e5ba962",
-      "kind": "news",
-      "lang": "en",
-      "title": "We love all the amazing things Svaha makes!",
-      "summary": "(Especially our plushies )",
-      "link": "https://www.facebook.com/AmoebaSisters/posts/pfbid025zRTfLhASUXNG9PCTiXJqjyH92vYA6nc4nx65WDeSxYXrXz3oxwJWxw381gpNuJul",
-      "source": "Facebook The Amoeba Sisters",
-      "category": "인기",
-      "publishedAt": "2026-12-18T16:12:15.238Z",
-      "thumb": "/social/fb/fb-81073e5ba962.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-19T00:13:26.836Z",
-      "titleKo": "우리는 Svaha가 만드는 모든 놀라운 것들을 좋아합니다!",
-      "summaryKo": "(특히 우리 인형들)",
       "translator": "google"
     },
     {

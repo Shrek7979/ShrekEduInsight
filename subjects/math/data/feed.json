@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:07:31.592Z",
+  "updatedAt": "2026-12-21T00:09:04.875Z",
   "items": [
     {
       "id": "c0eb0f76596e",
@@ -65,7 +65,7 @@
       "kind": "news",
       "lang": "ko",
       "title": "초등학생 학력 뚝... 코로나 이후 읽기·수학 모두 하락초등학생 학력 뚝... 코로나 이후 읽기·수학 모두 하락",
-      "summary": "2017~2023년 초등학교 4·7학년 평가 100만 건 분석여학생 학습 타격 상대적으로 커.",
+      "summary": "2017~2023년 초등학교 4·7학년 평가 100만 건 분석여학생 학습 타격 상대적으로 커",
       "detail": "2017~2023년 초등학교 4·7학년 평가 100만 건 분석여학생 학습 타격 상대적으로 커... 농촌 학생도 저조코로나19 팬데믹 이후 BC주 초등학생들의 읽기와 수학 성적이 크게 떨어진 것으로 나타났다. 여학생들이 상대적으로 큰 학습 - 밴쿠버…",
       "link": "https://joinsmediacanada.com/bbs/board.php?bo_table=news&wr_id=55637",
       "source": "밴쿠버 중앙일보",
@@ -73,7 +73,7 @@
       "category": "교육",
       "publishedAt": "2026-12-18T14:46:00.000Z",
       "collectedAt": "2026-12-21T00:07:31.592Z",
-      "thumb": "/thumbs/e247d0ca24bb.webp"
+      "thumb": "/thumbs/e247d0ca24bb.jpg"
     },
     {
       "id": "aa1c4e1c33a2",
@@ -204,7 +204,7 @@
       "summaryKo": "인공지능(AI) 기업 앤트로픽(Anthropic) 연구원이 화제를 모았다…",
       "translator": "google",
       "detailKo": "AI 회사 Anthropic의 연구원은 2026년 11월 20일 AI를 사용하겠다고 발표하면서 수학 분야에서 큰 화제를 모았습니다.",
-      "thumb": "/thumbs/fc166bacfb27.png"
+      "thumb": "/thumbs/fc166bacfb27.jpg"
     },
     {
       "id": "964a34672e85",
@@ -231,7 +231,7 @@
       "link": "https://www.youtube.com/watch?v=JKVvMnfQrAo",
       "source": "Stand-up Maths",
       "image": "https://i3.ytimg.com/vi/JKVvMnfQrAo/hqdefault.jpg",
-      "views": 597623,
+      "views": 599028,
       "category": "인기",
       "publishedAt": "2026-12-18T18:30:59.000Z",
       "collectedAt": "2026-12-20T00:07:02.883Z",
@@ -299,7 +299,7 @@
       "link": "https://www.youtube.com/watch?v=djpA5Dmt_E8",
       "source": "수학한수",
       "image": "https://i1.ytimg.com/vi/djpA5Dmt_E8/hqdefault.jpg",
-      "views": 74567,
+      "views": 74568,
       "category": "인기",
       "publishedAt": "2026-12-05T05:30:44.000Z",
       "collectedAt": "2026-12-19T12:09:06.446Z",
@@ -404,7 +404,7 @@
       "link": "https://www.youtube.com/watch?v=Qy9wzD5zLcA",
       "source": "인공지능수학 깨봉",
       "image": "https://i2.ytimg.com/vi/Qy9wzD5zLcA/hqdefault.jpg",
-      "views": 74571,
+      "views": 74592,
       "category": "인기",
       "publishedAt": "2026-12-16T11:07:25.000Z",
       "collectedAt": "2026-12-19T12:07:39.628Z",
@@ -419,7 +419,7 @@
       "link": "https://www.youtube.com/watch?v=4DBhOWMC48o",
       "source": "수능 수학은 이동준",
       "image": "https://i1.ytimg.com/vi/4DBhOWMC48o/hqdefault.jpg",
-      "views": 61999,
+      "views": 62000,
       "category": "인기",
       "publishedAt": "2026-12-06T11:00:01.000Z",
       "collectedAt": "2026-12-19T12:07:39.628Z",
@@ -589,7 +589,7 @@
       "link": "https://www.youtube.com/watch?v=Iv293b0fy_o",
       "source": "Numberphile",
       "image": "https://i2.ytimg.com/vi/Iv293b0fy_o/hqdefault.jpg",
-      "views": 521285,
+      "views": 521300,
       "category": "인기",
       "publishedAt": "2026-12-05T15:32:59.000Z",
       "collectedAt": "2026-12-19T00:07:50.027Z",
@@ -628,7 +628,7 @@
       "link": "https://www.youtube.com/shorts/FRxrnyYaNuc",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/FRxrnyYaNuc/hqdefault.jpg",
-      "views": 377778,
+      "views": 377796,
       "category": "인기",
       "publishedAt": "2026-12-11T14:39:45.000Z",
       "collectedAt": "2026-12-18T12:09:30.959Z",
@@ -666,7 +666,7 @@
       "link": "https://www.youtube.com/watch?v=OURyWqHb5M4",
       "source": "Numberphile",
       "image": "https://i4.ytimg.com/vi/OURyWqHb5M4/hqdefault.jpg",
-      "views": 3380622,
+      "views": 3380858,
       "category": "인기",
       "publishedAt": "2026-12-08T13:36:28.000Z",
       "collectedAt": "2026-12-18T12:09:30.959Z",
@@ -888,7 +888,7 @@
       "category": "AI·에듀테크",
       "publishedAt": "2026-12-17T08:35:00.000Z",
       "collectedAt": "2026-12-18T12:07:16.319Z",
-      "thumb": "/thumbs/33a847117d8c.png"
+      "thumb": "/thumbs/33a847117d8c.jpg"
     },
     {
       "id": "5602542c2b46",
@@ -1183,7 +1183,7 @@
       "link": "https://www.youtube.com/shorts/GwaWdCPV5fo",
       "source": "수학강사 이정환",
       "image": "https://i4.ytimg.com/vi/GwaWdCPV5fo/hqdefault.jpg",
-      "views": 65022,
+      "views": 65024,
       "category": "인기",
       "publishedAt": "2026-12-08T10:17:48.000Z",
       "collectedAt": "2026-12-17T12:13:05.602Z",
@@ -1313,7 +1313,7 @@
       "link": "https://www.youtube.com/watch?v=j2OwxOGwadU",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg",
-      "views": 1044061,
+      "views": 1044227,
       "category": "인기",
       "publishedAt": "2026-12-16T22:51:55.000Z",
       "collectedAt": "2026-12-17T12:08:08.318Z",
@@ -1445,7 +1445,7 @@
       "link": "https://www.youtube.com/shorts/oe9o9Rx4r8s",
       "source": "수학강사 이정환",
       "image": "https://i4.ytimg.com/vi/oe9o9Rx4r8s/hqdefault.jpg",
-      "views": 69380,
+      "views": 69381,
       "category": "인기",
       "publishedAt": "2026-12-02T12:08:31.000Z",
       "collectedAt": "2026-12-17T12:08:08.318Z",
@@ -2107,7 +2107,7 @@
       "link": "https://www.youtube.com/watch?v=UBtLQC5G9bs",
       "source": "Math Queen",
       "image": "https://i2.ytimg.com/vi/UBtLQC5G9bs/hqdefault.jpg",
-      "views": 87231,
+      "views": 87222,
       "category": "인기",
       "publishedAt": "2026-11-30T18:40:39.000Z",
       "collectedAt": "2026-12-15T23:20:55.818Z",
@@ -2338,7 +2338,7 @@
       "link": "https://www.youtube.com/watch?v=weZzvVO6vWg",
       "source": "Andy Math",
       "image": "https://i4.ytimg.com/vi/weZzvVO6vWg/hqdefault.jpg",
-      "views": 86894,
+      "views": 86886,
       "category": "문제·증명",
       "publishedAt": "2026-11-26T17:15:58.000Z",
       "collectedAt": "2026-12-15T12:08:24.535Z",
@@ -2356,7 +2356,7 @@
       "link": "https://www.youtube.com/watch?v=E32_98a1M4k",
       "source": "수능 수학은 이동준",
       "image": "https://i2.ytimg.com/vi/E32_98a1M4k/hqdefault.jpg",
-      "views": 111117,
+      "views": 111122,
       "category": "인기",
       "publishedAt": "2026-11-25T14:58:00.000Z",
       "collectedAt": "2026-12-15T12:08:24.535Z",
@@ -2411,7 +2411,7 @@
       "summaryKo": "컨포멀 매핑(Conformal Mapping)은 다음을 수행하는 데 사용되는 수학적 기술입니다",
       "translator": "google",
       "detailKo": "등각 매핑(Conformal Mapping)은 하나의 수학적 문제와 솔루션을 다른 문제로 변환(또는 매핑)하는 데 사용되는 수학적 기술입니다. …",
-      "thumb": "/thumbs/cbbf7adc4b2e.png"
+      "thumb": "/thumbs/cbbf7adc4b2e.jpg"
     },
     {
       "id": "cc8384f5b96d",

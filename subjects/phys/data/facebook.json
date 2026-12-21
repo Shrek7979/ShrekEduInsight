@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-20T12:12:33.126Z",
+  "updatedAt": "2026-12-21T00:11:24.174Z",
   "items": [
+    {
+      "id": "fb-cdd5ab0e5ec1",
+      "kind": "news",
+      "lang": "en",
+      "title": "Congratulations to the builders of the first nuclear clocks, who share the Physics World 2026 Breakthrough of the Year award.",
+      "summary": "",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid0yYNwrueNJ1gQTzdphUUT1g1GuTDtaLu3Sojrb2sceKaAgHSwzLkKGndT58UbAVEXl",
+      "source": "Facebook Physics World",
+      "category": "인기",
+      "publishedAt": "2026-12-19T00:10:49.324Z",
+      "thumb": "/social/fb/fb-cdd5ab0e5ec1.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-21T00:11:24.174Z",
+      "titleKo": "Physics World 2026 올해의 혁신상을 공유한 최초의 핵 시계 제작자에게 축하를 보냅니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-524c50c4ef4a",
       "kind": "news",
@@ -16,23 +33,6 @@
       "collectedAt": "2026-12-20T12:12:33.126Z",
       "titleKo": "물리학자들은 해빙이 예상치 못한 방식으로 표류하는 이유를 설명하기 위해 쌀과 같은 과립형 물질로 모델링했습니다.",
       "summaryKo": "얼음이 지구를 식히는 데 도움이 되기 때문에 그들의 작업은 더욱 날카로워질 수 있습니다…",
-      "translator": "google"
-    },
-    {
-      "id": "fb-9791bf5ccf69",
-      "kind": "news",
-      "lang": "en",
-      "title": "Congratulations to the builders of the first nuclear clocks, who share the Physics World 2026 Breakthrough of the Year award.",
-      "summary": "",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid033ZyfLiqvxpYT5ccCsomxxztRuKE95YrSEmDpzgCuR59NeD23pcfz6LyDvFQVSWNBl",
-      "source": "Facebook Physics World",
-      "category": "인기",
-      "publishedAt": "2026-12-18T12:12:00.063Z",
-      "thumb": "/social/fb/fb-9791bf5ccf69.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-20T12:12:33.126Z",
-      "titleKo": "Physics World 2026 올해의 혁신상을 공유한 최초의 핵 시계 제작자에게 축하를 보냅니다.",
-      "summaryKo": "",
       "translator": "google"
     },
     {
