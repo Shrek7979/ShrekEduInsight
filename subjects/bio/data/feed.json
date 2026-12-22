@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-22T00:08:12.444Z",
+  "updatedAt": "2026-12-22T00:11:14.084Z",
   "items": [
+    {
+      "id": "bf4e2dad4647",
+      "kind": "news",
+      "lang": "ko",
+      "title": "등산하고 시원한 약수 한 모금…44%가 ‘미생물’ 기준 초과",
+      "summary": "수질 부적합 판정 이력이 있는 경기도 내 약수터 가운데 소독시설을 갖추지 않은 곳의 미생물…",
+      "detail": "수질 부적합 판정 이력이 있는 경기도 내 약수터 가운데 소독시설을 갖추지 않은 곳의 미생물 부적합률이 소독시설을 설치한 곳보다 3.7배 높은 것으로 나타났다. 21일 경기도보건환경연구원에 따르면 연구원은 경기도수자원본부와 함께 최근 5년간…",
+      "link": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988303",
+      "source": "매일경제TV",
+      "image": "http://www.bing.com/th?id=ONUT.X6Fy38yneRCsFlXVNIzb4A&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-21T03:00:00.000Z",
+      "collectedAt": "2026-12-22T00:11:14.084Z",
+      "thumb": "/thumbs/bf4e2dad4647.png"
+    },
+    {
+      "id": "e45acd778f2e",
+      "kind": "news",
+      "lang": "ko",
+      "title": "경기도, 약수터 소독시설 설치 시 미생물 부적합률 3.7배 감소",
+      "summary": "경기도보건환경연구원이 도내 반복 부적합 약수터를 집중 조사한 결과, 소독시설을 설치한 약수터의…",
+      "detail": "경기도보건환경연구원이 도내 반복 부적합 약수터를 집중 조사한 결과, 소독시설을 설치한 약수터의 미생물 부적합률이 미설치 시설보다 3.7배 낮은 것으로 확인됐다. 경기도, 약수터 소독시설 설치 시 미생물 부적합률 3.7배 감소20일…",
+      "link": "https://seonamtoday.com/news/view.php?idx=57524",
+      "source": "서남투데이",
+      "image": "http://www.bing.com/th?id=ONUT.Sw9xDCPVtxvo_iSQy1rFXg&pid=News",
+      "category": "연구",
+      "publishedAt": "2026-12-21T02:15:00.000Z",
+      "collectedAt": "2026-12-22T00:11:14.084Z",
+      "thumb": "/thumbs/e45acd778f2e.jpg"
+    },
+    {
+      "id": "9026122d5985",
+      "kind": "news",
+      "lang": "ko",
+      "title": "천천히 달콤하게 고구마, 달달핑",
+      "summary": "따뜻한 햇볕을 받으며 무럭무럭!",
+      "detail": "따뜻한 햇볕을 받으며 무럭무럭! 땅속에 달콤함을 차곡차곡 모으는 나는야, 달달핑 고구마! 달달핑 성격 느긋하지만 끈기 있는 달콤한 친구! 따뜻한 햇볕을 받으며 여유롭게 자라는 걸 좋아해. 땅 위로 덩굴줄기를 길게 뻗으며 조금씩 자라나는 느긋한…",
+      "link": "https://blog.naver.com/nibr_bio/224510104399?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생물자원관",
+      "category": "인기",
+      "publishedAt": "2026-12-09T08:19:38.000Z",
+      "collectedAt": "2026-12-22T00:11:14.084Z",
+      "thumb": "/thumbs/9026122d5985.png"
+    },
+    {
+      "id": "3a602591bab7",
+      "kind": "video",
+      "lang": "ko",
+      "title": "구독자 100명과 부산에 습지를 만들었더니 1년 만에 벌어진 일",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=SbA2cA-k4PM",
+      "source": "새덕후 Korean Birder",
+      "image": "https://i4.ytimg.com/vi/SbA2cA-k4PM/hqdefault.jpg",
+      "views": 371488,
+      "category": "인기",
+      "publishedAt": "2026-12-08T09:04:48.000Z",
+      "collectedAt": "2026-12-22T00:11:14.084Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/3a602591bab7.jpg"
+    },
     {
       "id": "bsky-3n57our6zt32v",
       "kind": "news",
@@ -103,7 +164,7 @@
       "publishedAt": "2026-12-21T13:00:53.000Z",
       "collectedAt": "2026-12-22T00:08:12.444Z",
       "titleKo": "과학자들은 자신의 DNA의 61%를 삭제하는 기괴한 벌레를 발견했습니다.",
-      "summaryKo": "과학자들이 놀라운 벌레를 발견했습니다..",
+      "summaryKo": "과학자들이 놀라운 벌레를 발견했습니다.",
       "translator": "google",
       "detailKo": "과학자들은 초기 발달 과정에서 DNA의 약 61%를 체계적으로 삭제하는 동시에 DNA를 보존하는 놀라운 벌레를 발견했습니다.",
       "thumb": "/thumbs/c8796ba2bfad.webp"
@@ -244,7 +305,7 @@
       "summaryKo": "회사는 이미 특허를 출원했습니다",
       "translator": "google",
       "detailKo": "이 회사는 이미 이 계획의 초기 연구 결과 중 일부와 관련된 특허 출원을 제출했습니다.",
-      "thumb": "/thumbs/64083d22a0dc.jpg"
+      "thumb": "/thumbs/64083d22a0dc.png"
     },
     {
       "id": "59896c0bdc9f",
@@ -262,7 +323,7 @@
       "summaryKo": "Marta Tufet은 수십 년간의 글로벌 경험을 바탕으로…",
       "translator": "google",
       "detailKo": "Marta Tufet는 세계 보건 분야에서 수십 년간의 경험을 바탕으로 입소문이 잦은 삽화를 만들었습니다.",
-      "thumb": "/thumbs/59896c0bdc9f.jpg"
+      "thumb": "/thumbs/59896c0bdc9f.png"
     },
     {
       "id": "cf7a13fc570b",
@@ -280,7 +341,7 @@
       "summaryKo": "세포와 유전자 실험에 참여하는 사람들…",
       "translator": "google",
       "detailKo": "세포 및 유전자 치료법 실험에 참여하는 사람들, 특히 어린이들은 더 나은 보호가 필요합니다.",
-      "thumb": "/thumbs/cf7a13fc570b.jpg"
+      "thumb": "/thumbs/cf7a13fc570b.png"
     },
     {
       "id": "ad5c42133d5d",
@@ -852,7 +913,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T06:17:00.000Z",
       "collectedAt": "2026-12-20T12:08:15.278Z",
-      "thumb": "/thumbs/9b9ee6604e7d.png"
+      "thumb": "/thumbs/9b9ee6604e7d.jpg"
     },
     {
       "id": "f8ef17b966e2",
@@ -1126,7 +1187,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T15:51:00.000Z",
       "collectedAt": "2026-12-19T00:07:49.959Z",
-      "thumb": "/thumbs/dc8978a31bd9.webp"
+      "thumb": "/thumbs/dc8978a31bd9.png"
     },
     {
       "id": "bsky-3n4xbmuccit23",
@@ -1210,7 +1271,7 @@
       "summaryKo": "덥고 건조한 환경이 생태계를 약화시키고 있습니다",
       "translator": "google",
       "detailKo": "덥고 건조한 환경은 생태계의 온실가스 흡수 능력을 약화시키고 있으며, 이러한 패턴은 기온이 상승함에 따라 더욱 악화될 수 있습니다.",
-      "thumb": "/thumbs/1789d7e5413c.jpg"
+      "thumb": "/thumbs/1789d7e5413c.png"
     },
     {
       "id": "1e758fae9636",
@@ -2115,7 +2176,7 @@
       "summaryKo": "연구자들은 무세포 단백질 발현을 확장합니다…",
       "translator": "google",
       "detailKo": "연구자들은 산소에 민감한 펩타이드를 포함하도록 무세포 단백질 발현 도구 상자를 확장했습니다.",
-      "thumb": "/thumbs/c6617c2d96d1.jpg"
+      "thumb": "/thumbs/c6617c2d96d1.png"
     },
     {
       "id": "74961c2def99",
@@ -2374,71 +2435,6 @@
       "publishedAt": "2026-12-17T02:10:00.000Z",
       "collectedAt": "2026-12-17T12:08:08.325Z",
       "thumb": "/thumbs/5c01ebb0cd3b.jpg"
-    },
-    {
-      "id": "91b86bb12892",
-      "kind": "news",
-      "lang": "ko",
-      "title": "신한은행, 생물다양성 보전 활동 확대…지리산 멸종위기 야생동물 보호",
-      "summary": "신한은행, 생물다양성 보전 활동 확대…지리산 멸종위기 야생동물 보호 [메가경제=박선영 기자]…",
-      "detail": "신한은행, 생물다양성 보전 활동 확대…지리산 멸종위기 야생동물 보호 [메가경제=박선영 기자] 신한은행(은행장 정상혁)이 해양 생태계에 이어 육상 생태계로 환경보전 활동 범위를 넓힌다. 멸종위기 야생동물의 서식 환경을 개선하고 구조·치료 기반을…",
-      "link": "https://m.megaeconomy.co.kr/news/newsview.php?ncode=1065575069681619",
-      "source": "megaeconomy",
-      "image": "http://www.bing.com/th?id=ONUT.ZlESlfyqy9xiWNRUUHcl3w&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-17T02:03:00.000Z",
-      "collectedAt": "2026-12-17T12:08:08.325Z",
-      "thumb": "/thumbs/91b86bb12892.jpg"
-    },
-    {
-      "id": "5e7af4aa1179",
-      "kind": "news",
-      "lang": "ko",
-      "title": "로킷헬스케어·로킷제노믹스, ‘장수유전자 SIRT’ 韓·美 특허 7건 출원",
-      "summary": "인공지능(AI) 장기재생 플랫폼 기업 로킷헬스케어와 자회사 로킷제노믹스가 노화 조절 단백질…",
-      "detail": "인공지능(AI) 장기재생 플랫폼 기업 로킷헬스케어와 자회사 로킷제노믹스가 노화 조절 단백질 ‘시르투인(SIRT)’ 계열 변이체를 활용한 간질환 치료 및 역노화 플랫폼 기술에 대해 한국과 미국에서 총 7건의 특허 출원을 완료했다고 17일…",
-      "link": "https://www.thebionews.net/news/articleView.html?idxno=31515",
-      "source": "더바이오",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-17T01:23:00.000Z",
-      "collectedAt": "2026-12-17T12:08:08.325Z",
-      "thumb": "/thumbs/5e7af4aa1179.png"
-    },
-    {
-      "id": "ac6eb9c68396",
-      "kind": "news",
-      "lang": "en",
-      "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-      "summary": "Obese mice that were given a natural molecule reduced…",
-      "detail": "Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to…",
-      "link": "https://www.nature.com/articles/d41586-026-04072-1",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "collectedAt": "2026-12-17T12:08:08.325Z",
-      "titleKo": "GLP-1 약물의 부작용 없이 체중과 식욕을 감소시키는 펩타이드",
-      "summaryKo": "천연 분자를 투여한 비만 쥐는 감소했습니다…",
-      "translator": "google",
-      "detailKo": "천연 분자를 투여받은 비만 쥐는 음식 섭취량을 줄이고 체지방을 줄였으나 예상되는 행동을 나타내지 않았습니다.",
-      "thumb": "/thumbs/ac6eb9c68396.jpg"
-    },
-    {
-      "id": "94c532e146f7",
-      "kind": "news",
-      "lang": "en",
-      "title": "Gene-editing animal study retracted following death of child",
-      "summary": "Authors of animal study failed to mention that they…",
-      "detail": "Authors of animal study failed to mention that they gave the therapy to a girl in China who died.",
-      "link": "https://www.nature.com/articles/d41586-026-04134-4",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "collectedAt": "2026-12-17T12:08:08.325Z",
-      "titleKo": "유전자 편집 동물 연구, 아이 사망 후 철회",
-      "summaryKo": "동물 연구의 저자들은 다음과 같은 사실을 언급하지 못했습니다",
-      "translator": "google",
-      "detailKo": "동물 연구의 저자들은 사망한 중국 소녀에게 치료를 제공했다는 사실을 언급하지 않았습니다.",
-      "thumb": "/thumbs/94c532e146f7.jpg"
     }
   ]
 }

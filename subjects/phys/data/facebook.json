@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-21T12:14:47.976Z",
+  "updatedAt": "2026-12-22T00:14:02.872Z",
   "items": [
+    {
+      "id": "fb-c74afcec9950",
+      "kind": "news",
+      "lang": "en",
+      "title": "A federal judge blocked DHS from capping international students' stays in the U.S. at four years.",
+      "summary": "The ruling protects researchers in fields like physics,…",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid04J2VXfVgvxb6PgjEuAx6XmDQcVEctU7WVBBd4KkFXidmutk3vB46KcmKrzgGjKdhl",
+      "source": "Facebook American Physical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-21T20:13:42.238Z",
+      "thumb": "/social/fb/fb-c74afcec9950.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-22T00:14:02.872Z",
+      "titleKo": "연방 판사는 DHS가 유학생의 미국 체류 기간을 4년으로 제한하는 것을 금지했습니다.",
+      "summaryKo": "이번 판결은 물리학과 같은 분야의 연구자를 보호합니다.",
+      "translator": "google"
+    },
     {
       "id": "fb-cdd5ab0e5ec1",
       "kind": "news",

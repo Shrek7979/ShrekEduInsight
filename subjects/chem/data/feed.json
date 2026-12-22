@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-22T00:08:12.444Z",
+  "updatedAt": "2026-12-22T00:11:14.105Z",
   "items": [
+    {
+      "id": "ea8162c9cc1d",
+      "kind": "news",
+      "lang": "en",
+      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "summary": "A fundamental concept taught in chemistry classrooms…",
+      "detail": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling,…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-15T02:53:57.000Z",
+      "collectedAt": "2026-12-22T00:11:14.105Z",
+      "titleKo": "과학자들이 100년 된 개념에 도전한 후 화학 교과서를 다시 작성해야 할 수도 있습니다",
+      "summaryKo": "화학 수업에서 배우는 기본 개념…",
+      "translator": "google",
+      "detailKo": "거의 한 세기 동안 전 세계 화학 교실에서 가르쳐온 기본 개념에 결함이 있을 수 있습니다. 최신 컴퓨터 모델링을 사용하여…",
+      "thumb": "/thumbs/ea8162c9cc1d.webp"
+    },
     {
       "id": "4a54a70f30b0",
       "kind": "news",
@@ -2485,20 +2503,6 @@
       "publishedAt": "2026-12-15T10:00:00.000Z",
       "collectedAt": "2026-12-15T23:20:55.813Z",
       "thumb": "/thumbs/f0622970fb6d.jpg"
-    },
-    {
-      "id": "89d3d6402f2a",
-      "kind": "news",
-      "lang": "ko",
-      "title": "e스포츠산업학회-부산컴퓨터과학고, ‘e스포츠 인재 양성’ 협력",
-      "summary": "한국e스포츠산업학회(회장 송석록)는 14일 부산컴퓨터과학고등학교(교장 류차남)와 e스포츠 교육 협력…",
-      "detail": "한국e스포츠산업학회(회장 송석록)는 14일 부산컴퓨터과학고등학교(교장 류차남)와 e스포츠 교육 협력 및 미래 인재 양성을 위한 업무협약(MOU)을 체결했다고 밝혔다. 양 기관은 앞으로 e스포츠·게임·IT·디지털 콘텐츠 분야의 교육 프로그램 공동…",
-      "link": "https://sports.khan.co.kr/article/202612151331003",
-      "source": "스포츠경향",
-      "category": "연구",
-      "publishedAt": "2026-12-15T05:31:00.000Z",
-      "collectedAt": "2026-12-15T23:20:55.813Z",
-      "thumb": "/thumbs/89d3d6402f2a.jpg"
     }
   ]
 }
