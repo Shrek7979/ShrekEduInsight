@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-22T12:07:25.360Z",
+  "updatedAt": "2026-12-22T12:10:07.477Z",
   "items": [
+    {
+      "id": "57af9a67a0b5",
+      "kind": "news",
+      "lang": "ko",
+      "title": "“화학 사고 대응 태세 강화”…경기도, 평택 창고 붕괴 계기 일제 점검",
+      "summary": "경기도가 평택 창고 붕괴 사고를 계기로 화학 사고 대비 태세를 강화했다",
+      "detail": "경기도가 평택 창고 붕괴 사고를 계기로 화학 사고 대비 태세를 강화했다. 평택 사고를 잘 수습하는 한편 유사 사고에 대비해 도내 전 지역의 안전 관리 강화, 강력한 초동 대응을 통해 주민 보호에 나서기로 했다. 경기도는 22일 주형철 경제부지사…",
+      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009055",
+      "source": "아시아투데이",
+      "image": "http://www.bing.com/th?id=ONUT.V1k9f_fTRv08e_KxLrfdmg&pid=News",
+      "category": "환경·안전",
+      "publishedAt": "2026-12-22T03:16:00.000Z",
+      "collectedAt": "2026-12-22T12:10:07.477Z",
+      "thumb": "/thumbs/57af9a67a0b5.jpg"
+    },
     {
       "id": "bsky-3n5axrdaf6k2f",
       "kind": "news",
@@ -97,7 +112,7 @@
       "category": "환경·안전",
       "publishedAt": "2026-12-22T04:06:00.000Z",
       "collectedAt": "2026-12-22T12:07:25.360Z",
-      "thumb": "/thumbs/c11a914fc4a9.jpg"
+      "thumb": null
     },
     {
       "id": "e6aa597c7f73",
@@ -2474,23 +2489,6 @@
       "translator": "google",
       "detailKo": "이것은 결정화된 철 금속으로 이루어진 운석인데, 이 극도로 강력한 힘으로 가까이서 어떻게 보이는지 꼭 보고 싶습니다…",
       "thumb": "/thumbs/47cc53fdb31d.jpg"
-    },
-    {
-      "id": "fd4daa71589f",
-      "kind": "video",
-      "lang": "ko",
-      "title": "[물질과 에너지] 15편. 반응 속도식 ★매우 중요★",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=bu_E4MjW95M",
-      "source": "티노화학",
-      "image": "https://i3.ytimg.com/vi/bu_E4MjW95M/hqdefault.jpg",
-      "views": 7222,
-      "category": "인기",
-      "publishedAt": "2026-11-18T13:00:05.000Z",
-      "collectedAt": "2026-12-16T00:09:19.136Z",
-      "summaryKo": "",
-      "thumb": "/thumbs/fd4daa71589f.jpg"
     }
   ]
 }

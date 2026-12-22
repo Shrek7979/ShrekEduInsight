@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-22T12:07:25.399Z",
+  "updatedAt": "2026-12-22T12:10:07.497Z",
   "items": [
+    {
+      "id": "032aaf48725a",
+      "kind": "news",
+      "lang": "ko",
+      "title": "프리윌린, 병원학교에 수학 AI 코스웨어 '스쿨플랫' 지원",
+      "summary": "프리윌린이 학교 맞춤형 수학 인공지능(AI) 코스웨어 '스쿨플랫' 학생 이용권을 병원학교에 무상…",
+      "detail": "프리윌린이 학교 맞춤형 수학 인공지능(AI) 코스웨어 '스쿨플랫' 학생 이용권을 병원학교에 무상 지원한다. 장기 치료로 학교에 다니기 어려운 학생들이 본인 학습 수준에 맞춰 배움을 이어갈 수 있게 돕기 위한 차원이다. 프리윌린은 7월부터…",
+      "link": "https://www.etnews.com/20261221000414",
+      "source": "전자신문",
+      "image": "http://www.bing.com/th?id=ONUT.3z_x50-Zl8NO-N9jC98dEQ&pid=News",
+      "category": "AI·에듀테크",
+      "publishedAt": "2026-12-21T11:24:00.000Z",
+      "collectedAt": "2026-12-22T12:10:07.497Z",
+      "thumb": "/thumbs/032aaf48725a.jpg"
+    },
+    {
+      "id": "d23bd369567a",
+      "kind": "news",
+      "lang": "ko",
+      "title": "서울 신명초, EBS 클래스 업! 교실 질문 탐구로 수학·과학 발견",
+      "summary": "클래스 업!",
+      "detail": "클래스 업! 교실을 깨워라 질문으로 신명 나는 교실 ‘서울 신명초등학교’* 방송일시 : 2026년 12월 19일(토) 오후 2시 10분, EBS1EBS 대표 교육 프로그램 시즌 4가 오는 12월 19일(토) 오후 2시 10분에 ‘서울 신명초등학교’를…",
+      "link": "https://www.ksw-news.com/news/articleView.html?idxno=3076828",
+      "source": "한국사회복지저널",
+      "image": "http://www.bing.com/th?id=ONUT.AsIgOfu7cBHsY72x72DRJg&pid=News",
+      "category": "수업",
+      "publishedAt": "2026-12-16T11:40:00.000Z",
+      "collectedAt": "2026-12-22T12:10:07.497Z",
+      "thumb": "/thumbs/d23bd369567a.jpg"
+    },
     {
       "id": "04ed564921d7",
       "kind": "news",
@@ -60,7 +90,7 @@
       "summaryKo": "2026년은 무섭도록 다사다난한 한 해였습니다…",
       "translator": "google",
       "detailKo": "2026년은 수학과 인공지능(AI)에 있어서 놀랄 만큼 다사다난한 해였습니다. 그것은 흥분으로 시작되었습니다: 작은 폭풍우…",
-      "thumb": "/thumbs/7f36c3144db3.png"
+      "thumb": "/thumbs/7f36c3144db3.jpg"
     },
     {
       "id": "5afa1bd6b6f7",
@@ -165,7 +195,7 @@
       "link": "https://www.youtube.com/shorts/XNUEKKjSDWI",
       "source": "Ray 수학",
       "image": "https://i1.ytimg.com/vi/XNUEKKjSDWI/hqdefault.jpg",
-      "views": 53228,
+      "views": 53246,
       "category": "인기",
       "publishedAt": "2026-12-18T11:00:02.000Z",
       "collectedAt": "2026-12-22T12:07:25.399Z",
@@ -271,7 +301,7 @@
       "link": "https://www.youtube.com/watch?v=p6mVsQObBxs",
       "source": "MindYourDecisions",
       "image": "https://i1.ytimg.com/vi/p6mVsQObBxs/hqdefault.jpg",
-      "views": 296648,
+      "views": 296679,
       "category": "문제·증명",
       "publishedAt": "2026-12-02T21:31:56.000Z",
       "collectedAt": "2026-12-22T00:11:14.008Z",
@@ -334,7 +364,7 @@
       "summaryKo": "전자기파의 펄스는…",
       "translator": "google",
       "detailKo": "거울과 공간과 시간에 따라 변화하는 물질 사이에 갇힌 전자기파 펄스는 수학 방정식을 풀 수 있습니다…",
-      "thumb": "/thumbs/6980a5eaf677.png"
+      "thumb": "/thumbs/6980a5eaf677.jpg"
     },
     {
       "id": "3ee83c82b151",
@@ -371,7 +401,7 @@
       "summaryKo": "양성자의 내부는 혼잡한 곳이다",
       "translator": "google",
       "detailKo": "양성자의 내부는 혼잡한 곳이다. 정체성을 부여하는 두 개의 업 쿼크와 하나의 다운 쿼크 외에도…",
-      "thumb": "/thumbs/be7383ab9a72.png"
+      "thumb": "/thumbs/be7383ab9a72.jpg"
     },
     {
       "id": "32a3b81bc79b",
@@ -441,7 +471,7 @@
       "link": "https://www.youtube.com/watch?v=uBjZnV72GSI",
       "source": "Math Queen",
       "image": "https://i2.ytimg.com/vi/uBjZnV72GSI/hqdefault.jpg",
-      "views": 174290,
+      "views": 174528,
       "category": "문제·증명",
       "publishedAt": "2026-12-20T16:30:38.000Z",
       "collectedAt": "2026-12-22T00:08:12.466Z",
@@ -593,7 +623,7 @@
       "link": "https://www.youtube.com/watch?v=weZzvVO6vWg",
       "source": "Andy Math",
       "image": "https://i4.ytimg.com/vi/weZzvVO6vWg/hqdefault.jpg",
-      "views": 87113,
+      "views": 87112,
       "category": "문제·증명",
       "publishedAt": "2026-11-26T17:15:58.000Z",
       "collectedAt": "2026-12-21T12:10:37.415Z",
@@ -611,7 +641,7 @@
       "link": "https://www.youtube.com/watch?v=E32_98a1M4k",
       "source": "수능 수학은 이동준",
       "image": "https://i2.ytimg.com/vi/E32_98a1M4k/hqdefault.jpg",
-      "views": 111311,
+      "views": 111319,
       "category": "인기",
       "publishedAt": "2026-11-25T14:58:00.000Z",
       "collectedAt": "2026-12-21T12:10:37.415Z",
@@ -937,7 +967,7 @@
       "category": "교육",
       "publishedAt": "2026-12-18T14:46:00.000Z",
       "collectedAt": "2026-12-21T00:07:31.592Z",
-      "thumb": "/thumbs/e247d0ca24bb.webp"
+      "thumb": "/thumbs/e247d0ca24bb.jpg"
     },
     {
       "id": "aa1c4e1c33a2",
@@ -1068,7 +1098,7 @@
       "summaryKo": "인공지능(AI) 기업 앤트로픽(Anthropic) 연구원이 화제를 모았다…",
       "translator": "google",
       "detailKo": "AI 회사 Anthropic의 연구원은 2026년 11월 20일 AI를 사용하겠다고 발표하면서 수학 분야에서 큰 화제를 모았습니다.",
-      "thumb": "/thumbs/fc166bacfb27.png"
+      "thumb": "/thumbs/fc166bacfb27.jpg"
     },
     {
       "id": "964a34672e85",
@@ -1095,7 +1125,7 @@
       "link": "https://www.youtube.com/watch?v=JKVvMnfQrAo",
       "source": "Stand-up Maths",
       "image": "https://i3.ytimg.com/vi/JKVvMnfQrAo/hqdefault.jpg",
-      "views": 956040,
+      "views": 957796,
       "category": "인기",
       "publishedAt": "2026-12-18T18:30:59.000Z",
       "collectedAt": "2026-12-20T00:07:02.883Z",
@@ -1113,7 +1143,7 @@
       "link": "https://www.youtube.com/watch?v=TFnxdWkyzQg",
       "source": "수학하는 땅우",
       "image": "https://i1.ytimg.com/vi/TFnxdWkyzQg/hqdefault.jpg",
-      "views": 61363,
+      "views": 61355,
       "category": "인기",
       "publishedAt": "2026-12-03T08:38:19.000Z",
       "collectedAt": "2026-12-20T00:07:02.883Z",
@@ -1163,7 +1193,7 @@
       "link": "https://www.youtube.com/watch?v=djpA5Dmt_E8",
       "source": "수학한수",
       "image": "https://i1.ytimg.com/vi/djpA5Dmt_E8/hqdefault.jpg",
-      "views": 74832,
+      "views": 74814,
       "category": "인기",
       "publishedAt": "2026-12-05T05:30:44.000Z",
       "collectedAt": "2026-12-19T12:09:06.446Z",
@@ -1268,7 +1298,7 @@
       "link": "https://www.youtube.com/watch?v=Qy9wzD5zLcA",
       "source": "인공지능수학 깨봉",
       "image": "https://i2.ytimg.com/vi/Qy9wzD5zLcA/hqdefault.jpg",
-      "views": 80690,
+      "views": 80742,
       "category": "인기",
       "publishedAt": "2026-12-16T11:07:25.000Z",
       "collectedAt": "2026-12-19T12:07:39.628Z",
@@ -1283,7 +1313,7 @@
       "link": "https://www.youtube.com/watch?v=4DBhOWMC48o",
       "source": "수능 수학은 이동준",
       "image": "https://i1.ytimg.com/vi/4DBhOWMC48o/hqdefault.jpg",
-      "views": 62468,
+      "views": 62464,
       "category": "인기",
       "publishedAt": "2026-12-06T11:00:01.000Z",
       "collectedAt": "2026-12-19T12:07:39.628Z",
@@ -1434,7 +1464,7 @@
       "link": "https://www.youtube.com/watch?v=KCWliMJ5SNQ",
       "source": "MindYourDecisions",
       "image": "https://i4.ytimg.com/vi/KCWliMJ5SNQ/hqdefault.jpg",
-      "views": 176305,
+      "views": 176392,
       "category": "문제·증명",
       "publishedAt": "2026-12-18T02:05:19.000Z",
       "collectedAt": "2026-12-19T00:07:50.027Z",
@@ -1492,7 +1522,7 @@
       "link": "https://www.youtube.com/shorts/FRxrnyYaNuc",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/FRxrnyYaNuc/hqdefault.jpg",
-      "views": 381380,
+      "views": 381390,
       "category": "인기",
       "publishedAt": "2026-12-11T14:39:45.000Z",
       "collectedAt": "2026-12-18T12:09:30.959Z",
@@ -1511,7 +1541,7 @@
       "link": "https://www.youtube.com/watch?v=_1MNcFr3ZcA",
       "source": "The Math Sorcerer",
       "image": "https://i4.ytimg.com/vi/_1MNcFr3ZcA/hqdefault.jpg",
-      "views": 795580,
+      "views": 795401,
       "category": "인기",
       "publishedAt": "2026-12-08T22:57:33.000Z",
       "collectedAt": "2026-12-18T12:09:30.959Z",
@@ -1752,7 +1782,7 @@
       "category": "AI·에듀테크",
       "publishedAt": "2026-12-17T08:35:00.000Z",
       "collectedAt": "2026-12-18T12:07:16.319Z",
-      "thumb": "/thumbs/33a847117d8c.png"
+      "thumb": "/thumbs/33a847117d8c.jpg"
     },
     {
       "id": "5602542c2b46",
@@ -1799,7 +1829,7 @@
       "link": "https://www.youtube.com/watch?v=P7P0f83aXIM",
       "source": "TabletClass Math",
       "image": "https://i1.ytimg.com/vi/P7P0f83aXIM/hqdefault.jpg",
-      "views": 317415,
+      "views": 317443,
       "category": "인기",
       "publishedAt": "2026-12-02T22:14:51.000Z",
       "collectedAt": "2026-12-18T00:10:25.433Z",
@@ -2031,7 +2061,7 @@
       "link": "https://www.youtube.com/shorts/GwaWdCPV5fo",
       "source": "수학강사 이정환",
       "image": "https://i4.ytimg.com/vi/GwaWdCPV5fo/hqdefault.jpg",
-      "views": 65711,
+      "views": 65721,
       "category": "인기",
       "publishedAt": "2026-12-08T10:17:48.000Z",
       "collectedAt": "2026-12-17T12:13:05.602Z",
@@ -2161,7 +2191,7 @@
       "link": "https://www.youtube.com/watch?v=j2OwxOGwadU",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg",
-      "views": 1098731,
+      "views": 1098837,
       "category": "인기",
       "publishedAt": "2026-12-16T22:51:55.000Z",
       "collectedAt": "2026-12-17T12:08:08.318Z",
@@ -2293,7 +2323,7 @@
       "link": "https://www.youtube.com/shorts/oe9o9Rx4r8s",
       "source": "수학강사 이정환",
       "image": "https://i4.ytimg.com/vi/oe9o9Rx4r8s/hqdefault.jpg",
-      "views": 69713,
+      "views": 69691,
       "category": "인기",
       "publishedAt": "2026-12-02T12:08:31.000Z",
       "collectedAt": "2026-12-17T12:08:08.318Z",
@@ -2416,35 +2446,6 @@
       "publishedAt": "2026-12-16T08:48:00.000Z",
       "collectedAt": "2026-12-17T00:08:17.083Z",
       "thumb": "/thumbs/022a43e35782.jpg"
-    },
-    {
-      "id": "cd63da474af1",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[인터뷰] “풀이를 넘어 ‘생각하는 방법’을 가르치다”, 초등 수학 전문가 김과외 치운쌤 선생님",
-      "summary": "초등 수학에서는 연산 능력뿐 아니라 문제의 조건을 정확히 읽고, 배운 개념을 낯선 문제에 적용하는…",
-      "detail": "초등 수학에서는 연산 능력뿐 아니라 문제의 조건을 정확히 읽고, 배운 개념을 낯선 문제에 적용하는 힘을 기르는 것이 중요하다.김과외 ‘서울대초등전문_클린수학’ 치운쌤 선생님은 자체 제작한 진단평가를 통해 학생의 강점과 약점을 파악하고, 실수 유형별…",
-      "link": "https://www.gosiweek.com/article/1065596388852746",
-      "source": "피앤피뉴스",
-      "category": "수업",
-      "publishedAt": "2026-12-16T08:08:00.000Z",
-      "collectedAt": "2026-12-17T00:08:17.083Z",
-      "thumb": "/thumbs/cd63da474af1.jpg"
-    },
-    {
-      "id": "3a7a2bbabf67",
-      "kind": "news",
-      "lang": "ko",
-      "title": "\"올해 정시, 수학 1~2점 차이가 합격 여부 가를 수도\"[와이드이슈]",
-      "summary": "2027학년도 대학수학능력시험에서 국어와 영어의 난도가 지난해보다 낮아지면서 올해 정시모집에서는…",
-      "detail": "2027학년도 대학수학능력시험에서 국어와 영어의 난도가 지난해보다 낮아지면서 올해 정시모집에서는 수학 성적이 합격의 주요 변수로 작용할 수 있다는 분석이 나왔습니다. 15일 KBC 뉴스와이드>에 출연한 장동술 광주진학부장협의회장은 \"수학 반영 비율이…",
-      "link": "https://news.ikbc.co.kr/%EC%82%AC%ED%9A%8C/article/view/kbc202612160037",
-      "source": "KBC광주방송",
-      "image": "http://www.bing.com/th?id=ONUT.7fUTMFsvbQd3p0e97WI07g&pid=News",
-      "category": "입시",
-      "publishedAt": "2026-12-16T04:00:00.000Z",
-      "collectedAt": "2026-12-16T12:10:04.203Z",
-      "thumb": "/thumbs/3a7a2bbabf67.jpg"
     }
   ]
 }

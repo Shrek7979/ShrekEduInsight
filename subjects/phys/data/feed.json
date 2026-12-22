@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-22T12:07:25.359Z",
+  "updatedAt": "2026-12-22T12:10:07.286Z",
   "items": [
+    {
+      "id": "23ff5bb4f632",
+      "kind": "news",
+      "lang": "en",
+      "title": "Relativistic Lindblad Description of the Electron’s Radiative Dynamics",
+      "summary": "Author(s): Andre G",
+      "detail": "Author(s): Andre G. Campos, Karen Z. Hatsagortsyan, and Christoph H. KeitelAn effective model for describing the relativistic quantum…",
+      "link": "http://link.aps.org/doi/10.1103/zw6b-bmm1",
+      "source": "Physical Review Letters",
+      "category": "연구",
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "collectedAt": "2026-12-22T12:10:07.286Z",
+      "titleKo": "전자의 방사 역학에 대한 상대론적 Lindblad 설명",
+      "summaryKo": "저자: 앙드레 G",
+      "translator": "google",
+      "detailKo": "저자: Andre G. Campos, Karen Z. Hatsagortsyan, Christoph H. Keitel상대론적 양자를 설명하기 위한 효과적인 모델…",
+      "thumb": "/thumbs/23ff5bb4f632.png"
+    },
     {
       "id": "a022572ae16b",
       "kind": "news",
@@ -1912,7 +1930,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T08:10:00.000Z",
       "collectedAt": "2026-12-17T12:08:08.295Z",
-      "thumb": "/thumbs/35b640dbcd29.jpg"
+      "thumb": "/thumbs/35b640dbcd29.png"
     },
     {
       "id": "1522e48ebfb0",
@@ -2439,21 +2457,6 @@
       "publishedAt": "2026-12-15T18:37:00.000Z",
       "collectedAt": "2026-12-16T12:07:17.079Z",
       "thumb": "/thumbs/fdf8d27c06bc.jpg"
-    },
-    {
-      "id": "a02b0ca4fbf4",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국민대 방산기술보호연구소, 양자내성 전자서명 논문 보안학회 채택",
-      "summary": "이예인 인턴 기자 = 국민대학교 글로컬랩 방산기술보호연구소는 양자컴퓨터로도 풀기 어려운 전자서명을…",
-      "detail": "이예인 인턴 기자 = 국민대학교 글로컬랩 방산기술보호연구소는 양자컴퓨터로도 풀기 어려운 전자서명을 소형 기기에서 약 5배 빠르게 만드는 기술을 개발했다고 16일 밝혔다. 서석충 정보보안암호수학과 교수 연구팀이 고려대 세종캠퍼스와 함께 연구한 이…",
-      "link": "https://www.fnnews.com/news/202612161553082639",
-      "source": "파이낸셜뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.4f9m6bKlnM9r1t_QvpgYFQ&pid=News",
-      "category": "양자·첨단",
-      "publishedAt": "2026-12-15T17:53:00.000Z",
-      "collectedAt": "2026-12-16T12:07:17.079Z",
-      "thumb": "/thumbs/a02b0ca4fbf4.jpg"
     }
   ]
 }

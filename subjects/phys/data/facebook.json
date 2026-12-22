@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-22T00:14:02.872Z",
+  "updatedAt": "2026-12-22T12:14:03.006Z",
   "items": [
     {
-      "id": "fb-c74afcec9950",
+      "id": "fb-84a5123b0d40",
       "kind": "news",
       "lang": "en",
       "title": "A federal judge blocked DHS from capping international students' stays in the U.S. at four years.",
       "summary": "The ruling protects researchers in fields like physics,…",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid04J2VXfVgvxb6PgjEuAx6XmDQcVEctU7WVBBd4KkFXidmutk3vB46KcmKrzgGjKdhl",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid027fWg9grJxZunPUnyoFWxTKYb2itTGAVHZCNBnk2Sjsax2g7QgYdD7rcHMLttj28ul",
       "source": "Facebook American Physical Society",
       "category": "인기",
-      "publishedAt": "2026-12-21T20:13:42.238Z",
-      "thumb": "/social/fb/fb-c74afcec9950.jpg",
+      "publishedAt": "2026-12-21T20:13:41.847Z",
+      "thumb": "/social/fb/fb-84a5123b0d40.jpg",
       "refs": [],
-      "collectedAt": "2026-12-22T00:14:02.872Z",
+      "collectedAt": "2026-12-22T12:14:03.006Z",
       "titleKo": "연방 판사는 DHS가 유학생의 미국 체류 기간을 4년으로 제한하는 것을 금지했습니다.",
       "summaryKo": "이번 판결은 물리학과 같은 분야의 연구자를 보호합니다.",
       "translator": "google"
@@ -628,23 +628,6 @@
       "collectedAt": "2026-12-02T23:15:36.481Z",
       "titleKo": "의회는 12월까지",
       "summaryKo": "11 대부분의 연방 기관 및 연구 보조금에 자금을 지원합니다…",
-      "translator": "google"
-    },
-    {
-      "id": "fb-3c153d1c8d1e",
-      "kind": "news",
-      "lang": "en",
-      "title": "Where can physics take you?",
-      "summary": "",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid09RHERdDVtWaWAE7dwmeZ4zePchnyazbYMREfehZCSbdjaVGe7jEAxaUNRZDpEdJfl",
-      "source": "Facebook Physics World",
-      "category": "인기",
-      "publishedAt": "2026-11-22T11:12:24.946Z",
-      "thumb": "/social/fb/fb-3c153d1c8d1e.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-23T11:12:59.623Z",
-      "titleKo": "물리학은 당신을 어디로 데려갈 수 있나요?",
-      "summaryKo": "",
       "translator": "google"
     }
   ]

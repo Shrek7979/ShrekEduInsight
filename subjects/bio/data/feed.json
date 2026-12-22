@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-22T12:07:25.359Z",
+  "updatedAt": "2026-12-22T12:10:07.510Z",
   "items": [
+    {
+      "id": "e6b19ee69b9a",
+      "kind": "video",
+      "lang": "en",
+      "title": "This AI Company Has No Shame",
+      "summary": "Is AI Slop going to destroy kurzgesagt?",
+      "detail": "Is AI Slop going to destroy kurzgesagt? Research, factchecking, human effort, creativity, love and time we continuously put into these…",
+      "link": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+      "source": "Kurzgesagt",
+      "image": "https://i4.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
+      "views": 11557791,
+      "category": "인기",
+      "publishedAt": "2026-12-03T15:00:01.000Z",
+      "collectedAt": "2026-12-22T12:10:07.510Z",
+      "titleKo": "이 AI 회사는 부끄러움이 없습니다",
+      "summaryKo": "AI Slop이 kurzgesagt를 파괴할 예정인가요?",
+      "translator": "google",
+      "detailKo": "AI Slop이 kurzgesagt를 파괴할 예정인가요? 연구, 사실 확인, 인간의 노력, 창의성, 사랑과 시간을 지속적으로 투자합니다…",
+      "thumb": "/thumbs/e6b19ee69b9a.jpg"
+    },
+    {
+      "id": "02ed7f85d4b9",
+      "kind": "video",
+      "lang": "en",
+      "title": "Why Green Mammals Don’t Exist",
+      "summary": "All over the animal kingdom, animals have evolved to…",
+      "detail": "All over the animal kingdom, animals have evolved to blend into the green places where they live. But there’s one pretty obvious exception:…",
+      "link": "https://www.youtube.com/watch?v=rXba_rlNCjo",
+      "source": "MinuteEarth",
+      "image": "https://i3.ytimg.com/vi/rXba_rlNCjo/hqdefault.jpg",
+      "views": 2009480,
+      "category": "인기",
+      "publishedAt": "2026-11-30T19:14:05.000Z",
+      "collectedAt": "2026-12-22T12:10:07.510Z",
+      "titleKo": "녹색 포유류가 존재하지 않는 이유",
+      "summaryKo": "동물의 왕국 전체에서 동물은 다음과 같이 진화했습니다",
+      "translator": "google",
+      "detailKo": "동물계 전체에서 동물은 자신이 사는 녹지와 조화를 이루도록 진화했습니다. 하지만 아주 명백한 예외가 하나 있습니다.",
+      "thumb": "/thumbs/02ed7f85d4b9.jpg"
+    },
     {
       "id": "bsky-3n5ay2zvmd32z",
       "kind": "news",
@@ -648,7 +688,7 @@
       "summaryKo": "회사는 이미 특허를 출원했습니다",
       "translator": "google",
       "detailKo": "이 회사는 이미 이 계획의 초기 연구 결과 중 일부와 관련된 특허 출원을 제출했습니다.",
-      "thumb": "/thumbs/64083d22a0dc.jpg"
+      "thumb": "/thumbs/64083d22a0dc.png"
     },
     {
       "id": "59896c0bdc9f",
@@ -666,7 +706,7 @@
       "summaryKo": "Marta Tufet은 수십 년간의 글로벌 경험을 바탕으로…",
       "translator": "google",
       "detailKo": "Marta Tufet는 세계 보건 분야에서 수십 년간의 경험을 바탕으로 입소문이 잦은 삽화를 만들었습니다.",
-      "thumb": "/thumbs/59896c0bdc9f.jpg"
+      "thumb": "/thumbs/59896c0bdc9f.png"
     },
     {
       "id": "cf7a13fc570b",
@@ -684,7 +724,7 @@
       "summaryKo": "세포와 유전자 실험에 참여하는 사람들…",
       "translator": "google",
       "detailKo": "세포 및 유전자 치료법 실험에 참여하는 사람들, 특히 어린이들은 더 나은 보호가 필요합니다.",
-      "thumb": "/thumbs/cf7a13fc570b.jpg"
+      "thumb": "/thumbs/cf7a13fc570b.png"
     },
     {
       "id": "ad5c42133d5d",
@@ -1256,7 +1296,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T06:17:00.000Z",
       "collectedAt": "2026-12-20T12:08:15.278Z",
-      "thumb": "/thumbs/9b9ee6604e7d.png"
+      "thumb": "/thumbs/9b9ee6604e7d.jpg"
     },
     {
       "id": "f8ef17b966e2",
@@ -1530,7 +1570,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T15:51:00.000Z",
       "collectedAt": "2026-12-19T00:07:49.959Z",
-      "thumb": "/thumbs/dc8978a31bd9.webp"
+      "thumb": "/thumbs/dc8978a31bd9.png"
     },
     {
       "id": "bsky-3n4xbmuccit23",
@@ -1614,7 +1654,7 @@
       "summaryKo": "덥고 건조한 환경이 생태계를 약화시키고 있습니다",
       "translator": "google",
       "detailKo": "덥고 건조한 환경은 생태계의 온실가스 흡수 능력을 약화시키고 있으며, 이러한 패턴은 기온이 상승함에 따라 더욱 악화될 수 있습니다.",
-      "thumb": "/thumbs/1789d7e5413c.jpg"
+      "thumb": "/thumbs/1789d7e5413c.png"
     },
     {
       "id": "1e758fae9636",
@@ -2377,42 +2417,6 @@
       "summaryKo": "셀 보고서에서 자세히 알아보기: Yue Liu, Xinyi Xia, Lifeng…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n4utxynk5b2g.webp"
-    },
-    {
-      "id": "1c7c52081424",
-      "kind": "news",
-      "lang": "en",
-      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon…",
-      "summary": "A newly identified Arctic bacterium appears to have an…",
-      "detail": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-17T12:15:25.000Z",
-      "collectedAt": "2026-12-18T00:08:07.875Z",
-      "titleKo": "과학자들이 동물처럼 먹고 탄소를 포획하는 이상한 북극 미생물을 발견했습니다.",
-      "summaryKo": "새로 확인된 북극 박테리아는…",
-      "translator": "google",
-      "detailKo": "새로 확인된 북극 박테리아는 식물과 식물의 특성을 결합한 특별한 생존 전략을 가지고 있는 것으로 나타났습니다.",
-      "thumb": "/thumbs/1c7c52081424.webp"
-    },
-    {
-      "id": "d338bc5898b6",
-      "kind": "news",
-      "lang": "en",
-      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-      "summary": "Ancient marine worms with remarkably well-preserved…",
-      "detail": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-17T11:43:09.000Z",
-      "collectedAt": "2026-12-18T00:08:07.875Z",
-      "titleKo": "고대의 “음경 벌레”는 동물 생활이 시작될 때부터 유전적 비밀을 간직하고 있습니다",
-      "summaryKo": "놀랍도록 잘 보존된 고대 해양 벌레…",
-      "translator": "google",
-      "detailKo": "놀랍도록 잘 보존된 게놈을 가진 고대 해양 벌레는 과학자들이 동물 진화의 비밀을 밝혀내는 데 도움을 주고 있습니다.",
-      "thumb": "/thumbs/d338bc5898b6.webp"
     }
   ]
 }
