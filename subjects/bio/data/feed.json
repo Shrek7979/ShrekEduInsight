@@ -1,6 +1,81 @@
 {
-  "updatedAt": "2026-12-23T00:10:24.802Z",
+  "updatedAt": "2026-12-23T00:12:11.506Z",
   "items": [
+    {
+      "id": "a5f799cd50b6",
+      "kind": "news",
+      "lang": "en",
+      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+      "summary": "Mohammed AlQuraishi lived through the AI apocalypse in…",
+      "detail": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and…",
+      "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "source": "Quanta Magazine",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
+      "category": "해외",
+      "publishedAt": "2026-12-14T14:50:19.000Z",
+      "collectedAt": "2026-12-23T00:12:11.506Z",
+      "titleKo": "단백질 접힘 전문가는 수학자와의 대화를 원합니다",
+      "summaryKo": "모하메드 알쿠라이시(Mohammed AlQuraishi)는 AI 대재앙을 겪으며 살았습니다",
+      "translator": "google",
+      "detailKo": "Mohammed AlQuraishi는 구조 생물학 분야에서 AI 종말을 겪었습니다. 그는 해석 가능성, 개척지, 그리고…",
+      "thumb": "/thumbs/a5f799cd50b6.jpg"
+    },
+    {
+      "id": "586ec9a70389",
+      "kind": "video",
+      "lang": "ko",
+      "title": "장수거북은 왜 등딱지가 없을까? #장수거북 #바다거북 #등딱지",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/shorts/PegIIIZ2UYc",
+      "source": "과학드림",
+      "image": "https://i1.ytimg.com/vi/PegIIIZ2UYc/hqdefault.jpg",
+      "views": 411292,
+      "category": "인기",
+      "publishedAt": "2026-12-06T14:00:33.000Z",
+      "collectedAt": "2026-12-23T00:12:11.506Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/586ec9a70389.jpg"
+    },
+    {
+      "id": "4020866b3b06",
+      "kind": "news",
+      "lang": "en",
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "summary": "Snow flies stay alive and active in temperatures that…",
+      "detail": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the…",
+      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "source": "Quanta Magazine",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp",
+      "category": "해외",
+      "publishedAt": "2026-12-04T15:16:26.000Z",
+      "collectedAt": "2026-12-23T00:12:11.506Z",
+      "titleKo": "'그들은 죽어야 한다': 눈벌레가 영하의 온도에서 살아남는 방법",
+      "summaryKo": "눈파리는 다음과 같은 온도에서도 살아 있고 활동적입니다",
+      "translator": "google",
+      "detailKo": "눈파리는 대부분의 다른 생물을 죽일 수 있는 온도에서도 살아 있고 활동적입니다. 이를 위해 그들은 전 세계에서 부동액 전략을 모집합니다.",
+      "thumb": "/thumbs/4020866b3b06.jpg"
+    },
+    {
+      "id": "cc142bdfa4ee",
+      "kind": "video",
+      "lang": "en",
+      "title": "Sponges | NO BONE ZONE | Lindsay Nikole",
+      "summary": "Is a sponge really an animal?",
+      "detail": "Is a sponge really an animal? And what do you call a creature with no organs that has been around for over half a billion years? Dive into…",
+      "link": "https://www.youtube.com/watch?v=sHG2yw-AuE4",
+      "source": "Lindsay Nikole",
+      "image": "https://i4.ytimg.com/vi/sHG2yw-AuE4/hqdefault.jpg",
+      "views": 776052,
+      "category": "인기",
+      "publishedAt": "2026-11-28T21:00:04.000Z",
+      "collectedAt": "2026-12-23T00:12:11.506Z",
+      "titleKo": "스폰지 | 뼈가 없는 구역 | 린제이 니콜",
+      "summaryKo": "스펀지는 정말 동물일까?",
+      "translator": "google",
+      "detailKo": "스펀지는 정말 동물일까? 그리고 5억년 넘게 주변에 존재해 온 장기가 없는 생물을 무엇이라고 부를까요? 자세히 알아보기",
+      "thumb": "/thumbs/cc142bdfa4ee.jpg"
+    },
     {
       "id": "bsky-3n5bruqaqyw2z",
       "kind": "news",
@@ -244,7 +319,7 @@
       "summaryKo": "일부의 악의적인 성격에 대한 인식이 커지고 있습니다",
       "translator": "google",
       "detailKo": "일부 거미류의 독성에 대한 인식이 높아지고 있으며 이번 주 자연에서 선정한 사진 보정 기술이 주목을 받고 있습니다.",
-      "thumb": "/thumbs/38244c929fd1.jpg"
+      "thumb": "/thumbs/38244c929fd1.png"
     },
     {
       "id": "41f3dd6e242e",
@@ -258,11 +333,11 @@
       "category": "해외",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "collectedAt": "2026-12-23T00:10:24.802Z",
-      "titleKo": "척추동물 진화의 공백 메우기",
-      "summaryKo": "척추동물의 뇌하수체는 호르몬을 분비하며..",
-      "translator": "mymemory",
+      "titleKo": "척추동물 진화의 구멍을 고치다",
+      "summaryKo": "척추동물의 뇌하수체는 호르몬을 분비하고…",
+      "translator": "google",
       "detailKo": "척추동물의 뇌하수체는 호르몬을 분비하고 얼굴 발달에 영향을 미칩니다. 화석 데이터는 이 패턴화 역할이 어떻게 진화했는지를 보여줍니다.",
-      "thumb": "/thumbs/41f3dd6e242e.jpg"
+      "thumb": "/thumbs/41f3dd6e242e.png"
     },
     {
       "id": "1c7c52081424",
@@ -987,7 +1062,7 @@
       "summaryKo": "회사는 이미 특허를 출원했습니다",
       "translator": "google",
       "detailKo": "이 회사는 이미 이 계획의 초기 연구 결과 중 일부와 관련된 특허 출원을 제출했습니다.",
-      "thumb": "/thumbs/64083d22a0dc.jpg"
+      "thumb": "/thumbs/64083d22a0dc.png"
     },
     {
       "id": "59896c0bdc9f",
@@ -1005,7 +1080,7 @@
       "summaryKo": "Marta Tufet은 수십 년간의 글로벌 경험을 바탕으로…",
       "translator": "google",
       "detailKo": "Marta Tufet는 세계 보건 분야에서 수십 년간의 경험을 바탕으로 입소문이 잦은 삽화를 만들었습니다.",
-      "thumb": "/thumbs/59896c0bdc9f.jpg"
+      "thumb": "/thumbs/59896c0bdc9f.png"
     },
     {
       "id": "cf7a13fc570b",
@@ -1023,7 +1098,7 @@
       "summaryKo": "세포와 유전자 실험에 참여하는 사람들…",
       "translator": "google",
       "detailKo": "세포 및 유전자 치료법 실험에 참여하는 사람들, 특히 어린이들은 더 나은 보호가 필요합니다.",
-      "thumb": "/thumbs/cf7a13fc570b.jpg"
+      "thumb": "/thumbs/cf7a13fc570b.png"
     },
     {
       "id": "ad5c42133d5d",
@@ -1595,7 +1670,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T06:17:00.000Z",
       "collectedAt": "2026-12-20T12:08:15.278Z",
-      "thumb": "/thumbs/9b9ee6604e7d.png"
+      "thumb": "/thumbs/9b9ee6604e7d.jpg"
     },
     {
       "id": "f8ef17b966e2",
@@ -1869,7 +1944,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T15:51:00.000Z",
       "collectedAt": "2026-12-19T00:07:49.959Z",
-      "thumb": "/thumbs/dc8978a31bd9.webp"
+      "thumb": "/thumbs/dc8978a31bd9.png"
     },
     {
       "id": "bsky-3n4xbmuccit23",
@@ -1953,7 +2028,7 @@
       "summaryKo": "덥고 건조한 환경이 생태계를 약화시키고 있습니다",
       "translator": "google",
       "detailKo": "덥고 건조한 환경은 생태계의 온실가스 흡수 능력을 약화시키고 있으며, 이러한 패턴은 기온이 상승함에 따라 더욱 악화될 수 있습니다.",
-      "thumb": "/thumbs/1789d7e5413c.jpg"
+      "thumb": "/thumbs/1789d7e5413c.png"
     },
     {
       "id": "1e758fae9636",
@@ -2336,80 +2411,6 @@
       "translator": "google",
       "detailKo": "이상한 모양의 분자가 결핵을 일으키는 박테리아를 표적으로 삼습니다. 게다가 초전도성과 도덕성의 이정표는…",
       "thumb": "/thumbs/228e11ba48a6.png"
-    },
-    {
-      "id": "0bbb1e19b47f",
-      "kind": "video",
-      "lang": "en",
-      "title": "Molting Is Horrifying",
-      "summary": "Having an exoskeleton can be awesome; it can protect…",
-      "detail": "Having an exoskeleton can be awesome; it can protect animals from predators, make them super-strong relative to their size, and buffer them…",
-      "link": "https://www.youtube.com/watch?v=C7NEj5te4L4",
-      "source": "MinuteEarth",
-      "image": "https://i4.ytimg.com/vi/C7NEj5te4L4/hqdefault.jpg",
-      "views": 857890,
-      "category": "인기",
-      "publishedAt": "2026-12-11T18:01:05.000Z",
-      "collectedAt": "2026-12-18T12:07:16.275Z",
-      "titleKo": "털갈이는 끔찍하다",
-      "summaryKo": "외골격을 갖는 것은 정말 멋진 일이 될 수 있습니다",
-      "translator": "google",
-      "detailKo": "외골격을 갖는 것은 정말 멋진 일이 될 수 있습니다. 그것은 포식자로부터 동물을 보호하고, 크기에 비해 동물을 매우 강하게 만들고, 완충할 수 있습니다.",
-      "thumb": "/thumbs/0bbb1e19b47f.jpg"
-    },
-    {
-      "id": "bsky-3n4clml46v22b",
-      "kind": "news",
-      "lang": "en",
-      "title": "In the current issue: Q&A with marine ecologist and long-time advisory board member Pete Mumby",
-      "summary": "Peter Mumby",
-      "link": "https://bsky.app/profile/currentbiology.bsky.social/post/3n4clml46v22b",
-      "source": "Bluesky Current Biology",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iwhwhmcrfrlmpme5ybe6tdoh/bafkreiabm2tbtxsomqrkrnljyunxm75tdby37oiwenjxd47gnq4wm2g56q",
-      "likes": "2",
-      "category": "인기",
-      "publishedAt": "2026-12-10T09:42:33.180Z",
-      "collectedAt": "2026-12-18T12:07:16.275Z",
-      "titleKo": "최신호: 해양 생태학자이자 오랜 자문위원인 Pete Mumby와의 Q&A",
-      "summaryKo": "피터 뭄비",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clml46v22b.png"
-    },
-    {
-      "id": "bsky-3n4clhvdxd22b",
-      "kind": "news",
-      "lang": "en",
-      "title": "Be sure to check out our latest issue!",
-      "summary": "on the outside, a pretty parasitoid wasp positing her…",
-      "link": "https://bsky.app/profile/currentbiology.bsky.social/post/3n4clhvdxd22b",
-      "source": "Bluesky Current Biology",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:iwhwhmcrfrlmpme5ybe6tdoh/bafkreihtglhu7wkeljgj5y6yeaz6squra6gfxqtp4j5zu7muo6ny636rm4",
-      "likes": "15",
-      "category": "인기",
-      "publishedAt": "2026-12-10T09:39:56.144Z",
-      "collectedAt": "2026-12-18T12:07:16.275Z",
-      "titleKo": "최신호를 꼭 확인해 보세요!",
-      "summaryKo": "바깥에는 예쁜 기생 말벌이 그녀를 기다리고 있습니다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4clhvdxd22b.webp"
-    },
-    {
-      "id": "f272e1ca6d27",
-      "kind": "news",
-      "lang": "en",
-      "title": "The Picasso principle for AI-assisted science",
-      "summary": "Pablo Picasso spent decades industrializing the…",
-      "detail": "Pablo Picasso spent decades industrializing the production of his artwork. The results teach us something about which parts of a creative…",
-      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01280-8?rss=yes",
-      "source": "Cell",
-      "category": "연구",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "collectedAt": "2026-12-18T12:07:16.275Z",
-      "titleKo": "AI 지원 과학을 위한 피카소 원리",
-      "summaryKo": "파블로 피카소는 수십 년 동안 산업화에 전념했습니다",
-      "translator": "google",
-      "detailKo": "파블로 피카소는 자신의 작품을 산업화하는 데 수십 년을 보냈습니다. 결과는 우리에게 광고 소재의 어떤 부분에 대해 알려줍니다...",
-      "thumb": "/thumbs/f272e1ca6d27.png"
     }
   ]
 }

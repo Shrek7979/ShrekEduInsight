@@ -1,19 +1,36 @@
 {
-  "updatedAt": "2026-12-21T00:11:32.759Z",
+  "updatedAt": "2026-12-23T00:15:51.845Z",
   "items": [
     {
-      "id": "fb-902b50886a63",
+      "id": "fb-24a5bde99f95",
+      "kind": "video",
+      "lang": "en",
+      "title": "This is a delivery truck that is the size of a red blood cell R",
+      "summary": "",
+      "link": "https://www.facebook.com/reel/1511340054304809/",
+      "source": "Facebook American Chemical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-22T20:15:08.026Z",
+      "thumb": "/social/fb/fb-24a5bde99f95.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-23T00:15:51.845Z",
+      "titleKo": "적혈구R 크기의 배달트럭입니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "fb-296be29cc514",
       "kind": "news",
       "lang": "en",
       "title": "Missed any of days 9-12 of",
       "summary": "",
-      "link": "https://www.facebook.com/compoundchem/posts/pfbid036cu4vH9vmBJha2WiwBxDkkf5TZ6ktQztmaBdCPB2xUgR1Fd9e8agtFWbkXirknFZl",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid036vhbBnTPmMJWnj4ZkZvbq6VabJnRAn2VnNRKBWp2N8gE1VFuN835XjdbmDHdgfRbl",
       "source": "Facebook Compound Interest",
       "category": "인기",
-      "publishedAt": "2026-12-19T13:12:10.599Z",
-      "thumb": "/social/fb/fb-902b50886a63.jpg",
+      "publishedAt": "2026-12-20T00:15:19.989Z",
+      "thumb": "/social/fb/fb-296be29cc514.jpg",
       "refs": [],
-      "collectedAt": "2026-12-20T12:12:41.182Z",
+      "collectedAt": "2026-12-23T00:15:51.845Z",
       "titleKo": "9~12일 중 하나라도 놓쳤습니다.",
       "summaryKo": "",
       "translator": "google"
@@ -424,23 +441,6 @@
       "collectedAt": "2026-11-27T13:12:04.245Z",
       "titleKo": "우리는 뉴올리언스에 오고 있어요!",
       "summaryKo": "음식과 함께 획기적인 과학을 경험해보세요.",
-      "translator": "google"
-    },
-    {
-      "id": "fb-9a8d4a6f2172",
-      "kind": "news",
-      "lang": "en",
-      "title": "Think you know the ACS National Awards?",
-      "summary": "Put your knowledge to the test with a quick quiz…",
-      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid06W1DeFjj5KvQoxn6LGskhHE4x88E5SP7sEZHtbppobDGkY3wipVmF4BBJ4yXY8Lql",
-      "source": "Facebook American Chemical Society",
-      "category": "인기",
-      "publishedAt": "2026-11-21T02:04:54.476Z",
-      "thumb": "/social/fb/fb-9a8d4a6f2172.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-23T02:05:40.818Z",
-      "titleKo": "ACS National Awards를 아시나요?",
-      "summaryKo": "간단한 퀴즈를 통해 여러분의 지식을 시험해보세요…",
       "translator": "google"
     }
   ]

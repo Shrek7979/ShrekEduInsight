@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-22T12:14:03.006Z",
+  "updatedAt": "2026-12-23T00:15:43.686Z",
   "items": [
+    {
+      "id": "fb-82c1a174c81d",
+      "kind": "video",
+      "lang": "en",
+      "title": "CERN’s 2026 in a nutshell",
+      "summary": "",
+      "link": "https://www.facebook.com/reel/4881952048693592/",
+      "source": "Facebook CERN",
+      "category": "인기",
+      "publishedAt": "2026-12-22T14:15:32.354Z",
+      "thumb": "/social/fb/fb-82c1a174c81d.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-23T00:15:43.686Z",
+      "titleKo": "간단히 말해서 CERN의 2026년",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-84a5123b0d40",
       "kind": "news",
@@ -19,18 +36,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-cdd5ab0e5ec1",
+      "id": "fb-e2090904ca42",
       "kind": "news",
       "lang": "en",
       "title": "Congratulations to the builders of the first nuclear clocks, who share the Physics World 2026 Breakthrough of the Year award.",
       "summary": "",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid0yYNwrueNJ1gQTzdphUUT1g1GuTDtaLu3Sojrb2sceKaAgHSwzLkKGndT58UbAVEXl",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid0yrBU8QwqJ7qMB3FXrZgtfKABkH3J9hfXLnZX6BoocYf5Qwborf4VwcYmDQyETEdGl",
       "source": "Facebook Physics World",
       "category": "인기",
-      "publishedAt": "2026-12-19T00:10:49.324Z",
-      "thumb": "/social/fb/fb-cdd5ab0e5ec1.jpg",
+      "publishedAt": "2026-12-19T00:15:08.044Z",
+      "thumb": "/social/fb/fb-e2090904ca42.jpg",
       "refs": [],
-      "collectedAt": "2026-12-21T00:11:24.174Z",
+      "collectedAt": "2026-12-23T00:15:43.686Z",
       "titleKo": "Physics World 2026 올해의 혁신상을 공유한 최초의 핵 시계 제작자에게 축하를 보냅니다.",
       "summaryKo": "",
       "translator": "google"

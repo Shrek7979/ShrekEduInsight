@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-23T00:10:24.802Z",
+  "updatedAt": "2026-12-23T00:12:11.444Z",
   "items": [
+    {
+      "id": "3bcb1e018d5e",
+      "kind": "news",
+      "lang": "ko",
+      "title": "한국나노기술원, 경기도 ‘양자-반도체 융합사업’ 성과 공개",
+      "summary": "한국나노기술원 (원장 변대석)은 경기도의 위탁을 받아 추진한 ‘2026년 경기도 양자-반도체…",
+      "detail": "한국나노기술원 (원장 변대석)은 경기도의 위탁을 받아 추진한 ‘2026년 경기도 양자-반도체 융합산업 경쟁력 강화 사업’의 올해 성과로 참여기업 13개사의 신규고용 88명, 지식재산권 24건, 후속·연계 R&D 17건, 기술이전 2건을 집계했다고…",
+      "link": "https://www.mk.co.kr/news/business/12240922",
+      "source": "매일경제",
+      "image": "http://www.bing.com/th?id=ONUT.qGEocnoo229JQJu2hvW9hg&pid=News",
+      "category": "양자·첨단",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "collectedAt": "2026-12-23T00:12:11.444Z",
+      "thumb": "/thumbs/3bcb1e018d5e.png"
+    },
+    {
+      "id": "50b511ea9d72",
+      "kind": "news",
+      "lang": "ko",
+      "title": "美 PPPL 소장 \"핵융합 첫 전력 2030년대 중반…한국, 발전소 건설 산업서 유리\"",
+      "summary": "핵융합 발전으로 처음 전기를 만드는 시점은 2030년대 중반 이후가 될 전망이다",
+      "detail": "핵융합 발전으로 처음 전기를 만드는 시점은 2030년대 중반 이후가 될 전망이다. 세계 에너지 공급에서 의미 있는 비중을 차지하는 시점은 2050년 전후로 예상된다. 미국 핵융합 연구를 이끄는 프린스턴 플라스마 물리연구소(PPPL)의 스티븐 카울리…",
+      "link": "https://www.market-ink.co.kr/news/articleView.html?idxno=17018",
+      "source": "market-ink",
+      "image": "http://www.bing.com/th?id=ONUT.7Q9mq9afNVFGBbV5aLGM3g&pid=News",
+      "category": "양자·첨단",
+      "publishedAt": "2026-12-16T01:54:00.000Z",
+      "collectedAt": "2026-12-23T00:12:11.444Z",
+      "thumb": "/thumbs/50b511ea9d72.jpg"
+    },
     {
       "id": "bsky-3n5c5o2l7bc2p",
       "kind": "news",
@@ -2161,7 +2191,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T08:10:00.000Z",
       "collectedAt": "2026-12-17T12:08:08.295Z",
-      "thumb": "/thumbs/35b640dbcd29.jpg"
+      "thumb": "/thumbs/35b640dbcd29.png"
     },
     {
       "id": "1522e48ebfb0",
@@ -2426,41 +2456,6 @@
       "summaryKo": "중국은 이제 APS 저널의 최대 제출자이며…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n4sx4stgiw2s.webp"
-    },
-    {
-      "id": "bsky-3n4stvsabf52d",
-      "kind": "news",
-      "lang": "en",
-      "title": "We organized a virtual forum where Sen.",
-      "summary": "Dave McCormick took questions from more than 200…",
-      "link": "https://bsky.app/profile/apsphysics.aps.org/post/3n4stvsabf52d",
-      "source": "Bluesky APS Physics",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:heemoqq7cssrx5ixyxwd52y6/bafkreigwr35emsayg7qx73czd55bhgqqj4b5kwztblpubulqyj3nkkme4q",
-      "category": "인기",
-      "publishedAt": "2026-12-16T20:53:28.378Z",
-      "collectedAt": "2026-12-17T00:08:17.067Z",
-      "titleKo": "우리는 Sen이 참여하는 가상 포럼을 조직했습니다.",
-      "summaryKo": "Dave McCormick은 200개가 넘는 질문을 받았습니다",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4stvsabf52d.webp"
-    },
-    {
-      "id": "bsky-3n4sadpmad22h",
-      "kind": "news",
-      "lang": "en",
-      "title": "Astronomers recently spotted dozens of large asteroids spinning at speeds that should tear them apart.",
-      "summary": "The observations are changing our understanding of…",
-      "link": "https://bsky.app/profile/quantamagazine.org/post/3n4sadpmad22h",
-      "source": "Bluesky Quanta Magazine",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vfktz6qe6vy7serr3wqutpzt/bafkreigozfwhhhqdngab5mqn7kqukbjxvclwz73j6barlz6zyrfsdmxz4a",
-      "likes": "13",
-      "category": "인기",
-      "publishedAt": "2026-12-16T15:03:20.565Z",
-      "collectedAt": "2026-12-17T00:08:17.067Z",
-      "titleKo": "천문학자들은 최근 수십 개의 큰 소행성이 서로 찢어질 정도의 속도로 회전하는 것을 발견했습니다.",
-      "summaryKo": "관찰은 우리의 이해를 변화시키고 있습니다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4sadpmad22h.webp"
     }
   ]
 }
