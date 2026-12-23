@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:04:29.065Z",
+  "updatedAt": "2026-12-23T00:06:51.416Z",
   "items": [
     {
       "id": "ig-DhGTl4yoYY7",
@@ -36,21 +36,21 @@
       "translator": "google"
     },
     {
-      "id": "ig-Df-JLiCwezV",
-      "kind": "video",
+      "id": "ig-DgvoL9EJdTu",
+      "kind": "news",
       "lang": "en",
-      "title": "Examining my wiener at the nanoscale",
-      "summary": "",
-      "link": "https://www.instagram.com/nile.red/reel/Df-JLiCwezV/",
+      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
+      "summary": "Only a limited quantity available so get it while you…",
+      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
       "source": "Instagram @nile.red",
       "category": "인기",
-      "publishedAt": "2026-11-19T15:00:00.000Z",
-      "likes": "8,816",
-      "thumb": "/social/ig/Df-JLiCwezV.jpg",
-      "titleKo": "나노 크기로 내 소시지 검사하기",
-      "summaryKo": "",
-      "translator": "google",
-      "collectedAt": "2026-12-22T12:04:29.065Z"
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "8,922",
+      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
+      "collectedAt": "2026-12-23T00:06:51.416Z",
+      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
+      "summaryKo": "한정수량만 준비되어 있으니 꼭 득템하세요...",
+      "translator": "google"
     },
     {
       "id": "ig-DgIQ1zFxWJN",
@@ -121,20 +121,20 @@
       "translator": "google"
     },
     {
-      "id": "ig-Dg79XFgitKm",
-      "kind": "news",
+      "id": "ig-DhQz3LloXN_",
+      "kind": "video",
       "lang": "en",
-      "title": "🍻 Tasty beer made from wild yeasts = Microbiology + Brewing science + Modern systems biology Wild yeasts provide beers with a wide variety…",
-      "summary": "of fruity and floral flavors",
-      "link": "https://www.instagram.com/amerchemsociety/p/Dg79XFgitKm/",
+      "title": "This is a delivery truck that is the size of a red blood cell 🚚🩸 Researchers from the University of Barcelona and Harbin Institute of…",
+      "summary": "Technology looked at magnetic anisotropy in cargo…",
+      "link": "https://www.instagram.com/amerchemsociety/reel/DhQz3LloXN_/",
       "source": "Instagram @amerchemsociety",
       "category": "인기",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "227",
-      "thumb": "/social/ig/Dg79XFgitKm.jpg",
-      "collectedAt": "2026-12-22T00:05:00.937Z",
-      "titleKo": "🍻 야생 효모로 만든 맛있는 맥주 = 미생물학 + 양조 과학 + 현대 시스템 생물학 야생 효모는 다양한 맥주를 제공합니다…",
-      "summaryKo": "과일향과 꽃향기의",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "likes": "248",
+      "thumb": "/social/ig/DhQz3LloXN_.jpg",
+      "collectedAt": "2026-12-23T00:06:51.416Z",
+      "titleKo": "적혈구만한 크기의 배달트럭이에요🚚🩸 바르셀로나대학교와 하얼빈대학교 연구진이…",
+      "summaryKo": "화물칸의 자기 이방성을 살펴본 기술…",
       "translator": "google"
     },
     {
@@ -293,6 +293,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-DhQz3LloXN_",
+      "kind": "video",
+      "lang": "en",
+      "title": "This is a delivery truck that is the size of a red blood cell 🚚🩸 Researchers from the University of Barcelona and Harbin Institute of…",
+      "summary": "Technology looked at magnetic anisotropy in cargo…",
+      "link": "https://www.instagram.com/amerchemsociety/reel/DhQz3LloXN_/",
+      "source": "Instagram @amerchemsociety",
+      "category": "인기",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "likes": "248",
+      "thumb": "/social/ig/DhQz3LloXN_.jpg",
+      "collectedAt": "2026-12-23T00:06:51.416Z",
+      "titleKo": "적혈구만한 크기의 배달트럭이에요🚚🩸 바르셀로나대학교와 하얼빈대학교 연구진이…",
+      "summaryKo": "화물칸의 자기 이방성을 살펴본 기술…",
+      "translator": "google"
+    },
+    {
       "id": "ig-DhNwSOAFw4w",
       "kind": "news",
       "lang": "en",
@@ -350,9 +367,8 @@
       "source": "Instagram @amerchemsociety",
       "category": "인기",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "227",
+      "likes": "229",
       "thumb": "/social/ig/Dg79XFgitKm.jpg",
-      "collectedAt": "2026-12-22T00:05:00.937Z",
       "titleKo": "🍻 야생 효모로 만든 맛있는 맥주 = 미생물학 + 양조 과학 + 현대 시스템 생물학 야생 효모는 다양한 맥주를 제공합니다…",
       "summaryKo": "과일향과 꽃향기의",
       "translator": "google"
@@ -408,22 +424,6 @@
       "translator": "google"
     },
     {
-      "id": "ig-Dgxineqm-ma",
-      "kind": "news",
-      "lang": "en",
-      "title": "There’s more than one reason to meet us in New Orleans.",
-      "summary": "Discover new science, connect with the chemistry…",
-      "link": "https://www.instagram.com/amerchemsociety/p/Dgxineqm-ma/",
-      "source": "Instagram @amerchemsociety",
-      "category": "인기",
-      "publishedAt": "2026-12-09T15:00:00.000Z",
-      "likes": "113",
-      "thumb": "/social/ig/Dgxineqm-ma.jpg",
-      "titleKo": "뉴올리언스에서 우리를 만나야 할 이유는 여러 가지가 있습니다.",
-      "summaryKo": "새로운 과학을 발견하고, 화학과 연결하세요…",
-      "translator": "google"
-    },
-    {
       "id": "ig-DhGTl4yoYY7",
       "kind": "video",
       "lang": "en",
@@ -454,6 +454,23 @@
       "thumb": "/social/ig/Dg0Nzunq735.jpg",
       "titleKo": "이 레이저는 텅스텐을 절단합니다.",
       "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DgvoL9EJdTu",
+      "kind": "news",
+      "lang": "en",
+      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
+      "summary": "Only a limited quantity available so get it while you…",
+      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
+      "source": "Instagram @nile.red",
+      "category": "인기",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "8,922",
+      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
+      "collectedAt": "2026-12-23T00:06:51.416Z",
+      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
+      "summaryKo": "한정수량만 준비되어 있으니 꼭 득템하세요...",
       "translator": "google"
     },
     {
