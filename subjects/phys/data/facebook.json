@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-23T00:15:43.686Z",
+  "updatedAt": "2026-12-23T13:14:33.954Z",
   "items": [
+    {
+      "id": "fb-6b88a62ac3a7",
+      "kind": "news",
+      "lang": "en",
+      "title": "2026 in pictures",
+      "summary": "",
+      "link": "https://www.facebook.com/cern/posts/pfbid04AP9bwwfcyisJoTJiNNPT1xhmmzzcMeKYesHFdNpZBBcFnfC9G5ni8c9HWA4849Gl",
+      "source": "Facebook CERN",
+      "category": "인기",
+      "publishedAt": "2026-12-23T09:14:22.886Z",
+      "thumb": "/social/fb/fb-6b88a62ac3a7.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-23T13:14:33.954Z",
+      "titleKo": "사진으로 보는 2026년",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-82c1a174c81d",
       "kind": "video",
@@ -19,18 +36,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-84a5123b0d40",
+      "id": "fb-67ccc8fe5662",
       "kind": "news",
       "lang": "en",
       "title": "A federal judge blocked DHS from capping international students' stays in the U.S. at four years.",
       "summary": "The ruling protects researchers in fields like physics,…",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid027fWg9grJxZunPUnyoFWxTKYb2itTGAVHZCNBnk2Sjsax2g7QgYdD7rcHMLttj28ul",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid047sVEXDx7PFJ6tXbX3vfkq5uQqY3toQW4Hgxzq5TCmYb8m3MFNL4GhXkgBcWx7pQl",
       "source": "Facebook American Physical Society",
       "category": "인기",
-      "publishedAt": "2026-12-21T20:13:41.847Z",
-      "thumb": "/social/fb/fb-84a5123b0d40.jpg",
+      "publishedAt": "2026-12-22T13:14:11.236Z",
+      "thumb": "/social/fb/fb-67ccc8fe5662.jpg",
       "refs": [],
-      "collectedAt": "2026-12-22T12:14:03.006Z",
+      "collectedAt": "2026-12-23T13:14:33.954Z",
       "titleKo": "연방 판사는 DHS가 유학생의 미국 체류 기간을 4년으로 제한하는 것을 금지했습니다.",
       "summaryKo": "이번 판결은 물리학과 같은 분야의 연구자를 보호합니다.",
       "translator": "google"
@@ -628,23 +645,6 @@
       "collectedAt": "2026-11-25T12:18:23.394Z",
       "titleKo": "CERN의 가을",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-33af0f6896d8",
-      "kind": "news",
-      "lang": "en",
-      "title": "Congress has until Dec.",
-      "summary": "11 to fund most federal agencies, and research grants…",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid04B8qyFbUJ3oCSvkMYCe9rHsRi6pBvRepiCMDwuyrT4xuFBJJBjqbLoDFZtWTWHGQl",
-      "source": "Facebook American Physical Society",
-      "category": "인기",
-      "publishedAt": "2026-11-23T12:00:00.000Z",
-      "thumb": "/social/fb/fb-33af0f6896d8.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-02T23:15:36.481Z",
-      "titleKo": "의회는 12월까지",
-      "summaryKo": "11 대부분의 연방 기관 및 연구 보조금에 자금을 지원합니다…",
       "translator": "google"
     }
   ]

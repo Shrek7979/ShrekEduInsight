@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-23T13:07:56.906Z",
+  "updatedAt": "2026-12-23T13:10:31.387Z",
   "items": [
+    {
+      "id": "274920117cc2",
+      "kind": "news",
+      "lang": "ko",
+      "title": "대전천동초, 과학탐구교실 우수소감문 대회 ‘2관왕’",
+      "summary": "대전천동초등학교가 ‘2026 과학탐구교실 우수소감문 대회’에서 초등 부문 대상과 교사 부문…",
+      "detail": "대전천동초등학교가 ‘2026 과학탐구교실 우수소감문 대회’에서 초등 부문 대상과 교사 부문 우수지도자상을 동시에 석권하며 현장 중심 과학교육의 저력을 입증했다.대한여성과학기술인회가 주최하고 대전시가 후원한 이번 대회 시상식은 지난 21일 대전…",
+      "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242750",
+      "source": "충청투데이",
+      "image": "http://www.bing.com/th?id=ONUT.m2oh5AgFYOnV1bjqcViRqw&pid=News",
+      "category": "대회·행사",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "collectedAt": "2026-12-23T13:10:31.387Z",
+      "thumb": "/thumbs/274920117cc2.jpg"
+    },
+    {
+      "id": "4b07fbfadc48",
+      "kind": "news",
+      "lang": "ko",
+      "title": "2027년 <생물지기> ❄️겨울호 보고 이모지 퀴즈 를 맞혀주세요!",
+      "summary": "기후에너지환경부 자연환경 연구기관 통합 소식지 2026년 <생물지기> ❄️겨울호 보고 이모지 퀴즈…",
+      "detail": "기후에너지환경부 자연환경 연구기관 통합 소식지 2026년 <생물지기> ❄️겨울호 보고 이모지 퀴즈 를 맞혀주세요! 정답을 맞힌 분들 중 15분을 선정해 '컬쳐랜드 전국편의점금액권 2만 원권'을 드립니다! '생물지기' 겨울호 발간 기념 이벤트!…",
+      "link": "https://blog.naver.com/nibr_bio/224517303830?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생물자원관",
+      "category": "인기",
+      "publishedAt": "2026-12-15T08:29:58.000Z",
+      "collectedAt": "2026-12-23T13:10:31.387Z",
+      "thumb": "/thumbs/4b07fbfadc48.png"
+    },
+    {
+      "id": "e165fe8a2803",
+      "kind": "video",
+      "lang": "en",
+      "title": "Something Is Very Wrong Inside Neptune",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
+      "source": "Kurzgesagt",
+      "image": "https://i4.ytimg.com/vi/or7HNFrK3Lg/hqdefault.jpg",
+      "views": 8636742,
+      "category": "인기",
+      "publishedAt": "2026-12-01T15:11:25.000Z",
+      "collectedAt": "2026-12-23T13:10:31.387Z",
+      "titleKo": "해왕성 내부에 뭔가 매우 잘못되었습니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/e165fe8a2803.jpg"
+    },
     {
       "id": "bsky-3n5dksuucte2l",
       "kind": "news",
@@ -281,7 +329,7 @@
       "category": "연구",
       "publishedAt": "2026-12-22T19:24:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.906Z",
-      "thumb": "/thumbs/9022b9c43cf2.png"
+      "thumb": "/thumbs/9022b9c43cf2.jpg"
     },
     {
       "id": "b942c9d347f2",
@@ -764,7 +812,7 @@
       "summaryKo": "일부의 악의적인 성격에 대한 인식이 커지고 있습니다",
       "translator": "google",
       "detailKo": "일부 거미류의 독성에 대한 인식이 높아지고 있으며 이번 주 자연에서 선정한 사진 보정 기술이 주목을 받고 있습니다.",
-      "thumb": "/thumbs/38244c929fd1.jpg"
+      "thumb": "/thumbs/38244c929fd1.png"
     },
     {
       "id": "41f3dd6e242e",
@@ -782,7 +830,7 @@
       "summaryKo": "척추동물의 뇌하수체는 호르몬을 분비하고…",
       "translator": "google",
       "detailKo": "척추동물의 뇌하수체는 호르몬을 분비하고 얼굴 발달에 영향을 미칩니다. 화석 데이터는 이 패턴화 역할이 어떻게 진화했는지를 보여줍니다.",
-      "thumb": "/thumbs/41f3dd6e242e.jpg"
+      "thumb": "/thumbs/41f3dd6e242e.png"
     },
     {
       "id": "1c7c52081424",
@@ -1507,7 +1555,7 @@
       "summaryKo": "회사는 이미 특허를 출원했습니다",
       "translator": "google",
       "detailKo": "이 회사는 이미 이 계획의 초기 연구 결과 중 일부와 관련된 특허 출원을 제출했습니다.",
-      "thumb": "/thumbs/64083d22a0dc.jpg"
+      "thumb": "/thumbs/64083d22a0dc.png"
     },
     {
       "id": "59896c0bdc9f",
@@ -1525,7 +1573,7 @@
       "summaryKo": "Marta Tufet은 수십 년간의 글로벌 경험을 바탕으로…",
       "translator": "google",
       "detailKo": "Marta Tufet는 세계 보건 분야에서 수십 년간의 경험을 바탕으로 입소문이 잦은 삽화를 만들었습니다.",
-      "thumb": "/thumbs/59896c0bdc9f.jpg"
+      "thumb": "/thumbs/59896c0bdc9f.png"
     },
     {
       "id": "cf7a13fc570b",
@@ -1543,7 +1591,7 @@
       "summaryKo": "세포와 유전자 실험에 참여하는 사람들…",
       "translator": "google",
       "detailKo": "세포 및 유전자 치료법 실험에 참여하는 사람들, 특히 어린이들은 더 나은 보호가 필요합니다.",
-      "thumb": "/thumbs/cf7a13fc570b.jpg"
+      "thumb": "/thumbs/cf7a13fc570b.png"
     },
     {
       "id": "ad5c42133d5d",
@@ -2115,7 +2163,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T06:17:00.000Z",
       "collectedAt": "2026-12-20T12:08:15.278Z",
-      "thumb": "/thumbs/9b9ee6604e7d.png"
+      "thumb": "/thumbs/9b9ee6604e7d.jpg"
     },
     {
       "id": "f8ef17b966e2",
@@ -2358,56 +2406,6 @@
       "translator": "google",
       "detailKo": "루돌프의 빨간 코처럼 흰꼬리사슴의 꼬리와 분비선 일부가 빛납니다. 그러나 자외선 아래에서만 가능합니다.",
       "thumb": "/thumbs/f000d00feb4e.jpg"
-    },
-    {
-      "id": "bsky-3n4xegwqr322e",
-      "kind": "news",
-      "lang": "en",
-      "title": "Living “biohybrid” wood glows in the dark thanks to a bioluminescent fungus.",
-      "summary": "Learn more in Matter & Light: Francis W.M.R",
-      "link": "https://bsky.app/profile/cellpress.bsky.social/post/3n4xegwqr322e",
-      "source": "Bluesky Cell Press",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dbehouwmds4bxla5z5glados/bafkreia5ln453s5opg7mupqsxflfrswxivnd7wtk2mnqxcqazdwrzlt5za",
-      "likes": "1",
-      "category": "인기",
-      "publishedAt": "2026-12-18T16:00:02.293Z",
-      "collectedAt": "2026-12-19T00:07:49.959Z",
-      "titleKo": "살아있는 \"바이오하이브리드\" 나무는 생물발광 곰팡이 덕분에 어둠 속에서도 빛납니다.",
-      "summaryKo": "물질과 빛: Francis W.M.R에서 자세히 알아보세요",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4xegwqr322e.webp"
-    },
-    {
-      "id": "dc8978a31bd9",
-      "kind": "news",
-      "lang": "ko",
-      "title": "멸종 위기 황새의 비상, 유전적 다양성 높이는 방사와 관찰",
-      "summary": "국립생태원이 전한 이 기록에는 독일과 일본에서 들여온 황새와 알을 부화시켜 개체수를 늘려온 과정이…",
-      "detail": "국립생태원이 전한 이 기록에는 독일과 일본에서 들여온 황새와 알을 부화시켜 개체수를 늘려온 과정이 담겨 있다. 연구소는 2014년경 황새 개체수를 약 150마리까지 확보했으며, 2016년부터는 이들을 자연으로 돌려보내는 방사 작업을 지속해 왔다.…",
-      "link": "https://www.famtimes.co.kr/news/articleView.html?idxno=707105",
-      "source": "에프이타임스",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-18T15:51:00.000Z",
-      "collectedAt": "2026-12-19T00:07:49.959Z",
-      "thumb": "/thumbs/dc8978a31bd9.webp"
-    },
-    {
-      "id": "bsky-3n4xbmuccit23",
-      "kind": "news",
-      "lang": "en",
-      "title": "🔬 November's most-read Plant Biology paper describes procedures for high-pressure-freezing, focused ion-beam milling, and cryo-electron…",
-      "summary": "tomography imaging of select plant tissue types that…",
-      "link": "https://bsky.app/profile/elife.bsky.social/post/3n4xbmuccit23",
-      "source": "Bluesky eLife",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreif7zhxmsmswblr4r3jcpfnyudtnzrefbxjodbdpen6k4yoodahxcm",
-      "likes": "1",
-      "category": "인기",
-      "publishedAt": "2026-12-18T15:09:39.880Z",
-      "collectedAt": "2026-12-19T00:07:49.959Z",
-      "titleKo": "🔬 11월에 가장 많이 읽힌 식물 생물학 논문은 고압 냉동, 집속 이온빔 밀링 및 극저온 전자 절차를 설명합니다…",
-      "summaryKo": "특정 식물 조직 유형의 단층 촬영 영상",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4xbmuccit23.webp"
     }
   ]
 }

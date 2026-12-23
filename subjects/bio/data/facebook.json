@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-23T00:16:45.473Z",
+  "updatedAt": "2026-12-23T13:15:39.039Z",
   "items": [
+    {
+      "id": "fb-d173aca829ec",
+      "kind": "news",
+      "lang": "en",
+      "title": "Meet Biophysical Journal author Mindaugas Šnipas and hear about why they chose Biophysical Journal to publish their research",
+      "summary": "",
+      "link": "https://www.facebook.com/cellpress/posts/pfbid0UnJfD4k1tmBitnBwh8fSwfknM1j4gdxFUvnFTzbdHBBHRhBQTHAxeEu3tmcQf2bhl",
+      "source": "Facebook Cell Press",
+      "category": "인기",
+      "publishedAt": "2026-12-22T15:14:35.934Z",
+      "thumb": "/social/fb/fb-d173aca829ec.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-23T13:15:39.039Z",
+      "titleKo": "생물물리학 저널의 저자 Mindaugas Šnipas를 만나 그들이 연구 출판을 위해 생물물리학 저널을 선택한 이유에 대해 들어보세요.",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-c41140c3bce9",
       "kind": "news",

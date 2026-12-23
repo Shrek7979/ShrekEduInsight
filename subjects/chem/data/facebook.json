@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:15:51.845Z",
+  "updatedAt": "2026-12-23T13:14:43.548Z",
   "items": [
     {
       "id": "fb-24a5bde99f95",
@@ -16,6 +16,23 @@
       "collectedAt": "2026-12-23T00:15:51.845Z",
       "titleKo": "적혈구R 크기의 배달트럭입니다.",
       "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "fb-9d9d0480f14e",
+      "kind": "news",
+      "lang": "en",
+      "title": "In case you missed it, the countdown to RSCPoster 2027 has started!",
+      "summary": "2 March 2027 at 12:00 GMT",
+      "link": "https://www.facebook.com/RoyalSocietyofChemistry/posts/pfbid02HW8pjryqXihF4AAWdbbAwp6CgJ1BEwW6EVw3jRa2WZycfcHmaTTpoT94KMxZQ2P9l",
+      "source": "Facebook Royal Society of Chemistry",
+      "category": "인기",
+      "publishedAt": "2026-12-22T14:14:31.936Z",
+      "thumb": "/social/fb/fb-9d9d0480f14e.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-23T13:14:43.548Z",
+      "titleKo": "혹시 놓치셨다면 RSCPoster 2027 카운트다운이 시작되었습니다!",
+      "summaryKo": "2027년 3월 2일 12:00 GMT",
       "translator": "google"
     },
     {
