@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-24T01:08:50.445Z",
+  "updatedAt": "2026-12-24T01:11:05.735Z",
   "items": [
+    {
+      "id": "35b640dbcd29",
+      "kind": "news",
+      "lang": "ko",
+      "title": "日, 핵융합 상용화 법제화···20년 앞섰던 韓 여전히 '연구개발'만?",
+      "summary": "일본이 핵융합에너지 조기 실용화와 산업 육성을 위한 법적 기반을 마련했다",
+      "detail": "일본이 핵융합에너지 조기 실용화와 산업 육성을 위한 법적 기반을 마련했다. 국가 차원의 연구개발뿐 아니라 산업 경쟁력 강화, 기술이전, 인력 양성, 핵융합 특성에 맞춘 안전규제까지 법률에 담았다. 한국은 일본보다 20년 앞선 2006년…",
+      "link": "https://www.hellodd.com/news/articleView.html?idxno=114293",
+      "source": "헬로디디",
+      "image": "http://www.bing.com/th?id=ONUT.TpLla6Tdljg8zCmjOMLSAQ&pid=News",
+      "category": "양자·첨단",
+      "publishedAt": "2026-12-17T10:50:00.000Z",
+      "collectedAt": "2026-12-24T01:11:05.735Z",
+      "thumb": "/thumbs/35b640dbcd29.png"
+    },
     {
       "id": "bsky-3n5ej2aaji32j",
       "kind": "news",
@@ -2450,24 +2465,6 @@
       "translator": "google",
       "detailKo": "최근 Physics World 기사와 관련된 이 퍼즐의 단어를 풀 수 있나요? 포스트 워드 웨이브 퍼즐 11호가 먼저 등장했습니다…",
       "thumb": "/thumbs/64109f53e75c.jpg"
-    },
-    {
-      "id": "fa5910f6820d",
-      "kind": "news",
-      "lang": "en",
-      "title": "Could spacetime behave like a quantum fluid?",
-      "summary": "Interactions between hypothetical atoms of geometry may…",
-      "detail": "Interactions between hypothetical atoms of geometry may create collective excitations that gently modulate an emerging universe’s expansion…",
-      "link": "https://physicsworld.com/a/could-spacetime-behave-like-a-quantum-fluid/",
-      "source": "Physics World",
-      "category": "해외",
-      "publishedAt": "2026-12-17T10:52:34.000Z",
-      "collectedAt": "2026-12-17T12:08:08.295Z",
-      "titleKo": "시공간이 양자유체처럼 행동할 수 있을까?",
-      "summaryKo": "기하학의 가상 원자 사이의 상호 작용은…",
-      "translator": "google",
-      "detailKo": "가상의 기하학 원자 사이의 상호 작용은 신흥 우주의 팽창을 부드럽게 조절하는 집단 여기를 생성할 수 있습니다.",
-      "thumb": "/thumbs/fa5910f6820d.jpg"
     }
   ]
 }

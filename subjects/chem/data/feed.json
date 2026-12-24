@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-24T01:08:50.445Z",
+  "updatedAt": "2026-12-24T01:11:05.598Z",
   "items": [
+    {
+      "id": "b78ef96eecfa",
+      "kind": "video",
+      "lang": "ko",
+      "title": "[물질과 에너지] 외전 : 기말고사 벼락치기 문제풀이(3~4단원 전범위)",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=YOa1lodS2Ks",
+      "source": "티노화학",
+      "image": "https://i2.ytimg.com/vi/YOa1lodS2Ks/hqdefault.jpg",
+      "views": 4469,
+      "category": "인기",
+      "publishedAt": "2026-12-08T12:27:34.000Z",
+      "collectedAt": "2026-12-24T01:11:05.598Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/b78ef96eecfa.jpg"
+    },
     {
       "id": "bsky-3n5edslaquk2c",
       "kind": "news",
@@ -513,7 +530,7 @@
       "category": "환경·안전",
       "publishedAt": "2026-12-22T16:44:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.905Z",
-      "thumb": "/thumbs/293ba1d08b30.png"
+      "thumb": "/thumbs/293ba1d08b30.jpg"
     },
     {
       "id": "ba00aaa0f47c",
@@ -2449,24 +2466,6 @@
       "translator": "google",
       "detailKo": "하루에 한 번 먹을 수 있는 배터리 연료 장치, 흔적도 없이 사라진다",
       "thumb": "/thumbs/1b4a9890a07e.webp"
-    },
-    {
-      "id": "860ec75c9dbe",
-      "kind": "news",
-      "lang": "en",
-      "title": "Eugene Oga receives 2026 Overall Lab Manager Excellence Award",
-      "summary": "The University of North Dakota doctoral student is…",
-      "detail": "The University of North Dakota doctoral student is being recognized for his lab management and leadership skills",
-      "link": "https://cen.acs.org/acs-news/eugene-oga-receives-2026-overall/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "source": "C&EN",
-      "category": "해외",
-      "publishedAt": "2026-12-17T19:00:05.000Z",
-      "collectedAt": "2026-12-18T00:08:07.875Z",
-      "titleKo": "Eugene Oga, 2026 전체 연구실 관리자 우수상 수상",
-      "summaryKo": "노스다코타대학교 박사과정 학생은…",
-      "translator": "google",
-      "detailKo": "노스다코타대학교 박사과정 학생이 연구실 관리 및 리더십 능력을 인정받고 있습니다.",
-      "thumb": "/thumbs/860ec75c9dbe.webp"
     }
   ]
 }

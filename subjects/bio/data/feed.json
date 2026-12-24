@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-24T01:08:50.445Z",
+  "updatedAt": "2026-12-24T01:11:05.688Z",
   "items": [
+    {
+      "id": "b99e537949b7",
+      "kind": "news",
+      "lang": "ko",
+      "title": "‘폐에 mRNA 선택 전달’ 나노입자 개발…급성 폐 손상 치료 효과 확인",
+      "summary": "폐에 유전물질인 메신저 리보핵산(mRNA)을 선택적으로 전달해 손상된 조직을 치료할 수 있는 새로운…",
+      "detail": "폐에 유전물질인 메신저 리보핵산(mRNA)을 선택적으로 전달해 손상된 조직을 치료할 수 있는 새로운 지질나노입자가 개발됐다. 급성 폐손상 동물모델에 적용한 결과 폐 조직의 염증과 부종이 감소하는 효과도 확인됐다. 가톨릭중앙의료원 기초의학사업추진단…",
+      "link": "https://www.segye.com/newsView/20261223516841",
+      "source": "세계일보",
+      "image": "http://www.bing.com/th?id=ONUT.RRRsO0tw9inBiMkjX00GIQ&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "collectedAt": "2026-12-24T01:11:05.688Z",
+      "thumb": "/thumbs/b99e537949b7.jpg"
+    },
+    {
+      "id": "088cb52f20d5",
+      "kind": "video",
+      "lang": "en",
+      "title": "The Most Terrifying Virus on Earth",
+      "summary": "Sources & further reading:",
+      "link": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+      "source": "Kurzgesagt",
+      "image": "https://i1.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
+      "views": 9246673,
+      "category": "인기",
+      "publishedAt": "2026-12-15T15:00:07.000Z",
+      "collectedAt": "2026-12-24T01:11:05.688Z",
+      "titleKo": "지구상에서 가장 무서운 바이러스",
+      "summaryKo": "출처 및 추가 자료:",
+      "translator": "google",
+      "thumb": "/thumbs/088cb52f20d5.jpg"
+    },
+    {
+      "id": "b04f0eed3eb8",
+      "kind": "video",
+      "lang": "ko",
+      "title": "아프리카왕달팽이가 아프리카를 벗어나면 벌어지는 일!",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=_vBhyptG77I",
+      "source": "과학드림",
+      "image": "https://i4.ytimg.com/vi/_vBhyptG77I/hqdefault.jpg",
+      "views": 420288,
+      "category": "인기",
+      "publishedAt": "2026-12-04T09:00:12.000Z",
+      "collectedAt": "2026-12-24T01:11:05.688Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/b04f0eed3eb8.jpg"
+    },
     {
       "id": "bsky-3n5epsltqre23",
       "kind": "news",
@@ -121,7 +171,7 @@
       "summaryKo": "데니소바인의 화석 이빨은 적어도…",
       "translator": "google",
       "detailKo": "최소 104,500~42,600년 전의 데니소바인 화석 이빨이 발견되었으며, 중국 남부 아열대 지역에서 두 개의 이빨이 더 발견되었습니다.",
-      "thumb": "/thumbs/dd6c67226a8e.jpg"
+      "thumb": "/thumbs/dd6c67226a8e.png"
     },
     {
       "id": "0fe7a37acab2",
@@ -139,7 +189,7 @@
       "summaryKo": "매우 도전적인 실험에서 밝혀진 사실은…",
       "translator": "google",
       "detailKo": "매우 어려운 실험을 통해 활성 메탄 생성 효소의 구조가 밝혀졌으며 연구를 위한 청사진을 제공했습니다.",
-      "thumb": "/thumbs/0fe7a37acab2.jpg"
+      "thumb": "/thumbs/0fe7a37acab2.png"
     },
     {
       "id": "84b490e064c1",
@@ -487,7 +537,7 @@
       "category": "연구",
       "publishedAt": "2026-12-22T19:24:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.906Z",
-      "thumb": "/thumbs/9022b9c43cf2.png"
+      "thumb": "/thumbs/9022b9c43cf2.jpg"
     },
     {
       "id": "b942c9d347f2",
@@ -970,7 +1020,7 @@
       "summaryKo": "일부의 악의적인 성격에 대한 인식이 커지고 있습니다",
       "translator": "google",
       "detailKo": "일부 거미류의 독성에 대한 인식이 높아지고 있으며 이번 주 자연에서 선정한 사진 보정 기술이 주목을 받고 있습니다.",
-      "thumb": "/thumbs/38244c929fd1.jpg"
+      "thumb": "/thumbs/38244c929fd1.png"
     },
     {
       "id": "41f3dd6e242e",
@@ -988,7 +1038,7 @@
       "summaryKo": "척추동물의 뇌하수체는 호르몬을 분비하고…",
       "translator": "google",
       "detailKo": "척추동물의 뇌하수체는 호르몬을 분비하고 얼굴 발달에 영향을 미칩니다. 화석 데이터는 이 패턴화 역할이 어떻게 진화했는지를 보여줍니다.",
-      "thumb": "/thumbs/41f3dd6e242e.jpg"
+      "thumb": "/thumbs/41f3dd6e242e.png"
     },
     {
       "id": "1c7c52081424",
@@ -1713,7 +1763,7 @@
       "summaryKo": "회사는 이미 특허를 출원했습니다",
       "translator": "google",
       "detailKo": "이 회사는 이미 이 계획의 초기 연구 결과 중 일부와 관련된 특허 출원을 제출했습니다.",
-      "thumb": "/thumbs/64083d22a0dc.jpg"
+      "thumb": "/thumbs/64083d22a0dc.png"
     },
     {
       "id": "59896c0bdc9f",
@@ -1731,7 +1781,7 @@
       "summaryKo": "Marta Tufet은 수십 년간의 글로벌 경험을 바탕으로…",
       "translator": "google",
       "detailKo": "Marta Tufet는 세계 보건 분야에서 수십 년간의 경험을 바탕으로 입소문이 잦은 삽화를 만들었습니다.",
-      "thumb": "/thumbs/59896c0bdc9f.jpg"
+      "thumb": "/thumbs/59896c0bdc9f.png"
     },
     {
       "id": "cf7a13fc570b",
@@ -1749,7 +1799,7 @@
       "summaryKo": "세포와 유전자 실험에 참여하는 사람들…",
       "translator": "google",
       "detailKo": "세포 및 유전자 치료법 실험에 참여하는 사람들, 특히 어린이들은 더 나은 보호가 필요합니다.",
-      "thumb": "/thumbs/cf7a13fc570b.jpg"
+      "thumb": "/thumbs/cf7a13fc570b.png"
     },
     {
       "id": "ad5c42133d5d",
@@ -2321,7 +2371,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-18T06:17:00.000Z",
       "collectedAt": "2026-12-20T12:08:15.278Z",
-      "thumb": "/thumbs/9b9ee6604e7d.png"
+      "thumb": "/thumbs/9b9ee6604e7d.jpg"
     },
     {
       "id": "f8ef17b966e2",
@@ -2354,59 +2404,6 @@
       "summaryKo": "가장 공격적인 야생 동물과의 만남 뒤에 있는 동물…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n52fopf7lj2c.webp"
-    },
-    {
-      "id": "bsky-3n523n2tlb42r",
-      "kind": "news",
-      "lang": "en",
-      "title": "Sometimes life feels like an inescapable box, but take it from these octopuses that it is possible to break free.",
-      "summary": "How octopuses squeeze through tiny openings, step by…",
-      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n523n2tlb42r",
-      "source": "Bluesky Science News",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreigqdvonukq3xodfbckfx354hrlxjk2rymuwypz7gye7nm342yffym",
-      "likes": "5",
-      "category": "인기",
-      "publishedAt": "2026-12-19T18:00:21.966Z",
-      "collectedAt": "2026-12-20T00:07:02.852Z",
-      "titleKo": "때로 인생은 피할 수 없는 상자처럼 느껴지지만, 이 문어를 보면 탈출이 가능하다는 사실을 알 수 있습니다.",
-      "summaryKo": "문어가 작은 구멍을 통해 비집고 들어오는 방법, 단계별로…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n523n2tlb42r.webp"
-    },
-    {
-      "id": "bsky-3n4zrtctwsn2j",
-      "kind": "news",
-      "lang": "en",
-      "title": "As the year comes to a close, we’re showcasing some research and publishing highlights from the year with 12Days Ofe Life.",
-      "summary": "Follow along or take a look at our blog where we look…",
-      "link": "https://bsky.app/profile/elife.bsky.social/post/3n4zrtctwsn2j",
-      "source": "Bluesky eLife",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreibbmmxqbu7acvyzv7zvemqsvlrwr2q7mnl3dqzqyl2mmylzz6ncsa",
-      "category": "인기",
-      "publishedAt": "2026-12-19T15:04:55.335Z",
-      "collectedAt": "2026-12-20T00:07:02.852Z",
-      "titleKo": "한 해가 끝나갈 무렵, 우리는 12Days Ofe Life를 통해 올해의 몇 가지 연구 및 출판 하이라이트를 선보일 예정입니다.",
-      "summaryKo": "우리가 보는 블로그를 따라가거나 살펴보세요…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4zrtctwsn2j.webp"
-    },
-    {
-      "id": "bsky-3n4z5jnaxwq2b",
-      "kind": "news",
-      "lang": "en",
-      "title": "What happens in the brain when we focus on one voice in a crowd?",
-      "summary": "This study uses intracranial recordings to reveal…",
-      "link": "https://bsky.app/profile/plosbiology.org/post/3n4z5jnaxwq2b",
-      "source": "Bluesky PLOS Biology",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5522ztebtekoor5efelihqhb/bafkreibcljxtjx6bw7i3audlmwhszcsdwog6ukjqatgoovm5p6vv27bnz4",
-      "likes": "7",
-      "category": "인기",
-      "publishedAt": "2026-12-19T09:01:36.168Z",
-      "collectedAt": "2026-12-19T12:07:39.544Z",
-      "titleKo": "군중 속의 한 목소리에 집중하면 뇌에서는 어떤 일이 일어나는가?",
-      "summaryKo": "이 연구는 두개내 기록을 사용하여 다음을 밝혀냅니다",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4z5jnaxwq2b.webp"
     }
   ]
 }
