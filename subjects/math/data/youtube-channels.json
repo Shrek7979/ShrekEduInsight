@@ -1,24 +1,18 @@
 {
-  "updatedAt": "2026-12-17T12:13:04.823Z",
+  "updatedAt": "2026-12-24T13:13:05.217Z",
   "minSubscribers": 10000,
   "channels": [
     {
       "id": "UCYO_jab_esuFRV4b17AJtAw",
       "name": "3Blue1Brown",
       "lang": "en",
-      "subscribers": 8840000
+      "subscribers": 8850000
     },
     {
       "id": "UCBuMwlP7kHkNxdPAqtFSJTw",
       "name": "mathantics",
       "lang": "en",
       "subscribers": 3900000
-    },
-    {
-      "id": "UCdVmeIX3xVnQcTa5OMRz-hw",
-      "name": "Abhinay Maths",
-      "lang": "en",
-      "subscribers": 3580000
     },
     {
       "id": "UCHnj59g7jezwTy5GeL8EA_g",
@@ -31,6 +25,12 @@
       "name": "Math with Mr. J",
       "lang": "en",
       "subscribers": 2060000
+    },
+    {
+      "id": "UCzh2tJu_X1r92a35HApkXyQ",
+      "name": "Maths is Easy",
+      "lang": "en",
+      "subscribers": 1530000
     },
     {
       "id": "UCr7lmzIk63PZnBw3bezl-Mg",
@@ -60,13 +60,13 @@
       "id": "UCLnGGRG__uGSPLBLzyhg8dQ",
       "name": "Oxford Mathematics",
       "lang": "en",
-      "subscribers": 755000
+      "subscribers": 757000
     },
     {
-      "id": "UCQfEbxZRyIuNZ6WpxsC0FKQ",
-      "name": "Jacob Sichamba Online Math",
+      "id": "UC9I1lwxhQeyM0hLw-r4drIg",
+      "name": "MLP Maths Learning Point",
       "lang": "en",
-      "subscribers": 667000
+      "subscribers": 641000
     },
     {
       "id": "UC6KhU3AMLHC-qv7tj0ZJduw",
@@ -78,7 +78,7 @@
       "id": "UClOR1BiPyOkkIAnv9Cmj4iw",
       "name": "Mario's Math Tutoring",
       "lang": "en",
-      "subscribers": 540000
+      "subscribers": 541000
     },
     {
       "id": "UC530Ys6le56XCaMKxXJgC8g",
@@ -87,16 +87,10 @@
       "subscribers": 515000
     },
     {
-      "id": "UCufMvGtKg2hoTs0h1Ti5cxg",
-      "name": "인공지능수학 깨봉",
-      "lang": "ko",
-      "subscribers": 468000
-    },
-    {
       "id": "UChVUSXFzV8QCOKNWGfE56YQ",
       "name": "BriTheMathGuy",
       "lang": "en",
-      "subscribers": 413000
+      "subscribers": 414000
     },
     {
       "id": "UC6jM0RFkr4eSkzT5Gx0HOAw",
@@ -105,34 +99,40 @@
       "subscribers": 358000
     },
     {
-      "id": "UCStPzCGyt5tlwdpDXffobxA",
-      "name": "The GCSE Maths Tutor",
+      "id": "UCabRTTzrF4HbnBi3R9PGvaw",
+      "name": "Mr. G - The Joy of Math",
       "lang": "en",
-      "subscribers": 335000
+      "subscribers": 353000
     },
     {
       "id": "UCxfkOonfIpu6XCba7W0LbcQ",
       "name": "1st Class Maths",
       "lang": "en",
-      "subscribers": 327000
+      "subscribers": 328000
     },
     {
       "id": "UCdwo4k1RQHTcq_-WS7Cazqg",
       "name": "The Bright Side of Mathematics",
       "lang": "en",
-      "subscribers": 314000
+      "subscribers": 318000
     },
     {
       "id": "UCJG3WmULyY_bZftxF00mXsA",
       "name": "Math Queen",
       "lang": "en",
-      "subscribers": 268000
+      "subscribers": 269000
     },
     {
       "id": "UCT9Fyqn0izh-wX-wDzKBwAA",
       "name": "Mathematical Visual Proofs",
       "lang": "en",
       "subscribers": 261000
+    },
+    {
+      "id": "UCRfo-DAifrP3lzcxUHtGm_A",
+      "name": "Tom Rocks Maths",
+      "lang": "en",
+      "subscribers": 256000
     },
     {
       "id": "UCMUu2lQ_ilNsb26oWrc5ENw",
@@ -144,19 +144,13 @@
       "id": "UCfUpjvXL64juGG48Dzsk3cQ",
       "name": "MrGee Math",
       "lang": "en",
-      "subscribers": 209000
+      "subscribers": 211000
     },
     {
       "id": "UC24sjKTMy-d5Z-g2OsYYHqw",
       "name": "Cuemath",
       "lang": "en",
       "subscribers": 160000
-    },
-    {
-      "id": "UCFi7uuVtKZQG1YuMVT9xWtA",
-      "name": "LearnSATMath",
-      "lang": "en",
-      "subscribers": 158000
     },
     {
       "id": "UCVkMCHP44uMkZg74cljtQxg",
@@ -171,6 +165,12 @@
       "subscribers": 138000
     },
     {
+      "id": "UCWrV5_8_-vEElA8SbXpBUgw",
+      "name": "MATH-N-ROLL",
+      "lang": "en",
+      "subscribers": 134000
+    },
+    {
       "id": "UC9Vaxx3-gWuBxt38pao4XCQ",
       "name": "Maths Adultes",
       "lang": "en",
@@ -183,10 +183,10 @@
       "subscribers": 132000
     },
     {
-      "id": "UC-7H7ZImLfGF97Y_EJ0vZzA",
-      "name": "이상엽Math",
-      "lang": "ko",
-      "subscribers": 122000
+      "id": "UCHZwMwa96o5gwBmVaIj_zVA",
+      "name": "Art of Problem Solving",
+      "lang": "en",
+      "subscribers": 115000
     },
     {
       "id": "UCwXRhIYfVLOa2eU_Ux4TrMA",
@@ -195,52 +195,52 @@
       "subscribers": 114000
     },
     {
+      "id": "UCkzbCw-4lXOl4Gf-AOrI_gw",
+      "name": "Ray 수학",
+      "lang": "ko",
+      "subscribers": 109000
+    },
+    {
+      "id": "UCdW6BAHNT_8sCa-zpYMWapQ",
+      "name": "Infinite Mathematics",
+      "lang": "en",
+      "subscribers": 102000
+    },
+    {
       "id": "UCP5-lxzqa0WwYUIy9qjmo7w",
       "name": "달콤수학Dalcom",
       "lang": "ko",
-      "subscribers": 93400
+      "subscribers": 93500
     },
     {
       "id": "UCK2CP6HbbQ2V6gn8Xp_vM-Q",
       "name": "Cheenta Academy for Olympiad & Research",
       "lang": "en",
-      "subscribers": 81900
+      "subscribers": 82000
     },
     {
       "id": "UC5WziSmG1SyOexoH66kkpxQ",
       "name": "케익 수학",
       "lang": "ko",
-      "subscribers": 79900
+      "subscribers": 80000
     },
     {
-      "id": "UC8S64ijkpe5VhiXNWmGGwVg",
-      "name": "수학혁명 김지석",
-      "lang": "ko",
-      "subscribers": 75200
-    },
-    {
-      "id": "UCVZiCC4wRwyntxu7PN5Tx_g",
-      "name": "Calculus Corner",
+      "id": "UCFYcq-QDZg3lHGmdFcnE3Jw",
+      "name": "Math Booster",
       "lang": "en",
-      "subscribers": 66300
+      "subscribers": 76200
     },
     {
       "id": "UC8wV76aTz0RnQrwyoHtNHkg",
       "name": "Calculus with IJ",
       "lang": "en",
-      "subscribers": 63500
+      "subscribers": 63600
     },
     {
       "id": "UCzyCJO0o4SIusHoqwT7t1ug",
       "name": "공부머리수학법",
       "lang": "ko",
-      "subscribers": 60800
-    },
-    {
-      "id": "UCwvhHIEc1dxYieQ4ru9MAiQ",
-      "name": "Golden Math Education",
-      "lang": "en",
-      "subscribers": 58600
+      "subscribers": 60900
     },
     {
       "id": "UCqlt161BWlWtLz8ImwKy1hg",
@@ -261,22 +261,10 @@
       "subscribers": 57100
     },
     {
-      "id": "UCSBh5MqdSdB-J6fhwk9hWwA",
-      "name": "JK Math",
-      "lang": "en",
-      "subscribers": 55600
-    },
-    {
-      "id": "UC7_O-nO3xb8OqKRwtzuaN4A",
-      "name": "The Mathematics Outlet",
-      "lang": "en",
-      "subscribers": 53900
-    },
-    {
-      "id": "UCudGH0bl44LtLfbj-YdTxvA",
-      "name": "수학 맛집",
+      "id": "UCxCVTUWreeWC3bDm4iRbCkw",
+      "name": "수학해결사, 흙진주",
       "lang": "ko",
-      "subscribers": 53700
+      "subscribers": 55900
     },
     {
       "id": "UCFRjA43Kt6ohmn9G9glZylQ",
@@ -294,7 +282,13 @@
       "id": "UCAaG99KK--o37ZoYxvYdkwA",
       "name": "설레는 수학",
       "lang": "ko",
-      "subscribers": 48400
+      "subscribers": 48600
+    },
+    {
+      "id": "UCMGWk21eBQZblsVmi15_Cfw",
+      "name": "Puzzle Monster",
+      "lang": "en",
+      "subscribers": 45700
     },
     {
       "id": "UCcF3fLnXRHMuG_zOZgTzfOw",
@@ -312,13 +306,13 @@
       "id": "UCAqUKEpDR5Q3Ch5JOKp4vKA",
       "name": "수학강사 이정환",
       "lang": "ko",
-      "subscribers": 34300
+      "subscribers": 34200
     },
     {
       "id": "UCXL3Qhpgsu69vr7ebiDHrxw",
       "name": "Doodles and Digits | Educational Math Videos ",
       "lang": "en",
-      "subscribers": 34100
+      "subscribers": 34200
     },
     {
       "id": "UCe7-L8GYJZ6nit4Hil9UwXw",
@@ -333,10 +327,10 @@
       "subscribers": 30000
     },
     {
-      "id": "UC9A1Elwl0rBUnI5n_7qKHuA",
-      "name": "Joel Speranza Math",
-      "lang": "en",
-      "subscribers": 30000
+      "id": "UCtUBthRWZV6qBgkl6b6ILVA",
+      "name": "다비수",
+      "lang": "ko",
+      "subscribers": 28400
     },
     {
       "id": "UC0reYAb8nRkuvIc0BrehMzA",
@@ -348,7 +342,13 @@
       "id": "UCp6r5-YfW3i5_mF1Y2dJIVw",
       "name": "수학GOAT🐐",
       "lang": "ko",
-      "subscribers": 27799.999999999996
+      "subscribers": 27700
+    },
+    {
+      "id": "UC_jnSaURwg5bK3pbCp_xabg",
+      "name": "Mike, the Mathematician",
+      "lang": "en",
+      "subscribers": 27700
     },
     {
       "id": "UClCODN4NM_hMsKOg86k3CUw",
@@ -372,7 +372,7 @@
       "id": "UCh-sOKOFD-Sap1F9zF8x35w",
       "name": "수진남 깝혁",
       "lang": "ko",
-      "subscribers": 26700
+      "subscribers": 26800
     },
     {
       "id": "UC6PA3JV0sOaptk7E_XNc1-Q",
@@ -399,28 +399,40 @@
       "subscribers": 23700
     },
     {
+      "id": "UCcdTyFwYNsQIpTicSDA7xSw",
+      "name": "연떠",
+      "lang": "ko",
+      "subscribers": 23400
+    },
+    {
       "id": "UCYEtYa2MByU3pQooJfnpnxA",
       "name": "쑥샘TV | 정유숙의 수학 이야기",
       "lang": "ko",
       "subscribers": 22799.999999999996
     },
     {
-      "id": "UCKLptzMBL8ZpoF1zLb7HFSg",
-      "name": "NITISH COMPETITIVE MATH",
+      "id": "UCULDzMxtsGBRBg2EGYwGKhw",
+      "name": "The Problem Solver ",
       "lang": "en",
-      "subscribers": 20200
+      "subscribers": 21500
     },
     {
-      "id": "UClRfWsTOKxJ_ArvG7hLpTtQ",
-      "name": "엄대웅 수학",
+      "id": "UCSEiXIgA9gJ61Hfud-M5sHA",
+      "name": "[정병훈T ] 요리조리 수학",
       "lang": "ko",
-      "subscribers": 20099.999999999996
+      "subscribers": 20600
     },
     {
-      "id": "UCxyXRncU-estfQiPcuXpBdw",
-      "name": "꼼수학",
+      "id": "UCmPHrR0nypa_5b9OZjA_dOQ",
+      "name": "한석만TV",
       "lang": "ko",
-      "subscribers": 17700
+      "subscribers": 18300
+    },
+    {
+      "id": "UCTHYO6HuG5wX9fl_0_jhBxA",
+      "name": "competition wala math",
+      "lang": "en",
+      "subscribers": 18300
     },
     {
       "id": "UC2VuCzJx_9luS0y-WDfL3Tg",
@@ -429,10 +441,22 @@
       "subscribers": 17200
     },
     {
+      "id": "UCnAugdsnagKl3FrAkMkrCLA",
+      "name": "러셀 신성규T",
+      "lang": "ko",
+      "subscribers": 17100
+    },
+    {
+      "id": "UCKf_3PSzvuxqVW1XmjTBfYQ",
+      "name": "대치동 수학퀸 김현정",
+      "lang": "ko",
+      "subscribers": 16900
+    },
+    {
       "id": "UCRXC6M65qiFlHaXGDNC--VA",
       "name": "K-Theory",
       "lang": "en",
-      "subscribers": 16400
+      "subscribers": 16900
     },
     {
       "id": "UC_nWpH6DH5vmmhd0R8dTzYQ",
@@ -447,12 +471,6 @@
       "subscribers": 14600
     },
     {
-      "id": "UCY5PrJMcb_KO6SdJ-5_0R_Q",
-      "name": "Art of Olympiad Mathematics",
-      "lang": "en",
-      "subscribers": 14000
-    },
-    {
       "id": "UCBm_gdGw8uLcwFwP5RxxNtQ",
       "name": "천쌤에게물어보셈",
       "lang": "ko",
@@ -465,6 +483,12 @@
       "subscribers": 13400
     },
     {
+      "id": "UCFW2gwPGEd-MGVljly6SnRg",
+      "name": "경희 수학",
+      "lang": "ko",
+      "subscribers": 13300
+    },
+    {
       "id": "UCeMNPZhRIdJjgfdowbrnXiA",
       "name": "필박수학",
       "lang": "ko",
@@ -475,6 +499,12 @@
       "name": "수학해커_송재혁",
       "lang": "ko",
       "subscribers": 13000
+    },
+    {
+      "id": "UCPjak7r62HVJ6rvgsu2xoFA",
+      "name": "CanadaMath",
+      "lang": "en",
+      "subscribers": 12500
     },
     {
       "id": "UCjLjFio25uAeMP8RRI5qRcg",
@@ -499,12 +529,6 @@
       "name": "한병일수학",
       "lang": "ko",
       "subscribers": 11100.000000000002
-    },
-    {
-      "id": "UC3tiRUKqZaVqWr9seQsR-RQ",
-      "name": "DailyMathVisuals",
-      "lang": "en",
-      "subscribers": 11000
     }
   ]
 }

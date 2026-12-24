@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-24T13:08:20.439Z",
+  "updatedAt": "2026-12-24T13:13:05.774Z",
   "items": [
+    {
+      "id": "4550d17cc6ec",
+      "kind": "news",
+      "lang": "ko",
+      "title": "- 자연계열 과학탐구 응시자 최대 8점 가산… 자유전공학부 제외",
+      "summary": "경희대학교가 2027학년도 정시모집을 통해 신입생 2427명을 뽑는다",
+      "detail": "경희대학교가 2027학년도 정시모집을 통해 신입생 2427명을 뽑는다. 모집군별 선발 인원은 가군 1498명, 나군 929명으로 다군에서는 신입생을 모집하지 않는다. 지난해 나군에 속했던 국제학과는 올해 가군으로 모집군을 옮겼다. 전형별로는…",
+      "link": "https://edu.chosun.com/site/data/html_dir/2026/12/24/2026122480058.html",
+      "source": "조선에듀",
+      "image": "http://www.bing.com/th?id=ONUT.d-5kxnlJYHOe340-aKQ4oA&pid=News",
+      "category": "입시",
+      "publishedAt": "2026-12-24T02:47:00.000Z",
+      "collectedAt": "2026-12-24T13:13:05.774Z",
+      "thumb": "/thumbs/4550d17cc6ec.jpg"
+    },
     {
       "id": "91f7d2c71e30",
       "kind": "news",
@@ -186,7 +201,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T10:50:00.000Z",
       "collectedAt": "2026-12-24T01:11:05.735Z",
-      "thumb": "/thumbs/35b640dbcd29.jpg"
+      "thumb": "/thumbs/35b640dbcd29.png"
     },
     {
       "id": "bsky-3n5ej2aaji32j",
@@ -2440,24 +2455,6 @@
       "summaryKo": "12월",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n4unczwio22j.webp"
-    },
-    {
-      "id": "b3fc23a3ea8f",
-      "kind": "news",
-      "lang": "en",
-      "title": "Quantum firms urge rapid adoption of quantum communication protocols amid AI advances",
-      "summary": "The European firms call for the implementation of…",
-      "detail": "The European firms call for the implementation of Quantum Key Distribution The post Quantum firms urge rapid adoption of quantum…",
-      "link": "https://physicsworld.com/a/quantum-firms-urge-rapid-adoption-of-quantum-communication-protocols-amid-ai-advances/",
-      "source": "Physics World",
-      "category": "해외",
-      "publishedAt": "2026-12-17T13:00:24.000Z",
-      "collectedAt": "2026-12-18T00:08:07.875Z",
-      "titleKo": "양자 기업, AI 발전 속에서 양자 통신 프로토콜의 신속한 채택 촉구",
-      "summaryKo": "유럽 ​​기업들은 다음 사항의 이행을 요구하고 있습니다",
-      "translator": "google",
-      "detailKo": "유럽 ​​기업은 양자 키 배포 구현을 요구합니다. 포스트 퀀텀 기업은 양자 키 배포의 신속한 채택을 촉구합니다…",
-      "thumb": "/thumbs/b3fc23a3ea8f.jpg"
     }
   ]
 }

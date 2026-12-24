@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-24T13:08:20.359Z",
+  "updatedAt": "2026-12-24T13:13:05.826Z",
   "items": [
+    {
+      "id": "a6be115f2b18",
+      "kind": "video",
+      "lang": "ko",
+      "title": "세상에서 가장 귀여운 초미니토끼 결국 데리고왔습니다! 이건 못참아...",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=dbfWjTxfT8k",
+      "source": "TV생물도감",
+      "image": "https://i1.ytimg.com/vi/dbfWjTxfT8k/hqdefault.jpg",
+      "views": 608451,
+      "category": "인기",
+      "publishedAt": "2026-12-18T09:30:33.000Z",
+      "collectedAt": "2026-12-24T13:13:05.826Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/a6be115f2b18.jpg"
+    },
     {
       "id": "bsky-3n5fvnlrdbe2n",
       "kind": "video",
@@ -384,7 +401,7 @@
       "summaryKo": "데니소바인의 화석 이빨은 적어도…",
       "translator": "google",
       "detailKo": "최소 104,500~42,600년 전의 데니소바인 화석 이빨이 발견되었으며, 중국 남부 아열대 지역에서 두 개의 이빨이 더 발견되었습니다.",
-      "thumb": "/thumbs/dd6c67226a8e.jpg"
+      "thumb": "/thumbs/dd6c67226a8e.png"
     },
     {
       "id": "0fe7a37acab2",
@@ -402,7 +419,7 @@
       "summaryKo": "매우 도전적인 실험에서 밝혀진 사실은…",
       "translator": "google",
       "detailKo": "매우 어려운 실험을 통해 활성 메탄 생성 효소의 구조가 밝혀졌으며 연구를 위한 청사진을 제공했습니다.",
-      "thumb": "/thumbs/0fe7a37acab2.jpg"
+      "thumb": "/thumbs/0fe7a37acab2.png"
     },
     {
       "id": "84b490e064c1",
@@ -750,7 +767,7 @@
       "category": "연구",
       "publishedAt": "2026-12-22T19:24:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.906Z",
-      "thumb": "/thumbs/9022b9c43cf2.png"
+      "thumb": "/thumbs/9022b9c43cf2.jpg"
     },
     {
       "id": "b942c9d347f2",
@@ -1233,7 +1250,7 @@
       "summaryKo": "일부의 악의적인 성격에 대한 인식이 커지고 있습니다",
       "translator": "google",
       "detailKo": "일부 거미류의 독성에 대한 인식이 높아지고 있으며 이번 주 자연에서 선정한 사진 보정 기술이 주목을 받고 있습니다.",
-      "thumb": "/thumbs/38244c929fd1.jpg"
+      "thumb": "/thumbs/38244c929fd1.png"
     },
     {
       "id": "41f3dd6e242e",
@@ -1251,7 +1268,7 @@
       "summaryKo": "척추동물의 뇌하수체는 호르몬을 분비하고…",
       "translator": "google",
       "detailKo": "척추동물의 뇌하수체는 호르몬을 분비하고 얼굴 발달에 영향을 미칩니다. 화석 데이터는 이 패턴화 역할이 어떻게 진화했는지를 보여줍니다.",
-      "thumb": "/thumbs/41f3dd6e242e.jpg"
+      "thumb": "/thumbs/41f3dd6e242e.png"
     },
     {
       "id": "1c7c52081424",
@@ -1976,7 +1993,7 @@
       "summaryKo": "회사는 이미 특허를 출원했습니다",
       "translator": "google",
       "detailKo": "이 회사는 이미 이 계획의 초기 연구 결과 중 일부와 관련된 특허 출원을 제출했습니다.",
-      "thumb": "/thumbs/64083d22a0dc.jpg"
+      "thumb": "/thumbs/64083d22a0dc.png"
     },
     {
       "id": "59896c0bdc9f",
@@ -1994,7 +2011,7 @@
       "summaryKo": "Marta Tufet은 수십 년간의 글로벌 경험을 바탕으로…",
       "translator": "google",
       "detailKo": "Marta Tufet는 세계 보건 분야에서 수십 년간의 경험을 바탕으로 입소문이 잦은 삽화를 만들었습니다.",
-      "thumb": "/thumbs/59896c0bdc9f.jpg"
+      "thumb": "/thumbs/59896c0bdc9f.png"
     },
     {
       "id": "cf7a13fc570b",
@@ -2012,7 +2029,7 @@
       "summaryKo": "세포와 유전자 실험에 참여하는 사람들…",
       "translator": "google",
       "detailKo": "세포 및 유전자 치료법 실험에 참여하는 사람들, 특히 어린이들은 더 나은 보호가 필요합니다.",
-      "thumb": "/thumbs/cf7a13fc570b.jpg"
+      "thumb": "/thumbs/cf7a13fc570b.png"
     },
     {
       "id": "ad5c42133d5d",
@@ -2386,24 +2403,6 @@
       "summaryKo": "부식의 원인은 다음과 같은 환경에서 작동되었을 수 있습니다",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n5536hjimx2d.webp"
-    },
-    {
-      "id": "bsky-3n552dndz272d",
-      "kind": "news",
-      "lang": "en",
-      "title": "Those handmade gifts your children make today may become future artifacts… so maybe let them stay on the fridge a little longer.",
-      "summary": "Stone Age children left fingerprints on ancient art…",
-      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n552dndz272d",
-      "source": "Bluesky Science News",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreifoh74zalgidbsslzarucy5jn62pipqrkrw6ph23lv7eyqkjbc4im",
-      "likes": "3",
-      "category": "인기",
-      "publishedAt": "2026-12-20T22:15:11.417Z",
-      "collectedAt": "2026-12-21T00:07:31.553Z",
-      "titleKo": "오늘 자녀가 만드는 손수 만든 선물은 미래의 유물이 될 수 있습니다. 따라서 냉장고에 조금 더 오래 보관할 수도 있습니다.",
-      "summaryKo": "석기시대 아이들, 고대 예술품에 지문 남겼다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n552dndz272d.webp"
     }
   ]
 }
