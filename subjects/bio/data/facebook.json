@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-25T01:14:15.129Z",
+  "updatedAt": "2026-12-25T15:18:59.449Z",
   "items": [
+    {
+      "id": "fb-6a26b58b1921",
+      "kind": "news",
+      "lang": "en",
+      "title": "What can scientists expect at ASBMB 2027?",
+      "summary": "",
+      "link": "https://www.facebook.com/asbmb/posts/pfbid035ECH59tBaJyk2cRXjjKGHjQ7F7kh2LUmENtDbWv8vs9CuXhujr1VgvaXUbV73eh7l",
+      "source": "Facebook ASBMB",
+      "category": "인기",
+      "publishedAt": "2026-12-24T20:18:28.856Z",
+      "thumb": "/social/fb/fb-6a26b58b1921.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-25T15:18:59.449Z",
+      "titleKo": "과학자들은 ASBMB 2027에서 무엇을 기대할 수 있나요?",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-d173aca829ec",
       "kind": "news",

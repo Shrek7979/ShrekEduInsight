@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:13:07.557Z",
+  "updatedAt": "2026-12-25T15:17:53.656Z",
   "items": [
     {
       "id": "fb-03b574a199fc",
@@ -36,6 +36,23 @@
       "translator": "google"
     },
     {
+      "id": "fb-fa1afedcea96",
+      "kind": "news",
+      "lang": "en",
+      "title": "A federal judge blocked DHS from capping international students' stays in the U.S. at four years.",
+      "summary": "The ruling protects researchers in fields like physics,…",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid03wiUwNxDHsv598QM5mDfCr9URPxSofbGLzhCBYnuBKU5gQX4DeAL6rSE9c97JPxhl",
+      "source": "Facebook American Physical Society",
+      "category": "인기",
+      "publishedAt": "2026-12-22T15:17:33.691Z",
+      "thumb": "/social/fb/fb-fa1afedcea96.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-25T15:17:53.656Z",
+      "titleKo": "연방 판사는 DHS가 유학생의 미국 체류 기간을 4년으로 제한하는 것을 금지했습니다.",
+      "summaryKo": "이번 판결은 물리학과 같은 분야의 연구자를 보호합니다.",
+      "translator": "google"
+    },
+    {
       "id": "fb-82c1a174c81d",
       "kind": "video",
       "lang": "en",
@@ -50,23 +67,6 @@
       "collectedAt": "2026-12-23T00:15:43.686Z",
       "titleKo": "간단히 말해서 CERN의 2026년",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-c4b3be35c4cd",
-      "kind": "news",
-      "lang": "en",
-      "title": "A federal judge blocked DHS from capping international students' stays in the U.S. at four years.",
-      "summary": "The ruling protects researchers in fields like physics,…",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid027yKCRC9mxgLbMFxvsnSN2Qmvshpc4oeyWskfr1vJcL5RFibp3ECBAJ2NZsspjyQDl",
-      "source": "Facebook American Physical Society",
-      "category": "인기",
-      "publishedAt": "2026-12-22T13:16:07.190Z",
-      "thumb": "/social/fb/fb-c4b3be35c4cd.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-24T13:16:29.908Z",
-      "titleKo": "연방 판사는 DHS가 유학생의 미국 체류 기간을 4년으로 제한하는 것을 금지했습니다.",
-      "summaryKo": "이번 판결은 물리학과 같은 분야의 연구자를 보호합니다.",
       "translator": "google"
     },
     {
@@ -610,57 +610,6 @@
       "refs": [],
       "collectedAt": "2026-11-27T01:14:14.014Z",
       "titleKo": "팀워크, 한 번에 한 탱크씩 이동",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-f6c59c64c4ce",
-      "kind": "news",
-      "lang": "en",
-      "title": "How AI-powered solutions could make research infrastructures more sustainable",
-      "summary": "",
-      "link": "https://www.facebook.com/cern/posts/pfbid033Cn4b7bXqMCqjfiQxfYvgMjZbAnybanXBHHvFphJDgi6P8dmqjyNJGKjP66CAaDVl",
-      "source": "Facebook CERN",
-      "category": "인기",
-      "publishedAt": "2026-11-25T14:14:22.245Z",
-      "thumb": "/social/fb/fb-f6c59c64c4ce.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-26T00:14:32.356Z",
-      "titleKo": "AI 기반 솔루션으로 연구 인프라를 더욱 지속 가능하게 만드는 방법",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-67793f583145",
-      "kind": "news",
-      "lang": "en",
-      "title": "Forget the traditional career ladder.",
-      "summary": "Could you build a “unicorn career” instead?",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid0Lp1D1BCbZV71AMBsnYEyp6CZ5dDDFTKUMD8QZGxmixivRmBqxjamdevQzfMFeYrYl",
-      "source": "Facebook Physics World",
-      "category": "인기",
-      "publishedAt": "2026-11-25T13:11:23.730Z",
-      "thumb": "/social/fb/fb-67793f583145.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-27T13:11:55.668Z",
-      "titleKo": "전통적인 경력 사다리를 잊어 버리십시오.",
-      "summaryKo": "대신에 \"유니콘 경력\"을 쌓을 수 있나요?",
-      "translator": "google"
-    },
-    {
-      "id": "fb-302881a5e0eb",
-      "kind": "video",
-      "lang": "en",
-      "title": "Autumn at CERN",
-      "summary": "",
-      "link": "https://www.facebook.com/reel/1650106703266274/",
-      "source": "Facebook CERN",
-      "category": "인기",
-      "publishedAt": "2026-11-25T09:18:13.529Z",
-      "thumb": "/social/fb/fb-302881a5e0eb.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-25T12:18:23.394Z",
-      "titleKo": "CERN의 가을",
       "summaryKo": "",
       "translator": "google"
     }
