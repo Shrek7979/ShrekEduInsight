@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-24T13:16:40.583Z",
+  "updatedAt": "2026-12-25T01:13:18.976Z",
   "items": [
+    {
+      "id": "fb-372fc6a1775a",
+      "kind": "news",
+      "lang": "en",
+      "title": "Doing some last-minute holiday baking?",
+      "summary": "The latest edition of Periodic Graphics in C&EN looks…",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid0a7v8L6hHW2h9RcNH1FeiY5RiQF5XP78Sn6BYj1EXk7pYSRAkEo6b2rb74TbRMkvbl",
+      "source": "Facebook Compound Interest",
+      "category": "인기",
+      "publishedAt": "2026-12-24T16:12:48.210Z",
+      "thumb": "/social/fb/fb-372fc6a1775a.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-25T01:13:18.976Z",
+      "titleKo": "마지막 순간에 휴일 베이킹을 하고 계시나요?",
+      "summaryKo": "C&EN의 Periodic Graphics 최신판은 다음과 같습니다.",
+      "translator": "google"
+    },
     {
       "id": "fb-c0a9543e87c4",
       "kind": "news",

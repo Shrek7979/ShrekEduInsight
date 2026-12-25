@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-24T13:16:29.908Z",
+  "updatedAt": "2026-12-25T01:13:07.557Z",
   "items": [
+    {
+      "id": "fb-03b574a199fc",
+      "kind": "news",
+      "lang": "en",
+      "title": "The magic of Christmas",
+      "summary": "",
+      "link": "https://www.facebook.com/cern/posts/pfbid0u3Ug5g9BmyNqBBQ1ib8H6se5tuLjdAmXQ2DA3cWe3dokJFGnmqQU3766sH4q8pvul",
+      "source": "Facebook CERN",
+      "category": "인기",
+      "publishedAt": "2026-12-24T09:12:57.203Z",
+      "thumb": "/social/fb/fb-03b574a199fc.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-25T01:13:07.557Z",
+      "titleKo": "크리스마스의 마법",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-1824bb9cd7ae",
       "kind": "news",

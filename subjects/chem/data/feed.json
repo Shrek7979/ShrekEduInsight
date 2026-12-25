@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-25T01:08:46.703Z",
+  "updatedAt": "2026-12-25T01:10:36.029Z",
   "items": [
+    {
+      "id": "a7a0abe8e92d",
+      "kind": "video",
+      "lang": "en",
+      "title": "Discovery of Methanetetrol - Periodic Table of Videos",
+      "summary": "Professor Poliakoff is excited to tell us about the…",
+      "detail": "Professor Poliakoff is excited to tell us about the observation of a new molecule - Methanetetrol. More links and info in full description…",
+      "link": "https://www.youtube.com/watch?v=i97S466yThI",
+      "source": "Periodic Videos",
+      "image": "https://i2.ytimg.com/vi/i97S466yThI/hqdefault.jpg",
+      "views": 739478,
+      "category": "인기",
+      "publishedAt": "2026-12-20T12:15:30.000Z",
+      "collectedAt": "2026-12-25T01:10:36.029Z",
+      "titleKo": "메탄테트롤의 발견 - 비디오 주기율표",
+      "summaryKo": "폴리아코프 교수는 우리에게 다음과 같은 이야기를 하게 되어 기쁘게 생각합니다…",
+      "translator": "google",
+      "detailKo": "폴리아코프 교수는 새로운 분자인 메탄테트롤의 관찰에 대해 이야기하게 되어 기쁘게 생각합니다. 전체 설명에 더 많은 링크와 정보가 있습니다…",
+      "thumb": "/thumbs/a7a0abe8e92d.jpg"
+    },
+    {
+      "id": "e28295c17c74",
+      "kind": "news",
+      "lang": "en",
+      "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+      "summary": "Researchers have discovered a way to slow the movement…",
+      "detail": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-12T13:22:11.000Z",
+      "collectedAt": "2026-12-25T01:10:36.029Z",
+      "titleKo": "새로운 플라스틱은 원자 혼돈을 이용해 강도를 희생하지 않고 열을 차단합니다.",
+      "summaryKo": "연구원들은 움직임을 늦추는 방법을 발견했습니다…",
+      "translator": "google",
+      "detailKo": "연구원들은 원자 수준에서 진동을 방해하여 플라스틱을 통한 열의 이동을 늦추는 방법을 발견했습니다.",
+      "thumb": "/thumbs/e28295c17c74.webp"
+    },
     {
       "id": "bsky-3n5h4wntzts22",
       "kind": "news",
@@ -982,7 +1020,7 @@
       "category": "환경·안전",
       "publishedAt": "2026-12-22T16:44:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.905Z",
-      "thumb": "/thumbs/293ba1d08b30.png"
+      "thumb": "/thumbs/293ba1d08b30.jpg"
     },
     {
       "id": "ba00aaa0f47c",
@@ -2432,39 +2470,6 @@
       "summaryKo": "",
       "translator": "google",
       "thumb": "/thumbs/a51e5b6c2df7.webp"
-    },
-    {
-      "id": "c18d03f5bb47",
-      "kind": "news",
-      "lang": "en",
-      "title": "Notes on ‘What’s in a name?’ crossword puzzle",
-      "summary": "Spoilers ahead!",
-      "link": "https://cen.acs.org/synthesis/crossword-notes-whats-in-a-name/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "source": "C&EN",
-      "category": "해외",
-      "publishedAt": "2026-12-18T14:34:01.000Z",
-      "collectedAt": "2026-12-19T00:07:50.034Z",
-      "titleKo": "'이름에는 무엇이 있나요?' 크로스워드 퍼즐에 대한 참고 사항",
-      "summaryKo": "앞으로 스포일러!",
-      "translator": "google",
-      "thumb": "/thumbs/c18d03f5bb47.webp"
-    },
-    {
-      "id": "bsky-3n4x73hjodk2u",
-      "kind": "news",
-      "lang": "en",
-      "title": "Chemistry World's latest wordoku is here, and hidden within it is the name of a pharmaceutical company acquired in 2021 for $11.5 billion...",
-      "summary": "Chemistry wordoku #172",
-      "link": "https://bsky.app/profile/chemistryworld.com/post/3n4x73hjodk2u",
-      "source": "Bluesky Chemistry World",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6v2nwmzy4dozxcftobscktc3/bafkreiazrupbojtsvcthmqhmtzvzhgl2pxfbbbq5goehgk4dzywyreknci",
-      "category": "인기",
-      "publishedAt": "2026-12-18T14:24:08.606Z",
-      "collectedAt": "2026-12-19T00:07:50.034Z",
-      "titleKo": "Chemistry World의 최신 단어가 여기에 있으며 그 안에 숨겨진 것은 2021년에 115억 달러에 인수된 제약 회사의 이름입니다...",
-      "summaryKo": "화학 워드쿠 #172",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n4x73hjodk2u.webp"
     }
   ]
 }
