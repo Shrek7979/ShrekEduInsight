@@ -1,6 +1,137 @@
 {
-  "updatedAt": "2026-12-24T13:13:05.826Z",
+  "updatedAt": "2026-12-25T01:08:46.703Z",
   "items": [
+    {
+      "id": "bsky-3n5gzhpaa2g2v",
+      "kind": "video",
+      "lang": "en",
+      "title": "This is an important piece of work that sheds light on our understanding of early lung development.",
+      "summary": "There is solid evidence that there is a key new role…",
+      "link": "https://bsky.app/profile/elife.bsky.social/post/3n5gzhpaa2g2v",
+      "source": "Bluesky eLife",
+      "image": "https://video.bsky.app/watch/did%3Aplc%3A4irghgzlsjk6ugrekoqyl7km/bafkreiectr5gfo6akx5kql6cilydlbc22f37h46u5ird54ftu2vpe5z324/thumbnail.jpg",
+      "likes": "1",
+      "category": "인기",
+      "publishedAt": "2026-12-24T21:26:12.667Z",
+      "collectedAt": "2026-12-25T01:08:46.703Z",
+      "titleKo": "이것은 초기 폐 발달에 대한 우리의 이해를 밝히는 중요한 연구입니다.",
+      "summaryKo": "새로운 핵심 역할이 있다는 확실한 증거가 있습니다…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n5gzhpaa2g2v.jpg"
+    },
+    {
+      "id": "bsky-3n5gcymvg4t23",
+      "kind": "news",
+      "lang": "en",
+      "title": "At the top of each article in eLife is an eLife Assessment.",
+      "summary": "They summarise the reviews using consistent assessment…",
+      "link": "https://bsky.app/profile/elife.bsky.social/post/3n5gcymvg4t23",
+      "source": "Bluesky eLife",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreifkn3yh2ixs7rg6pgfbjtj6b5757rmkrkmifbt3gkseoucw3klhf4",
+      "likes": "1",
+      "category": "인기",
+      "publishedAt": "2026-12-24T14:44:04.581Z",
+      "collectedAt": "2026-12-25T01:08:46.703Z",
+      "titleKo": "eLife의 각 기사 상단에는 eLife 평가가 있습니다.",
+      "summaryKo": "일관된 평가를 사용하여 리뷰를 요약합니다…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n5gcymvg4t23.webp"
+    },
+    {
+      "id": "98ec43282a3f",
+      "kind": "news",
+      "lang": "ko",
+      "title": "영광 야월 해상풍력 2단계 입지 재검토…'멸종위기종' 생태 영향",
+      "summary": "150㎿ 규모의 전남광주 영광 야월 해상풍력 2단계 발전사업의 입지가 재검토된다",
+      "detail": "150㎿ 규모의 전남광주 영광 야월 해상풍력 2단계 발전사업의 입지가 재검토된다. 멸종위기종의 주요 번식·서식지와 인접한 지리적 특성으로 인해 사업계획 변경에도 환경영향 우려가 해소되지 않은 데 따른 것이다.",
+      "link": "https://www.fnnews.com/news/202612250915455292",
+      "source": "파이낸셜뉴스",
+      "image": "http://www.bing.com/th?id=ONUT.JayRkEqX3NQq2ra_14bAmQ&pid=News",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-24T11:15:00.000Z",
+      "collectedAt": "2026-12-25T01:08:46.703Z",
+      "thumb": "/thumbs/98ec43282a3f.jpg"
+    },
+    {
+      "id": "ccd5fea143e9",
+      "kind": "news",
+      "lang": "ko",
+      "title": "엘리시젠, 습성 노인성 황반변성 AAV 유전자치료제 'NG101' FDA 임상 2b상 IND 승인",
+      "summary": "유전자치료제 연구개발 기업 엘리시젠은 미국 식품의약국(FDA)으로부터 습성 노인성…",
+      "detail": "유전자치료제 연구개발 기업 엘리시젠은 미국 식품의약국(FDA)으로부터 습성 노인성 황반변성(wAMD) 치료제 후보물질 'NG101'의 임상 2b상 시험계획(IND)을 승인받았다고 24일 밝혔다. NG101은 아데노연관바이러스(AAV) 벡터를 활용한…",
+      "link": "https://www.medigatenews.com/news/2510736083",
+      "source": "MEDI:GATE NEWS",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-24T11:10:00.000Z",
+      "collectedAt": "2026-12-25T01:08:46.703Z",
+      "thumb": "/thumbs/ccd5fea143e9.jpg"
+    },
+    {
+      "id": "7f25ec3a8286",
+      "kind": "news",
+      "lang": "ko",
+      "title": "식이섬유, 혈압 낮추는 생물학적 기전 규명…장내 미생물 역할 입증",
+      "summary": "식이섬유가 장내 미생물을 통해 장내 산도를 높이고 면역 세포의 염증 반응을 억제함으로써 혈압을…",
+      "detail": "식이섬유가 장내 미생물을 통해 장내 산도를 높이고 면역 세포의 염증 반응을 억제함으로써 혈압을 낮춘다는 연구 결과가 발표됐다. 고혈압 예방 및 새로운 치료제 개발의 중요한 단서가 될 것으로 기대된다.",
+      "link": "https://www.medicaldaily.co.kr/post/128725",
+      "source": "medicaldaily.co.kr",
+      "image": "http://www.bing.com/th?id=ONUT.gC1spzwQH8FJOV0pY7Ev0g&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "collectedAt": "2026-12-25T01:08:46.703Z",
+      "thumb": "/thumbs/7f25ec3a8286.jpg"
+    },
+    {
+      "id": "1f49b0373211",
+      "kind": "news",
+      "lang": "ko",
+      "title": "건국대 글로컬캠퍼스 의과대학 김주원 교수 연구팀, 혈액으로 근육 노화와 근감소증을 진단하는 신규 바이오마커 규명",
+      "summary": "건국대 글로컬캠퍼스 의과대학 김주원 교수가 공동 제1저자로 참여한 국내외 공동 연구팀이 노화에 따른…",
+      "detail": "건국대 글로컬캠퍼스 의과대학 김주원 교수가 공동 제1저자로 참여한 국내외 공동 연구팀이 노화에 따른 근감소증(sarcopenia)과 근육 노화를 반영하는 신규 혈중 바이오마커 후보 'PLAT(tissue-type plasminogen…",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=645010",
+      "source": "베리타스알파",
+      "image": "http://www.bing.com/th?id=ONUT.5Zv_v47S8_0oRvqdsm_qjA&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-24T07:02:00.000Z",
+      "collectedAt": "2026-12-25T01:08:46.703Z",
+      "thumb": "/thumbs/1f49b0373211.png"
+    },
+    {
+      "id": "572b98512614",
+      "kind": "news",
+      "lang": "en",
+      "title": "Architectures of genetic therapy: Innovation in epilepsy",
+      "summary": "In a recent NEJM Correspondence, Dai et al",
+      "detail": "In a recent NEJM Correspondence, Dai et al. present a first-in-human trial using intrahippocampal delivery of an AAV-encoded inhibitory…",
+      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01456-X?rss=yes",
+      "source": "Cell",
+      "category": "연구",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "collectedAt": "2026-12-25T01:08:46.703Z",
+      "titleKo": "유전자 치료의 아키텍처: 간질의 혁신",
+      "summaryKo": "최근 NEJM 서신에서 Dai 등은",
+      "translator": "google",
+      "detailKo": "최근 NEJM 서신에서 Dai et al. AAV로 인코딩된 억제 약물의 해마내 전달을 사용한 최초의 인간 실험을 제시합니다…",
+      "thumb": "/thumbs/572b98512614.png"
+    },
+    {
+      "id": "2d25abd3a2cf",
+      "kind": "news",
+      "lang": "en",
+      "title": "A vitamin checkpoint for antitumor CD8+ T cells",
+      "summary": "In this issue of Cell, Chen and colleagues identify…",
+      "detail": "In this issue of Cell, Chen and colleagues identify vitamin B2 (VB2) competition as a mechanism of metabolic immune evasion. Differential…",
+      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01455-8?rss=yes",
+      "source": "Cell",
+      "category": "연구",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "collectedAt": "2026-12-25T01:08:46.703Z",
+      "titleKo": "항종양 CD8+ T 세포의 비타민 체크포인트",
+      "summaryKo": "이번 호 Cell에서 Chen과 동료들은 다음과 같은 사실을 확인했습니다",
+      "translator": "google",
+      "detailKo": "이번 호 Cell에서 Chen과 동료들은 비타민 B2(VB2) 경쟁이 대사성 면역 회피 메커니즘임을 확인했습니다. 미분…",
+      "thumb": "/thumbs/2d25abd3a2cf.png"
+    },
     {
       "id": "a6be115f2b18",
       "kind": "video",
@@ -401,7 +532,7 @@
       "summaryKo": "데니소바인의 화석 이빨은 적어도…",
       "translator": "google",
       "detailKo": "최소 104,500~42,600년 전의 데니소바인 화석 이빨이 발견되었으며, 중국 남부 아열대 지역에서 두 개의 이빨이 더 발견되었습니다.",
-      "thumb": "/thumbs/dd6c67226a8e.png"
+      "thumb": "/thumbs/dd6c67226a8e.jpg"
     },
     {
       "id": "0fe7a37acab2",
@@ -419,7 +550,7 @@
       "summaryKo": "매우 도전적인 실험에서 밝혀진 사실은…",
       "translator": "google",
       "detailKo": "매우 어려운 실험을 통해 활성 메탄 생성 효소의 구조가 밝혀졌으며 연구를 위한 청사진을 제공했습니다.",
-      "thumb": "/thumbs/0fe7a37acab2.png"
+      "thumb": "/thumbs/0fe7a37acab2.jpg"
     },
     {
       "id": "84b490e064c1",
@@ -767,7 +898,7 @@
       "category": "연구",
       "publishedAt": "2026-12-22T19:24:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.906Z",
-      "thumb": "/thumbs/9022b9c43cf2.jpg"
+      "thumb": "/thumbs/9022b9c43cf2.png"
     },
     {
       "id": "b942c9d347f2",
@@ -1250,7 +1381,7 @@
       "summaryKo": "일부의 악의적인 성격에 대한 인식이 커지고 있습니다",
       "translator": "google",
       "detailKo": "일부 거미류의 독성에 대한 인식이 높아지고 있으며 이번 주 자연에서 선정한 사진 보정 기술이 주목을 받고 있습니다.",
-      "thumb": "/thumbs/38244c929fd1.png"
+      "thumb": "/thumbs/38244c929fd1.jpg"
     },
     {
       "id": "41f3dd6e242e",
@@ -1268,7 +1399,7 @@
       "summaryKo": "척추동물의 뇌하수체는 호르몬을 분비하고…",
       "translator": "google",
       "detailKo": "척추동물의 뇌하수체는 호르몬을 분비하고 얼굴 발달에 영향을 미칩니다. 화석 데이터는 이 패턴화 역할이 어떻게 진화했는지를 보여줍니다.",
-      "thumb": "/thumbs/41f3dd6e242e.png"
+      "thumb": "/thumbs/41f3dd6e242e.jpg"
     },
     {
       "id": "1c7c52081424",
@@ -1993,7 +2124,7 @@
       "summaryKo": "회사는 이미 특허를 출원했습니다",
       "translator": "google",
       "detailKo": "이 회사는 이미 이 계획의 초기 연구 결과 중 일부와 관련된 특허 출원을 제출했습니다.",
-      "thumb": "/thumbs/64083d22a0dc.png"
+      "thumb": "/thumbs/64083d22a0dc.jpg"
     },
     {
       "id": "59896c0bdc9f",
@@ -2011,7 +2142,7 @@
       "summaryKo": "Marta Tufet은 수십 년간의 글로벌 경험을 바탕으로…",
       "translator": "google",
       "detailKo": "Marta Tufet는 세계 보건 분야에서 수십 년간의 경험을 바탕으로 입소문이 잦은 삽화를 만들었습니다.",
-      "thumb": "/thumbs/59896c0bdc9f.png"
+      "thumb": "/thumbs/59896c0bdc9f.jpg"
     },
     {
       "id": "cf7a13fc570b",
@@ -2029,7 +2160,7 @@
       "summaryKo": "세포와 유전자 실험에 참여하는 사람들…",
       "translator": "google",
       "detailKo": "세포 및 유전자 치료법 실험에 참여하는 사람들, 특히 어린이들은 더 나은 보호가 필요합니다.",
-      "thumb": "/thumbs/cf7a13fc570b.png"
+      "thumb": "/thumbs/cf7a13fc570b.jpg"
     },
     {
       "id": "ad5c42133d5d",
@@ -2265,144 +2396,6 @@
       "publishedAt": "2026-12-20T14:09:00.000Z",
       "collectedAt": "2026-12-21T12:08:18.549Z",
       "thumb": "/thumbs/7b09b4a383aa.jpg"
-    },
-    {
-      "id": "d0d749aac669",
-      "kind": "video",
-      "lang": "ko",
-      "title": "아구통 교수 vs 천연 위고비 원조, 비만치료 끝장 토론",
-      "summary": "닥터프렌즈 영상 보시고 기분 좋은 하루 되세요 😁",
-      "link": "https://www.youtube.com/watch?v=z43_ftfugHA",
-      "source": "닥터프렌즈",
-      "image": "https://i3.ytimg.com/vi/z43_ftfugHA/hqdefault.jpg",
-      "views": 1143133,
-      "category": "인기",
-      "publishedAt": "2026-12-08T12:20:38.000Z",
-      "collectedAt": "2026-12-21T12:08:18.549Z",
-      "thumb": "/thumbs/d0d749aac669.jpg"
-    },
-    {
-      "id": "ab62770bb633",
-      "kind": "video",
-      "lang": "ko",
-      "title": "허팝에게 대왕공노래기를 보여줬더니ㅋㅋㅋ",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/shorts/xt9Ss5Y-T4M",
-      "source": "에그박사",
-      "image": "https://i1.ytimg.com/vi/xt9Ss5Y-T4M/hqdefault.jpg",
-      "views": 329140,
-      "category": "인기",
-      "publishedAt": "2026-12-08T04:18:08.000Z",
-      "collectedAt": "2026-12-21T12:08:18.549Z",
-      "summaryKo": "",
-      "thumb": "/thumbs/ab62770bb633.jpg"
-    },
-    {
-      "id": "2c5a8cc8f871",
-      "kind": "news",
-      "lang": "ko",
-      "title": "사탐런 불붙이는 통합수능? 주요 대학들 성적 높은 1개 과목만",
-      "summary": "문·이과 통합을 목표로 도입되는 2028학년도 통합수능의 취지가 입시 과정에서 퇴색할 수 있다는…",
-      "detail": "문·이과 통합을 목표로 도입되는 2028학년도 통합수능의 취지가 입시 과정에서 퇴색할 수 있다는 우려가 나온다. 서울 주요 대학 상당수가 통합사회와 통합과학 가운데 성적이 높은 1개 과목만 대입에 반영하기로 하면서다. 수험생이 대학별 전형에 맞춰…",
-      "link": "https://www.msn.com/ko-kr/news/other/%EC%82%AC%ED%83%90%EB%9F%B0-%EB%B6%88%EB%B6%99%EC%9D%B4%EB%8A%94-%ED%86%B5%ED%95%A9%EC%88%98%EB%8A%A5-%EC%A3%BC%EC%9A%94-%EB%8C%80%ED%95%99%EB%93%A4-%EC%84%B1%EC%A0%81-%EB%86%92%EC%9D%80-1%EA%B0%9C-%EA%B3%BC%EB%AA%A9%EB%A7%8C/ar-AA2k0xwI",
-      "source": "머니투데이",
-      "image": "http://www.bing.com/th?id=ONUT.70n70jdGXo1I1bJ89_ysOQ&pid=News",
-      "category": "입시",
-      "publishedAt": "2026-12-20T15:50:12.000Z",
-      "collectedAt": "2026-12-21T00:09:04.833Z",
-      "thumb": "/thumbs/2c5a8cc8f871.jpg"
-    },
-    {
-      "id": "a5e2321540c7",
-      "kind": "news",
-      "lang": "en",
-      "title": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth",
-      "summary": "Brain cancers rewire their metabolism to fuel growth…",
-      "detail": "Brain cancers rewire their metabolism to fuel growth and are supported by neuronal activity. In this issue of Cell, Abdullah et al. show…",
-      "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01336-X?rss=yes",
-      "source": "Cell",
-      "category": "연구",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "collectedAt": "2026-12-21T00:09:04.833Z",
-      "titleKo": "신경교종 대사는 종양 성장을 촉진하기 위해 뉴런-종양 통신을 재구성합니다",
-      "summaryKo": "뇌암은 성장을 촉진하기 위해 신진대사를 재조정합니다…",
-      "translator": "google",
-      "detailKo": "뇌암은 성장을 촉진하기 위해 신진대사를 재구성하고 신경 활동에 의해 지원됩니다. 이번 호 Cell에서는 Abdullah et al. 보여주다…",
-      "thumb": "/thumbs/a5e2321540c7.png"
-    },
-    {
-      "id": "0f93fc36b06b",
-      "kind": "video",
-      "lang": "en",
-      "title": "Could You Have Two Hearts?",
-      "summary": "Could you have two hearts?",
-      "detail": "Could you have two hearts? If so, what kind of changes would your body need, and what would be the benefits?",
-      "link": "https://www.youtube.com/shorts/_ak28Nr7JAU",
-      "source": "Kurzgesagt",
-      "image": "https://i4.ytimg.com/vi/_ak28Nr7JAU/hqdefault.jpg",
-      "views": 1390494,
-      "category": "인기",
-      "publishedAt": "2026-12-07T15:00:03.000Z",
-      "collectedAt": "2026-12-21T00:09:04.833Z",
-      "titleKo": "두 개의 마음을 가질 수 있나요?",
-      "summaryKo": "심장이 두 개 있을 수 있나요?",
-      "translator": "google",
-      "detailKo": "심장이 두 개 있을 수 있나요? 그렇다면 신체에는 어떤 변화가 필요하며 어떤 이점이 있습니까?",
-      "thumb": "/thumbs/0f93fc36b06b.jpg"
-    },
-    {
-      "id": "bsky-3n556ft5q5y2q",
-      "kind": "news",
-      "lang": "en",
-      "title": "Human CD1c-autoreactive T-cells recognise Mycobacterium tuberculosis-infected antigen-presenting cells and display cytotoxic effector…",
-      "summary": "programmes",
-      "link": "https://bsky.app/profile/elife.bsky.social/post/3n556ft5q5y2q",
-      "source": "Bluesky eLife",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreibr6rxg2vvdlwjazcd25nl36dmjkxhfuorv3slkfnyawmlsryqxoe",
-      "category": "인기",
-      "publishedAt": "2026-12-20T23:28:00.452Z",
-      "collectedAt": "2026-12-21T00:07:31.553Z",
-      "titleKo": "인간 CD1c 자가반응성 T 세포는 결핵균에 감염된 항원 제시 세포를 인식하고 세포 독성 효과기를 표시합니다.",
-      "summaryKo": "프로그램",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n556ft5q5y2q.webp"
-    },
-    {
-      "id": "bsky-3n554u6jtko2c",
-      "kind": "news",
-      "lang": "en",
-      "title": "Whether you’re watching the Jim Carrey version or the 1966 cartoon, there’s actually some science behind what it means for our hearts to be…",
-      "summary": "“two sizes too small.”",
-      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n554u6jtko2c",
-      "source": "Bluesky Science News",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreihb74j7u4rf7sizny72qogp3is24htfdfuvxhz3cybkavlpj5lbqq",
-      "likes": "3",
-      "category": "인기",
-      "publishedAt": "2026-12-20T23:00:14.307Z",
-      "collectedAt": "2026-12-21T00:07:31.553Z",
-      "titleKo": "Jim Carrey 버전을 보든 1966년 만화를 보든 실제로 우리 마음이 무엇을 의미하는지 뒤에는 몇 가지 과학이 있습니다.",
-      "summaryKo": "“두 사이즈가 너무 작아요.”",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n554u6jtko2c.webp"
-    },
-    {
-      "id": "bsky-3n5536hjimx2d",
-      "kind": "news",
-      "lang": "en",
-      "title": "We’re going to need a bigger umbrella.",
-      "summary": "A culprit for corrosion may have been operating under…",
-      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n5536hjimx2d",
-      "source": "Bluesky Science News",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreigl66uyvhfq4aol5r7m6jr2dewnlqbylztohstyfhh5r6seekja24",
-      "likes": "1",
-      "category": "인기",
-      "publishedAt": "2026-12-20T22:30:11.706Z",
-      "collectedAt": "2026-12-21T00:07:31.553Z",
-      "titleKo": "우리는 더 큰 우산이 필요할 거예요.",
-      "summaryKo": "부식의 원인은 다음과 같은 환경에서 작동되었을 수 있습니다",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n5536hjimx2d.webp"
     }
   ]
 }
