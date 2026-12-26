@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-19T12:13:19.244Z",
+  "updatedAt": "2026-12-26T02:15:44.371Z",
   "items": [
+    {
+      "id": "fb-59586b640262",
+      "kind": "news",
+      "lang": "en",
+      "title": "NEW - Spots and Stripes",
+      "summary": "",
+      "link": "https://www.facebook.com/numberphile/posts/pfbid031NyCcuCqzJpxd7zXdk9FrywnZALxvexg3yJbE2bo8GHrrjm83khiJiWbtMMkiM5sl",
+      "source": "Facebook Numberphile",
+      "category": "인기",
+      "publishedAt": "2026-12-22T02:14:10.407Z",
+      "thumb": "/social/fb/fb-59586b640262.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-26T02:15:44.371Z",
+      "titleKo": "신규 - 반점과 줄무늬",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-eabc24aac907",
       "kind": "news",

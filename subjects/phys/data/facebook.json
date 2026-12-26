@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-25T15:17:53.656Z",
+  "updatedAt": "2026-12-26T02:13:32.725Z",
   "items": [
+    {
+      "id": "fb-f4a103b1ddf3",
+      "kind": "news",
+      "lang": "en",
+      "title": "From all of us at CERN to you and yours: we wish you happy holidays!",
+      "summary": "S",
+      "link": "https://www.facebook.com/cern/posts/pfbid03QUt2BTZwLVAzMePAn6DbUAqQC4kghn9i7DWEn1Z8CmeTsNiKBP96LDm9BVLSFmFl",
+      "source": "Facebook CERN",
+      "category": "인기",
+      "publishedAt": "2026-12-25T09:13:21.873Z",
+      "thumb": "/social/fb/fb-f4a103b1ddf3.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-26T02:13:32.725Z",
+      "titleKo": "CERN의 우리 모두가 여러분과 여러분에게 보내는 메시지입니다. 행복한 휴가를 보내시기 바랍니다!",
+      "summaryKo": "에스",
+      "translator": "google"
+    },
     {
       "id": "fb-03b574a199fc",
       "kind": "news",

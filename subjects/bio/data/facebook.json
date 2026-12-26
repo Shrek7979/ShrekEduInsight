@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-25T15:18:59.449Z",
+  "updatedAt": "2026-12-26T02:14:41.456Z",
   "items": [
+    {
+      "id": "fb-aab8a00030ff",
+      "kind": "news",
+      "lang": "en",
+      "title": "What can fat metabolism tell us about aging?",
+      "summary": "",
+      "link": "https://www.facebook.com/asbmb/posts/pfbid02tMWMNkHiEvzjiStfqXadj9N4rihvbRV6AQQS5RcX636G9ukYxuXHoeGesbFnZwGhl",
+      "source": "Facebook ASBMB",
+      "category": "인기",
+      "publishedAt": "2026-12-25T17:14:09.967Z",
+      "thumb": "/social/fb/fb-aab8a00030ff.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-26T02:14:41.456Z",
+      "titleKo": "지방 대사는 노화에 관해 우리에게 무엇을 말해 줄 수 있습니까?",
+      "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "fb-0ae48770ef8d",
+      "kind": "news",
+      "lang": "en",
+      "title": "November's most-read Genetics paper is a reproducibility project that checks claims from 400 Drosophila immunity articles against other…",
+      "summary": "literature in the field, with",
+      "link": "https://www.facebook.com/elifesciences/posts/pfbid032LZJU4N8Xcjpae4UXHB1qMQRS1384zHswjuvcYb8Mwu1yjovgffs5NS6Frpt4uwhl",
+      "source": "Facebook eLife",
+      "category": "인기",
+      "publishedAt": "2026-12-25T17:13:48.376Z",
+      "thumb": "/social/fb/fb-0ae48770ef8d.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-26T02:14:41.456Z",
+      "titleKo": "11월에 가장 많이 읽힌 유전학 논문은 400개의 Drosophila 면역 논문의 주장을 다른 논문과 비교하여 확인하는 재현성 프로젝트입니다.",
+      "summaryKo": "해당 분야의 문학,",
+      "translator": "google"
+    },
     {
       "id": "fb-6a26b58b1921",
       "kind": "news",
