@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-26T14:07:23.992Z",
+  "updatedAt": "2026-12-26T14:09:44.383Z",
   "items": [
+    {
+      "id": "e28962923913",
+      "kind": "news",
+      "lang": "en",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "summary": "Researchers discovered that supplying missing pollen…",
+      "detail": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-21T08:45:11.000Z",
+      "collectedAt": "2026-12-26T14:09:44.383Z",
+      "titleKo": "과학자들은 꿀벌이 필요로 하는 부족한 영양소를 발견하여 군체를 최대 15배까지 증가시켰습니다.",
+      "summaryKo": "연구원들은 누락된 꽃가루를 공급한다는 사실을 발견했습니다…",
+      "translator": "google",
+      "detailKo": "연구자들은 누락된 꽃가루 영양분을 공급하면 꿀벌 군집이 성장하는 새끼를 최대 15배까지 늘릴 수 있다는 것을 발견했습니다.",
+      "thumb": "/thumbs/e28962923913.webp"
+    },
     {
       "id": "1f8e19184663",
       "kind": "news",
@@ -132,7 +150,7 @@
       "category": "연구",
       "publishedAt": "2026-12-25T16:01:00.000Z",
       "collectedAt": "2026-12-26T02:11:09.793Z",
-      "thumb": "/thumbs/762492ea8e76.png"
+      "thumb": "/thumbs/762492ea8e76.jpg"
     },
     {
       "id": "284f1dff5f7a",
@@ -254,7 +272,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-24T22:06:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.618Z",
-      "thumb": "/thumbs/cd76d57c7e16.webp"
+      "thumb": "/thumbs/cd76d57c7e16.jpg"
     },
     {
       "id": "1b3a459e1277",
@@ -887,7 +905,7 @@
       "summaryKo": "데니소바인의 화석 이빨은 적어도…",
       "translator": "google",
       "detailKo": "최소 104,500~42,600년 전의 데니소바인 화석 이빨이 발견되었으며, 중국 남부 아열대 지역에서 두 개의 이빨이 더 발견되었습니다.",
-      "thumb": "/thumbs/dd6c67226a8e.jpg"
+      "thumb": "/thumbs/dd6c67226a8e.png"
     },
     {
       "id": "0fe7a37acab2",
@@ -905,7 +923,7 @@
       "summaryKo": "매우 도전적인 실험에서 밝혀진 사실은…",
       "translator": "google",
       "detailKo": "매우 어려운 실험을 통해 활성 메탄 생성 효소의 구조가 밝혀졌으며 연구를 위한 청사진을 제공했습니다.",
-      "thumb": "/thumbs/0fe7a37acab2.jpg"
+      "thumb": "/thumbs/0fe7a37acab2.png"
     },
     {
       "id": "84b490e064c1",
@@ -1253,7 +1271,7 @@
       "category": "연구",
       "publishedAt": "2026-12-22T19:24:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.906Z",
-      "thumb": "/thumbs/9022b9c43cf2.png"
+      "thumb": "/thumbs/9022b9c43cf2.jpg"
     },
     {
       "id": "b942c9d347f2",
@@ -1736,7 +1754,7 @@
       "summaryKo": "일부의 악의적인 성격에 대한 인식이 커지고 있습니다",
       "translator": "google",
       "detailKo": "일부 거미류의 독성에 대한 인식이 높아지고 있으며 이번 주 자연에서 선정한 사진 보정 기술이 주목을 받고 있습니다.",
-      "thumb": "/thumbs/38244c929fd1.jpg"
+      "thumb": "/thumbs/38244c929fd1.png"
     },
     {
       "id": "41f3dd6e242e",
@@ -1754,7 +1772,7 @@
       "summaryKo": "척추동물의 뇌하수체는 호르몬을 분비하고…",
       "translator": "google",
       "detailKo": "척추동물의 뇌하수체는 호르몬을 분비하고 얼굴 발달에 영향을 미칩니다. 화석 데이터는 이 패턴화 역할이 어떻게 진화했는지를 보여줍니다.",
-      "thumb": "/thumbs/41f3dd6e242e.jpg"
+      "thumb": "/thumbs/41f3dd6e242e.png"
     },
     {
       "id": "1c7c52081424",
@@ -2386,21 +2404,6 @@
       "publishedAt": "2026-12-21T10:20:00.000Z",
       "collectedAt": "2026-12-22T00:08:12.444Z",
       "thumb": "/thumbs/72a26dddf54a.jpg"
-    },
-    {
-      "id": "d049c3769cea",
-      "kind": "news",
-      "lang": "ko",
-      "title": "멸종위기종 서식지서 추진되던 해상풍력에 첫 ‘부동의’",
-      "summary": "국제 멸종위기종 뿔제비갈매기의 번식지 인근에서 추진되던 ‘영광 칠산 해상풍력 발전사업’에 제동이…",
-      "detail": "국제 멸종위기종 뿔제비갈매기의 번식지 인근에서 추진되던 ‘영광 칠산 해상풍력 발전사업’에 제동이 걸렸다. 전 세계 약 200마리밖에 남지 않은 멸종위기종의 번식·취식지 근처에 해양풍력단지를 세울 경우 서식에 나쁜 영향을 미칠 수 있다는 환경영향평가…",
-      "link": "https://www.hani.co.kr/arti/society/environment/1293066.html",
-      "source": "한겨레",
-      "image": "http://www.bing.com/th?id=ONUT.WX0gT0w-wvM5ihWkxD4LKg&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-21T10:18:00.000Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "thumb": "/thumbs/d049c3769cea.webp"
     }
   ]
 }

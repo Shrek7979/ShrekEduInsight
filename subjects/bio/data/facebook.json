@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:14:41.456Z",
+  "updatedAt": "2026-12-26T14:13:06.860Z",
   "items": [
     {
       "id": "fb-aab8a00030ff",
@@ -36,6 +36,23 @@
       "translator": "google"
     },
     {
+      "id": "fb-c720b45c5563",
+      "kind": "video",
+      "lang": "en",
+      "title": "Getting down the chimney was the easy part",
+      "summary": "",
+      "link": "https://www.facebook.com/reel/1480165030761421/",
+      "source": "Facebook BBC Earth",
+      "category": "인기",
+      "publishedAt": "2026-12-25T14:13:06.845Z",
+      "thumb": "/social/fb/fb-c720b45c5563.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-26T14:13:06.860Z",
+      "titleKo": "굴뚝으로 내려가는 것이 가장 쉬웠어요",
+      "summaryKo": "",
+      "translator": "google"
+    },
+    {
       "id": "fb-6a26b58b1921",
       "kind": "news",
       "lang": "en",
@@ -49,6 +66,40 @@
       "refs": [],
       "collectedAt": "2026-12-25T15:18:59.449Z",
       "titleKo": "과학자들은 ASBMB 2027에서 무엇을 기대할 수 있나요?",
+      "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "fb-7b6e0ef0ad8a",
+      "kind": "news",
+      "lang": "en",
+      "title": "The year 12,026 of the Human Era is nearing its end, and what a year it has been!",
+      "summary": "Thank you for being on this journey with us, and thank…",
+      "link": "https://www.facebook.com/Kurzgesagt/posts/pfbid0EHcAgdiEppU4DAGXdWBuUGDxgVYCyAda5YfqQhQWV7rEY51Lr7M315Qq6For6Kyml",
+      "source": "Facebook Kurzgesagt",
+      "category": "인기",
+      "publishedAt": "2026-12-24T14:12:55.940Z",
+      "thumb": "/social/fb/fb-7b6e0ef0ad8a.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-26T14:13:06.860Z",
+      "titleKo": "인간 시대 12,026년이 거의 끝나가고 있습니다. 참으로 참으로 놀라운 해였습니다!",
+      "summaryKo": "우리와 함께 이 여정을 함께해주셔서 감사합니다.",
+      "translator": "google"
+    },
+    {
+      "id": "fb-9c9bd28392e0",
+      "kind": "news",
+      "lang": "en",
+      "title": "Stay connected to the neuroscience community beyond the annual meeting.",
+      "summary": "",
+      "link": "https://www.facebook.com/societyforneuroscience/posts/pfbid0UMqsmNboTecSNhspymyABse1h4gZ6B1RJwGBfBZNHa9ksrbh3hb443mQ3LTwucSxl",
+      "source": "Facebook Society for Neuroscience",
+      "category": "인기",
+      "publishedAt": "2026-12-24T14:12:45.449Z",
+      "thumb": "/social/fb/fb-9c9bd28392e0.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-26T14:13:06.860Z",
+      "titleKo": "연례회의 이후에도 신경과학 커뮤니티와 계속 소통하세요.",
       "summaryKo": "",
       "translator": "google"
     },
@@ -67,23 +118,6 @@
       "collectedAt": "2026-12-23T13:15:39.039Z",
       "titleKo": "생물물리학 저널의 저자 Mindaugas Šnipas를 만나 그들이 연구 출판을 위해 생물물리학 저널을 선택한 이유에 대해 들어보세요.",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-6c48e91a7127",
-      "kind": "news",
-      "lang": "en",
-      "title": "We love all the amazing things Svaha makes!",
-      "summary": "(Especially our plushies )",
-      "link": "https://www.facebook.com/AmoebaSisters/posts/pfbid025wuyLZT9ogZsDCirc7gYbf7gWNmzCq89NyqYG33Cq16op3LYWtKum8vXF7MLLp31l",
-      "source": "Facebook The Amoeba Sisters",
-      "category": "인기",
-      "publishedAt": "2026-12-19T01:13:03.579Z",
-      "thumb": "/social/fb/fb-6c48e91a7127.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-25T01:14:15.129Z",
-      "titleKo": "우리는 Svaha가 만드는 모든 놀라운 것들을 좋아합니다!",
-      "summaryKo": "(특히 우리 인형들)",
       "translator": "google"
     },
     {
@@ -118,6 +152,23 @@
       "collectedAt": "2026-12-19T12:12:29.111Z",
       "titleKo": "바쁜 한 해였습니다!",
       "summaryKo": "우리는 이 순간을 통해 모든 것에 대해 생각해 보고 싶었습니다.",
+      "translator": "google"
+    },
+    {
+      "id": "fb-9c102fa25b87",
+      "kind": "news",
+      "lang": "en",
+      "title": "We love all the amazing things Svaha makes!",
+      "summary": "(Especially our plushies )",
+      "link": "https://www.facebook.com/AmoebaSisters/posts/pfbid02QGnRPpnxQRF3tzbg6znmnAUL6Pm6jcJxXnF2G2H9PQ2MiKxyBquaR2CfLq9JKNrl",
+      "source": "Facebook The Amoeba Sisters",
+      "category": "인기",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "thumb": "/social/fb/fb-9c102fa25b87.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-26T14:13:06.860Z",
+      "titleKo": "우리는 Svaha가 만드는 모든 놀라운 것들을 좋아합니다!",
+      "summaryKo": "(특히 우리 인형들)",
       "translator": "google"
     },
     {

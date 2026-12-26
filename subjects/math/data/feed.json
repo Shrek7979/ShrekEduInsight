@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:07:24.087Z",
+  "updatedAt": "2026-12-26T14:09:44.280Z",
   "items": [
     {
       "id": "f6811a281fc4",
@@ -77,7 +77,7 @@
       "link": "https://www.youtube.com/watch?v=l36Aa1Hf5Zg",
       "source": "Mathologer",
       "image": "https://i1.ytimg.com/vi/l36Aa1Hf5Zg/hqdefault.jpg",
-      "views": 64336,
+      "views": 64296,
       "category": "문제·증명",
       "publishedAt": "2026-12-24T15:01:08.000Z",
       "collectedAt": "2026-12-26T14:07:24.087Z",
@@ -96,7 +96,7 @@
       "link": "https://www.youtube.com/watch?v=Qy9wzD5zLcA",
       "source": "인공지능수학 깨봉",
       "image": "https://i2.ytimg.com/vi/Qy9wzD5zLcA/hqdefault.jpg",
-      "views": 93349,
+      "views": 93355,
       "category": "인기",
       "publishedAt": "2026-12-16T11:07:25.000Z",
       "collectedAt": "2026-12-26T14:07:24.087Z",
@@ -127,7 +127,7 @@
       "link": "https://www.youtube.com/watch?v=djpA5Dmt_E8",
       "source": "수학한수",
       "image": "https://i1.ytimg.com/vi/djpA5Dmt_E8/hqdefault.jpg",
-      "views": 75346,
+      "views": 75347,
       "category": "인기",
       "publishedAt": "2026-12-05T05:30:44.000Z",
       "collectedAt": "2026-12-26T14:07:24.087Z",
@@ -191,7 +191,7 @@
       "link": "https://www.youtube.com/watch?v=Iv293b0fy_o",
       "source": "Numberphile",
       "image": "https://i2.ytimg.com/vi/Iv293b0fy_o/hqdefault.jpg",
-      "views": 535793,
+      "views": 535778,
       "category": "인기",
       "publishedAt": "2026-12-05T15:32:59.000Z",
       "collectedAt": "2026-12-26T02:11:09.740Z",
@@ -318,7 +318,7 @@
       "link": "https://www.youtube.com/shorts/FRxrnyYaNuc",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/FRxrnyYaNuc/hqdefault.jpg",
-      "views": 388536,
+      "views": 388541,
       "category": "인기",
       "publishedAt": "2026-12-11T14:39:45.000Z",
       "collectedAt": "2026-12-25T15:15:26.600Z",
@@ -337,7 +337,7 @@
       "link": "https://www.youtube.com/watch?v=OURyWqHb5M4",
       "source": "Numberphile",
       "image": "https://i4.ytimg.com/vi/OURyWqHb5M4/hqdefault.jpg",
-      "views": 3588185,
+      "views": 3588099,
       "category": "인기",
       "publishedAt": "2026-12-08T13:36:28.000Z",
       "collectedAt": "2026-12-25T15:15:26.600Z",
@@ -356,7 +356,7 @@
       "link": "https://www.youtube.com/watch?v=4DBhOWMC48o",
       "source": "수능 수학은 이동준",
       "image": "https://i1.ytimg.com/vi/4DBhOWMC48o/hqdefault.jpg",
-      "views": 63663,
+      "views": 63668,
       "category": "인기",
       "publishedAt": "2026-12-06T11:00:01.000Z",
       "collectedAt": "2026-12-25T15:15:26.600Z",
@@ -390,7 +390,7 @@
       "category": "교육",
       "publishedAt": "2026-12-24T16:00:00.000Z",
       "collectedAt": "2026-12-25T01:08:46.743Z",
-      "thumb": "/thumbs/c603257754a0.jpg"
+      "thumb": "/thumbs/c603257754a0.png"
     },
     {
       "id": "156af1f56fbb",
@@ -466,7 +466,7 @@
       "link": "https://www.youtube.com/watch?v=XJqOheLd2v4",
       "source": "Andy Math",
       "image": "https://i1.ytimg.com/vi/XJqOheLd2v4/hqdefault.jpg",
-      "views": 63517,
+      "views": 63526,
       "category": "문제·증명",
       "publishedAt": "2026-12-20T15:16:15.000Z",
       "collectedAt": "2026-12-25T01:08:46.743Z",
@@ -485,7 +485,7 @@
       "link": "https://www.youtube.com/watch?v=p6mVsQObBxs",
       "source": "MindYourDecisions",
       "image": "https://i1.ytimg.com/vi/p6mVsQObBxs/hqdefault.jpg",
-      "views": 318575,
+      "views": 318562,
       "category": "문제·증명",
       "publishedAt": "2026-12-02T21:31:56.000Z",
       "collectedAt": "2026-12-25T01:08:46.743Z",
@@ -541,7 +541,7 @@
       "link": "https://www.youtube.com/watch?v=lLz8Kb_1QHU",
       "source": "연떠",
       "image": "https://i1.ytimg.com/vi/lLz8Kb_1QHU/hqdefault.jpg",
-      "views": 185318,
+      "views": 185374,
       "category": "인기",
       "publishedAt": "2026-12-19T10:00:17.000Z",
       "collectedAt": "2026-12-24T13:13:05.901Z",
@@ -557,7 +557,7 @@
       "link": "https://www.youtube.com/watch?v=Frwu_zSalsk",
       "source": "blackpenredpen",
       "image": "https://i3.ytimg.com/vi/Frwu_zSalsk/hqdefault.jpg",
-      "views": 178959,
+      "views": 178958,
       "category": "문제·증명",
       "publishedAt": "2026-12-03T18:56:22.000Z",
       "collectedAt": "2026-12-24T13:13:05.901Z",
@@ -797,7 +797,7 @@
       "link": "https://www.youtube.com/shorts/GwaWdCPV5fo",
       "source": "수학강사 이정환",
       "image": "https://i4.ytimg.com/vi/GwaWdCPV5fo/hqdefault.jpg",
-      "views": 67370,
+      "views": 67364,
       "category": "인기",
       "publishedAt": "2026-12-08T10:17:48.000Z",
       "collectedAt": "2026-12-24T01:11:05.710Z",
@@ -979,7 +979,7 @@
       "link": "https://www.youtube.com/watch?v=j2OwxOGwadU",
       "source": "3Blue1Brown",
       "image": "https://i3.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg",
-      "views": 1217596,
+      "views": 1217676,
       "category": "인기",
       "publishedAt": "2026-12-16T22:51:55.000Z",
       "collectedAt": "2026-12-23T13:10:31.351Z",
@@ -1016,7 +1016,7 @@
       "link": "https://www.youtube.com/watch?v=UfexGJsgbAE",
       "source": "수학GOAT🐐",
       "image": "https://i2.ytimg.com/vi/UfexGJsgbAE/hqdefault.jpg",
-      "views": 174905,
+      "views": 174896,
       "category": "인기",
       "publishedAt": "2026-12-05T12:49:05.000Z",
       "collectedAt": "2026-12-23T13:10:31.351Z",
@@ -1033,7 +1033,7 @@
       "link": "https://www.youtube.com/shorts/oe9o9Rx4r8s",
       "source": "수학강사 이정환",
       "image": "https://i4.ytimg.com/vi/oe9o9Rx4r8s/hqdefault.jpg",
-      "views": 70875,
+      "views": 70857,
       "category": "인기",
       "publishedAt": "2026-12-02T12:08:31.000Z",
       "collectedAt": "2026-12-23T13:10:31.351Z",
@@ -1258,7 +1258,7 @@
       "link": "https://www.youtube.com/shorts/XNUEKKjSDWI",
       "source": "Ray 수학",
       "image": "https://i1.ytimg.com/vi/XNUEKKjSDWI/hqdefault.jpg",
-      "views": 89674,
+      "views": 89708,
       "category": "인기",
       "publishedAt": "2026-12-18T11:00:02.000Z",
       "collectedAt": "2026-12-23T13:07:56.945Z",
@@ -1363,7 +1363,7 @@
       "link": "https://www.youtube.com/shorts/q04ZPXZqJTk",
       "source": "공부머리수학법",
       "image": "https://i2.ytimg.com/vi/q04ZPXZqJTk/hqdefault.jpg",
-      "views": 303241,
+      "views": 303449,
       "category": "인기",
       "publishedAt": "2026-12-22T01:00:30.000Z",
       "collectedAt": "2026-12-23T00:10:24.842Z",
@@ -1458,7 +1458,7 @@
       "summaryKo": "2026년은 무섭도록 다사다난한 한 해였습니다…",
       "translator": "google",
       "detailKo": "2026년은 수학과 인공지능(AI)에 있어서 놀랄 만큼 다사다난한 해였습니다. 그것은 흥분으로 시작되었습니다: 작은 폭풍우…",
-      "thumb": "/thumbs/7f36c3144db3.png"
+      "thumb": "/thumbs/7f36c3144db3.jpg"
     },
     {
       "id": "5afa1bd6b6f7",
@@ -1634,7 +1634,7 @@
       "link": "https://www.youtube.com/shorts/kgxGUzG8q_Q",
       "source": "MrGee Math",
       "image": "https://i4.ytimg.com/vi/kgxGUzG8q_Q/hqdefault.jpg",
-      "views": 2019809,
+      "views": 2019824,
       "category": "인기",
       "publishedAt": "2026-12-14T14:00:18.000Z",
       "collectedAt": "2026-12-22T00:11:14.008Z",
@@ -1697,7 +1697,7 @@
       "summaryKo": "전자기파의 펄스는…",
       "translator": "google",
       "detailKo": "거울과 공간과 시간에 따라 변화하는 물질 사이에 갇힌 전자기파 펄스는 수학 방정식을 풀 수 있습니다…",
-      "thumb": "/thumbs/6980a5eaf677.png"
+      "thumb": "/thumbs/6980a5eaf677.jpg"
     },
     {
       "id": "3ee83c82b151",
@@ -1734,7 +1734,7 @@
       "summaryKo": "양성자의 내부는 혼잡한 곳이다",
       "translator": "google",
       "detailKo": "양성자의 내부는 혼잡한 곳이다. 정체성을 부여하는 두 개의 업 쿼크와 하나의 다운 쿼크 외에도…",
-      "thumb": "/thumbs/be7383ab9a72.png"
+      "thumb": "/thumbs/be7383ab9a72.jpg"
     },
     {
       "id": "32a3b81bc79b",
@@ -1804,7 +1804,7 @@
       "link": "https://www.youtube.com/watch?v=uBjZnV72GSI",
       "source": "Math Queen",
       "image": "https://i2.ytimg.com/vi/uBjZnV72GSI/hqdefault.jpg",
-      "views": 501816,
+      "views": 502079,
       "category": "문제·증명",
       "publishedAt": "2026-12-20T16:30:38.000Z",
       "collectedAt": "2026-12-22T00:08:12.466Z",
@@ -2266,7 +2266,7 @@
       "category": "교육",
       "publishedAt": "2026-12-18T14:46:00.000Z",
       "collectedAt": "2026-12-21T00:07:31.592Z",
-      "thumb": "/thumbs/e247d0ca24bb.webp"
+      "thumb": "/thumbs/e247d0ca24bb.jpg"
     },
     {
       "id": "aa1c4e1c33a2",
@@ -2381,7 +2381,7 @@
       "summaryKo": "인공지능(AI) 기업 앤트로픽(Anthropic) 연구원이 화제를 모았다…",
       "translator": "google",
       "detailKo": "AI 회사 Anthropic의 연구원은 2026년 11월 20일 AI를 사용하겠다고 발표하면서 수학 분야에서 큰 화제를 모았습니다.",
-      "thumb": "/thumbs/fc166bacfb27.png"
+      "thumb": "/thumbs/fc166bacfb27.jpg"
     },
     {
       "id": "964a34672e85",

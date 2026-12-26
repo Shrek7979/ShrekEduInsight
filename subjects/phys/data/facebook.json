@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-26T02:13:32.725Z",
+  "updatedAt": "2026-12-26T14:12:03.444Z",
   "items": [
     {
-      "id": "fb-f4a103b1ddf3",
+      "id": "fb-c7544a77860e",
       "kind": "news",
       "lang": "en",
       "title": "From all of us at CERN to you and yours: we wish you happy holidays!",
       "summary": "S",
-      "link": "https://www.facebook.com/cern/posts/pfbid03QUt2BTZwLVAzMePAn6DbUAqQC4kghn9i7DWEn1Z8CmeTsNiKBP96LDm9BVLSFmFl",
+      "link": "https://www.facebook.com/cern/posts/pfbid026my4eCpBxuGdkmSMqivkM1PX12PGVUoPKWSRAenpCZnngj37WVQw7zZbiUgaN2pBl",
       "source": "Facebook CERN",
       "category": "인기",
-      "publishedAt": "2026-12-25T09:13:21.873Z",
-      "thumb": "/social/fb/fb-f4a103b1ddf3.jpg",
+      "publishedAt": "2026-12-25T14:11:51.997Z",
+      "thumb": "/social/fb/fb-c7544a77860e.jpg",
       "refs": [],
-      "collectedAt": "2026-12-26T02:13:32.725Z",
+      "collectedAt": "2026-12-26T14:12:03.444Z",
       "titleKo": "CERN의 우리 모두가 여러분과 여러분에게 보내는 메시지입니다. 행복한 휴가를 보내시기 바랍니다!",
       "summaryKo": "에스",
       "translator": "google"
@@ -53,23 +53,6 @@
       "translator": "google"
     },
     {
-      "id": "fb-fa1afedcea96",
-      "kind": "news",
-      "lang": "en",
-      "title": "A federal judge blocked DHS from capping international students' stays in the U.S. at four years.",
-      "summary": "The ruling protects researchers in fields like physics,…",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid03wiUwNxDHsv598QM5mDfCr9URPxSofbGLzhCBYnuBKU5gQX4DeAL6rSE9c97JPxhl",
-      "source": "Facebook American Physical Society",
-      "category": "인기",
-      "publishedAt": "2026-12-22T15:17:33.691Z",
-      "thumb": "/social/fb/fb-fa1afedcea96.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-25T15:17:53.656Z",
-      "titleKo": "연방 판사는 DHS가 유학생의 미국 체류 기간을 4년으로 제한하는 것을 금지했습니다.",
-      "summaryKo": "이번 판결은 물리학과 같은 분야의 연구자를 보호합니다.",
-      "translator": "google"
-    },
-    {
       "id": "fb-82c1a174c81d",
       "kind": "video",
       "lang": "en",
@@ -87,20 +70,20 @@
       "translator": "google"
     },
     {
-      "id": "fb-f1383e8eed44",
+      "id": "fb-97e4a4ac282c",
       "kind": "news",
       "lang": "en",
-      "title": "Congratulations to the builders of the first nuclear clocks, who share the Physics World 2026 Breakthrough of the Year award.",
-      "summary": "",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid033DfekSJTKuTLPpTb8fGqPkTuUq7q7aymi1pcG7zAUkw4ndEuHEJgHGmMBeDTSCgcl",
-      "source": "Facebook Physics World",
+      "title": "A federal judge blocked DHS from capping international students' stays in the U.S. at four years.",
+      "summary": "The ruling protects researchers in fields like physics,…",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid027oAC83t396ShuhhcC2uVgVau7Cj17jWegjpTGu3dVTuDYRNgDBSSDjb66LHp7m7Dl",
+      "source": "Facebook American Physical Society",
       "category": "인기",
-      "publishedAt": "2026-12-18T13:15:54.962Z",
-      "thumb": "/social/fb/fb-f1383e8eed44.jpg",
+      "publishedAt": "2026-12-22T14:11:40.493Z",
+      "thumb": "/social/fb/fb-97e4a4ac282c.jpg",
       "refs": [],
-      "collectedAt": "2026-12-24T13:16:29.908Z",
-      "titleKo": "Physics World 2026 올해의 혁신상을 공유한 최초의 핵 시계 제작자에게 축하를 보냅니다.",
-      "summaryKo": "",
+      "collectedAt": "2026-12-26T14:12:03.444Z",
+      "titleKo": "연방 판사는 DHS가 유학생의 미국 체류 기간을 4년으로 제한하는 것을 금지했습니다.",
+      "summaryKo": "이번 판결은 물리학과 같은 분야의 연구자를 보호합니다.",
       "translator": "google"
     },
     {
@@ -118,6 +101,23 @@
       "collectedAt": "2026-12-21T12:14:47.976Z",
       "titleKo": "물리학자들은 해빙이 예상치 못한 방식으로 표류하는 이유를 설명하기 위해 쌀과 같은 과립형 물질로 모델링했습니다.",
       "summaryKo": "얼음이 지구를 식히는 데 도움이 되기 때문에 그들의 작업은 더욱 날카로워질 수 있습니다…",
+      "translator": "google"
+    },
+    {
+      "id": "fb-166e57181d2b",
+      "kind": "news",
+      "lang": "en",
+      "title": "Congratulations to the builders of the first nuclear clocks, who share the Physics World 2026 Breakthrough of the Year award.",
+      "summary": "",
+      "link": "https://www.facebook.com/physicsworld/posts/pfbid033XUB1wbvKyvPCLXRYQq2eFLBKc9KvGnqqCiLcrEnabGUjxvGJhevRTEodT1mXCE6l",
+      "source": "Facebook Physics World",
+      "category": "인기",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "thumb": "/social/fb/fb-166e57181d2b.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-26T14:12:03.444Z",
+      "titleKo": "Physics World 2026 올해의 혁신상을 공유한 최초의 핵 시계 제작자에게 축하를 보냅니다.",
+      "summaryKo": "",
       "translator": "google"
     },
     {
@@ -610,23 +610,6 @@
       "refs": [],
       "collectedAt": "2026-11-27T13:11:55.668Z",
       "titleKo": "그들이 무엇을 하고 있는지 추측할 수 있나요?",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-726de4e25864",
-      "kind": "news",
-      "lang": "en",
-      "title": "Teamwork, moving one tank at a time",
-      "summary": "",
-      "link": "https://www.facebook.com/cern/posts/pfbid0uiT65ZZ6ytWmERVsC7uTqDzviNc79MPvWVJcq2mUSwYDZseat5TnDSg2rzmnUduSl",
-      "source": "Facebook CERN",
-      "category": "인기",
-      "publishedAt": "2026-11-26T08:14:04.222Z",
-      "thumb": "/social/fb/fb-726de4e25864.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-27T01:14:14.014Z",
-      "titleKo": "팀워크, 한 번에 한 탱크씩 이동",
       "summaryKo": "",
       "translator": "google"
     }
