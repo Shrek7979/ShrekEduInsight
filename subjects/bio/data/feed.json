@@ -1,6 +1,88 @@
 {
-  "updatedAt": "2026-12-26T02:11:09.793Z",
+  "updatedAt": "2026-12-26T14:07:23.992Z",
   "items": [
+    {
+      "id": "1f8e19184663",
+      "kind": "news",
+      "lang": "ko",
+      "title": "[환경] 中 우이산국가공원, 스마트 관리로 생태계 보호 강화...신종 생물 잇따라 발견",
+      "summary": "신동복 기자 붉은 산봉우리와 푸른 숲, 맑은 물이 어우러진 푸젠(福建)성 우이산(武夷山)은 풍부한…",
+      "detail": "신동복 기자 붉은 산봉우리와 푸른 숲, 맑은 물이 어우러진 푸젠(福建)성 우이산(武夷山)은 풍부한 생물자원과 높은 생물다양성으로 유명하다.푸젠성 농업과학원 식용균연구소에 따르면 연구진은 우이산국가공원에서 신종 대형 진균 4종을 발견했다. 지금까지…",
+      "link": "https://www.nbnnews.co.kr/news/articleView.html?idxno=1080765",
+      "source": "내외뉴스통신",
+      "image": "http://www.bing.com/th?id=ONUT.MVrY6bZ8CB96jajTWJZFXg&pid=News",
+      "category": "생태·환경",
+      "publishedAt": "2026-12-25T22:14:00.000Z",
+      "collectedAt": "2026-12-26T14:07:23.992Z",
+      "thumb": "/thumbs/1f8e19184663.jpg"
+    },
+    {
+      "id": "f53ad6457bbe",
+      "kind": "news",
+      "lang": "ko",
+      "title": "유전자 가위 치료 한 번에 겸상적혈구병 통증 발작 평균 3.9년간 사라져",
+      "summary": "크리스퍼(CRISPR) 유전자 가위 기술을 활용한 치료를 한 차례 받은 중증 겸상적혈구병 환자들이…",
+      "detail": "크리스퍼(CRISPR) 유전자 가위 기술을 활용한 치료를 한 차례 받은 중증 겸상적혈구병 환자들이 수년간 극심한 통증을 유발하는 혈관폐쇄 위기에서 벗어난 것으로 나타났다.국제 공동 연구팀은 겸상적혈구병 유전자 치료제 ‘카스게비(Casgevy·성분명…",
+      "link": "https://www.msn.com/ko-kr/health/%EC%A7%88%EB%B3%91-%EB%B0%8F-%EC%83%81%ED%83%9C/%EC%9C%A0%EC%A0%84%EC%9E%90-%EA%B0%80%EC%9C%84-%EC%B9%98%EB%A3%8C-%ED%95%9C-%EB%B2%88%EC%97%90-%EA%B2%B8%EC%83%81%EC%A0%81%ED%98%88%EA%B5%AC%EB%B3%91-%ED%86%B5%EC%A6%9D-%EB%B0%9C%EC%9E%91-%ED%8F%89%EA%B7%A0-3-9%EB%85%84%EA%B0%84-%EC%82%AC%EB%9D%BC%EC%A0%B8/ar-AA2kmbHr",
+      "source": "메디컬투데이",
+      "image": "http://www.bing.com/th?id=ONUT.YrxDdpDG_l9eyrQTTrmSiQ&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-25T19:43:21.000Z",
+      "collectedAt": "2026-12-26T14:07:23.992Z",
+      "thumb": "/thumbs/f53ad6457bbe.jpg"
+    },
+    {
+      "id": "631a608f2700",
+      "kind": "news",
+      "lang": "ko",
+      "title": "KAIST, 장 속 변화 스스로 기록하는 ‘미생물 블랙박스’ 개발",
+      "summary": "KAIST와 미국 컬럼비아대학교 공동 연구진이 장내 세균이 어떤 음식에 반응하고 어떻게 변했는지를…",
+      "detail": "KAIST와 미국 컬럼비아대학교 공동 연구진이 장내 세균이 어떤 음식에 반응하고 어떻게 변했는지를 스스로의 DNA에 기록하는 ‘장 속 블랙박스’ 기술을 개발했다. 분변만 분석해 과거 장 속에서 벌어진 일을 되짚어볼 수 있어, 앞으로 맞춤형 식단…",
+      "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/24/2026122450153.html",
+      "source": "뉴데일리 충청세종",
+      "image": "http://www.bing.com/th?id=ONUT.TOOJJlCMJL4x4UcYNRhweQ&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-24T06:01:00.000Z",
+      "collectedAt": "2026-12-26T14:07:23.992Z",
+      "thumb": "/thumbs/631a608f2700.jpg"
+    },
+    {
+      "id": "bsky-3n55sn5mtgs2i",
+      "kind": "news",
+      "lang": "en",
+      "title": "How Cell Press research is shaping the conversation on AI in science.",
+      "summary": "",
+      "link": "https://bsky.app/profile/cellpress.bsky.social/post/3n55sn5mtgs2i",
+      "source": "Bluesky Cell Press",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dbehouwmds4bxla5z5glados/bafkreig2uujhu5cyn3ajaaq4weakyy45soasn36q6canhvad7wr5j6b7ua",
+      "category": "인기",
+      "publishedAt": "2026-12-21T05:30:01.515Z",
+      "collectedAt": "2026-12-26T14:07:23.992Z",
+      "titleKo": "Cell Press 연구가 과학 분야에서 AI에 대한 대화를 어떻게 형성하고 있는지 알아보십시오.",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n55sn5mtgs2i.webp"
+    },
+    {
+      "id": "ad5c42133d5d",
+      "kind": "video",
+      "lang": "en",
+      "title": "Evidences of Evolution - T. rex Toes #dinosaur #clintsreptiles #evolution",
+      "summary": "Tyrannosaurus rex is clearly one of the coolest…",
+      "detail": "Tyrannosaurus rex is clearly one of the coolest dinosaurs that ever existed, but do you know that its toes demonstrate evolution? Yeah,…",
+      "link": "https://www.youtube.com/shorts/0InqDflFN-U",
+      "source": "Clint's Reptiles",
+      "image": "https://i1.ytimg.com/vi/0InqDflFN-U/hqdefault.jpg",
+      "views": 1089025,
+      "category": "인기",
+      "publishedAt": "2026-12-17T16:00:39.000Z",
+      "collectedAt": "2026-12-26T14:07:23.992Z",
+      "titleKo": "진화의 증거 - T. rex 발가락 #dinosaur #clintsreptiles #evolution",
+      "summaryKo": "티라노사우루스 렉스는 분명히 가장 멋진 동물 중 하나입니다…",
+      "translator": "google",
+      "detailKo": "티라노사우루스 렉스는 분명히 지금까지 존재했던 가장 멋진 공룡 중 하나입니다. 하지만 그 발가락이 진화를 증명한다는 사실을 알고 계셨나요? 응,…",
+      "thumb": "/thumbs/ad5c42133d5d.jpg"
+    },
     {
       "id": "bsky-3n5jip46nir2v",
       "kind": "news",
@@ -50,7 +132,7 @@
       "category": "연구",
       "publishedAt": "2026-12-25T16:01:00.000Z",
       "collectedAt": "2026-12-26T02:11:09.793Z",
-      "thumb": "/thumbs/762492ea8e76.jpg"
+      "thumb": "/thumbs/762492ea8e76.png"
     },
     {
       "id": "284f1dff5f7a",
@@ -172,7 +254,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-24T22:06:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.618Z",
-      "thumb": "/thumbs/cd76d57c7e16.jpg"
+      "thumb": "/thumbs/cd76d57c7e16.webp"
     },
     {
       "id": "1b3a459e1277",
@@ -805,7 +887,7 @@
       "summaryKo": "데니소바인의 화석 이빨은 적어도…",
       "translator": "google",
       "detailKo": "최소 104,500~42,600년 전의 데니소바인 화석 이빨이 발견되었으며, 중국 남부 아열대 지역에서 두 개의 이빨이 더 발견되었습니다.",
-      "thumb": "/thumbs/dd6c67226a8e.png"
+      "thumb": "/thumbs/dd6c67226a8e.jpg"
     },
     {
       "id": "0fe7a37acab2",
@@ -823,7 +905,7 @@
       "summaryKo": "매우 도전적인 실험에서 밝혀진 사실은…",
       "translator": "google",
       "detailKo": "매우 어려운 실험을 통해 활성 메탄 생성 효소의 구조가 밝혀졌으며 연구를 위한 청사진을 제공했습니다.",
-      "thumb": "/thumbs/0fe7a37acab2.png"
+      "thumb": "/thumbs/0fe7a37acab2.jpg"
     },
     {
       "id": "84b490e064c1",
@@ -1171,7 +1253,7 @@
       "category": "연구",
       "publishedAt": "2026-12-22T19:24:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.906Z",
-      "thumb": "/thumbs/9022b9c43cf2.jpg"
+      "thumb": "/thumbs/9022b9c43cf2.png"
     },
     {
       "id": "b942c9d347f2",
@@ -1654,7 +1736,7 @@
       "summaryKo": "일부의 악의적인 성격에 대한 인식이 커지고 있습니다",
       "translator": "google",
       "detailKo": "일부 거미류의 독성에 대한 인식이 높아지고 있으며 이번 주 자연에서 선정한 사진 보정 기술이 주목을 받고 있습니다.",
-      "thumb": "/thumbs/38244c929fd1.png"
+      "thumb": "/thumbs/38244c929fd1.jpg"
     },
     {
       "id": "41f3dd6e242e",
@@ -1672,7 +1754,7 @@
       "summaryKo": "척추동물의 뇌하수체는 호르몬을 분비하고…",
       "translator": "google",
       "detailKo": "척추동물의 뇌하수체는 호르몬을 분비하고 얼굴 발달에 영향을 미칩니다. 화석 데이터는 이 패턴화 역할이 어떻게 진화했는지를 보여줍니다.",
-      "thumb": "/thumbs/41f3dd6e242e.png"
+      "thumb": "/thumbs/41f3dd6e242e.jpg"
     },
     {
       "id": "1c7c52081424",
@@ -2319,85 +2401,6 @@
       "publishedAt": "2026-12-21T10:18:00.000Z",
       "collectedAt": "2026-12-22T00:08:12.444Z",
       "thumb": "/thumbs/d049c3769cea.webp"
-    },
-    {
-      "id": "3d116f85308a",
-      "kind": "news",
-      "lang": "ko",
-      "title": "'백악기 말' 고대 어류 실러캔스 발견 [김정한의 역사&오늘]",
-      "summary": "발견의 주역은 이스트런던 박물관의 젊은 학예사 마저리 커트니 래티머였다",
-      "detail": "발견의 주역은 이스트런던 박물관의 젊은 학예사 마저리 커트니 래티머였다. 당시 헨드릭 구센 선장은 찰룸나강 하구 앞바다에서 끌어올린 진귀한 어획물을 확인해 달라며 박물관에 연락을 취했다. 부두로 달려간 래티머는 상어와 잡어 더미 속에서 푸른빛 비늘과…",
-      "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803811",
-      "source": "스포탈코리아",
-      "image": "http://www.bing.com/th?id=ONUT.CsHkkFu8Vsg2Uvwos6Lrbw&pid=News",
-      "category": "연구",
-      "publishedAt": "2026-12-21T09:23:00.000Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "thumb": "/thumbs/3d116f85308a.jpg"
-    },
-    {
-      "id": "6bb8325f1ead",
-      "kind": "news",
-      "lang": "ko",
-      "title": "해수부, 해양보호생물 4종 신규 지정… 총 95종으로 확대",
-      "summary": "해양수산부가 보호 가치가 높은 해양생물 4종을 새롭게 지정했다",
-      "detail": "해양수산부가 보호 가치가 높은 해양생물 4종을 새롭게 지정했다. 이를 위해 「해양생태계의 보전 및 관리에 관한 법률」 시행규칙을 개정했으며, 오는 2026년 1월 1일부터 시행한다.이번에 추가된 종은 분홍염주마디풀, 돌묵상어, 붉은갯도요,…",
-      "link": "https://www.ksw-news.com/news/articleView.html?idxno=3078929",
-      "source": "한국사회복지저널",
-      "category": "교육",
-      "publishedAt": "2026-12-21T08:50:00.000Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "thumb": "/thumbs/6bb8325f1ead.png"
-    },
-    {
-      "id": "e28962923913",
-      "kind": "news",
-      "lang": "en",
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-      "summary": "Researchers discovered that supplying missing pollen…",
-      "detail": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-21T08:45:11.000Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "titleKo": "과학자들은 꿀벌이 필요로 하는 부족한 영양소를 발견하여 군체를 최대 15배까지 증가시켰습니다.",
-      "summaryKo": "연구원들은 누락된 꽃가루를 공급한다는 사실을 발견했습니다…",
-      "translator": "google",
-      "detailKo": "연구자들은 누락된 꽃가루 영양분을 공급하면 꿀벌 군집이 성장하는 새끼를 최대 15배까지 늘릴 수 있다는 것을 발견했습니다.",
-      "thumb": "/thumbs/e28962923913.webp"
-    },
-    {
-      "id": "328f095aa1f4",
-      "kind": "news",
-      "lang": "ko",
-      "title": "안방에서 빛난 로봇 기술력…한국게임과학고 ‘LOGIC CRAFT’, FTC 전라대회 정상 등극",
-      "summary": "한국게임과학고등학교(교감 박은규)가 지난 19일 교내 강당에서 열린 ‘2026 FIRST® Tech…",
-      "detail": "한국게임과학고등학교(교감 박은규)가 지난 19일 교내 강당에서 열린 ‘2026 FIRST® Tech Challenge(FTC) 전라 지역대회’에서 대회 주관과 경기 1위(국회의원상)를 동시에 석권하는 쾌거를 이뤘다.창의공학교육협회가 주최하고…",
-      "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579438",
-      "source": "전북도민일보",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-21T03:02:00.000Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "thumb": "/thumbs/328f095aa1f4.jpg"
-    },
-    {
-      "id": "64083d22a0dc",
-      "kind": "news",
-      "lang": "en",
-      "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
-      "summary": "The company has already filed patent applications…",
-      "detail": "The company has already filed patent applications related to some of its early findings from the initiative.",
-      "link": "https://www.nature.com/articles/d41586-026-04177-7",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "titleKo": "생물학적 '추측' 협력에 대한 Anthropic의 요청이 정밀 조사를 받고 있습니다.",
-      "summaryKo": "회사는 이미 특허를 출원했습니다",
-      "translator": "google",
-      "detailKo": "이 회사는 이미 이 계획의 초기 연구 결과 중 일부와 관련된 특허 출원을 제출했습니다.",
-      "thumb": "/thumbs/64083d22a0dc.png"
     }
   ]
 }
