@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-27T02:09:32.744Z",
+  "updatedAt": "2026-12-27T14:06:58.175Z",
   "items": [
+    {
+      "id": "cd6c1fb74697",
+      "kind": "news",
+      "lang": "ko",
+      "title": "장내 세균, 어떤 음식에 반응하고 변화하나…DNA에 스스로 기록",
+      "summary": "KAIST-미 컬럼비아대 '장 속 블랙박스' 기술 개발 장 속 세균이 스스로 하루 일과를 기록한다면…",
+      "detail": "KAIST-미 컬럼비아대 '장 속 블랙박스' 기술 개발 장 속 세균이 스스로 하루 일과를 기록한다면 어떨까. 한-미 공동 연구진이 장내 세균이 어떤 음식 성분에 반응하고 어떻게 변화했는지를 자신의 DNA에 기록하는 ' ...",
+      "link": "https://www.news1.kr/local/daejeon-chungnam/6397805",
+      "source": "뉴스1",
+      "image": "http://www.bing.com/th?id=ONUT.Vt0wJVvty9LWwwIFPx5YSw&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-27T04:00:00.000Z",
+      "collectedAt": "2026-12-27T14:06:58.175Z",
+      "thumb": "/thumbs/cd6c1fb74697.jpg"
+    },
+    {
+      "id": "0e835b44460f",
+      "kind": "news",
+      "lang": "ko",
+      "title": "AI 시대 과학수업 미래는…새해 1월, 글로벌 과학교육포럼 열린다",
+      "summary": "에듀프레스 장재훈 기자 = 국·내외 과학교사들의 교육역량을 높이기 위한 글로벌 과학교육포럼이 오는…",
+      "detail": "에듀프레스 장재훈 기자 = 국·내외 과학교사들의 교육역량을 높이기 위한 글로벌 과학교육포럼이 오는 1월 12일 서울 성북구 고려대학교 운초우선교육관에서 열린다. 교육부가 주최하고 한국과학창의재단과 한국과학교육단체총연합회가 공동 주관하는 이번 포럼은…",
+      "link": "https://www.edupress.kr/news/articleView.html?idxno=30793",
+      "source": "에듀프레스",
+      "image": "http://www.bing.com/th?id=ONUT.xy1458TcQy7q79l6szZjwg&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-26T17:51:00.000Z",
+      "collectedAt": "2026-12-27T14:06:58.175Z",
+      "thumb": "/thumbs/0e835b44460f.png"
+    },
+    {
+      "id": "41884b45c6c4",
+      "kind": "news",
+      "lang": "ko",
+      "title": "KAIST-美 컬럼비아대, 장내 세균 변화 DNA에 시간 순서대로 기록하는 기술 개발",
+      "summary": "KAIST 공학생물학대학원 임성순 교수 연구팀이 미국 컬럼비아대학교 해리스 왕(Harris H",
+      "detail": "KAIST 공학생물학대학원 임성순 교수 연구팀이 미국 컬럼비아대학교 해리스 왕(Harris H. Wang) 교수 연구팀과 공동으로 장내 세균이 주변 환경의 변화를 스스로 DNA에 기록하고, 이를 통해 세균의 반응과 진화 과정을 추적할 수 있는 기술을…",
+      "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1326341",
+      "source": "전국매일신문",
+      "image": "http://www.bing.com/th?id=ONUT.Y7Zh3OubbXyvQtR1JXZczQ&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-26T17:37:00.000Z",
+      "collectedAt": "2026-12-27T14:06:58.175Z",
+      "thumb": "/thumbs/41884b45c6c4.png"
+    },
     {
       "id": "c8796ba2bfad",
       "kind": "news",
@@ -14,7 +59,7 @@
       "publishedAt": "2026-12-21T13:00:53.000Z",
       "collectedAt": "2026-12-27T02:09:32.744Z",
       "titleKo": "과학자들은 자신의 DNA의 61%를 삭제하는 기괴한 벌레를 발견했습니다.",
-      "summaryKo": "과학자들이 놀라운 벌레를 발견했습니다..",
+      "summaryKo": "과학자들이 놀라운 벌레를 발견했습니다.",
       "translator": "google",
       "detailKo": "과학자들은 초기 발달 과정에서 DNA의 약 61%를 체계적으로 삭제하는 동시에 DNA를 보존하는 놀라운 벌레를 발견했습니다.",
       "thumb": "/thumbs/c8796ba2bfad.webp"
@@ -231,7 +276,7 @@
       "category": "연구",
       "publishedAt": "2026-12-25T16:01:00.000Z",
       "collectedAt": "2026-12-26T02:11:09.793Z",
-      "thumb": "/thumbs/762492ea8e76.jpg"
+      "thumb": "/thumbs/762492ea8e76.png"
     },
     {
       "id": "284f1dff5f7a",
@@ -353,7 +398,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-24T22:06:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.618Z",
-      "thumb": "/thumbs/cd76d57c7e16.jpg"
+      "thumb": "/thumbs/cd76d57c7e16.webp"
     },
     {
       "id": "1b3a459e1277",
@@ -986,7 +1031,7 @@
       "summaryKo": "데니소바인의 화석 이빨은 적어도…",
       "translator": "google",
       "detailKo": "최소 104,500~42,600년 전의 데니소바인 화석 이빨이 발견되었으며, 중국 남부 아열대 지역에서 두 개의 이빨이 더 발견되었습니다.",
-      "thumb": "/thumbs/dd6c67226a8e.png"
+      "thumb": "/thumbs/dd6c67226a8e.jpg"
     },
     {
       "id": "0fe7a37acab2",
@@ -1004,7 +1049,7 @@
       "summaryKo": "매우 도전적인 실험에서 밝혀진 사실은…",
       "translator": "google",
       "detailKo": "매우 어려운 실험을 통해 활성 메탄 생성 효소의 구조가 밝혀졌으며 연구를 위한 청사진을 제공했습니다.",
-      "thumb": "/thumbs/0fe7a37acab2.png"
+      "thumb": "/thumbs/0fe7a37acab2.jpg"
     },
     {
       "id": "84b490e064c1",
@@ -1352,7 +1397,7 @@
       "category": "연구",
       "publishedAt": "2026-12-22T19:24:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.906Z",
-      "thumb": "/thumbs/9022b9c43cf2.jpg"
+      "thumb": "/thumbs/9022b9c43cf2.png"
     },
     {
       "id": "b942c9d347f2",
@@ -1835,7 +1880,7 @@
       "summaryKo": "일부의 악의적인 성격에 대한 인식이 커지고 있습니다",
       "translator": "google",
       "detailKo": "일부 거미류의 독성에 대한 인식이 높아지고 있으며 이번 주 자연에서 선정한 사진 보정 기술이 주목을 받고 있습니다.",
-      "thumb": "/thumbs/38244c929fd1.png"
+      "thumb": "/thumbs/38244c929fd1.jpg"
     },
     {
       "id": "41f3dd6e242e",
@@ -1853,7 +1898,7 @@
       "summaryKo": "척추동물의 뇌하수체는 호르몬을 분비하고…",
       "translator": "google",
       "detailKo": "척추동물의 뇌하수체는 호르몬을 분비하고 얼굴 발달에 영향을 미칩니다. 화석 데이터는 이 패턴화 역할이 어떻게 진화했는지를 보여줍니다.",
-      "thumb": "/thumbs/41f3dd6e242e.png"
+      "thumb": "/thumbs/41f3dd6e242e.jpg"
     },
     {
       "id": "1c7c52081424",
@@ -2351,60 +2396,6 @@
       "summaryKo": "T의 첫 번째 단계에서 Csf1r 발현 골수 세포…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n57our6zt32v.webp"
-    },
-    {
-      "id": "bsky-3n57adq3fib2t",
-      "kind": "news",
-      "lang": "en",
-      "title": "Earlier this year we opened submissions in Physiology: Meet the editors reviewing your papers and the research they are interested to see:",
-      "summary": "",
-      "link": "https://bsky.app/profile/elife.bsky.social/post/3n57adq3fib2t",
-      "source": "Bluesky eLife",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreigt7ueuckpsvma2gxp2mssrq5lcr2gxssurfjvaljee7zsxtxz7pa",
-      "likes": "1",
-      "category": "인기",
-      "publishedAt": "2026-12-21T19:07:57.630Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "titleKo": "올해 초 우리는 생리학 분야에 제출물을 공개했습니다. 귀하의 논문과 관심 있는 연구를 검토하는 편집자들을 만나보십시오.",
-      "summaryKo": "",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n57adq3fib2t.webp"
-    },
-    {
-      "id": "bsky-3n574kbg6yd2d",
-      "kind": "news",
-      "lang": "en",
-      "title": "In The News: Reported levels of man-made \"forever chemicals\" in US water systems may capture only 44% of the actual average PFAS…",
-      "summary": "concentrations",
-      "link": "https://bsky.app/profile/cellpress.bsky.social/post/3n574kbg6yd2d",
-      "source": "Bluesky Cell Press",
-      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dbehouwmds4bxla5z5glados/bafkreiafaszwxcwgnwyu2tvratkxc5yigf2u4fl6ye6jv4mykw747e3nea",
-      "likes": "1",
-      "category": "인기",
-      "publishedAt": "2026-12-21T18:00:01.982Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "titleKo": "뉴스에서: 미국 수계에서 인간이 만든 \"영원한 화학 물질\"의 보고된 수준은 실제 평균 PFAS의 44%만 포집할 수 있습니다…",
-      "summaryKo": "농도",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n574kbg6yd2d.webp"
-    },
-    {
-      "id": "bsky-3n56tp4rrqs2m",
-      "kind": "news",
-      "lang": "en",
-      "title": "Broadway’s Galileo turns the life of the legendary astronomer into a rock musical spectacle.",
-      "summary": "See the show before its curtain closes on January 10",
-      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n56tp4rrqs2m",
-      "source": "Bluesky Science News",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreifor2nrdps3ledtgxzcn6p2dx3fhz7wusx7zin7zntdbcrq3m6qei",
-      "likes": "3",
-      "category": "인기",
-      "publishedAt": "2026-12-21T15:21:41.431Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "titleKo": "브로드웨이의 갈릴레오는 전설적인 천문학자의 삶을 록 음악의 광경으로 바꿔 놓습니다.",
-      "summaryKo": "1월 10일 막을 내리기 전에 쇼를 감상하세요",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n56tp4rrqs2m.webp"
     }
   ]
 }

@@ -1,6 +1,52 @@
 {
-  "updatedAt": "2026-12-27T02:09:32.666Z",
+  "updatedAt": "2026-12-27T14:06:58.173Z",
   "items": [
+    {
+      "id": "ad2701fa8b3e",
+      "kind": "news",
+      "lang": "ko",
+      "title": "UNIST, 텔루륨 반도체 원자 꼬임 따른 양자 전류 반전 현상 규명",
+      "summary": "울산과학기술원 (UNIST) 연구진이 반도체 원자가 꼬인 방향에 따라 내부 전류의 흐름이 정반대로…",
+      "detail": "울산과학기술원 (UNIST) 연구진이 반도체 원자가 꼬인 방향에 따라 내부 전류의 흐름이 정반대로 바뀌는 양자 현상을 실험으로 입증했다. 똑같은 물질이라도 원자가 어느 쪽으로 꼬였느냐에 따라 전류 방향이 180도 뒤집힌다. UNIST가 차세대…",
+      "link": "https://www.asiae.co.kr/article/2026122712553961870",
+      "source": "아시아경제",
+      "category": "양자·첨단",
+      "publishedAt": "2026-12-27T04:55:00.000Z",
+      "collectedAt": "2026-12-27T14:06:58.173Z",
+      "thumb": "/thumbs/ad2701fa8b3e.png"
+    },
+    {
+      "id": "0e835b44460f",
+      "kind": "news",
+      "lang": "ko",
+      "title": "AI 시대 과학수업 미래는…새해 1월, 글로벌 과학교육포럼 열린다",
+      "summary": "에듀프레스 장재훈 기자 = 국·내외 과학교사들의 교육역량을 높이기 위한 글로벌 과학교육포럼이 오는…",
+      "detail": "에듀프레스 장재훈 기자 = 국·내외 과학교사들의 교육역량을 높이기 위한 글로벌 과학교육포럼이 오는 1월 12일 서울 성북구 고려대학교 운초우선교육관에서 열린다. 교육부가 주최하고 한국과학창의재단과 한국과학교육단체총연합회가 공동 주관하는 이번 포럼은…",
+      "link": "https://www.edupress.kr/news/articleView.html?idxno=30793",
+      "source": "에듀프레스",
+      "image": "http://www.bing.com/th?id=ONUT.xy1458TcQy7q79l6szZjwg&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-26T17:51:00.000Z",
+      "collectedAt": "2026-12-27T14:06:58.173Z",
+      "thumb": "/thumbs/0e835b44460f.png"
+    },
+    {
+      "id": "340e3a9999a6",
+      "kind": "video",
+      "lang": "ko",
+      "title": "최신 인공지능에게 한국의 K-STAR 실험 기록을 분석시키자 벌어진 믿기지 않는 일",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=WEQLU6MOYvI",
+      "source": "지식보관소",
+      "image": "https://i4.ytimg.com/vi/WEQLU6MOYvI/hqdefault.jpg",
+      "views": 289539,
+      "category": "인기",
+      "publishedAt": "2026-12-20T12:40:48.000Z",
+      "collectedAt": "2026-12-27T14:06:58.173Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/340e3a9999a6.jpg"
+    },
     {
       "id": "bsky-3n5m6cferxu2p",
       "kind": "news",
@@ -215,7 +261,7 @@
       "category": "입시",
       "publishedAt": "2026-12-24T23:31:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.704Z",
-      "thumb": "/thumbs/f716fbb2fd11.jpg"
+      "thumb": "/thumbs/f716fbb2fd11.png"
     },
     {
       "id": "f1f688f7dc9f",
@@ -629,7 +675,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T10:50:00.000Z",
       "collectedAt": "2026-12-24T01:11:05.735Z",
-      "thumb": "/thumbs/35b640dbcd29.png"
+      "thumb": "/thumbs/35b640dbcd29.jpg"
     },
     {
       "id": "bsky-3n5ej2aaji32j",
@@ -2116,21 +2162,6 @@
       "summaryKo": "",
       "translator": "google",
       "thumb": "/thumbs/027c6cdd03da.jpg"
-    },
-    {
-      "id": "d861f2c35148",
-      "kind": "news",
-      "lang": "ko",
-      "title": "대구시교육청, 초·중·고 87팀 참여 ‘2026 과학탐구페스티벌’ 열어",
-      "summary": "허성호 기자 대구시교육청 산하 대구창의융합교육원은 지난 19일 초·중·고 87개 팀이 한 해 동안…",
-      "detail": "허성호 기자 대구시교육청 산하 대구창의융합교육원은 지난 19일 초·중·고 87개 팀이 한 해 동안 수행한 과학 탐구 성과를 발표하고 전시하는 ‘2026 과학탐구페스티벌’을 성황리에 개최했다.학생과 학부모, 교사, 시민 등 3,000여 명이 참여한…",
-      "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773267",
-      "source": "문화뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.R04DAmc2topS95o4XpXTsw&pid=News",
-      "category": "대회·행사",
-      "publishedAt": "2026-12-19T17:30:00.000Z",
-      "collectedAt": "2026-12-20T12:08:15.278Z",
-      "thumb": "/thumbs/d861f2c35148.jpg"
     }
   ]
 }
