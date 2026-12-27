@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-27T02:06:36.217Z",
+  "updatedAt": "2026-12-27T02:11:44.662Z",
   "items": [
+    {
+      "id": "fb-df880a166469",
+      "kind": "video",
+      "lang": "en",
+      "title": "As the year draws to a close, we're reflecting on some of the highlights, achievements and moments that made 2026 special for the Royal…",
+      "summary": "Society of Chemistry",
+      "link": "https://www.facebook.com/reel/1138301342588864/",
+      "source": "Facebook Royal Society of Chemistry",
+      "category": "인기",
+      "publishedAt": "2026-12-26T16:11:34.412Z",
+      "thumb": "/social/fb/fb-df880a166469.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-27T02:11:44.662Z",
+      "titleKo": "한 해가 저물어가면서 우리는 2026년을 왕실에 특별하게 만든 몇 가지 하이라이트, 성과 및 순간을 되돌아보고 있습니다.",
+      "summaryKo": "화학 학회",
+      "translator": "google"
+    },
     {
       "id": "fb-d679334d9ed5",
       "kind": "news",
@@ -19,18 +36,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-680f4b7e48b6",
+      "id": "fb-4e54c8ed7cdd",
       "kind": "news",
       "lang": "en",
       "title": "Doing some last-minute holiday baking?",
       "summary": "The latest edition of Periodic Graphics in C&EN looks…",
-      "link": "https://www.facebook.com/compoundchem/posts/pfbid02dVQJx83uXn7CBjU5gWJdHBYW9oXJ2RRqMYq2iwvgJmineZ6eH4nY5DQ6ZKNqYNQ1l",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid0Zwm82xRYgRttPVkfKJkcwg5Csp4cC1XVErSmKsQLC4BuWnScFAijA89XSmFR7jS1l",
       "source": "Facebook Compound Interest",
       "category": "인기",
-      "publishedAt": "2026-12-25T02:13:10.641Z",
-      "thumb": "/social/fb/fb-680f4b7e48b6.jpg",
+      "publishedAt": "2026-12-25T02:11:11.817Z",
+      "thumb": "/social/fb/fb-4e54c8ed7cdd.jpg",
       "refs": [],
-      "collectedAt": "2026-12-26T02:13:44.368Z",
+      "collectedAt": "2026-12-27T02:11:44.662Z",
       "titleKo": "마지막 순간에 휴일 베이킹을 하고 계시나요?",
       "summaryKo": "C&EN의 Periodic Graphics 최신판은 다음과 같습니다.",
       "translator": "google"

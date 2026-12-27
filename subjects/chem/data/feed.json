@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-27T02:07:39.728Z",
+  "updatedAt": "2026-12-27T02:09:32.661Z",
   "items": [
+    {
+      "id": "bsky-3n5lq2wflvc2c",
+      "kind": "news",
+      "lang": "en",
+      "title": "Anthropogenic chemicals are everywhere, from microplastic-peppered mountaintops to swirls of persistent organic pollutants at ocean depths.",
+      "summary": "Now researchers have found the tinge of human activity…",
+      "link": "https://bsky.app/profile/cenmag.bsky.social/post/3n5lq2wflvc2c",
+      "source": "Bluesky C&EN",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u4u4yeik2uube2g6ov7wr35p/bafkreih6weoudwmhx2zgemh42zdtcecmyukwvs6g6io7iiurpldkzebnnu",
+      "likes": "21",
+      "category": "인기",
+      "publishedAt": "2026-12-26T18:21:19.025Z",
+      "collectedAt": "2026-12-27T02:09:32.661Z",
+      "titleKo": "인위적 화학물질은 미세플라스틱으로 뒤덮인 산꼭대기부터 심해의 잔류성 유기 오염물질 소용돌이에 이르기까지 어디에나 존재합니다.",
+      "summaryKo": "이제 연구자들은 인간 활동의 흔적을 발견했습니다…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n5lq2wflvc2c.webp"
+    },
     {
       "id": "bsky-3n5lw3qmds22c",
       "kind": "news",
@@ -18,24 +36,6 @@
       "summaryKo": "행정부가 달리 결정함",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n5lw3qmds22c.webp"
-    },
-    {
-      "id": "bsky-3n5lq2wflvc2c",
-      "kind": "news",
-      "lang": "en",
-      "title": "Anthropogenic chemicals are everywhere, from microplastic-peppered mountaintops to swirls of persistent organic pollutants at ocean depths.",
-      "summary": "Now researchers have found the tinge of human activity…",
-      "link": "https://bsky.app/profile/cenmag.bsky.social/post/3n5lq2wflvc2c",
-      "source": "Bluesky C&EN",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u4u4yeik2uube2g6ov7wr35p/bafkreih6weoudwmhx2zgemh42zdtcecmyukwvs6g6io7iiurpldkzebnnu",
-      "likes": "21",
-      "category": "인기",
-      "publishedAt": "2026-12-26T18:21:19.025Z",
-      "collectedAt": "2026-12-27T02:07:39.728Z",
-      "titleKo": "인위적 화학물질은 미세플라스틱으로 뒤덮인 산꼭대기부터 심해의 잔류성 유기 오염물질 소용돌이에 이르기까지 어디에나 존재합니다.",
-      "summaryKo": "이제 연구자들은 인간 활동의 흔적을 발견했습니다…",
-      "translator": "google",
-      "thumb": "/thumbs/bsky-3n5lq2wflvc2c.webp"
     },
     {
       "id": "39901eb76978",
@@ -347,7 +347,7 @@
       "category": "입시",
       "publishedAt": "2026-12-24T23:31:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.641Z",
-      "thumb": "/thumbs/f716fbb2fd11.png"
+      "thumb": "/thumbs/f716fbb2fd11.jpg"
     },
     {
       "id": "950c3eae198c",
@@ -1382,7 +1382,7 @@
       "category": "환경·안전",
       "publishedAt": "2026-12-22T16:44:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.905Z",
-      "thumb": "/thumbs/293ba1d08b30.png"
+      "thumb": "/thumbs/293ba1d08b30.jpg"
     },
     {
       "id": "ba00aaa0f47c",

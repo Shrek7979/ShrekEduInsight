@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:13:06.860Z",
+  "updatedAt": "2026-12-27T02:12:37.777Z",
   "items": [
     {
       "id": "fb-aab8a00030ff",
@@ -155,18 +155,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-9c102fa25b87",
+      "id": "fb-28c4bb505e7d",
       "kind": "news",
       "lang": "en",
       "title": "We love all the amazing things Svaha makes!",
       "summary": "(Especially our plushies )",
-      "link": "https://www.facebook.com/AmoebaSisters/posts/pfbid02QGnRPpnxQRF3tzbg6znmnAUL6Pm6jcJxXnF2G2H9PQ2MiKxyBquaR2CfLq9JKNrl",
+      "link": "https://www.facebook.com/AmoebaSisters/posts/pfbid025mky3RBQz8Yo2xBxfBVr9a3L2DSJVmmidEBLAR1ppeuE5pryByzbiDGUXDsAeHTol",
       "source": "Facebook The Amoeba Sisters",
       "category": "인기",
       "publishedAt": "2026-12-18T12:00:00.000Z",
-      "thumb": "/social/fb/fb-9c102fa25b87.jpg",
+      "thumb": "/social/fb/fb-28c4bb505e7d.jpg",
       "refs": [],
-      "collectedAt": "2026-12-26T14:13:06.860Z",
+      "collectedAt": "2026-12-27T02:12:37.777Z",
       "titleKo": "우리는 Svaha가 만드는 모든 놀라운 것들을 좋아합니다!",
       "summaryKo": "(특히 우리 인형들)",
       "translator": "google"
@@ -662,23 +662,6 @@
       "collectedAt": "2026-11-30T11:16:16.613Z",
       "titleKo": "AI는 단백질 디자인을 어떻게 변화시키나요?",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-abfa29f23327",
-      "kind": "news",
-      "lang": "en",
-      "title": "For centuries, the Moriori of the Chatham Islands followed a strict, sacred law: no matter the conflict, killing was forbidden.",
-      "summary": "But this rule was put to the test when h",
-      "link": "https://www.facebook.com/Kurzgesagt/posts/pfbid0NrpuEcunz7irfd2XBDE4bRr5hpMoG5BYtmbDsEzoWvhhWbd2fqt6BAUwaa96a4M7l",
-      "source": "Facebook Kurzgesagt",
-      "category": "인기",
-      "publishedAt": "2026-11-26T23:15:09.655Z",
-      "thumb": "/social/fb/fb-abfa29f23327.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-30T23:15:20.349Z",
-      "titleKo": "수세기 동안 채텀 제도의 모리오리족은 엄격하고 신성한 법을 따랐습니다. 분쟁이 있어도 살인은 금지되었습니다.",
-      "summaryKo": "그러나 이 규칙은 다음과 같은 상황에서 시험대에 올랐습니다.",
       "translator": "google"
     }
   ]
