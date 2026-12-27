@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-27T14:06:58.175Z",
+  "updatedAt": "2026-12-27T14:08:14.226Z",
   "items": [
+    {
+      "id": "60f6fb16cf8f",
+      "kind": "video",
+      "lang": "ko",
+      "title": "[화학 반응의 세계] 외전 : 기말고사 벼락치기 문제풀이(전기분해~탄소화합물)",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=bEINLi8vh5E",
+      "source": "티노화학",
+      "image": "https://i3.ytimg.com/vi/bEINLi8vh5E/hqdefault.jpg",
+      "views": 1485,
+      "category": "인기",
+      "publishedAt": "2026-12-08T11:23:42.000Z",
+      "collectedAt": "2026-12-27T14:08:14.226Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/60f6fb16cf8f.jpg"
+    },
     {
       "id": "bsky-3n5npw5pxdc2n",
       "kind": "news",
@@ -415,7 +432,7 @@
       "category": "입시",
       "publishedAt": "2026-12-24T23:31:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.641Z",
-      "thumb": "/thumbs/f716fbb2fd11.png"
+      "thumb": "/thumbs/f716fbb2fd11.jpg"
     },
     {
       "id": "950c3eae198c",
@@ -1450,7 +1467,7 @@
       "category": "환경·안전",
       "publishedAt": "2026-12-22T16:44:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.905Z",
-      "thumb": "/thumbs/293ba1d08b30.png"
+      "thumb": "/thumbs/293ba1d08b30.jpg"
     },
     {
       "id": "ba00aaa0f47c",
@@ -2459,25 +2476,6 @@
       "publishedAt": "2026-12-20T17:19:00.000Z",
       "collectedAt": "2026-12-21T12:08:18.552Z",
       "thumb": "/thumbs/9d6eb7e26eac.jpg"
-    },
-    {
-      "id": "02addd4d7267",
-      "kind": "news",
-      "lang": "en",
-      "title": "Magnetic Ultra‐High‐Throughput Screening for Genuine Directed Evolution in a Test Tube…",
-      "summary": "A magnetic ultrahigh-throughput screening (uHTS)…",
-      "detail": "A magnetic ultrahigh-throughput screening (uHTS) platform was developed, which enables directed oxidase evolution in a tube (GENie). GENie…",
-      "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2818500?af=R",
-      "source": "Angewandte Chemie",
-      "image": "https://onlinelibrary.wiley.com/cms/asset/76568424-b446-48fd-9b30-c198eb1da45b/anie76295-gra-0001-m.png",
-      "category": "연구",
-      "publishedAt": "2026-12-20T16:24:22.000Z",
-      "collectedAt": "2026-12-21T12:08:18.552Z",
-      "titleKo": "시험관에서 진정한 방향성 진화를 위한 자기 초고처리량 스크리닝…",
-      "summaryKo": "자기 초고처리량 스크리닝(uHTS)…",
-      "translator": "google",
-      "detailKo": "튜브(GENie)에서 직접 산화효소 진화를 가능하게 하는 자기 초고처리량 스크리닝(uHTS) 플랫폼이 개발되었습니다. 요정…",
-      "thumb": "/thumbs/02addd4d7267.png"
     }
   ]
 }

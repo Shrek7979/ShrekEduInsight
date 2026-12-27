@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:15:44.371Z",
+  "updatedAt": "2026-12-27T14:12:25.907Z",
   "items": [
     {
       "id": "fb-59586b640262",
@@ -50,6 +50,23 @@
       "collectedAt": "2026-12-18T12:15:09.674Z",
       "titleKo": "평범한 화요일이었습니다.",
       "summaryKo": "경고 표시가 있었어요",
+      "translator": "google"
+    },
+    {
+      "id": "fb-e3b1f50ea9a3",
+      "kind": "video",
+      "lang": "en",
+      "title": "Did you miss anything?",
+      "summary": "desmos.com/whats-new",
+      "link": "https://www.facebook.com/reel/1812721359950297/",
+      "source": "Facebook Desmos",
+      "category": "인기",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "thumb": "/social/fb/fb-e3b1f50ea9a3.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-27T14:12:25.907Z",
+      "titleKo": "혹시 놓친 게 있나요?",
+      "summaryKo": "desmos.com/whats-new",
       "translator": "google"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:11:34.993Z",
+  "updatedAt": "2026-12-27T14:10:21.311Z",
   "items": [
     {
       "id": "fb-c7544a77860e",
@@ -70,18 +70,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-97e4a4ac282c",
+      "id": "fb-ebcc64111b20",
       "kind": "news",
       "lang": "en",
       "title": "A federal judge blocked DHS from capping international students' stays in the U.S. at four years.",
       "summary": "The ruling protects researchers in fields like physics,…",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid027oAC83t396ShuhhcC2uVgVau7Cj17jWegjpTGu3dVTuDYRNgDBSSDjb66LHp7m7Dl",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid04FX1CtFgJ2UKzRP7VffsM1pNcJXvU1VizFTXevHi1iVRGfMW3YcEfepwju2K3wrgl",
       "source": "Facebook American Physical Society",
       "category": "인기",
-      "publishedAt": "2026-12-22T14:11:40.493Z",
-      "thumb": "/social/fb/fb-97e4a4ac282c.jpg",
+      "publishedAt": "2026-12-22T14:09:58.619Z",
+      "thumb": "/social/fb/fb-ebcc64111b20.jpg",
       "refs": [],
-      "collectedAt": "2026-12-26T14:12:03.444Z",
+      "collectedAt": "2026-12-27T14:10:21.311Z",
       "titleKo": "연방 판사는 DHS가 유학생의 미국 체류 기간을 4년으로 제한하는 것을 금지했습니다.",
       "summaryKo": "이번 판결은 물리학과 같은 분야의 연구자를 보호합니다.",
       "translator": "google"
@@ -594,23 +594,6 @@
       "collectedAt": "2026-11-29T13:17:33.933Z",
       "titleKo": "아인슈타인은 열정적인 바이올리니스트였지만, 음악에 대한 그의 열정이 그의 과학에 어떤 영향을 미쳤습니까?",
       "summaryKo": "저자인 입자 물리학자 브라이언 포스터(Brian Foster)에게서 알아보세요…",
-      "translator": "google"
-    },
-    {
-      "id": "fb-5fa696255643",
-      "kind": "video",
-      "lang": "en",
-      "title": "Can you guess what they’re doing?",
-      "summary": "",
-      "link": "https://www.facebook.com/reel/2181711722430544/",
-      "source": "Facebook CERN",
-      "category": "인기",
-      "publishedAt": "2026-11-27T08:11:45.432Z",
-      "thumb": "/social/fb/fb-5fa696255643.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-27T13:11:55.668Z",
-      "titleKo": "그들이 무엇을 하고 있는지 추측할 수 있나요?",
-      "summaryKo": "",
       "translator": "google"
     }
   ]

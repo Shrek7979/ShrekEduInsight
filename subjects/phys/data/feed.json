@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-27T14:06:58.173Z",
+  "updatedAt": "2026-12-27T14:08:14.326Z",
   "items": [
+    {
+      "id": "5f7dd48f0fe4",
+      "kind": "news",
+      "lang": "ko",
+      "title": "UNIST, 나선형 반도체 속 전류 흐름에 영향 주는 양자 기하학적 특성 규명",
+      "summary": "원자 사슬이 나선형으로 꼬인 반도체에서 전류 흐름에 영향을 주는 양자 기하학적 특성이 반대로…",
+      "detail": "원자 사슬이 나선형으로 꼬인 반도체에서 전류 흐름에 영향을 주는 양자 기하학적 특성이 반대로 나타나는 현상이 확인됐다. UNIST 물리학과 남궁선·진호섭 교수팀은 텔루륨(Te) 반도체에서 베리 곡률 쌍극자에 의해 좌우되는 전류가 존재하며, 이…",
+      "link": "https://www.kmib.co.kr/article/20261227500089",
+      "source": "국민일보",
+      "category": "양자·첨단",
+      "publishedAt": "2026-12-27T03:06:00.000Z",
+      "collectedAt": "2026-12-27T14:08:14.326Z",
+      "thumb": "/thumbs/5f7dd48f0fe4.jpg"
+    },
     {
       "id": "ad2701fa8b3e",
       "kind": "news",
@@ -261,7 +275,7 @@
       "category": "입시",
       "publishedAt": "2026-12-24T23:31:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.704Z",
-      "thumb": "/thumbs/f716fbb2fd11.png"
+      "thumb": "/thumbs/f716fbb2fd11.jpg"
     },
     {
       "id": "f1f688f7dc9f",
@@ -675,7 +689,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T10:50:00.000Z",
       "collectedAt": "2026-12-24T01:11:05.735Z",
-      "thumb": "/thumbs/35b640dbcd29.jpg"
+      "thumb": "/thumbs/35b640dbcd29.png"
     },
     {
       "id": "bsky-3n5ej2aaji32j",

@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-27T02:12:37.777Z",
+  "updatedAt": "2026-12-27T14:11:28.885Z",
   "items": [
+    {
+      "id": "fb-eeb7e7d7b46b",
+      "kind": "video",
+      "lang": "en",
+      "title": "Me for the remainder of 2026",
+      "summary": "",
+      "link": "https://www.facebook.com/reel/1514922443978644/",
+      "source": "Facebook BBC Earth",
+      "category": "인기",
+      "publishedAt": "2026-12-26T15:11:28.575Z",
+      "thumb": "/social/fb/fb-eeb7e7d7b46b.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-27T14:11:28.885Z",
+      "titleKo": "2026년 남은 기간 동안 나",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-aab8a00030ff",
       "kind": "news",
@@ -70,23 +87,6 @@
       "translator": "google"
     },
     {
-      "id": "fb-7b6e0ef0ad8a",
-      "kind": "news",
-      "lang": "en",
-      "title": "The year 12,026 of the Human Era is nearing its end, and what a year it has been!",
-      "summary": "Thank you for being on this journey with us, and thank…",
-      "link": "https://www.facebook.com/Kurzgesagt/posts/pfbid0EHcAgdiEppU4DAGXdWBuUGDxgVYCyAda5YfqQhQWV7rEY51Lr7M315Qq6For6Kyml",
-      "source": "Facebook Kurzgesagt",
-      "category": "인기",
-      "publishedAt": "2026-12-24T14:12:55.940Z",
-      "thumb": "/social/fb/fb-7b6e0ef0ad8a.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-26T14:13:06.860Z",
-      "titleKo": "인간 시대 12,026년이 거의 끝나가고 있습니다. 참으로 참으로 놀라운 해였습니다!",
-      "summaryKo": "우리와 함께 이 여정을 함께해주셔서 감사합니다.",
-      "translator": "google"
-    },
-    {
       "id": "fb-9c9bd28392e0",
       "kind": "news",
       "lang": "en",
@@ -102,6 +102,23 @@
       "titleKo": "연례회의 이후에도 신경과학 커뮤니티와 계속 소통하세요.",
       "summaryKo": "",
       "translator": "google"
+    },
+    {
+      "id": "fb-61880cf9bb5b",
+      "kind": "news",
+      "lang": "en",
+      "title": "The year 12,026 of the Human Era is nearing its end, and what a year it has been!",
+      "summary": "Thank you for being on this journey with us, and thank…",
+      "link": "https://www.facebook.com/Kurzgesagt/posts/pfbid02J93ssJe4gC42YVxafe8SGkcurVM36zDjTHEnNyLEp5B31vSFKgiEM3phEpWdyFtHl",
+      "source": "Facebook Kurzgesagt",
+      "category": "인기",
+      "publishedAt": "2026-12-24T14:11:17.189Z",
+      "thumb": "/social/fb/fb-61880cf9bb5b.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-27T14:11:28.885Z",
+      "titleKo": "인류 시대 12,026년이 저물어가고 있습니다. 정말 다사다난했던 한 해였습니다!",
+      "summaryKo": "저희와 함께 이 여정을 함께해 주셔서 감사합니다. 그리고 감사합니다...",
+      "translator": "mymemory"
     },
     {
       "id": "fb-d173aca829ec",
