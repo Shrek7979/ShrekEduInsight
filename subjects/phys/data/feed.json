@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:58:51.156Z",
+  "updatedAt": "2026-12-27T02:04:17.424Z",
   "items": [
     {
       "id": "bsky-3n5m6cferxu2p",
@@ -13,7 +13,7 @@
       "likes": "12",
       "category": "인기",
       "publishedAt": "2026-12-26T22:36:01.909Z",
-      "collectedAt": "2026-12-27T01:58:51.156Z",
+      "collectedAt": "2026-12-27T02:04:17.424Z",
       "titleKo": "OpenAI는 최근 컴퓨터 과학자 Russell Impagliazzo가 1990년대 후반에 제기한 근본적인 추측을 뒤집었습니다.",
       "summaryKo": "그는 패닉의 물결을 경험했습니다",
       "translator": "google",
@@ -31,7 +31,7 @@
       "likes": "33",
       "category": "인기",
       "publishedAt": "2026-12-26T18:10:01.572Z",
-      "collectedAt": "2026-12-27T01:58:51.156Z",
+      "collectedAt": "2026-12-27T02:04:17.424Z",
       "titleKo": "옐로스톤 국립공원의 온천 깊은 곳에는 생명체가 해서는 안 되는 일을 하는 박테리아가 살고 있습니다. 바로 숨을 쉬는 것입니다.",
       "summaryKo": "산소와 황을 동시에",
       "translator": "google",
@@ -49,7 +49,7 @@
       "image": "http://www.bing.com/th?id=ONUT.Tl_YOKIOVqYrY7f6x9uiAQ&pid=News",
       "category": "양자·첨단",
       "publishedAt": "2026-12-26T17:31:00.000Z",
-      "collectedAt": "2026-12-27T01:58:51.156Z",
+      "collectedAt": "2026-12-27T02:04:17.424Z",
       "thumb": "/thumbs/fc84f32e38ae.jpg"
     },
     {
@@ -64,7 +64,7 @@
       "image": "http://www.bing.com/th?id=ONUT.FA90AeZl1k2SOdzQTxrBmA&pid=News",
       "category": "교육",
       "publishedAt": "2026-12-26T11:21:00.000Z",
-      "collectedAt": "2026-12-27T01:58:51.156Z",
+      "collectedAt": "2026-12-27T02:04:17.424Z",
       "thumb": "/thumbs/39901eb76978.jpg"
     },
     {
@@ -76,10 +76,10 @@
       "link": "https://www.youtube.com/watch?v=dmT90gkv7Fg",
       "source": "안될과학",
       "image": "https://i1.ytimg.com/vi/dmT90gkv7Fg/hqdefault.jpg",
-      "views": 295901,
+      "views": 295911,
       "category": "인기",
       "publishedAt": "2026-12-22T22:45:47.000Z",
-      "collectedAt": "2026-12-27T01:58:51.156Z",
+      "collectedAt": "2026-12-27T02:04:17.424Z",
       "thumb": "/thumbs/1a27c8483638.jpg"
     },
     {

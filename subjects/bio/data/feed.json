@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:58:51.068Z",
+  "updatedAt": "2026-12-27T02:04:17.448Z",
   "items": [
     {
       "id": "bsky-3n5mc3ylqeb2z",
@@ -13,11 +13,41 @@
       "likes": "1",
       "category": "인기",
       "publishedAt": "2026-12-26T23:44:02.194Z",
-      "collectedAt": "2026-12-27T01:58:51.068Z",
+      "collectedAt": "2026-12-27T02:04:17.448Z",
       "titleKo": "방출 독립적 시냅스 우울증에 대한 설득력 있는 증거를 통해 단기 가소성에 대한 이해를 높이는 기본 작업…",
       "summaryKo": "소포 재분배 및 도킹 사이트 감소를 통해…",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n5mc3ylqeb2z.webp"
+    },
+    {
+      "id": "e36ec90fe060",
+      "kind": "news",
+      "lang": "ko",
+      "title": "'메탄 저감 벼' 개발 류충민 생명연 센터장, 정부 최초 도입 '국가과학기술자' 선정",
+      "summary": "류충민 한국생명공학연구원(원장 권석윤) 감염병연구센터장이 정부가 올해 처음 도입한 '2026년…",
+      "detail": "류충민 한국생명공학연구원(원장 권석윤) 감염병연구센터장이 정부가 올해 처음 도입한 '2026년 리더급 국가과학기술자'에 선정됐다. 67개 기관 158명 신청자 가운데 최종 확정된 17명에 포함됐다. 과학기술정보통신부는 지난 24일 기초기반, 생명,…",
+      "link": "https://www.etnews.com/20261227000050",
+      "source": "전자신문",
+      "image": "http://www.bing.com/th?id=ONUT.cshSpWsm-u5qpJ391TZY3Q&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-26T12:48:00.000Z",
+      "collectedAt": "2026-12-27T02:04:17.448Z",
+      "thumb": "/thumbs/e36ec90fe060.png"
+    },
+    {
+      "id": "39901eb76978",
+      "kind": "news",
+      "lang": "ko",
+      "title": "충북자연과학교육원, 겨울방학 'PLAY 과학교실'",
+      "summary": "김재광 기자 = 충북자연과학교육원은 도내 3~6학년 초등학생을 대상으로 내년 1월 11~12일…",
+      "detail": "김재광 기자 = 충북자연과학교육원은 도내 3~6학년 초등학생을 대상으로 내년 1월 11~12일 '겨울방학 PLAY 과학교실'을 운영한다고 27일 밝혔다. PLAY 과학교실은 학생들이 직접 실험하고 결과를 관찰·분석하는 체험 중심의 창의융합 과학 교육…",
+      "link": "https://www.newsis.com/view/NISX20261227_0003924597",
+      "source": "뉴시스",
+      "image": "http://www.bing.com/th?id=ONUT.FA90AeZl1k2SOdzQTxrBmA&pid=News",
+      "category": "교육",
+      "publishedAt": "2026-12-26T11:21:00.000Z",
+      "collectedAt": "2026-12-27T02:04:17.448Z",
+      "thumb": "/thumbs/39901eb76978.jpg"
     },
     {
       "id": "e28962923913",
@@ -2378,35 +2408,6 @@
       "translator": "google",
       "detailKo": "과학자들은 초기 발달 과정에서 DNA의 약 61%를 체계적으로 삭제하는 동시에 DNA를 보존하는 놀라운 벌레를 발견했습니다.",
       "thumb": "/thumbs/c8796ba2bfad.webp"
-    },
-    {
-      "id": "57a1f08d878d",
-      "kind": "news",
-      "lang": "ko",
-      "title": "이연제약, 황반변성 유전자치료제 美 임상 2b상 '청신호'…\"내년 투약\"",
-      "summary": "이연제약이 파트너사 엘리시젠과 공동개발 중인 습성 노인성 황반변성 유전자치료제의 미국 임상 2b상…",
-      "detail": "이연제약이 파트너사 엘리시젠과 공동개발 중인 습성 노인성 황반변성 유전자치료제의 미국 임상 2b상 진입에 '청신호'가 켜졌다. 이연제약은 최대주주로 있는 엘리시젠이 지난 11월 미국 식품의약국(FDA)에 제출한 유전자치료제 후보물질 'NG101'의…",
-      "link": "https://www.mt.co.kr/thebio/2026/12/22/2026122117254520046",
-      "source": "머니투데이",
-      "category": "의학·바이오",
-      "publishedAt": "2026-12-21T10:30:00.000Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "thumb": "/thumbs/57a1f08d878d.jpg"
-    },
-    {
-      "id": "44273db3efe4",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국립생물자원관 - 한반도 생물자원의 과거와 현재를 잇는 생태 허브",
-      "summary": "인천in이 (사)인천학회와 함께 광역도시 인천의 숨겨진 보물을 찾아 나서는 를 매주 화요일 연재합니다",
-      "detail": "인천in이 (사)인천학회와 함께 광역도시 인천의 숨겨진 보물을 찾아 나서는 를 매주 화요일 연재합니다. (사)인천학회와 인천시 건축사회, 인천건축가회 회원 등 전문가들이 선정한 명소 109곳, 인천의 다양한 역사문화 공간들을 찾아 소개합니다.…",
-      "link": "https://www.incheonin.com/news/articleView.html?idxno=123189",
-      "source": "인천in",
-      "image": "http://www.bing.com/th?id=ONUT.K5IPHz9GlFytf5ZL0bh-vw&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-21T10:21:00.000Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "thumb": "/thumbs/44273db3efe4.jpg"
     }
   ]
 }
