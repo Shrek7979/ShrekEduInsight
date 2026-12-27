@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:04:17.448Z",
+  "updatedAt": "2026-12-27T02:07:39.752Z",
   "items": [
     {
       "id": "bsky-3n5mc3ylqeb2z",
@@ -13,7 +13,7 @@
       "likes": "1",
       "category": "인기",
       "publishedAt": "2026-12-26T23:44:02.194Z",
-      "collectedAt": "2026-12-27T02:04:17.448Z",
+      "collectedAt": "2026-12-27T02:07:39.752Z",
       "titleKo": "방출 독립적 시냅스 우울증에 대한 설득력 있는 증거를 통해 단기 가소성에 대한 이해를 높이는 기본 작업…",
       "summaryKo": "소포 재분배 및 도킹 사이트 감소를 통해…",
       "translator": "google",
@@ -31,7 +31,7 @@
       "image": "http://www.bing.com/th?id=ONUT.cshSpWsm-u5qpJ391TZY3Q&pid=News",
       "category": "의학·바이오",
       "publishedAt": "2026-12-26T12:48:00.000Z",
-      "collectedAt": "2026-12-27T02:04:17.448Z",
+      "collectedAt": "2026-12-27T02:07:39.752Z",
       "thumb": "/thumbs/e36ec90fe060.png"
     },
     {
@@ -46,8 +46,23 @@
       "image": "http://www.bing.com/th?id=ONUT.FA90AeZl1k2SOdzQTxrBmA&pid=News",
       "category": "교육",
       "publishedAt": "2026-12-26T11:21:00.000Z",
-      "collectedAt": "2026-12-27T02:04:17.448Z",
+      "collectedAt": "2026-12-27T02:07:39.752Z",
       "thumb": "/thumbs/39901eb76978.jpg"
+    },
+    {
+      "id": "e0c9d8503563",
+      "kind": "news",
+      "lang": "ko",
+      "title": "장수마을 오키나와 노인들 장내세균 분석했더니 특정 균 많을수록 인지기능 우수",
+      "summary": "세계적인 장수 지역으로 알려진 일본 오키나와 고령자들의 장내 미생물을 분석한 결과 특정 장내세균이…",
+      "detail": "세계적인 장수 지역으로 알려진 일본 오키나와 고령자들의 장내 미생물을 분석한 결과 특정 장내세균이 많을수록 인지기능이 우수한 것으로 나타났다.반면 경도인지장애가 있는 고령자들에게서는 장 점막의 보호 기능을 약화시킬 수 있는 미생물의 대사 기능이…",
+      "link": "https://www.msn.com/ko-kr/news/other/%EC%9E%A5%EC%88%98%EB%A7%88%EC%9D%84-%EC%98%A4%ED%82%A4%EB%82%98%EC%99%80-%EB%85%B8%EC%9D%B8%EB%93%A4-%EC%9E%A5%EB%82%B4%EC%84%B8%EA%B7%A0-%EB%B6%84%EC%84%9D%ED%96%88%EB%8D%94%EB%8B%88-%ED%8A%B9%EC%A0%95-%EA%B7%A0-%EB%A7%8E%EC%9D%84%EC%88%98%EB%A1%9D-%EC%9D%B8%EC%A7%80%EA%B8%B0%EB%8A%A5-%EC%9A%B0%EC%88%98/ar-AA2kk3km",
+      "source": "메디컬투데이",
+      "image": "http://www.bing.com/th?id=ONUT.DJoG4LH0QbYXqDh16VFxEg&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2026-12-25T02:31:58.000Z",
+      "collectedAt": "2026-12-27T02:07:39.752Z",
+      "thumb": "/thumbs/e0c9d8503563.jpg"
     },
     {
       "id": "e28962923913",
@@ -198,7 +213,7 @@
       "category": "연구",
       "publishedAt": "2026-12-25T16:01:00.000Z",
       "collectedAt": "2026-12-26T02:11:09.793Z",
-      "thumb": "/thumbs/762492ea8e76.jpg"
+      "thumb": "/thumbs/762492ea8e76.png"
     },
     {
       "id": "284f1dff5f7a",
@@ -320,7 +335,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-24T22:06:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.618Z",
-      "thumb": "/thumbs/cd76d57c7e16.jpg"
+      "thumb": "/thumbs/cd76d57c7e16.webp"
     },
     {
       "id": "1b3a459e1277",
@@ -953,7 +968,7 @@
       "summaryKo": "데니소바인의 화석 이빨은 적어도…",
       "translator": "google",
       "detailKo": "최소 104,500~42,600년 전의 데니소바인 화석 이빨이 발견되었으며, 중국 남부 아열대 지역에서 두 개의 이빨이 더 발견되었습니다.",
-      "thumb": "/thumbs/dd6c67226a8e.png"
+      "thumb": "/thumbs/dd6c67226a8e.jpg"
     },
     {
       "id": "0fe7a37acab2",
@@ -971,7 +986,7 @@
       "summaryKo": "매우 도전적인 실험에서 밝혀진 사실은…",
       "translator": "google",
       "detailKo": "매우 어려운 실험을 통해 활성 메탄 생성 효소의 구조가 밝혀졌으며 연구를 위한 청사진을 제공했습니다.",
-      "thumb": "/thumbs/0fe7a37acab2.png"
+      "thumb": "/thumbs/0fe7a37acab2.jpg"
     },
     {
       "id": "84b490e064c1",
@@ -1319,7 +1334,7 @@
       "category": "연구",
       "publishedAt": "2026-12-22T19:24:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.906Z",
-      "thumb": "/thumbs/9022b9c43cf2.jpg"
+      "thumb": "/thumbs/9022b9c43cf2.png"
     },
     {
       "id": "b942c9d347f2",
@@ -1802,7 +1817,7 @@
       "summaryKo": "일부의 악의적인 성격에 대한 인식이 커지고 있습니다",
       "translator": "google",
       "detailKo": "일부 거미류의 독성에 대한 인식이 높아지고 있으며 이번 주 자연에서 선정한 사진 보정 기술이 주목을 받고 있습니다.",
-      "thumb": "/thumbs/38244c929fd1.png"
+      "thumb": "/thumbs/38244c929fd1.jpg"
     },
     {
       "id": "41f3dd6e242e",
@@ -1820,7 +1835,7 @@
       "summaryKo": "척추동물의 뇌하수체는 호르몬을 분비하고…",
       "translator": "google",
       "detailKo": "척추동물의 뇌하수체는 호르몬을 분비하고 얼굴 발달에 영향을 미칩니다. 화석 데이터는 이 패턴화 역할이 어떻게 진화했는지를 보여줍니다.",
-      "thumb": "/thumbs/41f3dd6e242e.png"
+      "thumb": "/thumbs/41f3dd6e242e.jpg"
     },
     {
       "id": "1c7c52081424",
@@ -2390,24 +2405,6 @@
       "summaryKo": "설득력 있는 증거는 인간이 다음에 민감하다는 것을 보여줍니다",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n56rnwgr7p2l.webp"
-    },
-    {
-      "id": "c8796ba2bfad",
-      "kind": "news",
-      "lang": "en",
-      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-      "summary": "Scientists have discovered a remarkable worm that…",
-      "detail": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-21T13:00:53.000Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "titleKo": "과학자들은 자신의 DNA의 61%를 삭제하는 기괴한 벌레를 발견했습니다.",
-      "summaryKo": "과학자들이 놀라운 벌레를 발견했습니다",
-      "translator": "google",
-      "detailKo": "과학자들은 초기 발달 과정에서 DNA의 약 61%를 체계적으로 삭제하는 동시에 DNA를 보존하는 놀라운 벌레를 발견했습니다.",
-      "thumb": "/thumbs/c8796ba2bfad.webp"
     }
   ]
 }
