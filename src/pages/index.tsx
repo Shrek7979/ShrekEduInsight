@@ -114,6 +114,8 @@ export default function ReelsPage({ initial, inquiries, dayIndex }: Props) {
   // 스토리로 볼 카드 (누른 순간의 목록을 고정해, 보는 사이 읽음 처리돼도 카드가 빠지지 않게)
   const [storyIds, setStoryIds] = useState<Set<string>>(new Set())
   const [now, setNow] = useState<number | null>(null)
+  /** 허브 옆 패널 안에서 열렸는지: 그때는 허브 링크를 숨긴다 */
+  const [framed, setFramed] = useState(true)
   const saved = useStoredSet('edu-hub:saved')
   const read = useStoredSet('edu-hub:read')
 
@@ -122,6 +124,7 @@ export default function ReelsPage({ initial, inquiries, dayIndex }: Props) {
     // 예전 과목 사이트에서 넘어온 주소(?s=math 등)면 그 과목을 바로 보여 줌
     const fromSubject = SUBJECTS.find((s) => s.key === new URLSearchParams(window.location.search).get('s'))
     if (fromSubject) setCategory(fromSubject.name)
+    setFramed(window.self !== window.top)
     const autoplay = new URLSearchParams(window.location.search).get('auto') === '1'
     if (autoplay) {
       loop.current = true
@@ -542,6 +545,11 @@ export default function ReelsPage({ initial, inquiries, dayIndex }: Props) {
               {TAGLINE}
             </button>
             <ScheduleButton now={now} />
+            {!framed && (
+              <a href="https://shrekmath-hub.vercel.app/" className="shrink-0 text-[12px] font-semibold text-white/70 underline-offset-4 hover:text-white hover:underline xl:hidden">
+                ‹ 허브
+              </a>
+            )}
             <Link href="/about/" className="shrink-0 text-[12px] font-semibold text-white/45 underline-offset-4 hover:text-white hover:underline">
               소개
             </Link>
