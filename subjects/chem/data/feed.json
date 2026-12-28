@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-28T14:07:08.565Z",
+  "updatedAt": "2026-12-28T14:09:42.102Z",
   "items": [
+    {
+      "id": "efae2dc3c2f3",
+      "kind": "news",
+      "lang": "ko",
+      "title": "'유해물질' 기업 스스로 줄인다… ‘녹색화학 자율진단 안내서’ 배포",
+      "summary": "기후에너지환경부(장관 김성환)는 사람과 환경을 선제적으로 지키는 녹색화학 확산을 위해 ‘녹색화학…",
+      "detail": "기후에너지환경부(장관 김성환)는 사람과 환경을 선제적으로 지키는 녹색화학 확산을 위해 ‘녹색화학 자율진단 안내서’를 12월29일 누리집을 통해 배포한다고 28일 밝혔다. 이번 안내서는 기업이 자율적으로 화학물질 관리 수준을 진단하여 유해물질 사용을…",
+      "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206550",
+      "source": "에너지데일리",
+      "image": "http://www.bing.com/th?id=ONUT.oaYjgfMqgZvCj_axG98niw&pid=News",
+      "category": "환경·안전",
+      "publishedAt": "2026-12-28T04:07:00.000Z",
+      "collectedAt": "2026-12-28T14:09:42.102Z",
+      "thumb": "/thumbs/efae2dc3c2f3.png"
+    },
+    {
+      "id": "0edd0fca5b4a",
+      "kind": "news",
+      "lang": "en",
+      "title": "Scientists discover a better way to make materials glow in the dark",
+      "summary": "Researchers have uncovered the molecular secrets to…",
+      "detail": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-21T04:01:18.000Z",
+      "collectedAt": "2026-12-28T14:09:42.102Z",
+      "titleKo": "과학자들이 물질을 어둠 속에서 빛나게 만드는 더 나은 방법을 발견했습니다.",
+      "summaryKo": "연구자들은 분자의 비밀을 밝혀냈습니다…",
+      "translator": "google",
+      "detailKo": "연구원들은 더 효율적이고 오래 지속되는 유기 야광 물질을 만드는 분자 비밀을 밝혀냈습니다.",
+      "thumb": "/thumbs/0edd0fca5b4a.webp"
+    },
     {
       "id": "bsky-3n5qby3w5cc2x",
       "kind": "news",
@@ -295,7 +328,7 @@
       "category": "교육",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "collectedAt": "2026-12-28T02:09:35.919Z",
-      "thumb": "/thumbs/db74b58463d4.jpg"
+      "thumb": "/thumbs/db74b58463d4.png"
     },
     {
       "id": "bsky-3n5olu7p3n22j",
@@ -837,7 +870,7 @@
       "category": "입시",
       "publishedAt": "2026-12-24T23:31:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.641Z",
-      "thumb": "/thumbs/f716fbb2fd11.png"
+      "thumb": "/thumbs/f716fbb2fd11.jpg"
     },
     {
       "id": "950c3eae198c",
@@ -1872,7 +1905,7 @@
       "category": "환경·안전",
       "publishedAt": "2026-12-22T16:44:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.905Z",
-      "thumb": "/thumbs/293ba1d08b30.png"
+      "thumb": "/thumbs/293ba1d08b30.jpg"
     },
     {
       "id": "ba00aaa0f47c",
@@ -2439,42 +2472,6 @@
       "summaryKo": "켐스키 🧪",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n57d6d6ios2o.webp"
-    },
-    {
-      "id": "845c4ff6f5b0",
-      "kind": "news",
-      "lang": "en",
-      "title": "Opinion: Africa’s agro-waste is ripe for chemical innovation",
-      "summary": "What looks like rubbish on a farm or in a processing…",
-      "detail": "What looks like rubbish on a farm or in a processing yard may be the starting point for greener materials",
-      "link": "https://cen.acs.org/environment/green-chemistry/africa-green-chemistry-agricultural-waste/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "source": "C&EN",
-      "category": "해외",
-      "publishedAt": "2026-12-21T17:57:33.000Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "titleKo": "의견: 아프리카의 농업 폐기물은 화학적 혁신에 적합합니다.",
-      "summaryKo": "농장이나 처리 과정에서 쓰레기처럼 보이는 것은…",
-      "translator": "google",
-      "detailKo": "농장이나 가공장에서 쓰레기처럼 보이는 것이 친환경 소재의 출발점이 될 수 있습니다.",
-      "thumb": "/thumbs/845c4ff6f5b0.webp"
-    },
-    {
-      "id": "3b20ee5217c5",
-      "kind": "news",
-      "lang": "en",
-      "title": "ACS members recognized for leadership and service in the chemistry enterprise",
-      "summary": "The ACS Division of Business Development and Management…",
-      "detail": "The ACS Division of Business Development and Management gave 3 awards in 2026 acknowledging excellence in industry",
-      "link": "https://cen.acs.org/acs-news/acs-members-recognized-leadership-service/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
-      "source": "C&EN",
-      "category": "해외",
-      "publishedAt": "2026-12-21T17:00:02.000Z",
-      "collectedAt": "2026-12-22T00:08:12.444Z",
-      "titleKo": "화학 기업에서 리더십과 서비스를 인정받은 ACS 회원",
-      "summaryKo": "ACS 사업 개발 및 관리 부서…",
-      "translator": "google",
-      "detailKo": "ACS 비즈니스 개발 및 관리 부서는 2026년에 업계 우수성을 인정받아 3개의 상을 받았습니다.",
-      "thumb": "/thumbs/3b20ee5217c5.webp"
     }
   ]
 }

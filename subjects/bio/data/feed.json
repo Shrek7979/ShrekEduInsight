@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-28T14:07:08.565Z",
+  "updatedAt": "2026-12-28T14:09:42.092Z",
   "items": [
+    {
+      "id": "0b5e462a4f87",
+      "kind": "news",
+      "lang": "ko",
+      "title": "다가오는 설렘 가득한 크리스마스! 루돌프의 주인공!",
+      "summary": "다가오는 설렘 가득한 크리스마스!",
+      "detail": "다가오는 설렘 가득한 크리스마스! 크리스마스 하면 반짝이는 트리와 함께 산타클로스와 루돌프가 떠오르죠? ‘루돌프 사슴코’라는 노래 가사처럼 루돌프는 사슴의 모습으로 우리에게 익숙한데요. 그중에서도 루돌프의 모델로 알려진 동물이 바로 사슴과에 속하는…",
+      "link": "https://blog.naver.com/nibr_bio/224520522287?fromRss=true&trackingCode=rss",
+      "source": "네이버 블로그 국립생물자원관",
+      "category": "인기",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "collectedAt": "2026-12-28T14:09:42.092Z",
+      "thumb": "/thumbs/0b5e462a4f87.png"
+    },
+    {
+      "id": "d338bc5898b6",
+      "kind": "news",
+      "lang": "en",
+      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "summary": "Ancient marine worms with remarkably well-preserved…",
+      "detail": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "source": "ScienceDaily",
+      "category": "해외",
+      "publishedAt": "2026-12-17T11:43:09.000Z",
+      "collectedAt": "2026-12-28T14:09:42.092Z",
+      "titleKo": "고대의 “음경 벌레”는 동물 생활이 시작될 때부터 유전적 비밀을 간직하고 있습니다",
+      "summaryKo": "놀랍도록 잘 보존된 고대 해양 벌레…",
+      "translator": "google",
+      "detailKo": "놀랍도록 잘 보존된 게놈을 가진 고대 해양 벌레는 과학자들이 동물 진화의 비밀을 밝혀내는 데 도움을 주고 있습니다.",
+      "thumb": "/thumbs/d338bc5898b6.webp"
+    },
+    {
+      "id": "e6b19ee69b9a",
+      "kind": "video",
+      "lang": "en",
+      "title": "This AI Company Has No Shame",
+      "summary": "Is AI Slop going to destroy kurzgesagt?",
+      "detail": "Is AI Slop going to destroy kurzgesagt? Research, factchecking, human effort, creativity, love and time we continuously put into these…",
+      "link": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+      "source": "Kurzgesagt",
+      "image": "https://i4.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
+      "views": 12888856,
+      "category": "인기",
+      "publishedAt": "2026-12-03T15:00:01.000Z",
+      "collectedAt": "2026-12-28T14:09:42.092Z",
+      "titleKo": "이 AI 회사는 부끄러움이 없습니다",
+      "summaryKo": "AI Slop이 kurzgesagt를 파괴할 예정인가요?",
+      "translator": "google",
+      "detailKo": "AI Slop이 kurzgesagt를 파괴할 예정인가요? 연구, 사실 확인, 인간의 노력, 창의성, 사랑과 시간을 지속적으로 투자합니다…",
+      "thumb": "/thumbs/e6b19ee69b9a.jpg"
+    },
+    {
+      "id": "02ed7f85d4b9",
+      "kind": "video",
+      "lang": "en",
+      "title": "Why Green Mammals Don’t Exist",
+      "summary": "All over the animal kingdom, animals have evolved to…",
+      "detail": "All over the animal kingdom, animals have evolved to blend into the green places where they live. But there’s one pretty obvious exception:…",
+      "link": "https://www.youtube.com/watch?v=rXba_rlNCjo",
+      "source": "MinuteEarth",
+      "image": "https://i3.ytimg.com/vi/rXba_rlNCjo/hqdefault.jpg",
+      "views": 2118630,
+      "category": "인기",
+      "publishedAt": "2026-11-30T19:14:05.000Z",
+      "collectedAt": "2026-12-28T14:09:42.092Z",
+      "titleKo": "녹색 포유류가 존재하지 않는 이유",
+      "summaryKo": "동물의 왕국 전체에서 동물은 다음과 같이 진화했습니다",
+      "translator": "google",
+      "detailKo": "동물계 전체에서 동물은 자신이 사는 녹지와 조화를 이루도록 진화했습니다. 하지만 아주 명백한 예외가 하나 있습니다.",
+      "thumb": "/thumbs/02ed7f85d4b9.jpg"
+    },
     {
       "id": "bsky-3n5q55ivars2n",
       "kind": "news",
@@ -755,7 +827,7 @@
       "category": "연구",
       "publishedAt": "2026-12-25T16:01:00.000Z",
       "collectedAt": "2026-12-26T02:11:09.793Z",
-      "thumb": "/thumbs/762492ea8e76.png"
+      "thumb": "/thumbs/762492ea8e76.jpg"
     },
     {
       "id": "284f1dff5f7a",
@@ -877,7 +949,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-24T22:06:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.618Z",
-      "thumb": "/thumbs/cd76d57c7e16.webp"
+      "thumb": "/thumbs/cd76d57c7e16.jpg"
     },
     {
       "id": "1b3a459e1277",
@@ -1510,7 +1582,7 @@
       "summaryKo": "데니소바인의 화석 이빨은 적어도…",
       "translator": "google",
       "detailKo": "최소 104,500~42,600년 전의 데니소바인 화석 이빨이 발견되었으며, 중국 남부 아열대 지역에서 두 개의 이빨이 더 발견되었습니다.",
-      "thumb": "/thumbs/dd6c67226a8e.jpg"
+      "thumb": "/thumbs/dd6c67226a8e.png"
     },
     {
       "id": "0fe7a37acab2",
@@ -1528,7 +1600,7 @@
       "summaryKo": "매우 도전적인 실험에서 밝혀진 사실은…",
       "translator": "google",
       "detailKo": "매우 어려운 실험을 통해 활성 메탄 생성 효소의 구조가 밝혀졌으며 연구를 위한 청사진을 제공했습니다.",
-      "thumb": "/thumbs/0fe7a37acab2.jpg"
+      "thumb": "/thumbs/0fe7a37acab2.png"
     },
     {
       "id": "84b490e064c1",
@@ -1876,7 +1948,7 @@
       "category": "연구",
       "publishedAt": "2026-12-22T19:24:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.906Z",
-      "thumb": "/thumbs/9022b9c43cf2.png"
+      "thumb": "/thumbs/9022b9c43cf2.jpg"
     },
     {
       "id": "b942c9d347f2",
@@ -2324,78 +2396,6 @@
       "publishedAt": "2026-12-22T04:30:00.000Z",
       "collectedAt": "2026-12-23T00:10:24.802Z",
       "thumb": "/thumbs/2b7461841d31.jpg"
-    },
-    {
-      "id": "dcfadd6d6871",
-      "kind": "news",
-      "lang": "en",
-      "title": "This bacteria-powered computer gets more powerful as it grows",
-      "summary": "Scientists have created a living computer that uses…",
-      "detail": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-22T03:47:23.000Z",
-      "collectedAt": "2026-12-23T00:10:24.802Z",
-      "titleKo": "박테리아로 구동되는 이 컴퓨터는 성장할수록 더욱 강력해집니다.",
-      "summaryKo": "과학자들은 다음을 사용하는 살아있는 컴퓨터를 만들었습니다…",
-      "translator": "google",
-      "detailKo": "과학자들은 빠르게 증식하는 박테리아를 사용하여 수많은 수학적 가능성을 탐구하는 살아있는 컴퓨터를 만들었습니다.",
-      "thumb": "/thumbs/dcfadd6d6871.webp"
-    },
-    {
-      "id": "38244c929fd1",
-      "kind": "news",
-      "lang": "en",
-      "title": "Spider bites in the spotlight",
-      "summary": "Awareness grows of the venomous nature of some…",
-      "detail": "Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature…",
-      "link": "https://www.nature.com/articles/d41586-026-03729-1",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "collectedAt": "2026-12-23T00:10:24.802Z",
-      "titleKo": "거미가 주목을 받고 있다",
-      "summaryKo": "일부의 악의적인 성격에 대한 인식이 커지고 있습니다",
-      "translator": "google",
-      "detailKo": "일부 거미류의 독성에 대한 인식이 높아지고 있으며 이번 주 자연에서 선정한 사진 보정 기술이 주목을 받고 있습니다.",
-      "thumb": "/thumbs/38244c929fd1.jpg"
-    },
-    {
-      "id": "41f3dd6e242e",
-      "kind": "news",
-      "lang": "en",
-      "title": "Fixing a hole in vertebrate evolution",
-      "summary": "The vertebrate pituitary gland secretes hormones and…",
-      "detail": "The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to…",
-      "link": "https://www.nature.com/articles/d41586-026-04097-6",
-      "source": "Nature",
-      "category": "해외",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "collectedAt": "2026-12-23T00:10:24.802Z",
-      "titleKo": "척추동물 진화의 구멍을 고치다",
-      "summaryKo": "척추동물의 뇌하수체는 호르몬을 분비하고…",
-      "translator": "google",
-      "detailKo": "척추동물의 뇌하수체는 호르몬을 분비하고 얼굴 발달에 영향을 미칩니다. 화석 데이터는 이 패턴화 역할이 어떻게 진화했는지를 보여줍니다.",
-      "thumb": "/thumbs/41f3dd6e242e.jpg"
-    },
-    {
-      "id": "1c7c52081424",
-      "kind": "news",
-      "lang": "en",
-      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon…",
-      "summary": "A newly identified Arctic bacterium appears to have an…",
-      "detail": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-      "source": "ScienceDaily",
-      "category": "해외",
-      "publishedAt": "2026-12-17T12:15:25.000Z",
-      "collectedAt": "2026-12-23T00:10:24.802Z",
-      "titleKo": "과학자들이 동물처럼 먹고 탄소를 포획하는 이상한 북극 미생물을 발견했습니다.",
-      "summaryKo": "새로 확인된 북극 박테리아는…",
-      "translator": "google",
-      "detailKo": "새로 확인된 북극 박테리아는 식물과 식물의 특성을 결합한 특별한 생존 전략을 가지고 있는 것으로 나타났습니다.",
-      "thumb": "/thumbs/1c7c52081424.webp"
     }
   ]
 }

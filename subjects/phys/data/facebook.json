@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-28T02:15:16.869Z",
+  "updatedAt": "2026-12-28T14:12:42.429Z",
   "items": [
     {
-      "id": "fb-c7544a77860e",
+      "id": "fb-9d594d31a564",
       "kind": "news",
       "lang": "en",
       "title": "From all of us at CERN to you and yours: we wish you happy holidays!",
       "summary": "S",
-      "link": "https://www.facebook.com/cern/posts/pfbid026my4eCpBxuGdkmSMqivkM1PX12PGVUoPKWSRAenpCZnngj37WVQw7zZbiUgaN2pBl",
+      "link": "https://www.facebook.com/cern/posts/pfbid0275maui7eyE1kinZdkZDGQ7RKAwxNAysoPMu5hUWHq7UvaPUyjmAPvVrD2vDhMbnpl",
       "source": "Facebook CERN",
       "category": "인기",
-      "publishedAt": "2026-12-25T14:11:51.997Z",
-      "thumb": "/social/fb/fb-c7544a77860e.jpg",
+      "publishedAt": "2026-12-25T14:12:32.248Z",
+      "thumb": "/social/fb/fb-9d594d31a564.jpg",
       "refs": [],
-      "collectedAt": "2026-12-26T14:12:03.444Z",
+      "collectedAt": "2026-12-28T14:12:42.429Z",
       "titleKo": "CERN의 우리 모두가 여러분과 여러분에게 보내는 메시지입니다. 행복한 휴가를 보내시기 바랍니다!",
       "summaryKo": "에스",
       "translator": "google"
@@ -70,18 +70,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-ebcc64111b20",
+      "id": "fb-831e3b837091",
       "kind": "news",
       "lang": "en",
       "title": "A federal judge blocked DHS from capping international students' stays in the U.S. at four years.",
       "summary": "The ruling protects researchers in fields like physics,…",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid04FX1CtFgJ2UKzRP7VffsM1pNcJXvU1VizFTXevHi1iVRGfMW3YcEfepwju2K3wrgl",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid027d1BpucJKZr61gWvDHK4yvx17XCAXLw2jQrkdoJ6AH7EnkhGKbQRT9328zvVci2sl",
       "source": "Facebook American Physical Society",
       "category": "인기",
-      "publishedAt": "2026-12-22T14:09:58.619Z",
-      "thumb": "/social/fb/fb-ebcc64111b20.jpg",
+      "publishedAt": "2026-12-22T14:12:21.300Z",
+      "thumb": "/social/fb/fb-831e3b837091.jpg",
       "refs": [],
-      "collectedAt": "2026-12-27T14:10:21.311Z",
+      "collectedAt": "2026-12-28T14:12:42.429Z",
       "titleKo": "연방 판사는 DHS가 유학생의 미국 체류 기간을 4년으로 제한하는 것을 금지했습니다.",
       "summaryKo": "이번 판결은 물리학과 같은 분야의 연구자를 보호합니다.",
       "translator": "google"
@@ -577,23 +577,6 @@
       "collectedAt": "2026-11-29T23:11:25.646Z",
       "titleKo": "일요일에 잠깐 듣고 싶으신가요?",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-da4c86d6d49a",
-      "kind": "news",
-      "lang": "en",
-      "title": "Einstein was a keen violinist, but what impact did his passion for music have on his science?",
-      "summary": "Find out from particle physicist Brian Foster, author…",
-      "link": "https://www.facebook.com/physicsworld/posts/pfbid031cw7PcRUS9qsz7h44QpP8C7aSubgVP5x7CJxiWHZbjBvwaXBJRpXHqC1FUUqyS2al",
-      "source": "Facebook Physics World",
-      "category": "인기",
-      "publishedAt": "2026-11-28T13:17:01.699Z",
-      "thumb": "/social/fb/fb-da4c86d6d49a.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-29T13:17:33.933Z",
-      "titleKo": "아인슈타인은 열정적인 바이올리니스트였지만, 음악에 대한 그의 열정이 그의 과학에 어떤 영향을 미쳤습니까?",
-      "summaryKo": "저자인 입자 물리학자 브라이언 포스터(Brian Foster)에게서 알아보세요…",
       "translator": "google"
     }
   ]

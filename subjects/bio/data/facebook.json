@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-27T14:11:28.885Z",
+  "updatedAt": "2026-12-28T14:13:46.456Z",
   "items": [
+    {
+      "id": "fb-de50c9afdbff",
+      "kind": "news",
+      "lang": "en",
+      "title": "Charles Craik’s entrepreneurial journey shows how curiosity-driven chemistry led to multiple biotech companies, and how tools,…",
+      "summary": "collaboration and unmet clinical needs sh",
+      "link": "https://www.facebook.com/asbmb/posts/pfbid02yShkqVtvypVBH618vSvzo6Y5Q73Hhhz9jKDtiRV5hDbmywWiQHjFB1VkjYjULW2sl",
+      "source": "Facebook ASBMB",
+      "category": "인기",
+      "publishedAt": "2026-12-27T18:13:16.031Z",
+      "thumb": "/social/fb/fb-de50c9afdbff.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-28T14:13:46.456Z",
+      "titleKo": "Charles Craik의 기업가 여정은 호기심에 기반한 화학이 어떻게 여러 생명공학 회사를 탄생시켰는지, 그리고 도구가 어떻게…",
+      "summaryKo": "협력과 충족되지 않은 임상적 요구",
+      "translator": "google"
+    },
+    {
+      "id": "fb-93011affac24",
+      "kind": "news",
+      "lang": "en",
+      "title": "Our collection, launched in October, highlights research on the mechanisms and biological significance of environmentally driven epigenetic…",
+      "summary": "inheritance",
+      "link": "https://www.facebook.com/elifesciences/posts/pfbid0G8rQuMnE12y4J74j3UVg7H7YdfZMmNKK4d6XtNXTzAnCsKNE8Twij6Dx7DQpj3V9l",
+      "source": "Facebook eLife",
+      "category": "인기",
+      "publishedAt": "2026-12-27T14:12:55.002Z",
+      "thumb": "/social/fb/fb-93011affac24.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-28T14:13:46.456Z",
+      "titleKo": "10월에 출시된 우리 컬렉션은 환경에 기반한 후생유전학의 메커니즘과 생물학적 중요성에 대한 연구를 강조합니다.",
+      "summaryKo": "계승",
+      "translator": "google"
+    },
     {
       "id": "fb-eeb7e7d7b46b",
       "kind": "video",
@@ -116,9 +150,9 @@
       "thumb": "/social/fb/fb-61880cf9bb5b.jpg",
       "refs": [],
       "collectedAt": "2026-12-27T14:11:28.885Z",
-      "titleKo": "인류 시대 12,026년이 저물어가고 있습니다. 정말 다사다난했던 한 해였습니다!",
-      "summaryKo": "저희와 함께 이 여정을 함께해 주셔서 감사합니다. 그리고 감사합니다...",
-      "translator": "mymemory"
+      "titleKo": "인간 시대 12,026년이 거의 끝나가고 있습니다. 참으로 참으로 놀라운 해였습니다!",
+      "summaryKo": "우리와 함께 이 여정을 함께해주셔서 감사합니다.",
+      "translator": "google"
     },
     {
       "id": "fb-d173aca829ec",

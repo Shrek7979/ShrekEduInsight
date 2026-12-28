@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:10:33.708Z",
+  "updatedAt": "2026-12-28T14:12:54.056Z",
   "items": [
     {
       "id": "fb-df880a166469",
@@ -19,6 +19,23 @@
       "translator": "google"
     },
     {
+      "id": "fb-4b7e802c0fa3",
+      "kind": "news",
+      "lang": "en",
+      "title": "Doing some last-minute holiday baking?",
+      "summary": "The latest edition of Periodic Graphics in C&EN looks…",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid02doCqDdMNXqFbCk36Jvp1wGpeu5Y1WTW2kRGt6KwXoKL6QtL7oh5w7CVPtdbuSwmdl",
+      "source": "Facebook Compound Interest",
+      "category": "인기",
+      "publishedAt": "2026-12-25T14:12:21.843Z",
+      "thumb": "/social/fb/fb-4b7e802c0fa3.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-28T14:12:54.056Z",
+      "titleKo": "마지막 순간에 휴일 베이킹을 하고 계시나요?",
+      "summaryKo": "C&EN의 Periodic Graphics 최신판은 다음과 같습니다.",
+      "translator": "google"
+    },
+    {
       "id": "fb-d679334d9ed5",
       "kind": "news",
       "lang": "en",
@@ -33,23 +50,6 @@
       "collectedAt": "2026-12-26T02:13:44.368Z",
       "titleKo": "왕립화학회의 시즌 인사말",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-4e54c8ed7cdd",
-      "kind": "news",
-      "lang": "en",
-      "title": "Doing some last-minute holiday baking?",
-      "summary": "The latest edition of Periodic Graphics in C&EN looks…",
-      "link": "https://www.facebook.com/compoundchem/posts/pfbid0Zwm82xRYgRttPVkfKJkcwg5Csp4cC1XVErSmKsQLC4BuWnScFAijA89XSmFR7jS1l",
-      "source": "Facebook Compound Interest",
-      "category": "인기",
-      "publishedAt": "2026-12-25T02:11:11.817Z",
-      "thumb": "/social/fb/fb-4e54c8ed7cdd.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-27T02:11:44.662Z",
-      "titleKo": "마지막 순간에 휴일 베이킹을 하고 계시나요?",
-      "summaryKo": "C&EN의 Periodic Graphics 최신판은 다음과 같습니다.",
       "translator": "google"
     },
     {
@@ -441,23 +441,6 @@
       "collectedAt": "2026-11-30T11:15:23.085Z",
       "titleKo": "곧",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-12682ed0a5dd",
-      "kind": "news",
-      "lang": "en",
-      "title": "Clint Allen Reyes sees science as a way to make a difference.",
-      "summary": "From guiding students to tackling complex challenges,…",
-      "link": "https://www.facebook.com/AmericanChemicalSociety/posts/pfbid0K5K8vncbHVmAuTcsSy5fc6QSbr8ijrkXFHfzhd46xzD8MG5aGSdxi2qiRw5Z64D7l",
-      "source": "Facebook American Chemical Society",
-      "category": "인기",
-      "publishedAt": "2026-11-28T13:16:59.916Z",
-      "thumb": "/social/fb/fb-12682ed0a5dd.jpg",
-      "refs": [],
-      "collectedAt": "2026-11-29T13:17:41.083Z",
-      "titleKo": "Clint Allen Reyes는 과학을 변화를 만드는 방법으로 봅니다.",
-      "summaryKo": "학생들을 지도하는 것부터 복잡한 문제를 해결하는 것까지…",
       "translator": "google"
     }
   ]
