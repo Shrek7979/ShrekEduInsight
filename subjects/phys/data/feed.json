@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-27T14:08:14.326Z",
+  "updatedAt": "2026-12-28T02:09:35.918Z",
   "items": [
+    {
+      "id": "25a563140703",
+      "kind": "news",
+      "lang": "ko",
+      "title": "[과학 논구술] 2028 물리 논구술 대비 – 2015/2022 개정 교육과정 비교분석1",
+      "summary": "2022 개정 교육과정이 2025 고등학교 입학생부터 적용되어 2027년에는 드디어 2022 개정…",
+      "detail": "2022 개정 교육과정이 2025 고등학교 입학생부터 적용되어 2027년에는 드디어 2022 개정 교육과정 적용 첫 세대가 2028 대입을 치르게 된다.이번 회차에서는 2015개정교육과정과 2022개정교육과정의 과학과목 중 물리학과 관련된 과목 및…",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=644970",
+      "source": "베리타스알파",
+      "category": "교육",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "collectedAt": "2026-12-28T02:09:35.918Z",
+      "thumb": "/thumbs/25a563140703.png"
+    },
+    {
+      "id": "3772c6c846e6",
+      "kind": "news",
+      "lang": "ko",
+      "title": "암흑물질 정말 있나…30년째 통설 흔드는 천문학자",
+      "summary": "우주에 존재하는 물질의 대부분은 암흑물질(dark matter)로 알려져 있지만, 그 실체는 아직…",
+      "detail": "우주에 존재하는 물질의 대부분은 암흑물질(dark matter)로 알려져 있지만, 그 실체는 아직 확인되지 않았다. 만약 암흑물질이 애초에 존재하지 않는다면 현대 우주론은 수정이 불가피해진다. 이런 가운데 미국의 한 천문학자가 수십 년째 암흑물질에…",
+      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174356",
+      "source": "초이스경제",
+      "image": "http://www.bing.com/th?id=ONUT.TEe6dWLMPKu8dgCEox8_lg&pid=News",
+      "category": "우주·천문",
+      "publishedAt": "2026-12-27T11:16:00.000Z",
+      "collectedAt": "2026-12-28T02:09:35.918Z",
+      "thumb": "/thumbs/3772c6c846e6.jpg"
+    },
+    {
+      "id": "f90aeac198ae",
+      "kind": "video",
+      "lang": "ko",
+      "title": "더러운 음식을 계속 먹다 보면 면역력이 강해질까?",
+      "summary": "아이들이 흙장난을 하면 “저렇게 놀아야 면역력이 생기지”라고 하면서도 그 손으로 과자를 집어…",
+      "detail": "아이들이 흙장난을 하면 “저렇게 놀아야 면역력이 생기지”라고 하면서도 그 손으로 과자를 집어 먹으려고 하면 손부터 씻으라고 합니다. 어느 정도 세균을 접하면서 자라는 게 면역력에 도움이 된다면 더러운 음식을 계속 먹는 것도 도움이 되지 않을까요?…",
+      "link": "https://www.youtube.com/watch?v=RxHk7GLaSCQ",
+      "source": "사물궁이 잡학지식",
+      "image": "https://i3.ytimg.com/vi/RxHk7GLaSCQ/hqdefault.jpg",
+      "views": 299979,
+      "category": "인기",
+      "publishedAt": "2026-12-25T09:30:04.000Z",
+      "collectedAt": "2026-12-28T02:09:35.918Z",
+      "thumb": "/thumbs/f90aeac198ae.jpg"
+    },
+    {
+      "id": "027c6cdd03da",
+      "kind": "video",
+      "lang": "en",
+      "title": "This Bubble Could End the Entire Universe",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=UPRpsqS7XkU",
+      "source": "The Action Lab",
+      "image": "https://i2.ytimg.com/vi/UPRpsqS7XkU/hqdefault.jpg",
+      "views": 4502513,
+      "category": "인기",
+      "publishedAt": "2026-12-19T16:02:20.000Z",
+      "collectedAt": "2026-12-28T02:09:35.918Z",
+      "titleKo": "이 거품은 전체 우주를 끝낼 수 있습니다",
+      "summaryKo": "",
+      "translator": "google",
+      "thumb": "/thumbs/027c6cdd03da.jpg"
+    },
     {
       "id": "5f7dd48f0fe4",
       "kind": "news",
@@ -275,7 +339,7 @@
       "category": "입시",
       "publishedAt": "2026-12-24T23:31:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.704Z",
-      "thumb": "/thumbs/f716fbb2fd11.jpg"
+      "thumb": "/thumbs/f716fbb2fd11.png"
     },
     {
       "id": "f1f688f7dc9f",
@@ -689,7 +753,7 @@
       "category": "양자·첨단",
       "publishedAt": "2026-12-17T10:50:00.000Z",
       "collectedAt": "2026-12-24T01:11:05.735Z",
-      "thumb": "/thumbs/35b640dbcd29.png"
+      "thumb": "/thumbs/35b640dbcd29.jpg"
     },
     {
       "id": "bsky-3n5ej2aaji32j",
@@ -2084,98 +2148,6 @@
       "publishedAt": "2026-12-20T17:31:47.000Z",
       "collectedAt": "2026-12-21T12:08:18.549Z",
       "thumb": "/thumbs/fe7758f77e6e.jpg"
-    },
-    {
-      "id": "2c5a8cc8f871",
-      "kind": "news",
-      "lang": "ko",
-      "title": "사탐런 불붙이는 통합수능? 주요 대학들 성적 높은 1개 과목만",
-      "summary": "문·이과 통합을 목표로 도입되는 2028학년도 통합수능의 취지가 입시 과정에서 퇴색할 수 있다는…",
-      "detail": "문·이과 통합을 목표로 도입되는 2028학년도 통합수능의 취지가 입시 과정에서 퇴색할 수 있다는 우려가 나온다. 서울 주요 대학 상당수가 통합사회와 통합과학 가운데 성적이 높은 1개 과목만 대입에 반영하기로 하면서다. 수험생이 대학별 전형에 맞춰…",
-      "link": "https://www.msn.com/ko-kr/news/other/%EC%82%AC%ED%83%90%EB%9F%B0-%EB%B6%88%EB%B6%99%EC%9D%B4%EB%8A%94-%ED%86%B5%ED%95%A9%EC%88%98%EB%8A%A5-%EC%A3%BC%EC%9A%94-%EB%8C%80%ED%95%99%EB%93%A4-%EC%84%B1%EC%A0%81-%EB%86%92%EC%9D%80-1%EA%B0%9C-%EA%B3%BC%EB%AA%A9%EB%A7%8C/ar-AA2k0xwI",
-      "source": "머니투데이",
-      "image": "http://www.bing.com/th?id=ONUT.70n70jdGXo1I1bJ89_ysOQ&pid=News",
-      "category": "입시",
-      "publishedAt": "2026-12-20T15:50:12.000Z",
-      "collectedAt": "2026-12-21T00:09:04.915Z",
-      "thumb": "/thumbs/2c5a8cc8f871.jpg"
-    },
-    {
-      "id": "f17072e1a409",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[사설]강릉 ‘AI 특화 과학고’ 설립, 미래 먹거리 산실로",
-      "summary": "강원특별자치도교육청과 강릉시가 지난 17일 ‘강원 AI 과학고 강릉 설립을 위한 업무협약’을…",
-      "detail": "강원특별자치도교육청과 강릉시가 지난 17일 ‘강원 AI 과학고 강릉 설립을 위한 업무협약’을 체결하며 도내 두 번째 과학고 신설을 공식화했다. 목표대로 2031년 개교가 이뤄진다면, 1993년 원주에 강원과학고가 문을 연 지 무려 38년 만의…",
-      "link": "https://kwnews.co.kr/article/20261220501414",
-      "source": "강원일보",
-      "category": "교육",
-      "publishedAt": "2026-12-20T16:00:00.000Z",
-      "collectedAt": "2026-12-21T00:07:31.553Z",
-      "thumb": "/thumbs/f17072e1a409.png"
-    },
-    {
-      "id": "ab6f1b57f863",
-      "kind": "news",
-      "lang": "ko",
-      "title": "이투스북, 통합사회·통합과학 실전 모의고사 ‘본 수능실전 500제’ 선보여",
-      "summary": "이투스북이 2028학년도 수능 탐구영역에 대비하기 위한 실전 모의고사 교재 ‘본 통합사회 수능실전…",
-      "detail": "이투스북이 2028학년도 수능 탐구영역에 대비하기 위한 실전 모의고사 교재 ‘본 통합사회 수능실전 500제’와 ‘본 통합과학 수능실전 500제’를 출간했다고 밝혔다. 이번 교재는 통합사회와 통합과학 2종으로, 각 교재에 25문항씩 20회, 총…",
-      "link": "https://www.gosiweek.com/article/1065579415780491",
-      "source": "피앤피뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.j2AzmTD3nDM3SmjV0Fr0Nw&pid=News",
-      "category": "입시",
-      "publishedAt": "2026-12-20T11:01:00.000Z",
-      "collectedAt": "2026-12-21T00:07:31.553Z",
-      "thumb": "/thumbs/ab6f1b57f863.jpg"
-    },
-    {
-      "id": "f2a4d1bae40f",
-      "kind": "news",
-      "lang": "ko",
-      "title": "해외 대형銀 절반 양자보안 채비…국내 은행은 이전 규격 머물러",
-      "summary": "해외 대형 은행을 중심으로 인터넷뱅킹 로그인 과정에 양자내성암호 (PQC)를 결합하려는 움직임이…",
-      "detail": "해외 대형 은행을 중심으로 인터넷뱅킹 로그인 과정에 양자내성암호 (PQC)를 결합하려는 움직임이 확산하고 있다. 세계 주요 은행의 절반 이상이 기존 암호와 PQC를 함께 사용하는 접속 방식을 지원하고 있는 반면 국내 5대 은행은 PQC를 적용하기…",
-      "link": "https://www.sedaily.com/article/20128889",
-      "source": "서울경제",
-      "image": "http://www.bing.com/th?id=ONUT.bx8uUueHBM0QWrK3g6w6Xw&pid=News",
-      "category": "양자·첨단",
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "collectedAt": "2026-12-21T00:07:31.553Z",
-      "thumb": "/thumbs/f2a4d1bae40f.jpg"
-    },
-    {
-      "id": "d1da18731a97",
-      "kind": "news",
-      "lang": "ko",
-      "title": "자연과학교육원, 특별기획전시‘생각 중’운영",
-      "summary": "【청주일보】 유미숙 기자 = 충북도교육청 직속기관 자연과학교육원(원장 김희기)은 내년 2월…",
-      "detail": "【청주일보】 유미숙 기자 = 충북도교육청 직속기관 자연과학교육원(원장 김희기)은 내년 2월 28일까지 과학체험관 기획전시실에서 특별기획전시 을 운영한다.국립중앙과학관과 연계한 이번 전시는 과학과 예술, 인문학을 융합한 전시로, 동서양의 대표적인…",
-      "link": "https://www.cj-ilbo.com/news/articleView.html?idxno=1189626",
-      "source": "청주일보",
-      "category": "교육",
-      "publishedAt": "2026-12-20T06:04:00.000Z",
-      "collectedAt": "2026-12-21T00:07:31.553Z",
-      "thumb": "/thumbs/d1da18731a97.jpg"
-    },
-    {
-      "id": "027c6cdd03da",
-      "kind": "video",
-      "lang": "en",
-      "title": "This Bubble Could End the Entire Universe",
-      "summary": "",
-      "detail": "",
-      "link": "https://www.youtube.com/watch?v=UPRpsqS7XkU",
-      "source": "The Action Lab",
-      "image": "https://i2.ytimg.com/vi/UPRpsqS7XkU/hqdefault.jpg",
-      "views": 1490404,
-      "category": "인기",
-      "publishedAt": "2026-12-19T16:02:20.000Z",
-      "collectedAt": "2026-12-21T00:07:31.553Z",
-      "titleKo": "이 거품은 전체 우주를 끝낼 수 있습니다",
-      "summaryKo": "",
-      "translator": "google",
-      "thumb": "/thumbs/027c6cdd03da.jpg"
     }
   ]
 }
