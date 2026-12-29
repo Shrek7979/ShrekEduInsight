@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:07:43.076Z",
+  "updatedAt": "2026-12-29T14:10:25.459Z",
   "items": [
     {
       "id": "bsky-3n5scct3cwh2t",
@@ -138,7 +138,7 @@
       "category": "생태·환경",
       "publishedAt": "2026-12-28T20:08:00.000Z",
       "collectedAt": "2026-12-29T14:07:43.076Z",
-      "thumb": "/thumbs/d66601115a6a.png"
+      "thumb": "/thumbs/d66601115a6a.jpg"
     },
     {
       "id": "73630bc73298",
@@ -1441,7 +1441,7 @@
       "category": "연구",
       "publishedAt": "2026-12-25T16:01:00.000Z",
       "collectedAt": "2026-12-26T02:11:09.793Z",
-      "thumb": "/thumbs/762492ea8e76.png"
+      "thumb": "/thumbs/762492ea8e76.jpg"
     },
     {
       "id": "284f1dff5f7a",
@@ -1563,7 +1563,7 @@
       "category": "대회·행사",
       "publishedAt": "2026-12-24T22:06:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.618Z",
-      "thumb": "/thumbs/cd76d57c7e16.webp"
+      "thumb": "/thumbs/cd76d57c7e16.jpg"
     },
     {
       "id": "1b3a459e1277",
@@ -2196,7 +2196,7 @@
       "summaryKo": "데니소바인의 화석 이빨은 적어도…",
       "translator": "google",
       "detailKo": "최소 104,500~42,600년 전의 데니소바인 화석 이빨이 발견되었으며, 중국 남부 아열대 지역에서 두 개의 이빨이 더 발견되었습니다.",
-      "thumb": "/thumbs/dd6c67226a8e.jpg"
+      "thumb": "/thumbs/dd6c67226a8e.png"
     },
     {
       "id": "0fe7a37acab2",
@@ -2214,7 +2214,7 @@
       "summaryKo": "매우 도전적인 실험에서 밝혀진 사실은…",
       "translator": "google",
       "detailKo": "매우 어려운 실험을 통해 활성 메탄 생성 효소의 구조가 밝혀졌으며 연구를 위한 청사진을 제공했습니다.",
-      "thumb": "/thumbs/0fe7a37acab2.jpg"
+      "thumb": "/thumbs/0fe7a37acab2.png"
     },
     {
       "id": "84b490e064c1",

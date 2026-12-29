@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-28T14:13:46.456Z",
+  "updatedAt": "2026-12-29T14:14:31.243Z",
   "items": [
+    {
+      "id": "fb-7e341ae1ac90",
+      "kind": "news",
+      "lang": "en",
+      "title": "Meet plant science researcher and author Dr. Yue-Qin Chen.",
+      "summary": "Learn about their research and experience of publishing…",
+      "link": "https://www.facebook.com/cellpress/posts/pfbid02weBwVYccXrwoAAJtseVf1EqtT95sF5M7yThrx21P1Zi7xgpLUf8iA3dEKABTSSbYl",
+      "source": "Facebook Cell Press",
+      "category": "인기",
+      "publishedAt": "2026-12-28T21:13:26.437Z",
+      "thumb": "/social/fb/fb-7e341ae1ac90.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-29T14:14:31.243Z",
+      "titleKo": "식물 과학 연구자이자 작가인 Yue-Qin Chen 박사를 만나보세요.",
+      "summaryKo": "그들의 연구와 출판 경험에 대해 알아보세요…",
+      "translator": "google"
+    },
     {
       "id": "fb-de50c9afdbff",
       "kind": "news",
@@ -16,23 +33,6 @@
       "collectedAt": "2026-12-28T14:13:46.456Z",
       "titleKo": "Charles Craik의 기업가 여정은 호기심에 기반한 화학이 어떻게 여러 생명공학 회사를 탄생시켰는지, 그리고 도구가 어떻게…",
       "summaryKo": "협력과 충족되지 않은 임상적 요구",
-      "translator": "google"
-    },
-    {
-      "id": "fb-93011affac24",
-      "kind": "news",
-      "lang": "en",
-      "title": "Our collection, launched in October, highlights research on the mechanisms and biological significance of environmentally driven epigenetic…",
-      "summary": "inheritance",
-      "link": "https://www.facebook.com/elifesciences/posts/pfbid0G8rQuMnE12y4J74j3UVg7H7YdfZMmNKK4d6XtNXTzAnCsKNE8Twij6Dx7DQpj3V9l",
-      "source": "Facebook eLife",
-      "category": "인기",
-      "publishedAt": "2026-12-27T14:12:55.002Z",
-      "thumb": "/social/fb/fb-93011affac24.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-28T14:13:46.456Z",
-      "titleKo": "10월에 출시된 우리 컬렉션은 환경에 기반한 후생유전학의 메커니즘과 생물학적 중요성에 대한 연구를 강조합니다.",
-      "summaryKo": "계승",
       "translator": "google"
     },
     {
@@ -206,18 +206,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-28c4bb505e7d",
+      "id": "fb-106e0cdd5b18",
       "kind": "news",
       "lang": "en",
       "title": "We love all the amazing things Svaha makes!",
       "summary": "(Especially our plushies )",
-      "link": "https://www.facebook.com/AmoebaSisters/posts/pfbid025mky3RBQz8Yo2xBxfBVr9a3L2DSJVmmidEBLAR1ppeuE5pryByzbiDGUXDsAeHTol",
+      "link": "https://www.facebook.com/AmoebaSisters/posts/pfbid0265ZVJvUszMmQhwavFzZHncoCxKnsYDH4FmXMizBf7kXsciUxzuhRc14NVMtoeg3Ql",
       "source": "Facebook The Amoeba Sisters",
       "category": "인기",
       "publishedAt": "2026-12-18T12:00:00.000Z",
-      "thumb": "/social/fb/fb-28c4bb505e7d.jpg",
+      "thumb": "/social/fb/fb-106e0cdd5b18.jpg",
       "refs": [],
-      "collectedAt": "2026-12-27T02:12:37.777Z",
+      "collectedAt": "2026-12-29T14:14:31.243Z",
       "titleKo": "우리는 Svaha가 만드는 모든 놀라운 것들을 좋아합니다!",
       "summaryKo": "(특히 우리 인형들)",
       "translator": "google"
