@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-29T02:08:33.057Z",
+  "updatedAt": "2026-12-29T02:10:37.647Z",
   "items": [
+    {
+      "id": "bsky-3n5ayaoc4xw2z",
+      "kind": "news",
+      "lang": "en",
+      "title": "Boosting near-infrared emission by strategic donor placement",
+      "summary": "Boosting near-infrared emission by strategic donor…",
+      "link": "https://bsky.app/profile/natchem.nature.com/post/3n5ayaoc4xw2z",
+      "source": "Bluesky Nature Chemistry",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fuecfqxsooravf3ciimrwr72/bafkreifr4nvr5wq5zlln3ckktsraq4u6xdy6a6cnhhzl2rtepofzjzg26m",
+      "likes": "4",
+      "category": "인기",
+      "publishedAt": "2026-12-22T11:48:24.000Z",
+      "collectedAt": "2026-12-29T02:10:37.647Z",
+      "titleKo": "전략적 기증자 배치를 통한 근적외선 방출 촉진",
+      "summaryKo": "전략적 기증자의 근적외선 방출 촉진…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n5ayaoc4xw2z.webp"
+    },
+    {
+      "id": "bsky-3n5ayam7i6r27",
+      "kind": "news",
+      "lang": "en",
+      "title": "A multiple-resonance-effect-inspired strategy to enhance the brightness of near-infrared fluorophores",
+      "summary": "A multiple-resonance-effect-inspired strategy to…",
+      "link": "https://bsky.app/profile/natchem.nature.com/post/3n5ayam7i6r27",
+      "source": "Bluesky Nature Chemistry",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fuecfqxsooravf3ciimrwr72/bafkreidhkszcdq5r7sqywplruizc66mqamgf3txv67p3tvypuxjeasgulm",
+      "likes": "5",
+      "category": "인기",
+      "publishedAt": "2026-12-22T11:48:22.000Z",
+      "collectedAt": "2026-12-29T02:10:37.647Z",
+      "titleKo": "근적외선 형광단의 밝기를 향상시키기 위한 다중 공명 효과에서 영감을 받은 전략",
+      "summaryKo": "다중 공명 효과에서 영감을 받은 전략은…",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n5ayam7i6r27.webp"
+    },
     {
       "id": "c4969f2cbcd8",
       "kind": "news",
@@ -532,7 +568,7 @@
       "category": "교육",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "collectedAt": "2026-12-28T02:09:35.919Z",
-      "thumb": "/thumbs/db74b58463d4.jpg"
+      "thumb": "/thumbs/db74b58463d4.png"
     },
     {
       "id": "bsky-3n5olu7p3n22j",
@@ -1074,7 +1110,7 @@
       "category": "입시",
       "publishedAt": "2026-12-24T23:31:00.000Z",
       "collectedAt": "2026-12-25T15:15:26.641Z",
-      "thumb": "/thumbs/f716fbb2fd11.png"
+      "thumb": "/thumbs/f716fbb2fd11.jpg"
     },
     {
       "id": "950c3eae198c",
@@ -2109,7 +2145,7 @@
       "category": "환경·안전",
       "publishedAt": "2026-12-22T16:44:00.000Z",
       "collectedAt": "2026-12-23T13:07:56.905Z",
-      "thumb": "/thumbs/293ba1d08b30.png"
+      "thumb": "/thumbs/293ba1d08b30.jpg"
     },
     {
       "id": "ba00aaa0f47c",
@@ -2427,40 +2463,6 @@
       "summaryKo": "수천 개의 분자를 분석한 결과 다음과 같은 사실이 드러났습니다",
       "translator": "google",
       "thumb": "/thumbs/bsky-3n5axrdaf6k2f.webp"
-    },
-    {
-      "id": "6fe2b535946e",
-      "kind": "video",
-      "lang": "ko",
-      "title": "세상에서 가장 작은 크리스마스 랭킹 TOP 10! 단분자 트리 크리스마센(Christmascene)의 등장!",
-      "summary": "하나의 분자로 이루어진 크리스마스 트리 등장!",
-      "link": "https://www.youtube.com/watch?v=7Dza9NRZYu0",
-      "source": "화학하악",
-      "image": "https://i4.ytimg.com/vi/7Dza9NRZYu0/hqdefault.jpg",
-      "views": 5934,
-      "category": "인기",
-      "publishedAt": "2026-12-22T06:17:15.000Z",
-      "collectedAt": "2026-12-22T12:07:25.360Z",
-      "thumb": "/thumbs/6fe2b535946e.jpg"
-    },
-    {
-      "id": "7d3e1caf0b10",
-      "kind": "news",
-      "lang": "en",
-      "title": "Multistate Imine–Spiropyran Photoswitches",
-      "summary": "In this paper, we present the construction of coupled…",
-      "detail": "In this paper, we present the construction of coupled imine–spiropyran (imine–SP) photoswitches that achieve both temporal and…",
-      "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie-26-24147?af=R",
-      "source": "Angewandte Chemie",
-      "image": "https://onlinelibrary.wiley.com/cms/asset/f14df974-f1f4-4cf7-9e55-e48dff21f007/anie76308-gra-0001-m.png",
-      "category": "연구",
-      "publishedAt": "2026-12-22T05:47:54.000Z",
-      "collectedAt": "2026-12-22T12:07:25.360Z",
-      "titleKo": "다중상태 Imine-Spiropyran 포토스위치",
-      "summaryKo": "이 논문에서 우리는 결합된 구조를 제시합니다…",
-      "translator": "google",
-      "detailKo": "이 논문에서는 시간적 및…",
-      "thumb": "/thumbs/7d3e1caf0b10.png"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:12:54.056Z",
+  "updatedAt": "2026-12-29T02:13:30.493Z",
   "items": [
     {
       "id": "fb-df880a166469",
@@ -19,23 +19,6 @@
       "translator": "google"
     },
     {
-      "id": "fb-4b7e802c0fa3",
-      "kind": "news",
-      "lang": "en",
-      "title": "Doing some last-minute holiday baking?",
-      "summary": "The latest edition of Periodic Graphics in C&EN looks…",
-      "link": "https://www.facebook.com/compoundchem/posts/pfbid02doCqDdMNXqFbCk36Jvp1wGpeu5Y1WTW2kRGt6KwXoKL6QtL7oh5w7CVPtdbuSwmdl",
-      "source": "Facebook Compound Interest",
-      "category": "인기",
-      "publishedAt": "2026-12-25T14:12:21.843Z",
-      "thumb": "/social/fb/fb-4b7e802c0fa3.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-28T14:12:54.056Z",
-      "titleKo": "마지막 순간에 휴일 베이킹을 하고 계시나요?",
-      "summaryKo": "C&EN의 Periodic Graphics 최신판은 다음과 같습니다.",
-      "translator": "google"
-    },
-    {
       "id": "fb-d679334d9ed5",
       "kind": "news",
       "lang": "en",
@@ -50,6 +33,23 @@
       "collectedAt": "2026-12-26T02:13:44.368Z",
       "titleKo": "왕립화학회의 시즌 인사말",
       "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "fb-cc22b8973a89",
+      "kind": "news",
+      "lang": "en",
+      "title": "Doing some last-minute holiday baking?",
+      "summary": "The latest edition of Periodic Graphics in C&EN looks…",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid0aFZeJTj1giUJ5kAu6kMXrz4qxHya2HLCm7zNcW19ynvLmCHMdxjVBA7SEE26Rkshl",
+      "source": "Facebook Compound Interest",
+      "category": "인기",
+      "publishedAt": "2026-12-25T02:12:57.369Z",
+      "thumb": "/social/fb/fb-cc22b8973a89.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-29T02:13:30.493Z",
+      "titleKo": "마지막 순간에 휴일 베이킹을 하고 계시나요?",
+      "summaryKo": "C&EN의 Periodic Graphics 최신판은 다음과 같습니다.",
       "translator": "google"
     },
     {
