@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:05:14.510Z",
+  "updatedAt": "2026-12-29T14:04:43.284Z",
   "items": [
     {
       "id": "ig-DhGTl4yoYY7",
@@ -19,6 +19,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-DgvoL9EJdTu",
+      "kind": "news",
+      "lang": "en",
+      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
+      "summary": "Only a limited quantity available so get it while you…",
+      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
+      "source": "Instagram @nile.red",
+      "category": "인기",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "8,962",
+      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
+      "collectedAt": "2026-12-29T14:04:43.284Z",
+      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
+      "summaryKo": "한정수량만 준비되어 있으니 꼭 득템하세요...",
+      "translator": "google"
+    },
+    {
       "id": "ig-Df-JLiCwezV",
       "kind": "video",
       "lang": "en",
@@ -34,23 +51,6 @@
       "summaryKo": "",
       "translator": "google",
       "collectedAt": "2026-12-28T02:06:32.542Z"
-    },
-    {
-      "id": "ig-DgiMTiFlku-",
-      "kind": "video",
-      "lang": "en",
-      "title": "This meteorite looks insane under a microscope",
-      "summary": "",
-      "link": "https://www.instagram.com/nile.red/reel/DgiMTiFlku-/",
-      "source": "Instagram @nile.red",
-      "category": "인기",
-      "publishedAt": "2026-12-03T15:00:00.000Z",
-      "likes": "4,855",
-      "thumb": "/social/ig/DgiMTiFlku-.jpg",
-      "titleKo": "이 운석은 현미경으로 보면 미친 것처럼 보입니다",
-      "summaryKo": "",
-      "translator": "google",
-      "collectedAt": "2026-12-29T02:05:14.510Z"
     },
     {
       "id": "ig-DgIQ1zFxWJN",
@@ -455,6 +455,23 @@
       "thumb": "/social/ig/Dg0Nzunq735.jpg",
       "titleKo": "이 레이저는 텅스텐을 절단합니다.",
       "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DgvoL9EJdTu",
+      "kind": "news",
+      "lang": "en",
+      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
+      "summary": "Only a limited quantity available so get it while you…",
+      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
+      "source": "Instagram @nile.red",
+      "category": "인기",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "8,962",
+      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
+      "collectedAt": "2026-12-29T14:04:43.284Z",
+      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
+      "summaryKo": "한정수량만 준비되어 있으니 꼭 득템하세요...",
       "translator": "google"
     },
     {
