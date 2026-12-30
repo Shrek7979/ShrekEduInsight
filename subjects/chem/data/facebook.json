@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:13:34.730Z",
+  "updatedAt": "2026-12-30T18:11:21.015Z",
   "items": [
     {
       "id": "fb-df880a166469",
@@ -36,18 +36,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-cc22b8973a89",
+      "id": "fb-b6a2f7ccf997",
       "kind": "news",
       "lang": "en",
       "title": "Doing some last-minute holiday baking?",
       "summary": "The latest edition of Periodic Graphics in C&EN looks…",
-      "link": "https://www.facebook.com/compoundchem/posts/pfbid0aFZeJTj1giUJ5kAu6kMXrz4qxHya2HLCm7zNcW19ynvLmCHMdxjVBA7SEE26Rkshl",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid02dd3pvV5diPoUnnKMghekRV3dK2SCaMAywswW7hZUH3TpepioXmzQpiM5D8Nxt5ERl",
       "source": "Facebook Compound Interest",
       "category": "인기",
-      "publishedAt": "2026-12-25T02:12:57.369Z",
-      "thumb": "/social/fb/fb-cc22b8973a89.jpg",
+      "publishedAt": "2026-12-24T18:10:47.950Z",
+      "thumb": "/social/fb/fb-b6a2f7ccf997.jpg",
       "refs": [],
-      "collectedAt": "2026-12-29T02:13:30.493Z",
+      "collectedAt": "2026-12-30T18:11:21.015Z",
       "titleKo": "마지막 순간에 휴일 베이킹을 하고 계시나요?",
       "summaryKo": "C&EN의 Periodic Graphics 최신판은 다음과 같습니다.",
       "translator": "google"
@@ -407,23 +407,6 @@
       "collectedAt": "2026-12-01T11:18:13.562Z",
       "titleKo": "12월, 즉 화학강림절이 다가왔습니다!",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-17c037f63db1",
-      "kind": "video",
-      "lang": "en",
-      "title": "Save the date.",
-      "summary": "New Orleans awaits!",
-      "link": "https://www.facebook.com/reel/1458193122684128/",
-      "source": "Facebook American Chemical Society",
-      "category": "인기",
-      "publishedAt": "2026-11-30T17:17:27.948Z",
-      "thumb": "/social/fb/fb-17c037f63db1.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-01T11:18:13.562Z",
-      "titleKo": "날짜를 저장하세요.",
-      "summaryKo": "뉴올리언스가 기다리고 있습니다!",
       "translator": "google"
     }
   ]
