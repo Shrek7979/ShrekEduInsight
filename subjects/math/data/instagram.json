@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:00:59.179Z",
+  "updatedAt": "2026-12-30T02:00:37.247Z",
   "items": [
     {
       "id": "ig-DgtEWoToKuD",
@@ -113,7 +113,7 @@
       "source": "Instagram @amermathsoc",
       "category": "인기",
       "publishedAt": "2026-12-20T15:00:00.000Z",
-      "likes": "370",
+      "likes": "377",
       "thumb": "/social/ig/DhOXgP5jfO2.jpg",
       "collectedAt": "2026-12-22T00:00:17.914Z",
       "titleKo": "2027년 수학 부문 Ruth Lyttle Satter 상은 조화 분석에 지대한 공헌을 한 Hong Wang, @NYU 및 IHES에게 수여됩니다.",
@@ -155,20 +155,20 @@
       "translator": "google"
     },
     {
-      "id": "ig-Dhfw9u8PRub",
+      "id": "ig-DhiPrB1v9dv",
       "kind": "video",
       "lang": "en",
-      "title": "Cut a Circle in Four In this short, we show how to decompose a circle into four pieces each with the same area.",
-      "summary": "This process can be done using ruler and compass…",
-      "link": "https://www.instagram.com/mathvisualproofs/reel/Dhfw9u8PRub/",
+      "title": "Four Set Inclusion Exclusion Visually This a supplemental video from one of my courses that I made in my more typical style.",
+      "summary": "This is a follow up to previous videos introducing the…",
+      "link": "https://www.instagram.com/mathvisualproofs/reel/DhiPrB1v9dv/",
       "source": "Instagram @mathvisualproofs",
       "category": "문제·증명",
-      "publishedAt": "2026-12-27T15:00:00.000Z",
-      "likes": "156",
-      "thumb": "/social/ig/Dhfw9u8PRub.jpg",
-      "collectedAt": "2026-12-29T02:00:59.179Z",
-      "titleKo": "원을 4개로 자르기 이 짧은 글에서는 원을 각각 동일한 면적을 가진 4개의 조각으로 분해하는 방법을 보여줍니다.",
-      "summaryKo": "이 과정은 눈금자와 나침반을 사용하여 수행할 수 있습니다…",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "likes": "209",
+      "thumb": "/social/ig/DhiPrB1v9dv.jpg",
+      "collectedAt": "2026-12-30T02:00:37.247Z",
+      "titleKo": "시각적으로 4개 세트 포함 제외 이 동영상은 제가 좀 더 일반적인 스타일로 만든 강좌 중 하나의 보충 동영상입니다.",
+      "summaryKo": "이전 영상에 이어 소개하는 영상입니다...",
       "translator": "google"
     },
     {
@@ -478,6 +478,22 @@
       "translator": "google"
     },
     {
+      "id": "ig-DhigQdqnhc-",
+      "kind": "news",
+      "lang": "en",
+      "title": "Exactly 67 years ago today, on December 29, 1959, Richard Feynman ended his famous talk “There's Plenty of Room at the Bottom” by offering…",
+      "summary": "two $1,000 prizes: one for building an electric motor…",
+      "link": "https://www.instagram.com/fermatslibrary/p/DhigQdqnhc-/",
+      "source": "Instagram @fermatslibrary",
+      "category": "인기",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "likes": "745",
+      "thumb": "/social/ig/DhigQdqnhc-.jpg",
+      "titleKo": "정확히 67년 전인 1959년 12월 29일, 리처드 파인만은 그의 유명한 강연 “바닥에는 충분한 공간이 있습니다”를 다음과 같이 마무리했습니다.",
+      "summaryKo": "$1,000 상금 2개: 전기 모터 제작에 대한 상…",
+      "translator": "google"
+    },
+    {
       "id": "ig-Dha6tVTGFhf",
       "kind": "news",
       "lang": "en",
@@ -554,10 +570,27 @@
       "source": "Instagram @fermatslibrary",
       "category": "인기",
       "publishedAt": "2026-12-21T15:00:00.000Z",
-      "likes": "240",
+      "likes": "241",
       "thumb": "/social/ig/DhQecK2za2I.jpg",
       "titleKo": "달 착륙 이후 프린스턴 물리학 교수인 제라드 오닐(Gerard O'Neill)은 학부생들에게 어떻게 식민지를 건설할 수 있는지에 대한 질문을 했습니다.",
       "summaryKo": "우주에서?",
+      "translator": "google"
+    },
+    {
+      "id": "ig-DhiPrB1v9dv",
+      "kind": "video",
+      "lang": "en",
+      "title": "Four Set Inclusion Exclusion Visually This a supplemental video from one of my courses that I made in my more typical style.",
+      "summary": "This is a follow up to previous videos introducing the…",
+      "link": "https://www.instagram.com/mathvisualproofs/reel/DhiPrB1v9dv/",
+      "source": "Instagram @mathvisualproofs",
+      "category": "문제·증명",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "likes": "209",
+      "thumb": "/social/ig/DhiPrB1v9dv.jpg",
+      "collectedAt": "2026-12-30T02:00:37.247Z",
+      "titleKo": "시각적으로 4개 세트 포함 제외 이 동영상은 제가 좀 더 일반적인 스타일로 만든 강좌 중 하나의 보충 동영상입니다.",
+      "summaryKo": "이전 영상에 이어 소개하는 영상입니다...",
       "translator": "google"
     },
     {
@@ -805,7 +838,7 @@
       "source": "Instagram @amermathsoc",
       "category": "인기",
       "publishedAt": "2026-12-20T15:00:00.000Z",
-      "likes": "370",
+      "likes": "377",
       "thumb": "/social/ig/DhOXgP5jfO2.jpg",
       "collectedAt": "2026-12-22T00:00:17.914Z",
       "titleKo": "2027년 수학 부문 Ruth Lyttle Satter 상은 조화 분석에 지대한 공헌을 한 Hong Wang, @NYU 및 IHES에게 수여됩니다.",
