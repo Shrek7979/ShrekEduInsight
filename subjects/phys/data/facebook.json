@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-31T02:11:44.856Z",
+  "updatedAt": "2026-12-31T14:28:31.110Z",
   "items": [
+    {
+      "id": "fb-4866b0a5ae4c",
+      "kind": "news",
+      "lang": "en",
+      "title": "2026 in throwbacks",
+      "summary": "",
+      "link": "https://www.facebook.com/cern/posts/pfbid02jvaQ3HTWePrHD2XZRMZmv2Npek1L7VCnVgbeZ3mWZUHBo8KpcVhkJQjwGpjnnh62l",
+      "source": "Facebook CERN",
+      "category": "인기",
+      "publishedAt": "2026-12-31T09:28:20.733Z",
+      "thumb": "/social/fb/fb-4866b0a5ae4c.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-31T14:28:31.110Z",
+      "titleKo": "2026년의 회상",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-9d594d31a564",
       "kind": "news",
@@ -70,18 +87,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-df8d7252df62",
+      "id": "fb-172dd087d4d3",
       "kind": "news",
       "lang": "en",
       "title": "A federal judge blocked DHS from capping international students' stays in the U.S. at four years.",
       "summary": "The ruling protects researchers in fields like physics,…",
-      "link": "https://www.facebook.com/apsphysics/posts/pfbid027voi6QumKx8LtGPJGbN8Q4GozJb5kSeepyUxN36VGor7ii9ke93tB12SweLba2Tcl",
+      "link": "https://www.facebook.com/apsphysics/posts/pfbid03uCzcbiCesCP9xsCyZu5ihCtgEA7baeQW7ZetkDFxCbbbNQYsVQNn3dEmtNHE3obl",
       "source": "Facebook American Physical Society",
       "category": "인기",
       "publishedAt": "2026-12-21T12:00:00.000Z",
-      "thumb": "/social/fb/fb-df8d7252df62.jpg",
+      "thumb": "/social/fb/fb-172dd087d4d3.jpg",
       "refs": [],
-      "collectedAt": "2026-12-30T18:11:08.541Z",
+      "collectedAt": "2026-12-31T14:28:31.110Z",
       "titleKo": "연방 판사는 DHS가 유학생의 미국 체류 기간을 4년으로 제한하는 것을 금지했습니다.",
       "summaryKo": "이번 판결은 물리학과 같은 분야의 연구자를 보호합니다.",
       "translator": "google"
@@ -543,23 +560,6 @@
       "collectedAt": "2026-12-02T23:15:36.481Z",
       "titleKo": "교실부터 실험시설까지",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-448539b5157a",
-      "kind": "news",
-      "lang": "en",
-      "title": "New Video!",
-      "summary": "Guitar Harmonics are WEIRD",
-      "link": "https://www.facebook.com/MinutePhysics/posts/pfbid02gBMBWErfVFu2638nsFwDsUnTGTqgkb5kxYMdHEdPqkjwHMHgyjp4xSqTBhY89bncl",
-      "source": "Facebook minutephysics",
-      "category": "인기",
-      "publishedAt": "2026-12-01T12:00:00.000Z",
-      "thumb": "/social/fb/fb-448539b5157a.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-16T00:11:34.876Z",
-      "titleKo": "새로운 비디오!",
-      "summaryKo": "기타 하모닉스는 이상합니다",
       "translator": "google"
     }
   ]
