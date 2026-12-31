@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:04:55.840Z",
+  "updatedAt": "2026-12-31T02:04:52.397Z",
   "items": [
     {
       "id": "ig-DhGTl4yoYY7",
@@ -19,6 +19,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-DgvoL9EJdTu",
+      "kind": "news",
+      "lang": "en",
+      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
+      "summary": "Only a limited quantity available so get it while you…",
+      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
+      "source": "Instagram @nile.red",
+      "category": "인기",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "8,964",
+      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
+      "collectedAt": "2026-12-31T02:04:52.397Z",
+      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
+      "summaryKo": "한정수량만 준비되어 있으니 꼭 득템하세요...",
+      "translator": "google"
+    },
+    {
       "id": "ig-Df-JLiCwezV",
       "kind": "video",
       "lang": "en",
@@ -34,23 +51,6 @@
       "summaryKo": "",
       "translator": "google",
       "collectedAt": "2026-12-28T02:06:32.542Z"
-    },
-    {
-      "id": "ig-DgiMTiFlku-",
-      "kind": "video",
-      "lang": "en",
-      "title": "This meteorite looks insane under a microscope",
-      "summary": "",
-      "link": "https://www.instagram.com/nile.red/reel/DgiMTiFlku-/",
-      "source": "Instagram @nile.red",
-      "category": "인기",
-      "publishedAt": "2026-12-03T15:00:00.000Z",
-      "likes": "4,855",
-      "thumb": "/social/ig/DgiMTiFlku-.jpg",
-      "titleKo": "이 운석은 현미경으로 보면 미친 것처럼 보입니다",
-      "summaryKo": "",
-      "translator": "google",
-      "collectedAt": "2026-12-30T02:04:55.840Z"
     },
     {
       "id": "ig-DgIQ1zFxWJN",
@@ -186,23 +186,6 @@
       "collectedAt": "2026-12-22T00:05:00.937Z",
       "titleKo": "🌟 상을 받을 만한 경력 초기 연구원을 알고 있나요?",
       "summaryKo": "RSC 상은 정말로 그들의 삶에 변화를 가져올 수 있습니다…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-Dg8K1DpF_am",
-      "kind": "news",
-      "lang": "en",
-      "title": "Horizons Prizes celebrate incredible research teams.",
-      "summary": "Nominate an outstanding team and their collaborative…",
-      "link": "https://www.instagram.com/roysocchem/p/Dg8K1DpF_am/",
-      "source": "Instagram @roysocchem",
-      "category": "인기",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "4",
-      "thumb": "/social/ig/Dg8K1DpF_am.jpg",
-      "collectedAt": "2026-12-15T00:05:16.136Z",
-      "titleKo": "Horizons Prize는 놀라운 연구팀을 기념합니다.",
-      "summaryKo": "뛰어난 팀과 그들의 협력을 지명하십시오…",
       "translator": "google"
     }
   ],
@@ -458,6 +441,23 @@
       "translator": "google"
     },
     {
+      "id": "ig-DgvoL9EJdTu",
+      "kind": "news",
+      "lang": "en",
+      "title": "💤 NEW from NileBlue 💤 Blue Ox is flying off the shelves!",
+      "summary": "Only a limited quantity available so get it while you…",
+      "link": "https://www.instagram.com/dftbarecords/p/DgvoL9EJdTu/",
+      "source": "Instagram @nile.red",
+      "category": "인기",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "likes": "8,964",
+      "thumb": "/social/ig/DgvoL9EJdTu.jpg",
+      "collectedAt": "2026-12-31T02:04:52.397Z",
+      "titleKo": "💤 NileBlue의 새로운 소식 💤 Blue Ox가 곧 출시됩니다!",
+      "summaryKo": "한정수량만 준비되어 있으니 꼭 득템하세요...",
+      "translator": "google"
+    },
+    {
       "id": "ig-DgiMTiFlku-",
       "kind": "video",
       "lang": "en",
@@ -522,23 +522,6 @@
       "collectedAt": "2026-12-22T00:05:00.937Z",
       "titleKo": "🌟 상을 받을 만한 경력 초기 연구원을 알고 있나요?",
       "summaryKo": "RSC 상은 정말로 그들의 삶에 변화를 가져올 수 있습니다…",
-      "translator": "google"
-    },
-    {
-      "id": "ig-Dg8K1DpF_am",
-      "kind": "news",
-      "lang": "en",
-      "title": "Horizons Prizes celebrate incredible research teams.",
-      "summary": "Nominate an outstanding team and their collaborative…",
-      "link": "https://www.instagram.com/roysocchem/p/Dg8K1DpF_am/",
-      "source": "Instagram @roysocchem",
-      "category": "인기",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "likes": "4",
-      "thumb": "/social/ig/Dg8K1DpF_am.jpg",
-      "collectedAt": "2026-12-15T00:05:16.136Z",
-      "titleKo": "Horizons Prize는 놀라운 연구팀을 기념합니다.",
-      "summaryKo": "뛰어난 팀과 그들의 협력을 지명하십시오…",
       "translator": "google"
     },
     {
