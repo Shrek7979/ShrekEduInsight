@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-30T18:12:14.610Z",
+  "updatedAt": "2026-12-31T02:12:49.424Z",
   "items": [
+    {
+      "id": "fb-9f8b60076bf8",
+      "kind": "news",
+      "lang": "en",
+      "title": "Celebrating extraordinary service and scientific achievement!",
+      "summary": "",
+      "link": "https://www.facebook.com/asbmb/posts/pfbid02vXeWZUV7PCqgSf249bEdVQHJzAk1956VP4k5rwf9mgMr3PinYfMB5wbKdBdhmvywl",
+      "source": "Facebook ASBMB",
+      "category": "인기",
+      "publishedAt": "2026-12-31T00:12:17.744Z",
+      "thumb": "/social/fb/fb-9f8b60076bf8.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-31T02:12:49.424Z",
+      "titleKo": "특별한 봉사와 과학적 성취를 축하합니다!",
+      "summaryKo": "",
+      "translator": "google"
+    },
+    {
+      "id": "fb-d46a6bb5e8f3",
+      "kind": "news",
+      "lang": "en",
+      "title": "What helps a discovery in the lab make a difference in someone’s life?",
+      "summary": "",
+      "link": "https://www.facebook.com/societyforneuroscience/posts/pfbid02Dg1LTzFFcyND1YNhhbcNGTYjYmQZvSZ9sb7wB4cg9gEDr55Rqt99D67yzsqmpn4Sl",
+      "source": "Facebook Society for Neuroscience",
+      "category": "인기",
+      "publishedAt": "2026-12-30T17:12:28.347Z",
+      "thumb": "/social/fb/fb-d46a6bb5e8f3.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-31T02:12:49.424Z",
+      "titleKo": "실험실에서의 발견이 누군가의 삶에 변화를 가져오는 데 무엇이 도움이 됩니까?",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-d102d7941a61",
       "kind": "video",

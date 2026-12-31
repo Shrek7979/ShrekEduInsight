@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-30T18:11:21.015Z",
+  "updatedAt": "2026-12-31T02:11:55.231Z",
   "items": [
+    {
+      "id": "fb-0d30692633fb",
+      "kind": "news",
+      "lang": "en",
+      "title": "Looking back at an important conversation for chemistry in 2026.",
+      "summary": "",
+      "link": "https://www.facebook.com/RoyalSocietyofChemistry/posts/pfbid0ZP7KkXxSJCLSdEoMibYE5Ya3PaPbjW3caT3omwoHZuro68Enxn54VHC3XT5MfLXgl",
+      "source": "Facebook Royal Society of Chemistry",
+      "category": "인기",
+      "publishedAt": "2026-12-30T15:11:45.110Z",
+      "thumb": "/social/fb/fb-0d30692633fb.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-31T02:11:55.231Z",
+      "titleKo": "2026년 화학을 위한 중요한 대화를 되돌아봅니다.",
+      "summaryKo": "",
+      "translator": "google"
+    },
     {
       "id": "fb-df880a166469",
       "kind": "video",
@@ -36,18 +53,18 @@
       "translator": "google"
     },
     {
-      "id": "fb-b6a2f7ccf997",
+      "id": "fb-0fe63d0f54a9",
       "kind": "news",
       "lang": "en",
       "title": "Doing some last-minute holiday baking?",
       "summary": "The latest edition of Periodic Graphics in C&EN looks…",
-      "link": "https://www.facebook.com/compoundchem/posts/pfbid02dd3pvV5diPoUnnKMghekRV3dK2SCaMAywswW7hZUH3TpepioXmzQpiM5D8Nxt5ERl",
+      "link": "https://www.facebook.com/compoundchem/posts/pfbid0a5Qe1KTGsDYQcVyjX4yPYCscpvtNPeXZFLtRm6TXT8TPzC9QaZMHPbfnpkjcrCLGl",
       "source": "Facebook Compound Interest",
       "category": "인기",
-      "publishedAt": "2026-12-24T18:10:47.950Z",
-      "thumb": "/social/fb/fb-b6a2f7ccf997.jpg",
+      "publishedAt": "2026-12-25T02:11:21.830Z",
+      "thumb": "/social/fb/fb-0fe63d0f54a9.jpg",
       "refs": [],
-      "collectedAt": "2026-12-30T18:11:21.015Z",
+      "collectedAt": "2026-12-31T02:11:55.231Z",
       "titleKo": "마지막 순간에 휴일 베이킹을 하고 계시나요?",
       "summaryKo": "C&EN의 Periodic Graphics 최신판은 다음과 같습니다.",
       "translator": "google"

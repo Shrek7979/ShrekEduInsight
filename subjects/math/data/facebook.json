@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-29T14:15:28.511Z",
+  "updatedAt": "2026-12-31T02:13:37.872Z",
   "items": [
+    {
+      "id": "fb-0473a162fac1",
+      "kind": "news",
+      "lang": "en",
+      "title": "What makes 2027 a prime year?",
+      "summary": "It's not just prime—it's a safe prime, twin prime,…",
+      "link": "https://www.facebook.com/wolframresearch/posts/pfbid02AieyQmRmAjMttvoUitTTyvU9egLHZPfYPFmBGPm1KZCKMf1eGt5iDXjdFLFVUxPvl",
+      "source": "Facebook Wolfram Research",
+      "category": "인기",
+      "publishedAt": "2026-12-30T22:13:16.266Z",
+      "thumb": "/social/fb/fb-0473a162fac1.jpg",
+      "refs": [],
+      "collectedAt": "2026-12-31T02:13:37.872Z",
+      "titleKo": "2027년이 최고의 해인 이유는 무엇입니까?",
+      "summaryKo": "단순한 소수가 아닙니다. 안전한 소수, 쌍둥이 소수입니다.",
+      "translator": "google"
+    },
     {
       "id": "fb-ef608f91a4e8",
       "kind": "news",
