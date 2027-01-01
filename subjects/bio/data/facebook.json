@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-31T02:12:49.424Z",
+  "updatedAt": "2027-01-01T09:43:05.226Z",
   "items": [
+    {
+      "id": "fb-20bacbaaf3ba",
+      "kind": "news",
+      "lang": "en",
+      "title": "We round off the year, and 12Days Ofe Life, with a collection of research highights chosen by our Senior Editors",
+      "summary": "",
+      "link": "https://www.facebook.com/elifesciences/posts/pfbid02JLdUVS7sxcdEP4dDv4YV58dnrKjQcjxUp9AH7t5DUUUuyr4hzDLVRWhx6Z1yDYMKl",
+      "source": "Facebook eLife",
+      "category": "인기",
+      "publishedAt": "2026-12-31T14:42:14.168Z",
+      "thumb": "/social/fb/fb-20bacbaaf3ba.jpg",
+      "refs": [],
+      "collectedAt": "2027-01-01T09:43:05.226Z"
+    },
     {
       "id": "fb-9f8b60076bf8",
       "kind": "news",
@@ -696,40 +710,6 @@
       "collectedAt": "2026-12-04T11:16:22.156Z",
       "titleKo": "다음 콘텐츠 비디오(세대 교체!)를 작업하는 동안 최신 Amoeba Sisters 뉴스레터를 확인하세요!",
       "summaryKo": "링크트리 HER 상단에서 찾을 수 있습니다.",
-      "translator": "google"
-    },
-    {
-      "id": "fb-1943ad5650c7",
-      "kind": "news",
-      "lang": "en",
-      "title": "A message from Sir David Attenborough",
-      "summary": "",
-      "link": "https://www.facebook.com/bbcearth/posts/pfbid0WGtx9xhNkBn9bwFHMmC6VdTtZxgZG3hcjeTNRLb3akSyCjS4XsShttnQpuf8xDutl",
-      "source": "Facebook BBC Earth",
-      "category": "인기",
-      "publishedAt": "2026-12-01T15:15:40.600Z",
-      "thumb": "/social/fb/fb-1943ad5650c7.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-02T11:15:40.709Z",
-      "titleKo": "David Attenborough 경의 메시지",
-      "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-19a8763d5ad3",
-      "kind": "news",
-      "lang": "en",
-      "title": "\"Scientific judgement is not the ability to sound certain.\"",
-      "summary": "",
-      "link": "https://www.facebook.com/elifesciences/posts/pfbid066y3xnSgwbJkMpHodsEZpQvpoHAptEBo5tBwV2cPtobQzyrPKQs7Ye4dotBUHHEjl",
-      "source": "Facebook eLife",
-      "category": "인기",
-      "publishedAt": "2026-12-01T11:15:58.645Z",
-      "thumb": "/social/fb/fb-19a8763d5ad3.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-03T11:16:51.801Z",
-      "titleKo": "\"과학적 판단은 확실하게 들리는 능력이 아니다.\"",
-      "summaryKo": "",
       "translator": "google"
     }
   ]
