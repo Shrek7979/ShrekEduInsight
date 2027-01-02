@@ -1,6 +1,124 @@
 {
-  "updatedAt": "2027-01-01T22:56:40.991Z",
+  "updatedAt": "2027-01-02T17:08:37.464Z",
   "items": [
+    {
+      "id": "bsky-3n653hdll5z24",
+      "kind": "news",
+      "lang": "en",
+      "title": "A brain-imaging study suggests that dogs may be able to distinguish between certain negative emotions without using clues like our body…",
+      "summary": "language, odor or words",
+      "link": "https://bsky.app/profile/sciencenews.bsky.social/post/3n653hdll5z24",
+      "source": "Bluesky Science News",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhjqpvjvyzpj4pso7ux2tekh/bafkreihrxnl54lqbzcozjzxrhsvi5oessfyo7hqwltzszvqliczodc4sba",
+      "likes": "2",
+      "category": "인기",
+      "publishedAt": "2027-01-02T16:00:20.685Z",
+      "collectedAt": "2027-01-02T17:08:37.464Z",
+      "titleKo": "뇌 영상 연구에 따르면 개는 우리 몸과 같은 단서를 사용하지 않고도 특정 부정적인 감정을 구별할 수 있다고 합니다.",
+      "summaryKo": "언어, 냄새 또는 단어",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n653hdll5z24.webp"
+    },
+    {
+      "id": "9f6a38528c2d",
+      "kind": "news",
+      "lang": "ko",
+      "title": "서아프리카 식물 유래 단백질은 어떻게 단맛 낼까…원리 밝혀져",
+      "summary": "서아프리카 식물에서 추출한 단맛 단백질 ‘타우마틴’(thaumatin)이 설탕과는 다른 방식으로…",
+      "detail": "서아프리카 식물에서 추출한 단맛 단백질 ‘타우마틴’(thaumatin)이 설탕과는 다른 방식으로 인간의 단맛 수용체를 활성화하는 원리가 해외 연구진에 의해 규명됐다. 타우마틴이 수용체 내부의 감미료 결합 공간에 직접 들어가지 않고도 다른 부위에…",
+      "link": "https://www.segye.com/newsView/20270102505433",
+      "source": "세계일보",
+      "image": "http://www.bing.com/th?id=ONUT.qD6m4nAYCK6Fy1FJ8l3ZFw&pid=News",
+      "category": "연구",
+      "publishedAt": "2027-01-02T08:56:00.000Z",
+      "collectedAt": "2027-01-02T17:08:37.464Z",
+      "thumb": "/thumbs/9f6a38528c2d.jpg"
+    },
+    {
+      "id": "bsky-3n646pmydms2q",
+      "kind": "news",
+      "lang": "en",
+      "title": "Fundamental study shows oxytocin receptor regulatory elements shape brain expression and social behaviour.",
+      "summary": "Convincing evidence links regulatory elements to…",
+      "link": "https://bsky.app/profile/elife.bsky.social/post/3n646pmydms2q",
+      "source": "Bluesky eLife",
+      "image": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4irghgzlsjk6ugrekoqyl7km/bafkreia32o5iivvwrpvfqctvdohpzmmx7qdd247zon36smsgh7vn2kdaqy",
+      "likes": "1",
+      "category": "인기",
+      "publishedAt": "2027-01-02T07:26:01.951Z",
+      "collectedAt": "2027-01-02T17:08:37.464Z",
+      "titleKo": "기본 연구에 따르면 옥시토신 수용체 조절 요소가 뇌 표현과 사회적 행동을 형성합니다.",
+      "summaryKo": "설득력 있는 증거는 규제 요소를 다음과 연결합니다",
+      "translator": "google",
+      "thumb": "/thumbs/bsky-3n646pmydms2q.webp"
+    },
+    {
+      "id": "eb2997aaf607",
+      "kind": "news",
+      "lang": "ko",
+      "title": "북극 이탄지 미생물, 서식지별 군집 7년간 대체로 안정",
+      "summary": "영구동토가 녹으면서 지표의 습지 환경이 빠르게 바뀌는 가운데 같은 유형의 서식지에 사는 토양 미생물…",
+      "detail": "영구동토가 녹으면서 지표의 습지 환경이 빠르게 바뀌는 가운데 같은 유형의 서식지에 사는 토양 미생물 군집은 7년 동안 대체로 안정적인 상태를 유지한 것으로 나타났다. 기후변화에 따른 온실가스 배출을 예측하려면 땅속 미생물뿐 아니라 서식지 자체가…",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=435639",
+      "source": "vegannews",
+      "image": "http://www.bing.com/th?id=ONUT.ppeAU9lSDyscHsOlvhIsqQ&pid=News",
+      "category": "생태·환경",
+      "publishedAt": "2027-01-02T05:02:00.000Z",
+      "collectedAt": "2027-01-02T17:08:37.464Z",
+      "thumb": "/thumbs/eb2997aaf607.jpg"
+    },
+    {
+      "id": "060156ae97fe",
+      "kind": "news",
+      "lang": "ko",
+      "title": "무균실에서만 살 순 없잖아요 류마티스·크론병·루푸스까지, 스테로이드에만 기대던 치료를 바꿀 우리 몸속 숨겨진 세포의 정체 ...",
+      "summary": "내 면역계가 나를 공격한다?!",
+      "detail": "내 면역계가 나를 공격한다?! 나를 적으로 착각하는 상태, ‘자가 면역’ 국내 면역학 권위자, 신의철 교수가 들려주는 자가 면역의 비밀 내 몸을 지키는 히어로! ‘T세포 삼총사’의 정체 대공개 2025년 노벨상이 주목한 면역 연구의 미래! 자가…",
+      "link": "https://www.msn.com/ko-kr/health/%EC%A7%88%EB%B3%91-%EB%B0%8F-%EC%83%81%ED%83%9C/%EB%AC%B4%EA%B7%A0%EC%8B%A4%EC%97%90%EC%84%9C%EB%A7%8C-%EC%82%B4-%EC%88%9C-%EC%97%86%EC%9E%96%EC%95%84%EC%9A%94-%EB%A5%98%EB%A7%88%ED%8B%B0%EC%8A%A4-%ED%81%AC%EB%A1%A0%EB%B3%91-%EB%A3%A8%ED%91%B8%EC%8A%A4%EA%B9%8C%EC%A7%80-%EC%8A%A4%ED%85%8C%EB%A1%9C%EC%9D%B4%EB%93%9C%EC%97%90%EB%A7%8C-%EA%B8%B0%EB%8C%80%EB%8D%98-%EC%B9%98%EB%A3%8C%EB%A5%BC-%EB%B0%94%EA%BF%80-%EC%9A%B0%EB%A6%AC-%EB%AA%B8%EC%86%8D-%EC%88%A8%EA%B2%A8%EC%A7%84-%EC%84%B8%ED%8F%AC%EC%9D%98-%EC%A0%95%EC%B2%B4-%EB%AA%B0%EC%95%84%EB%B3%BC%EA%B5%90%EC%96%91/vi-AA2kNTx0",
+      "source": "EBS 교양",
+      "image": "http://www.bing.com/th?id=ONUT.0yqJyzAmXBbPj0k0XQL3Vw&pid=News",
+      "category": "의학·바이오",
+      "publishedAt": "2027-01-02T04:00:31.000Z",
+      "collectedAt": "2027-01-02T17:08:37.464Z",
+      "thumb": "/thumbs/060156ae97fe.png"
+    },
+    {
+      "id": "fcd7d75c05ba",
+      "kind": "video",
+      "lang": "en",
+      "title": "The Bizarre Worldwide Hum Only Some People Can Hear",
+      "summary": "Around the world, an estimated two to four percent of…",
+      "detail": "Around the world, an estimated two to four percent of people hear a low-frequency droning sound. It’s a common enough phenomenon that we…",
+      "link": "https://www.youtube.com/watch?v=n0xHyQh5eIo",
+      "source": "SciShow",
+      "image": "https://i3.ytimg.com/vi/n0xHyQh5eIo/hqdefault.jpg",
+      "views": 744066,
+      "category": "인기",
+      "publishedAt": "2026-12-30T18:00:39.000Z",
+      "collectedAt": "2027-01-02T17:08:37.464Z",
+      "titleKo": "일부 사람들만이 들을 수 있는 기괴한 세계적 흥얼거림",
+      "summaryKo": "전 세계적으로 약 2~4%의…",
+      "translator": "google",
+      "detailKo": "전 세계적으로 약 2~4%의 사람들이 저주파의 윙윙거리는 소리를 듣습니다. 우리가 흔히 볼 수 있는 현상인데…",
+      "thumb": "/thumbs/fcd7d75c05ba.jpg"
+    },
+    {
+      "id": "c852d75fab5c",
+      "kind": "video",
+      "lang": "ko",
+      "title": "🕷️거미 주제에 이 지능이 말이 됨?｜깡충거미🕸️",
+      "summary": "",
+      "detail": "",
+      "link": "https://www.youtube.com/watch?v=l9k7eUpYtKA",
+      "source": "과학드림",
+      "image": "https://i1.ytimg.com/vi/l9k7eUpYtKA/hqdefault.jpg",
+      "views": 338714,
+      "category": "인기",
+      "publishedAt": "2026-12-24T09:00:02.000Z",
+      "collectedAt": "2027-01-02T17:08:37.464Z",
+      "summaryKo": "",
+      "thumb": "/thumbs/c852d75fab5c.jpg"
+    },
     {
       "id": "bsky-3n6373xko5l2g",
       "kind": "news",
@@ -14,7 +132,10 @@
       "category": "인기",
       "publishedAt": "2027-01-01T22:00:14.926Z",
       "collectedAt": "2027-01-01T22:56:40.991Z",
-      "thumb": "/thumbs/bsky-3n6373xko5l2g.webp"
+      "thumb": "/thumbs/bsky-3n6373xko5l2g.webp",
+      "titleKo": "불과 몇 천년 전에도 사람들은 수만 가지 언어를 사용했을 것입니다.",
+      "summaryKo": "언어의 황금시대는 몇천년 전이다",
+      "translator": "google"
     },
     {
       "id": "bsky-3n633zt2ofc2l",
@@ -28,7 +149,10 @@
       "category": "인기",
       "publishedAt": "2027-01-01T21:05:22.898Z",
       "collectedAt": "2027-01-01T22:56:40.991Z",
-      "thumb": "/thumbs/bsky-3n633zt2ofc2l.webp"
+      "thumb": "/thumbs/bsky-3n633zt2ofc2l.webp",
+      "titleKo": "일련의 설득력 있는 실험을 통해 p66Shc의 라이신 81이 SUMO2 접합 부위라는 것이 입증되었으며, 이는…",
+      "summaryKo": "미토콘드리아 현지화 및 S36에 필수적…",
+      "translator": "google"
     },
     {
       "id": "bsky-3n633qq2ylm2l",
@@ -43,7 +167,10 @@
       "category": "인기",
       "publishedAt": "2027-01-01T21:00:16.397Z",
       "collectedAt": "2027-01-01T22:56:40.991Z",
-      "thumb": "/thumbs/bsky-3n633qq2ylm2l.webp"
+      "thumb": "/thumbs/bsky-3n633qq2ylm2l.webp",
+      "titleKo": "세계 지도는 하늘의 상호 연결된 고속도로 네트워크를 따라 거대한 수증기 띠가 어떻게 이동하는지 보여줍니다.",
+      "summaryKo": "하늘의 수로를 추적하는 새로운 지도",
+      "translator": "google"
     },
     {
       "id": "bsky-3n626z6izkg2v",
@@ -57,7 +184,10 @@
       "category": "인기",
       "publishedAt": "2027-01-01T12:26:02.836Z",
       "collectedAt": "2027-01-01T22:56:40.991Z",
-      "thumb": "/thumbs/bsky-3n626z6izkg2v.webp"
+      "thumb": "/thumbs/bsky-3n626z6izkg2v.webp",
+      "titleKo": "이 연구는 JAK-STAT 경로(JSP)가 서로 다른 세포 전반에 걸쳐 상황에 따른 역할을 한다는 근본적인 발견을 제시합니다.",
+      "summaryKo": "유방암 미세환경 내의 구획",
+      "translator": "google"
     },
     {
       "id": "15ce15d696bd",
@@ -104,7 +234,9 @@
       "publishedAt": "2026-12-31T21:30:38.000Z",
       "collectedAt": "2027-01-01T22:56:40.991Z",
       "summaryKo": "",
-      "thumb": "/thumbs/55e9448d3be0.jpg"
+      "thumb": "/thumbs/55e9448d3be0.jpg",
+      "titleKo": "2026년은 미친년이었어",
+      "translator": "google"
     },
     {
       "id": "8b257230daf6",
@@ -164,7 +296,10 @@
       "category": "인기",
       "publishedAt": "2026-12-27T17:30:01.952Z",
       "collectedAt": "2027-01-01T22:56:40.991Z",
-      "thumb": "/thumbs/bsky-3n5o5o5k5hn2w.webp"
+      "thumb": "/thumbs/bsky-3n5o5o5k5hn2w.webp",
+      "titleKo": "Cell Press 연구가 과학 분야에서 AI에 대한 대화를 어떻게 형성하고 있는지 알아보십시오.",
+      "summaryKo": "",
+      "translator": "google"
     },
     {
       "id": "ad5c42133d5d",
@@ -181,7 +316,10 @@
       "publishedAt": "2026-12-17T16:00:39.000Z",
       "collectedAt": "2027-01-01T22:56:40.991Z",
       "detailKo": "티라노사우루스 렉스는 분명히 지금까지 존재했던 공룡 중 가장 멋진 공룡 중 하나입니다. 하지만 이 공룡의 발가락이 진화를 증명한다는 사실을 알고 계셨나요? 응,…",
-      "thumb": "/thumbs/ad5c42133d5d.jpg"
+      "thumb": "/thumbs/ad5c42133d5d.jpg",
+      "titleKo": "진화의 증거 - T. rex 발가락 #dinosaur #clintsreptiles #evolution",
+      "summaryKo": "티라노사우루스 렉스는 분명히 가장 멋진 동물 중 하나입니다…",
+      "translator": "google"
     },
     {
       "id": "4f5bc9a2bc1c",
@@ -211,7 +349,10 @@
       "category": "인기",
       "publishedAt": "2026-12-31T21:26:02.284Z",
       "collectedAt": "2027-01-01T09:39:52.046Z",
-      "thumb": "/thumbs/bsky-3n5ymptkvox2j.webp"
+      "thumb": "/thumbs/bsky-3n5ymptkvox2j.webp",
+      "titleKo": "기초 연구는 반복 신경을 사용하여 목표를 향한 계획 궤적의 신경 기질에 대한 이해를…",
+      "summaryKo": "네트워크",
+      "translator": "google"
     },
     {
       "id": "6836ac36da6d",
@@ -226,7 +367,10 @@
       "publishedAt": "2026-12-31T10:27:35.000Z",
       "collectedAt": "2027-01-01T09:39:52.046Z",
       "thumb": "/thumbs/6836ac36da6d.webp",
-      "detailKo": "연구자들은 식물이 유망한 항암 및 항염증 특성을 지닌 희귀 화합물인 미트라필린을 어떻게 생산하는지 알아냈습니다. 그만큼…"
+      "detailKo": "연구자들은 식물이 유망한 항암 및 항염증 특성을 지닌 희귀 화합물인 미트라필린을 어떻게 생산하는지 알아냈습니다. 그만큼…",
+      "titleKo": "과학자들이 희귀한 항암 화합물에 대한 자연의 비밀 레시피를 밝혀냈습니다.",
+      "summaryKo": "연구자들은 식물이 어떻게 생산하는지 해독했습니다…",
+      "translator": "google"
     },
     {
       "id": "cd4cc7c63989",
@@ -271,7 +415,10 @@
       "publishedAt": "2026-12-31T04:05:50.000Z",
       "collectedAt": "2027-01-01T09:39:52.046Z",
       "thumb": "/thumbs/80b125d73674.webp",
-      "detailKo": "과학자들은 노화 및 수많은 질병과 관련된 찾기 힘든 \"좀비 세포\"를 식별할 수 있는 희귀한 DNA 분자를 발견했습니다. 그만큼…"
+      "detailKo": "과학자들은 노화 및 수많은 질병과 관련된 찾기 힘든 \"좀비 세포\"를 식별할 수 있는 희귀한 DNA 분자를 발견했습니다. 그만큼…",
+      "titleKo": "한 대학원생의 '미친' 아이디어가 노화 연구에 획기적인 발전을 가져왔습니다.",
+      "summaryKo": "과학자들은 희귀한 DNA 분자를 발견했습니다…",
+      "translator": "google"
     },
     {
       "id": "c36ff5f882a2",
@@ -317,7 +464,10 @@
       "publishedAt": "2026-12-02T16:30:33.000Z",
       "collectedAt": "2027-01-01T09:39:52.046Z",
       "thumb": "/thumbs/f02e3a1f13da.jpg",
-      "detailKo": "이것은 Crane Trust를 위한 무료 모금 행사입니다! True Facts는 돌려드립니다."
+      "detailKo": "이것은 Crane Trust를 위한 무료 모금 행사입니다! True Facts는 돌려드립니다.",
+      "titleKo": "진실: 놀라운 Sandhill 크레인 마이그레이션",
+      "summaryKo": "이것은 Crane Trust를 위한 무료 모금 행사입니다!",
+      "translator": "google"
     },
     {
       "id": "bsky-3n5xors3gou2l",
@@ -2271,110 +2421,6 @@
       "publishedAt": "2026-12-27T16:00:00.000Z",
       "collectedAt": "2026-12-28T02:11:56.733Z",
       "thumb": "/thumbs/0bf1df9bc134.jpg"
-    },
-    {
-      "id": "ace42eb888c6",
-      "kind": "news",
-      "lang": "ko",
-      "title": "국립호남권생물자원관, 소리로 만나는 '섬 생물자원 스토리북' 제작",
-      "summary": "기후에너지환경부 산하 국립호남권생물자원관(관장 박진영)은 시각장애인 등 정보취약계층을 포함한 국민…",
-      "detail": "기후에너지환경부 산하 국립호남권생물자원관(관장 박진영)은 시각장애인 등 정보취약계층을 포함한 국민 누구나 우리나라 섬 생물자원의 가치를 쉽게 이해하고 접할 수 있도록 오디오북을 연계한 「섬 생물자원 스토리북」을 제작했다고 밝혔다.…",
-      "link": "http://www.ecolaw.co.kr/news/articleView.html?idxno=121436",
-      "source": "환경법률신문",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-27T16:00:00.000Z",
-      "collectedAt": "2026-12-28T02:11:56.733Z",
-      "thumb": "/thumbs/ace42eb888c6.png"
-    },
-    {
-      "id": "fee9d9bab26a",
-      "kind": "news",
-      "lang": "ko",
-      "title": "[국민의 기업] 미생물 보호 코팅 비료 개발 … 벤처기업 ‘코트그린’ 성장 지원",
-      "summary": "한국농업기술진흥원 한국농업기술진흥원(이하 농진원)은 익산 그린바이오 벤처캠퍼스 입주기업인 코트그린의…",
-      "detail": "한국농업기술진흥원 한국농업기술진흥원(이하 농진원)은 익산 그린바이오 벤처캠퍼스 입주기업인 코트그린의 기술 개발과 사업화를 지원하고 있다고 밝혔다. 코트그린은 비료 알갱이에 유용 미생물을 입혀 보호하는 기술과 영양 성분이 서서히 공급되는 비료 기술을…",
-      "link": "https://www.joongang.co.kr/article/25491197",
-      "source": "중앙일보",
-      "image": "http://www.bing.com/th?id=ONUT.Gu7N72mHgToF9KVqJgZiIw&pid=News",
-      "category": "연구",
-      "publishedAt": "2026-12-27T16:00:00.000Z",
-      "collectedAt": "2026-12-28T02:11:56.733Z",
-      "thumb": "/thumbs/fee9d9bab26a.png"
-    },
-    {
-      "id": "3efbdd44f33e",
-      "kind": "news",
-      "lang": "ko",
-      "title": "고추장의 고장 순창, 미생물 산업까지…규제특례가 이끈 성장",
-      "summary": "전통 장류 제조 넘어 발효·바이오 산업까지…소규모 식품기업 생산 기반 마련유용미생물은행·산업화센터…",
-      "detail": "전통 장류 제조 넘어 발효·바이오 산업까지…소규모 식품기업 생산 기반 마련유용미생물은행·산업화센터 구축…마이크로바이옴 산업화도 추진 (서울=뉴스1) 정지윤 기자 = 지역특화발전특구를 중심으로 지역 산업을 발전시키고 새로운 성장동력을 확보하려는…",
-      "link": "https://www.msn.com/ko-kr/entertainment/games/%EA%B3%A0%EC%B6%94%EC%9E%A5%EC%9D%98-%EA%B3%A0%EC%9E%A5-%EC%88%9C%EC%B0%BD-%EB%AF%B8%EC%83%9D%EB%AC%BC-%EC%82%B0%EC%97%85%EA%B9%8C%EC%A7%80-%EA%B7%9C%EC%A0%9C%ED%8A%B9%EB%A1%80%EA%B0%80-%EC%9D%B4%EB%81%88-%EC%84%B1%EC%9E%A5/ar-AA2kqCUP",
-      "source": "뉴스1",
-      "image": "http://www.bing.com/th?id=ONUT.fpjUV3adDVAb0lXHuWNWsQ&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-27T14:39:49.000Z",
-      "collectedAt": "2026-12-28T02:11:56.733Z",
-      "thumb": "/thumbs/3efbdd44f33e.jpg"
-    },
-    {
-      "id": "23767447a67e",
-      "kind": "news",
-      "lang": "ko",
-      "title": "낙동강생물자원관, 국립박물관 평가인증 3회 연속 선정",
-      "summary": "국립낙동강생물자원관은 문화체육관광부가 실시한 '2026년 국립박물관 평가인증'에서 인증기관으로…",
-      "detail": "국립낙동강생물자원관은 문화체육관광부가 실시한 '2026년 국립박물관 평가인증'에서 인증기관으로 선정돼 3회 연속 인증을 받았다고 28일 밝혔다.낙동강생물자원관은 이번 평가에서 100점 만점에 88점을 받아 국립박물관 전체 평균(77.3점)을…",
-      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439225",
-      "source": "데일리한국",
-      "image": "http://www.bing.com/th?id=ONUT.zYbrcaoitI5neJnVOHklJQ&pid=News",
-      "category": "교육",
-      "publishedAt": "2026-12-27T11:57:00.000Z",
-      "collectedAt": "2026-12-28T02:11:56.733Z",
-      "thumb": "/thumbs/23767447a67e.jpg"
-    },
-    {
-      "id": "1c8a8122180d",
-      "kind": "news",
-      "lang": "ko",
-      "title": "문진석 의원, ‘밀수로 얻는 불법 수익 차단’… 관세법·야생생물법 개정안 대표발의",
-      "summary": "홍준용 기자 = 더불어민주당 문진석 국회의원(충남 천안시갑·재정경제기획위원회)이 28일 밀수 범죄의…",
-      "detail": "홍준용 기자 = 더불어민주당 문진석 국회의원(충남 천안시갑·재정경제기획위원회)이 28일 밀수 범죄의 경제적 유인을 차단하고 국제적 멸종위기종의 불법 거래를 근절하기 위한 「관세법」 및 「야생생물 보호 및 관리에 관한 법률」 일부개정법률안을…",
-      "link": "http://www.kmsnews.co.kr/news/articleView.html?idxno=31226",
-      "source": "kmsnews",
-      "image": "http://www.bing.com/th?id=ONUT.-bvlShH-XmQKH0z22Y5_EQ&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-27T11:34:00.000Z",
-      "collectedAt": "2026-12-28T02:11:56.733Z",
-      "thumb": "/thumbs/1c8a8122180d.png"
-    },
-    {
-      "id": "6eb4317bac26",
-      "kind": "news",
-      "lang": "ko",
-      "title": "문진석, '밀수' 벌금 5배·'멸종위기종' 과징금 10배 추진",
-      "summary": "밀수로 얻는 이익이 벌금보다 많아 범죄를 저질러도 오히려 이득을 보는 구조를 차단하기 위한 법…",
-      "detail": "밀수로 얻는 이익이 벌금보다 많아 범죄를 저질러도 오히려 이득을 보는 구조를 차단하기 위한 법 개정이 추진된다.밀수출입에 대한 벌금 상한을 물품가액의 5배와 7천만원 중 높은 금액으로 정하고, 국제적 멸종위기종 불법거래에는 가액의 최대 10배까지…",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793975",
-      "source": "국제뉴스",
-      "image": "http://www.bing.com/th?id=ONUT.I-Tc08AcgE9yCq_v8JWK4Q&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-27T11:23:00.000Z",
-      "collectedAt": "2026-12-28T02:11:56.733Z",
-      "thumb": "/thumbs/6eb4317bac26.jpg"
-    },
-    {
-      "id": "0e0f4b53b2d1",
-      "kind": "news",
-      "lang": "ko",
-      "title": "돈벌이 수단으로 전락한 멸종위기종…밀수·불법 거래 수익 차단 입법 추진",
-      "summary": "국제적 멸종위기종을 비롯한 밀수 물품의 불법 거래를 줄이기 위해 형사처벌을 강화하고 범죄에 따른…",
-      "detail": "국제적 멸종위기종을 비롯한 밀수 물품의 불법 거래를 줄이기 위해 형사처벌을 강화하고 범죄에 따른 경제적 이익을 차단하는 법률 개정이 추진된다. 더불어민주당 문진석 국회의원(충남 천안시갑)은 28일 관세법과 야생생물 보호 및 관리에 관한 법률…",
-      "link": "https://www.csnnews.co.kr/news/articleView.html?idxno=35480",
-      "source": "csnnews.co.kr",
-      "image": "http://www.bing.com/th?id=ONUT.fspyCAeIYENN9nnhv7CznA&pid=News",
-      "category": "생태·환경",
-      "publishedAt": "2026-12-27T11:18:00.000Z",
-      "collectedAt": "2026-12-28T02:11:56.733Z",
-      "thumb": "/thumbs/0e0f4b53b2d1.png"
     }
   ]
 }

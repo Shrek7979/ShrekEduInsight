@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-31T02:13:37.872Z",
+  "updatedAt": "2027-01-02T17:12:55.928Z",
   "items": [
     {
-      "id": "fb-0473a162fac1",
+      "id": "fb-1f1043558b8f",
       "kind": "news",
       "lang": "en",
       "title": "What makes 2027 a prime year?",
       "summary": "It's not just prime—it's a safe prime, twin prime,…",
-      "link": "https://www.facebook.com/wolframresearch/posts/pfbid02AieyQmRmAjMttvoUitTTyvU9egLHZPfYPFmBGPm1KZCKMf1eGt5iDXjdFLFVUxPvl",
+      "link": "https://www.facebook.com/wolframresearch/posts/pfbid06zrnCTXfW71Yydeb8DwYoHf6CjU16o7z2h6Tcbb4w6YdPw2sWshtetpLTrVwmbaGl",
       "source": "Facebook Wolfram Research",
       "category": "인기",
-      "publishedAt": "2026-12-30T22:13:16.266Z",
-      "thumb": "/social/fb/fb-0473a162fac1.jpg",
+      "publishedAt": "2026-12-31T17:12:34.214Z",
+      "thumb": "/social/fb/fb-1f1043558b8f.jpg",
       "refs": [],
-      "collectedAt": "2026-12-31T02:13:37.872Z",
+      "collectedAt": "2027-01-02T17:12:55.928Z",
       "titleKo": "2027년이 최고의 해인 이유는 무엇입니까?",
       "summaryKo": "단순한 소수가 아닙니다. 안전한 소수, 쌍둥이 소수입니다.",
       "translator": "google"
@@ -203,23 +203,6 @@
       "collectedAt": "2026-12-19T12:13:19.244Z",
       "titleKo": "새 비디오",
       "summaryKo": "",
-      "translator": "google"
-    },
-    {
-      "id": "fb-3b732a75125d",
-      "kind": "video",
-      "lang": "en",
-      "title": "Learn creative coding With Wolfram.",
-      "summary": "Wolfram U's Creative Computation course pairs video…",
-      "link": "https://www.facebook.com/reel/1505178575160133/",
-      "source": "Facebook Wolfram Research",
-      "category": "인기",
-      "publishedAt": "2026-12-01T23:16:21.854Z",
-      "thumb": "/social/fb/fb-3b732a75125d.jpg",
-      "refs": [],
-      "collectedAt": "2026-12-02T11:16:44.268Z",
-      "titleKo": "Wolfram과 함께 창의적인 코딩을 배워보세요.",
-      "summaryKo": "Wolfram U의 창의적 계산 과정은 비디오와 짝을 이룹니다…",
       "translator": "google"
     }
   ]
